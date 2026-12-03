@@ -9,7 +9,7 @@
 <p align="center">A bilingual GitHub tool catalog. Find a purpose, check the fit.</p>
 
 <p align="center">
-  <a href="#included"><img src="https://img.shields.io/badge/included-408-2563eb?style=flat-square" alt="408 included projects" /></a>
+  <a href="#included"><img src="https://img.shields.io/badge/included-409-2563eb?style=flat-square" alt="409 included projects" /></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-9-0f766e?style=flat-square" alt="9 categories" /></a>
   <img src="https://img.shields.io/badge/languages-中文%20%2F%20English-7c3aed?style=flat-square" alt="Chinese and English" />
 </p>
@@ -22,7 +22,7 @@
   <img src="assets/readme/hero.en.svg" alt="A catalog of tools for coding, AI, media, documents and operations" width="960" />
 </p>
 
-The catalog contains **408 included projects** across nine categories. Each project has one bilingual page covering its purpose, features, requirements, limitations, getting started and sources.
+The catalog contains **409 included projects** across nine categories. Each project has one bilingual page covering its purpose, features, requirements, limitations, getting started and sources.
 
 Use it to find tools for a task, compare setup requirements or explore code worth learning from. Read the catalog in your browser, then follow the selected project's own setup guide.
 
@@ -69,12 +69,12 @@ Each window ends on the assessment date and extends back by the relevant number 
 
 ## Browse by category
 
-Choose a category, then expand its list. Each of the 408 projects appears once in the directory, under its primary use.
+Choose a category, then expand its list. Each of the 409 projects appears once in the directory, under its primary use.
 
 | Category | Find | Count |
 | --- | --- | ---: |
 | [AI tools](#included-ai) | Models, agents, memory and knowledge bases | [100](#included-ai) |
-| [Development](#included-development) | Coding, review, interfaces and engineering | [105](#included-development) |
+| [Development](#included-development) | Coding, review, interfaces and engineering | [106](#included-development) |
 | [Images, audio and video](#included-media) | Images, animation, audio and video creation | [73](#included-media) |
 | [Documents and productivity](#included-productivity) | Writing, notes, office and everyday tools | [60](#included-productivity) |
 | [Automation](#included-automation) | Scheduling, devices and application control | [21](#included-automation) |
@@ -85,7 +85,7 @@ Choose a category, then expand its list. Each of the 408 projects appears once i
 
 <a id="included"></a>
 
-## Included (408)
+## Included (409)
 
 Open a name for its bilingual entry. Stars below are point-in-time snapshots, not a live ranking.
 
@@ -202,7 +202,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 <a id="included-development"></a>
 
 <details>
-<summary><strong>Development</strong> · 105 projects</summary>
+<summary><strong>Development</strong> · 106 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -311,6 +311,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [claude-tap](docs/claude-tap.md#english) | A local proxy and trace viewer for AI coding agents that records real API traffic, context, token usage, and request diffs for debugging agent behavior. | Development | 3365 |
 | [Astryx](docs/astryx.md#english) | An open source design system for people and agents whose CLI writes guidance into AGENTS.md/CLAUDE.md for consistent agent-built UIs. | Development | 32787 |
 | [rust-anything](docs/rust-anything.md#english) | Lets coding agents port legacy apps to Rust piece by piece, proving behavior is unchanged with recorded replay and gates. | Development | 9104 |
+| [OpenIDEA](docs/openidea.md#english) | A native IDE with a Rust core reproducing IDEA habits, bundling editing, debugging, Git and terminal, and exposing MCP/ACP integration for CLI agents. | Development | 12306 |
 
 </details>
 
