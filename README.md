@@ -9,7 +9,7 @@
 <p align="center">中英文 GitHub 工具目录。按用途查找，先看环境与限制。</p>
 
 <p align="center">
-  <a href="#included"><img src="https://img.shields.io/badge/included-412-2563eb?style=flat-square" alt="412 included projects" /></a>
+  <a href="#included"><img src="https://img.shields.io/badge/included-413-2563eb?style=flat-square" alt="413 included projects" /></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-9-0f766e?style=flat-square" alt="9 categories" /></a>
   <img src="https://img.shields.io/badge/languages-中文%20%2F%20English-7c3aed?style=flat-square" alt="Chinese and English" />
 </p>
@@ -22,7 +22,7 @@
   <img src="assets/readme/hero.zh-CN.svg" alt="按开发、AI、媒体、文档和运维等用途组织的工具目录" width="960" />
 </p>
 
-现有 **412 个已收录项目**，覆盖九类用途。每个项目用一份双语词条说明用途、功能、环境要求、使用限制、入门方式和来源。
+现有 **413 个已收录项目**，覆盖九类用途。每个项目用一份双语词条说明用途、功能、环境要求、使用限制、入门方式和来源。
 
 可以按任务寻找工具、比较使用条件，也可以挑选适合学习的源码项目。在浏览器中阅读目录，选定项目后再按其官方说明配置环境。
 
@@ -69,11 +69,11 @@
 
 ## 分类导航
 
-选择分类后展开列表。412 个项目按主要用途各列一次。
+选择分类后展开列表。413 个项目按主要用途各列一次。
 
 | 分类 | 可以找到 | 数量 |
 | --- | --- | ---: |
-| [AI 工具](#included-ai) | 模型、智能体、记忆与知识库 | [101](#included-ai) |
+| [AI 工具](#included-ai) | 模型、智能体、记忆与知识库 | [102](#included-ai) |
 | [开发辅助](#included-development) | 编码、审查、界面与工程工具 | [108](#included-development) |
 | [图像与音视频](#included-media) | 图像、动画、音频与视频制作 | [73](#included-media) |
 | [文档与效率](#included-productivity) | 写作、笔记、办公与日常工具 | [60](#included-productivity) |
@@ -85,14 +85,14 @@
 
 <a id="included"></a>
 
-## 已收录（412）
+## 已收录（413）
 
 点击名称查看双语介绍。下表 Star 为某一时点的快照，不作实时排名。
 
 <a id="included-ai"></a>
 
 <details>
-<summary><strong>AI 工具</strong> · 101 项</summary>
+<summary><strong>AI 工具</strong> · 102 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
@@ -197,6 +197,7 @@
 | [AG-UI](docs/ag-ui.md#中文) | 标准化 AI 智能体与用户界面的事件交互协议，帮助构建与驱动智能体应用。 | AI 工具 | 21514 |
 | [Linger](docs/linger.md#中文) | 可完全运行在本机 PC 的开源个人 Agent，提供本地大模型推理、长期记忆、桌面自动化与多 Agent 协作。 | AI 工具 | 5377 |
 | [llm.asm](docs/llm-asm.md#中文) | 用纯 x86-64 汇编实现大模型推理与小模型训练，零 libc、零运行时依赖。 | AI 工具 | 5732 |
+| [Obsidian Skills](docs/obsidian-skills.md#中文) | 教 AI 智能体按 Obsidian 专属语法读写本地知识库文件的 Agent Skills 集合 | AI 工具 | 56363 |
 
 </details>
 
