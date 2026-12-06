@@ -9,7 +9,7 @@
 <p align="center">A bilingual GitHub tool catalog. Find a purpose, check the fit.</p>
 
 <p align="center">
-  <a href="#included"><img src="https://img.shields.io/badge/included-413-2563eb?style=flat-square" alt="413 included projects" /></a>
+  <a href="#included"><img src="https://img.shields.io/badge/included-414-2563eb?style=flat-square" alt="414 included projects" /></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-9-0f766e?style=flat-square" alt="9 categories" /></a>
   <img src="https://img.shields.io/badge/languages-中文%20%2F%20English-7c3aed?style=flat-square" alt="Chinese and English" />
 </p>
@@ -22,7 +22,7 @@
   <img src="assets/readme/hero.en.svg" alt="A catalog of tools for coding, AI, media, documents and operations" width="960" />
 </p>
 
-The catalog contains **413 included projects** across nine categories. Each project has one bilingual page covering its purpose, features, requirements, limitations, getting started and sources.
+The catalog contains **414 included projects** across nine categories. Each project has one bilingual page covering its purpose, features, requirements, limitations, getting started and sources.
 
 Use it to find tools for a task, compare setup requirements or explore code worth learning from. Read the catalog in your browser, then follow the selected project's own setup guide.
 
@@ -69,13 +69,13 @@ Each window ends on the assessment date and extends back by the relevant number 
 
 ## Browse by category
 
-Choose a category, then expand its list. Each of the 413 projects appears once in the directory, under its primary use.
+Choose a category, then expand its list. Each of the 414 projects appears once in the directory, under its primary use.
 
 | Category | Find | Count |
 | --- | --- | ---: |
 | [AI tools](#included-ai) | Models, agents, memory and knowledge bases | [102](#included-ai) |
 | [Development](#included-development) | Coding, review, interfaces and engineering | [108](#included-development) |
-| [Images, audio and video](#included-media) | Images, animation, audio and video creation | [73](#included-media) |
+| [Images, audio and video](#included-media) | Images, animation, audio and video creation | [74](#included-media) |
 | [Documents and productivity](#included-productivity) | Writing, notes, office and everyday tools | [60](#included-productivity) |
 | [Automation](#included-automation) | Scheduling, devices and application control | [21](#included-automation) |
 | [Deployment and operations](#included-operations) | Deployment, monitoring, systems and services | [20](#included-operations) |
@@ -85,7 +85,7 @@ Choose a category, then expand its list. Each of the 413 projects appears once i
 
 <a id="included"></a>
 
-## Included (413)
+## Included (414)
 
 Open a name for its bilingual entry. Stars below are point-in-time snapshots, not a live ranking.
 
@@ -322,7 +322,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 <a id="included-media"></a>
 
 <details>
-<summary><strong>Images, audio and video</strong> · 73 projects</summary>
+<summary><strong>Images, audio and video</strong> · 74 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -399,6 +399,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [OpenMotion](docs/openmotion.md#english) | Open-source agentic video studio that codes editable video projects in HTML and Motion.md, connects to local agents via MCP, and renders MP4s. | Images, audio and video | 16254 |
 | [earshot](docs/earshot.md#english) | Open-source tool that renders sound effects for coding agents from plain-language requests, with an MCP server, Claude Code plugin and agent skills. | Images, audio and video | 6053 |
 | [pixelfx](docs/pixelfx.md#english) | A library of 244 code-based pixel effects with a Claude Code skill that lets agents find, export and create pixel effects. | Images, audio and video | 9876 |
+| [Awesome Fable 5.2](docs/awesome-fable-5-2.md#english) | Collects browser-playable games, 3D scenes and web works built with Claude Fable 5.2, with prompts and source links as references for AI generation tasks. | Images, audio and video | 2041 |
 
 </details>
 
