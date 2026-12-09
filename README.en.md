@@ -9,7 +9,7 @@
 <p align="center">A bilingual GitHub tool catalog. Find a purpose, check the fit.</p>
 
 <p align="center">
-  <a href="#included"><img src="https://img.shields.io/badge/included-414-2563eb?style=flat-square" alt="414 included projects" /></a>
+  <a href="#included"><img src="https://img.shields.io/badge/included-422-2563eb?style=flat-square" alt="422 included projects" /></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-9-0f766e?style=flat-square" alt="9 categories" /></a>
   <img src="https://img.shields.io/badge/languages-中文%20%2F%20English-7c3aed?style=flat-square" alt="Chinese and English" />
 </p>
@@ -22,7 +22,7 @@
   <img src="assets/readme/hero.en.svg" alt="A catalog of tools for coding, AI, media, documents and operations" width="960" />
 </p>
 
-The catalog contains **414 included projects** across nine categories. Each project has one bilingual page covering its purpose, features, requirements, limitations, getting started and sources.
+The catalog contains **422 included projects** across nine categories. Each project has one bilingual page covering its purpose, features, requirements, limitations, getting started and sources.
 
 Use it to find tools for a task, compare setup requirements or explore code worth learning from. Read the catalog in your browser, then follow the selected project's own setup guide.
 
@@ -69,30 +69,30 @@ Each window ends on the assessment date and extends back by the relevant number 
 
 ## Browse by category
 
-Choose a category, then expand its list. Each of the 414 projects appears once in the directory, under its primary use.
+Choose a category, then expand its list. Each of the 422 projects appears once in the directory, under its primary use.
 
 | Category | Find | Count |
 | --- | --- | ---: |
-| [AI tools](#included-ai) | Models, agents, memory and knowledge bases | [102](#included-ai) |
-| [Development](#included-development) | Coding, review, interfaces and engineering | [108](#included-development) |
+| [AI tools](#included-ai) | Models, agents, memory and knowledge bases | [106](#included-ai) |
+| [Development](#included-development) | Coding, review, interfaces and engineering | [110](#included-development) |
 | [Images, audio and video](#included-media) | Images, animation, audio and video creation | [74](#included-media) |
 | [Documents and productivity](#included-productivity) | Writing, notes, office and everyday tools | [60](#included-productivity) |
-| [Automation](#included-automation) | Scheduling, devices and application control | [21](#included-automation) |
+| [Automation](#included-automation) | Scheduling, devices and application control | [22](#included-automation) |
 | [Deployment and operations](#included-operations) | Deployment, monitoring, systems and services | [20](#included-operations) |
 | [Data processing](#included-data) | Data queries, research and analysis | [22](#included-data) |
 | [Terminal and shell](#included-terminal) | Terminals and command-line tools | [3](#included-terminal) |
-| [Knowledge and learning](#included-knowledge) | Textbooks, atlases and interactive learning | [4](#included-knowledge) |
+| [Knowledge and learning](#included-knowledge) | Textbooks, atlases and interactive learning | [5](#included-knowledge) |
 
 <a id="included"></a>
 
-## Included (414)
+## Included (422)
 
 Open a name for its bilingual entry. Stars below are point-in-time snapshots, not a live ranking.
 
 <a id="included-ai"></a>
 
 <details>
-<summary><strong>AI tools</strong> · 102 projects</summary>
+<summary><strong>AI tools</strong> · 106 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -198,13 +198,17 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [Linger](docs/linger.md#english) | An open-source personal agent that runs fully on your PC, with local model inference, long-term memory, desktop automation and agent teams. | AI tools | 5377 |
 | [llm.asm](docs/llm-asm.md#english) | LLM inference and small-model training in pure x86-64 assembly, with zero libc and zero runtime dependencies. | AI tools | 5732 |
 | [Obsidian Skills](docs/obsidian-skills.md#english) | A set of Agent Skills that teach AI agents to read and write local Obsidian vaults using Obsidian-specific syntax | AI tools | 56363 |
+| [Magnitude](docs/magnitude.md#english) | An open-source inference engine that spreads models across GPU, RAM and SSD and connects to coding agents. | AI tools | 13364 |
+| [Decepticon](docs/decepticon.md#english) | An autonomous red-team agent for authorized testing, usable via MCP or as a Python SDK. | AI tools | 9285 |
+| [Basalt](docs/basalt.md#english) | A local inference engine optimized for NVIDIA Blackwell with OpenAI- and Anthropic-compatible APIs. | AI tools | 4666 |
+| [OpenWorker](docs/openworker.md#english) | A local-first desktop AI coworker with a harness SDK and approval/sandbox governance. | AI tools | 22258 |
 
 </details>
 
 <a id="included-development"></a>
 
 <details>
-<summary><strong>Development</strong> · 108 projects</summary>
+<summary><strong>Development</strong> · 110 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -316,6 +320,8 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [OpenIDEA](docs/openidea.md#english) | A native IDE with a Rust core reproducing IDEA habits, bundling editing, debugging, Git and terminal, and exposing MCP/ACP integration for CLI agents. | Development | 12306 |
 | [100x Engineer Skill](docs/100x-engineer-skill.md#english) | A coding skill for Claude Code/Cursor/Codex that turns prompts into formally verified, second-model-reviewed code. | Development | 4195 |
 | [OpenGame](docs/opengame.md#english) | Turns coding agents into a game-creation studio with remixable templates, MCP tools, and automated testing. | Development | 5413 |
+| [ICM Architect](docs/icm-architect.md#english) | An agent skill that designs processes into an ICM workspace for agents that read SKILL.md. | Development | 10146 |
+| [OpenUI](docs/openui.md#english) | A generative UI framework where models stream structured UI via OpenUI Lang, with an agent skill. | Development | 21675 |
 
 </details>
 
@@ -476,7 +482,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 <a id="included-automation"></a>
 
 <details>
-<summary><strong>Automation</strong> · 21 projects</summary>
+<summary><strong>Automation</strong> · 22 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -501,6 +507,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [XiaoZhi ESP32](docs/xiaozhi-esp32.md#english) | Voice-interaction firmware that connects ESP32 hardware to voice models and MCP device control. | Automation | 33330 |
 | [LoopForge](docs/loopforge.md#english) | Self-hosted orchestration platform that runs coding agents through SOPs, Docker sandboxes and human approval gates to deliver requirements. | Automation | 3731 |
 | [麦田（Maitian）](docs/mdldm-maitian.md#english) | An Agent-driven publishing workstation for self-media creators: a publish skill lets Claude Code / Codex watch videos, draft platform-specific copy and build/validate publishing projects, while the controller auto-fills upload pages, schedules posts and aggregates traffic and conversion data. | Automation | 2398 |
+| [OpenCLI](docs/opencli.md#english) | A general browser-automation CLI for AI agents to operate websites through logged-in Chrome. | Automation | 32854 |
 
 </details>
 
@@ -582,7 +589,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 <a id="included-knowledge"></a>
 
 <details>
-<summary><strong>Knowledge and learning</strong> · 4 projects</summary>
+<summary><strong>Knowledge and learning</strong> · 5 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -590,6 +597,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [Human Atlas](docs/human-atlas.md#english) | A browser-based 3D anatomy atlas for rotating, separating, searching and selecting structures. | Knowledge and learning | 4571 |
 | [Many PPT Skills](docs/many-ppt-skills.md#english) | An AI slide-tool registry and query toolkit for agents, filtering skills and visual styles by editability, notes, templates and delivery format. | Knowledge and learning | 81 |
 | [Scientific Agent Skills](docs/scientific-agent-skills.md#english) | Agent skills for scientific computing, database lookup and research workflows. | Knowledge and learning | 57421 |
+| [AI Engineering from Scratch](docs/ai-engineering-from-scratch.md#english) | An AI engineering curriculum with a coding-agent tutor skill, runnable labs, and graded projects. | Knowledge and learning | 82505 |
 
 </details>
 

@@ -9,7 +9,7 @@
 <p align="center">中英文 GitHub 工具目录。按用途查找，先看环境与限制。</p>
 
 <p align="center">
-  <a href="#included"><img src="https://img.shields.io/badge/included-414-2563eb?style=flat-square" alt="414 included projects" /></a>
+  <a href="#included"><img src="https://img.shields.io/badge/included-422-2563eb?style=flat-square" alt="422 included projects" /></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-9-0f766e?style=flat-square" alt="9 categories" /></a>
   <img src="https://img.shields.io/badge/languages-中文%20%2F%20English-7c3aed?style=flat-square" alt="Chinese and English" />
 </p>
@@ -22,7 +22,7 @@
   <img src="assets/readme/hero.zh-CN.svg" alt="按开发、AI、媒体、文档和运维等用途组织的工具目录" width="960" />
 </p>
 
-现有 **414 个已收录项目**，覆盖九类用途。每个项目用一份双语词条说明用途、功能、环境要求、使用限制、入门方式和来源。
+现有 **422 个已收录项目**，覆盖九类用途。每个项目用一份双语词条说明用途、功能、环境要求、使用限制、入门方式和来源。
 
 可以按任务寻找工具、比较使用条件，也可以挑选适合学习的源码项目。在浏览器中阅读目录，选定项目后再按其官方说明配置环境。
 
@@ -69,30 +69,30 @@
 
 ## 分类导航
 
-选择分类后展开列表。414 个项目按主要用途各列一次。
+选择分类后展开列表。422 个项目按主要用途各列一次。
 
 | 分类 | 可以找到 | 数量 |
 | --- | --- | ---: |
-| [AI 工具](#included-ai) | 模型、智能体、记忆与知识库 | [102](#included-ai) |
-| [开发辅助](#included-development) | 编码、审查、界面与工程工具 | [108](#included-development) |
+| [AI 工具](#included-ai) | 模型、智能体、记忆与知识库 | [106](#included-ai) |
+| [开发辅助](#included-development) | 编码、审查、界面与工程工具 | [110](#included-development) |
 | [图像与音视频](#included-media) | 图像、动画、音频与视频制作 | [74](#included-media) |
 | [文档与效率](#included-productivity) | 写作、笔记、办公与日常工具 | [60](#included-productivity) |
-| [自动化](#included-automation) | 任务调度、设备与应用控制 | [21](#included-automation) |
+| [自动化](#included-automation) | 任务调度、设备与应用控制 | [22](#included-automation) |
 | [部署与运维](#included-operations) | 部署、监控、系统与服务管理 | [20](#included-operations) |
 | [数据处理](#included-data) | 数据查询、研究与分析流程 | [22](#included-data) |
 | [终端与 Shell](#included-terminal) | 终端环境与命令行工具 | [3](#included-terminal) |
-| [知识与学习](#included-knowledge) | 教材、图谱与交互学习材料 | [4](#included-knowledge) |
+| [知识与学习](#included-knowledge) | 教材、图谱与交互学习材料 | [5](#included-knowledge) |
 
 <a id="included"></a>
 
-## 已收录（414）
+## 已收录（422）
 
 点击名称查看双语介绍。下表 Star 为某一时点的快照，不作实时排名。
 
 <a id="included-ai"></a>
 
 <details>
-<summary><strong>AI 工具</strong> · 102 项</summary>
+<summary><strong>AI 工具</strong> · 106 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
@@ -198,13 +198,17 @@
 | [Linger](docs/linger.md#中文) | 可完全运行在本机 PC 的开源个人 Agent，提供本地大模型推理、长期记忆、桌面自动化与多 Agent 协作。 | AI 工具 | 5377 |
 | [llm.asm](docs/llm-asm.md#中文) | 用纯 x86-64 汇编实现大模型推理与小模型训练，零 libc、零运行时依赖。 | AI 工具 | 5732 |
 | [Obsidian Skills](docs/obsidian-skills.md#中文) | 教 AI 智能体按 Obsidian 专属语法读写本地知识库文件的 Agent Skills 集合 | AI 工具 | 56363 |
+| [Magnitude](docs/magnitude.md#中文) | 把开源模型分布到 GPU、内存与 SSD 的本地推理引擎，可一键接入多种编码代理。 | AI 工具 | 13364 |
+| [Decepticon](docs/decepticon.md#中文) | 面向授权红队测试的自主代理，可通过 MCP 接入编码代理，也可作为 SDK 使用。 | AI 工具 | 9285 |
+| [Basalt](docs/basalt.md#中文) | 面向 NVIDIA Blackwell 的本地推理引擎，提供 OpenAI 与 Anthropic 兼容 API。 | AI 工具 | 4666 |
+| [OpenWorker](docs/openworker.md#中文) | 本地运行的桌面 AI 助手，附带用于构建智能体应用的 Harness SDK 与审批/沙箱治理。 | AI 工具 | 22258 |
 
 </details>
 
 <a id="included-development"></a>
 
 <details>
-<summary><strong>开发辅助</strong> · 108 项</summary>
+<summary><strong>开发辅助</strong> · 110 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
@@ -316,6 +320,8 @@
 | [OpenIDEA](docs/openidea.md#中文) | 用 Rust 重写内核、复刻 IDEA 操作习惯的原生 IDE，内置编辑、调试、Git 与终端，并通过 ACP 接入 CLI Agent、作为 MCP 服务端供 AI 调用 IDE 能力。 | 开发辅助 | 12306 |
 | [100x Engineer Skill](docs/100x-engineer-skill.md#中文) | 面向 Claude Code/Cursor/Codex 的编码技能，把需求转成经形式化验证与二次模型复审的代码。 | 开发辅助 | 4195 |
 | [OpenGame](docs/opengame.md#中文) | 把编码 Agent 变成游戏创作工作台，提供可 Remix 的游戏模板、MCP 工具与自动测试。 | 开发辅助 | 5413 |
+| [ICM Architect](docs/icm-architect.md#中文) | 把流程或问题设计成 ICM 工作区的 Agent Skill，供读取 SKILL.md 的编码代理使用。 | 开发辅助 | 10146 |
+| [OpenUI](docs/openui.md#中文) | 生成式 UI 框架，用 OpenUI Lang 让模型流式输出可渲染界面，并提供编码代理技能。 | 开发辅助 | 21675 |
 
 </details>
 
@@ -476,7 +482,7 @@
 <a id="included-automation"></a>
 
 <details>
-<summary><strong>自动化</strong> · 21 项</summary>
+<summary><strong>自动化</strong> · 22 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
@@ -501,6 +507,7 @@
 | [XiaoZhi ESP32](docs/xiaozhi-esp32.md#中文) | 面向 ESP32 设备的语音交互固件，将语音模型和 MCP 设备控制接到硬件上。 | 自动化 | 33330 |
 | [LoopForge](docs/loopforge.md#中文) | 自托管的编码 Agent 交付编排平台，用 SOP、Docker 沙箱与人工审批组织 CodeBuddy、Codex、Claude Code 等执行器完成需求交付。 | 自动化 | 3731 |
 | [麦田（Maitian）](docs/mdldm-maitian.md#中文) | 给自媒体创作者的 Agent 驱动多平台发布工作台：发布 skill 让 Claude Code / Codex 看片、写各平台文案、生成并校验发布工程，中控自动填写上传页、定时发布并汇总各平台数据与转化。 | 自动化 | 2398 |
+| [OpenCLI](docs/opencli.md#中文) | 通用浏览器自动化 CLI，让 AI 代理通过已登录的 Chrome 操作网站并生成站点适配器。 | 自动化 | 32854 |
 
 </details>
 
@@ -582,7 +589,7 @@
 <a id="included-knowledge"></a>
 
 <details>
-<summary><strong>知识与学习</strong> · 4 项</summary>
+<summary><strong>知识与学习</strong> · 5 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
@@ -590,6 +597,7 @@
 | [Human Atlas](docs/human-atlas.md#中文) | 可在浏览器中旋转、拆分、搜索和选择人体结构的三维解剖图谱。 | 知识与学习 | 4571 |
 | [Many PPT Skills](docs/many-ppt-skills.md#中文) | 面向智能体的 AI 幻灯片工具登记册和查询脚本，按可编辑性、备注、模板与交付格式筛选技能及视觉样式。 | 知识与学习 | 81 |
 | [Scientific Agent Skills](docs/scientific-agent-skills.md#中文) | 为科学计算、资料检索和研究流程提供可组合的智能体技能。 | 知识与学习 | 57421 |
+| [AI Engineering from Scratch](docs/ai-engineering-from-scratch.md#中文) | AI 工程课程体系与编码代理导师技能，包含可运行实验和带评分器的项目。 | 知识与学习 | 82505 |
 
 </details>
 
