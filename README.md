@@ -9,7 +9,7 @@
 <p align="center">中英文 GitHub 工具目录。按用途查找，先看环境与限制。</p>
 
 <p align="center">
-  <a href="#included"><img src="https://img.shields.io/badge/included-422-2563eb?style=flat-square" alt="422 included projects" /></a>
+  <a href="#included"><img src="https://img.shields.io/badge/included-423-2563eb?style=flat-square" alt="423 included projects" /></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-9-0f766e?style=flat-square" alt="9 categories" /></a>
   <img src="https://img.shields.io/badge/languages-中文%20%2F%20English-7c3aed?style=flat-square" alt="Chinese and English" />
 </p>
@@ -22,7 +22,7 @@
   <img src="assets/readme/hero.zh-CN.svg" alt="按开发、AI、媒体、文档和运维等用途组织的工具目录" width="960" />
 </p>
 
-现有 **422 个已收录项目**，覆盖九类用途。每个项目用一份双语词条说明用途、功能、环境要求、使用限制、入门方式和来源。
+现有 **423 个已收录项目**，覆盖九类用途。每个项目用一份双语词条说明用途、功能、环境要求、使用限制、入门方式和来源。
 
 可以按任务寻找工具、比较使用条件，也可以挑选适合学习的源码项目。在浏览器中阅读目录，选定项目后再按其官方说明配置环境。
 
@@ -69,7 +69,7 @@
 
 ## 分类导航
 
-选择分类后展开列表。422 个项目按主要用途各列一次。
+选择分类后展开列表。423 个项目按主要用途各列一次。
 
 | 分类 | 可以找到 | 数量 |
 | --- | --- | ---: |
@@ -81,11 +81,11 @@
 | [部署与运维](#included-operations) | 部署、监控、系统与服务管理 | [20](#included-operations) |
 | [数据处理](#included-data) | 数据查询、研究与分析流程 | [22](#included-data) |
 | [终端与 Shell](#included-terminal) | 终端环境与命令行工具 | [3](#included-terminal) |
-| [知识与学习](#included-knowledge) | 教材、图谱与交互学习材料 | [5](#included-knowledge) |
+| [知识与学习](#included-knowledge) | 教材、图谱与交互学习材料 | [6](#included-knowledge) |
 
 <a id="included"></a>
 
-## 已收录（422）
+## 已收录（423）
 
 点击名称查看双语介绍。下表 Star 为某一时点的快照，不作实时排名。
 
@@ -589,7 +589,7 @@
 <a id="included-knowledge"></a>
 
 <details>
-<summary><strong>知识与学习</strong> · 5 项</summary>
+<summary><strong>知识与学习</strong> · 6 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
@@ -598,6 +598,7 @@
 | [Many PPT Skills](docs/many-ppt-skills.md#中文) | 面向智能体的 AI 幻灯片工具登记册和查询脚本，按可编辑性、备注、模板与交付格式筛选技能及视觉样式。 | 知识与学习 | 81 |
 | [Scientific Agent Skills](docs/scientific-agent-skills.md#中文) | 为科学计算、资料检索和研究流程提供可组合的智能体技能。 | 知识与学习 | 57421 |
 | [AI Engineering from Scratch](docs/ai-engineering-from-scratch.md#中文) | AI 工程课程体系与编码代理导师技能，包含可运行实验和带评分器的项目。 | 知识与学习 | 82505 |
+| [Game-Anything](docs/game-anything.md#中文) | 把知识写成规则、由 AI 编程助手生成浏览器教育游戏，并提供智能体训练与评估环境 | 知识与学习 | 4276 |
 
 </details>
 

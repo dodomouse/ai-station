@@ -9,7 +9,7 @@
 <p align="center">A bilingual GitHub tool catalog. Find a purpose, check the fit.</p>
 
 <p align="center">
-  <a href="#included"><img src="https://img.shields.io/badge/included-422-2563eb?style=flat-square" alt="422 included projects" /></a>
+  <a href="#included"><img src="https://img.shields.io/badge/included-423-2563eb?style=flat-square" alt="423 included projects" /></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-9-0f766e?style=flat-square" alt="9 categories" /></a>
   <img src="https://img.shields.io/badge/languages-中文%20%2F%20English-7c3aed?style=flat-square" alt="Chinese and English" />
 </p>
@@ -22,7 +22,7 @@
   <img src="assets/readme/hero.en.svg" alt="A catalog of tools for coding, AI, media, documents and operations" width="960" />
 </p>
 
-The catalog contains **422 included projects** across nine categories. Each project has one bilingual page covering its purpose, features, requirements, limitations, getting started and sources.
+The catalog contains **423 included projects** across nine categories. Each project has one bilingual page covering its purpose, features, requirements, limitations, getting started and sources.
 
 Use it to find tools for a task, compare setup requirements or explore code worth learning from. Read the catalog in your browser, then follow the selected project's own setup guide.
 
@@ -69,7 +69,7 @@ Each window ends on the assessment date and extends back by the relevant number 
 
 ## Browse by category
 
-Choose a category, then expand its list. Each of the 422 projects appears once in the directory, under its primary use.
+Choose a category, then expand its list. Each of the 423 projects appears once in the directory, under its primary use.
 
 | Category | Find | Count |
 | --- | --- | ---: |
@@ -81,11 +81,11 @@ Choose a category, then expand its list. Each of the 422 projects appears once i
 | [Deployment and operations](#included-operations) | Deployment, monitoring, systems and services | [20](#included-operations) |
 | [Data processing](#included-data) | Data queries, research and analysis | [22](#included-data) |
 | [Terminal and shell](#included-terminal) | Terminals and command-line tools | [3](#included-terminal) |
-| [Knowledge and learning](#included-knowledge) | Textbooks, atlases and interactive learning | [5](#included-knowledge) |
+| [Knowledge and learning](#included-knowledge) | Textbooks, atlases and interactive learning | [6](#included-knowledge) |
 
 <a id="included"></a>
 
-## Included (422)
+## Included (423)
 
 Open a name for its bilingual entry. Stars below are point-in-time snapshots, not a live ranking.
 
@@ -589,7 +589,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 <a id="included-knowledge"></a>
 
 <details>
-<summary><strong>Knowledge and learning</strong> · 5 projects</summary>
+<summary><strong>Knowledge and learning</strong> · 6 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -598,6 +598,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [Many PPT Skills](docs/many-ppt-skills.md#english) | An AI slide-tool registry and query toolkit for agents, filtering skills and visual styles by editability, notes, templates and delivery format. | Knowledge and learning | 81 |
 | [Scientific Agent Skills](docs/scientific-agent-skills.md#english) | Agent skills for scientific computing, database lookup and research workflows. | Knowledge and learning | 57421 |
 | [AI Engineering from Scratch](docs/ai-engineering-from-scratch.md#english) | An AI engineering curriculum with a coding-agent tutor skill, runnable labs, and graded projects. | Knowledge and learning | 82505 |
+| [Game-Anything](docs/game-anything.md#english) | Turns knowledge into game rules that AI coding assistants build into browser games, with agent training and evaluation environments | Knowledge and learning | 4276 |
 
 </details>
 
