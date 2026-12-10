@@ -9,7 +9,7 @@
 <p align="center">A bilingual GitHub tool catalog. Find a purpose, check the fit.</p>
 
 <p align="center">
-  <a href="#included"><img src="https://img.shields.io/badge/included-427-2563eb?style=flat-square" alt="427 included projects" /></a>
+  <a href="#included"><img src="https://img.shields.io/badge/included-428-2563eb?style=flat-square" alt="428 included projects" /></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-9-0f766e?style=flat-square" alt="9 categories" /></a>
   <img src="https://img.shields.io/badge/languages-中文%20%2F%20English-7c3aed?style=flat-square" alt="Chinese and English" />
 </p>
@@ -22,7 +22,7 @@
   <img src="assets/readme/hero.en.svg" alt="A catalog of tools for coding, AI, media, documents and operations" width="960" />
 </p>
 
-The catalog contains **427 included projects** across nine categories. Each project has one bilingual page covering its purpose, features, requirements, limitations, getting started and sources.
+The catalog contains **428 included projects** across nine categories. Each project has one bilingual page covering its purpose, features, requirements, limitations, getting started and sources.
 
 Use it to find tools for a task, compare setup requirements or explore code worth learning from. Read the catalog in your browser, then follow the selected project's own setup guide.
 
@@ -69,11 +69,11 @@ Each window ends on the assessment date and extends back by the relevant number 
 
 ## Browse by category
 
-Choose a category, then expand its list. Each of the 427 projects appears once in the directory, under its primary use.
+Choose a category, then expand its list. Each of the 428 projects appears once in the directory, under its primary use.
 
 | Category | Find | Count |
 | --- | --- | ---: |
-| [AI tools](#included-ai) | Models, agents, memory and knowledge bases | [109](#included-ai) |
+| [AI tools](#included-ai) | Models, agents, memory and knowledge bases | [110](#included-ai) |
 | [Development](#included-development) | Coding, review, interfaces and engineering | [110](#included-development) |
 | [Images, audio and video](#included-media) | Images, animation, audio and video creation | [74](#included-media) |
 | [Documents and productivity](#included-productivity) | Writing, notes, office and everyday tools | [60](#included-productivity) |
@@ -85,14 +85,14 @@ Choose a category, then expand its list. Each of the 427 projects appears once i
 
 <a id="included"></a>
 
-## Included (427)
+## Included (428)
 
 Open a name for its bilingual entry. Stars below are point-in-time snapshots, not a live ranking.
 
 <a id="included-ai"></a>
 
 <details>
-<summary><strong>AI tools</strong> · 109 projects</summary>
+<summary><strong>AI tools</strong> · 110 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -205,6 +205,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [Locally Uncensored](docs/locally-uncensored.md#english) | A desktop local-AI studio combining chat, image and video generation, a coding agent, and a tool-using agent. | AI tools | 6487 |
 | [LangBot](docs/langbot.md#english) | A production-grade agentic IM bot platform connecting LLMs to chat platforms, with RAG, workflows, and MCP. | AI tools | 20764 |
 | [Sellbird](docs/sellbird.md#english) | An open-source outreach platform inside Claude/Codex agents that finds leads, verifies emails, writes and sends cold email, and handles replies. | AI tools | 9913 |
+| [MemoraX Code](docs/memorax-code.md#english) | Provides long-term project memory for AI coding agents, preserving engineering experience and repository knowledge for retrieval in later sessions. | AI tools | 2306 |
 
 </details>
 
