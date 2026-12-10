@@ -9,7 +9,7 @@
 <p align="center">中英文 GitHub 工具目录。按用途查找，先看环境与限制。</p>
 
 <p align="center">
-  <a href="#included"><img src="https://img.shields.io/badge/included-423-2563eb?style=flat-square" alt="423 included projects" /></a>
+  <a href="#included"><img src="https://img.shields.io/badge/included-427-2563eb?style=flat-square" alt="427 included projects" /></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-9-0f766e?style=flat-square" alt="9 categories" /></a>
   <img src="https://img.shields.io/badge/languages-中文%20%2F%20English-7c3aed?style=flat-square" alt="Chinese and English" />
 </p>
@@ -22,7 +22,7 @@
   <img src="assets/readme/hero.zh-CN.svg" alt="按开发、AI、媒体、文档和运维等用途组织的工具目录" width="960" />
 </p>
 
-现有 **423 个已收录项目**，覆盖九类用途。每个项目用一份双语词条说明用途、功能、环境要求、使用限制、入门方式和来源。
+现有 **427 个已收录项目**，覆盖九类用途。每个项目用一份双语词条说明用途、功能、环境要求、使用限制、入门方式和来源。
 
 可以按任务寻找工具、比较使用条件，也可以挑选适合学习的源码项目。在浏览器中阅读目录，选定项目后再按其官方说明配置环境。
 
@@ -69,30 +69,30 @@
 
 ## 分类导航
 
-选择分类后展开列表。423 个项目按主要用途各列一次。
+选择分类后展开列表。427 个项目按主要用途各列一次。
 
 | 分类 | 可以找到 | 数量 |
 | --- | --- | ---: |
-| [AI 工具](#included-ai) | 模型、智能体、记忆与知识库 | [106](#included-ai) |
+| [AI 工具](#included-ai) | 模型、智能体、记忆与知识库 | [109](#included-ai) |
 | [开发辅助](#included-development) | 编码、审查、界面与工程工具 | [110](#included-development) |
 | [图像与音视频](#included-media) | 图像、动画、音频与视频制作 | [74](#included-media) |
 | [文档与效率](#included-productivity) | 写作、笔记、办公与日常工具 | [60](#included-productivity) |
 | [自动化](#included-automation) | 任务调度、设备与应用控制 | [22](#included-automation) |
 | [部署与运维](#included-operations) | 部署、监控、系统与服务管理 | [20](#included-operations) |
-| [数据处理](#included-data) | 数据查询、研究与分析流程 | [22](#included-data) |
+| [数据处理](#included-data) | 数据查询、研究与分析流程 | [23](#included-data) |
 | [终端与 Shell](#included-terminal) | 终端环境与命令行工具 | [3](#included-terminal) |
 | [知识与学习](#included-knowledge) | 教材、图谱与交互学习材料 | [6](#included-knowledge) |
 
 <a id="included"></a>
 
-## 已收录（423）
+## 已收录（427）
 
 点击名称查看双语介绍。下表 Star 为某一时点的快照，不作实时排名。
 
 <a id="included-ai"></a>
 
 <details>
-<summary><strong>AI 工具</strong> · 106 项</summary>
+<summary><strong>AI 工具</strong> · 109 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
@@ -202,6 +202,9 @@
 | [Decepticon](docs/decepticon.md#中文) | 面向授权红队测试的自主代理，可通过 MCP 接入编码代理，也可作为 SDK 使用。 | AI 工具 | 9285 |
 | [Basalt](docs/basalt.md#中文) | 面向 NVIDIA Blackwell 的本地推理引擎，提供 OpenAI 与 Anthropic 兼容 API。 | AI 工具 | 4666 |
 | [OpenWorker](docs/openworker.md#中文) | 本地运行的桌面 AI 助手，附带用于构建智能体应用的 Harness SDK 与审批/沙箱治理。 | AI 工具 | 22258 |
+| [Locally Uncensored](docs/locally-uncensored.md#中文) | 桌面端本地 AI 工作台，集成对话、图像与视频生成、编码智能体和工具型 Agent。 | AI 工具 | 6487 |
+| [LangBot](docs/langbot.md#中文) | 把大语言模型接入多种 IM 平台的生产级智能体机器人平台，支持 RAG、工作流与 MCP。 | AI 工具 | 20764 |
+| [Sellbird](docs/sellbird.md#中文) | 运行在 Claude/Codex 智能体内的开源外拓平台，完成客户发现、邮箱核验、邮件撰写发送与回复处理。 | AI 工具 | 9913 |
 
 </details>
 
@@ -544,7 +547,7 @@
 <a id="included-data"></a>
 
 <details>
-<summary><strong>数据处理</strong> · 22 项</summary>
+<summary><strong>数据处理</strong> · 23 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
@@ -570,6 +573,7 @@
 | [Vibe Research](docs/vibe-research.md#中文) | 面向 A 股、美股和港股的投研工作台。整合自选、持仓、每日复盘、产业与公司研究、历史回测和研报库。 | 数据处理 | 3720 |
 | [Weaviate](docs/weaviate.md#中文) | 结合向量检索、关键词搜索和模型集成的数据库。 | 数据处理 | 16952 |
 | [Workout Guide](docs/workout-guide.md#中文) | 包含 302 个动作的可视化资料与 npm 数据包，提供分帧插画、类型化查询、搜索和静态画廊，适合构建运动内容界面。 | 数据处理 | 1440 |
+| [Elasticsearch](docs/elasticsearch.md#中文) | 分布式搜索与分析引擎及向量数据库，为 RAG 和向量检索等 AI 任务提供检索后端。 | 数据处理 | 79257 |
 
 </details>
 
