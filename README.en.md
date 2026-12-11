@@ -9,7 +9,7 @@
 <p align="center">A bilingual GitHub tool catalog. Find a purpose, check the fit.</p>
 
 <p align="center">
-  <a href="#included"><img src="https://img.shields.io/badge/included-428-2563eb?style=flat-square" alt="428 included projects" /></a>
+  <a href="#included"><img src="https://img.shields.io/badge/included-431-2563eb?style=flat-square" alt="431 included projects" /></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-9-0f766e?style=flat-square" alt="9 categories" /></a>
   <img src="https://img.shields.io/badge/languages-中文%20%2F%20English-7c3aed?style=flat-square" alt="Chinese and English" />
 </p>
@@ -22,7 +22,7 @@
   <img src="assets/readme/hero.en.svg" alt="A catalog of tools for coding, AI, media, documents and operations" width="960" />
 </p>
 
-The catalog contains **428 included projects** across nine categories. Each project has one bilingual page covering its purpose, features, requirements, limitations, getting started and sources.
+The catalog contains **431 included projects** across nine categories. Each project has one bilingual page covering its purpose, features, requirements, limitations, getting started and sources.
 
 Use it to find tools for a task, compare setup requirements or explore code worth learning from. Read the catalog in your browser, then follow the selected project's own setup guide.
 
@@ -69,30 +69,30 @@ Each window ends on the assessment date and extends back by the relevant number 
 
 ## Browse by category
 
-Choose a category, then expand its list. Each of the 428 projects appears once in the directory, under its primary use.
+Choose a category, then expand its list. Each of the 431 projects appears once in the directory, under its primary use.
 
 | Category | Find | Count |
 | --- | --- | ---: |
-| [AI tools](#included-ai) | Models, agents, memory and knowledge bases | [110](#included-ai) |
-| [Development](#included-development) | Coding, review, interfaces and engineering | [110](#included-development) |
+| [AI tools](#included-ai) | Models, agents, memory and knowledge bases | [111](#included-ai) |
+| [Development](#included-development) | Coding, review, interfaces and engineering | [111](#included-development) |
 | [Images, audio and video](#included-media) | Images, animation, audio and video creation | [74](#included-media) |
 | [Documents and productivity](#included-productivity) | Writing, notes, office and everyday tools | [60](#included-productivity) |
 | [Automation](#included-automation) | Scheduling, devices and application control | [22](#included-automation) |
 | [Deployment and operations](#included-operations) | Deployment, monitoring, systems and services | [20](#included-operations) |
-| [Data processing](#included-data) | Data queries, research and analysis | [23](#included-data) |
+| [Data processing](#included-data) | Data queries, research and analysis | [24](#included-data) |
 | [Terminal and shell](#included-terminal) | Terminals and command-line tools | [3](#included-terminal) |
 | [Knowledge and learning](#included-knowledge) | Textbooks, atlases and interactive learning | [6](#included-knowledge) |
 
 <a id="included"></a>
 
-## Included (428)
+## Included (431)
 
 Open a name for its bilingual entry. Stars below are point-in-time snapshots, not a live ranking.
 
 <a id="included-ai"></a>
 
 <details>
-<summary><strong>AI tools</strong> · 110 projects</summary>
+<summary><strong>AI tools</strong> · 111 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -206,13 +206,14 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [LangBot](docs/langbot.md#english) | A production-grade agentic IM bot platform connecting LLMs to chat platforms, with RAG, workflows, and MCP. | AI tools | 20764 |
 | [Sellbird](docs/sellbird.md#english) | An open-source outreach platform inside Claude/Codex agents that finds leads, verifies emails, writes and sends cold email, and handles replies. | AI tools | 9913 |
 | [MemoraX Code](docs/memorax-code.md#english) | Provides long-term project memory for AI coding agents, preserving engineering experience and repository knowledge for retrieval in later sessions. | AI tools | 2306 |
+| [Hermes Agent](docs/hermes-agent.md#english) | A self-improving AI agent with a built-in learning loop that creates skills from experience, persists memory, and runs across platforms and backends via a messaging gateway. | AI tools | 270331 |
 
 </details>
 
 <a id="included-development"></a>
 
 <details>
-<summary><strong>Development</strong> · 110 projects</summary>
+<summary><strong>Development</strong> · 111 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -326,6 +327,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [OpenGame](docs/opengame.md#english) | Turns coding agents into a game-creation studio with remixable templates, MCP tools, and automated testing. | Development | 5413 |
 | [ICM Architect](docs/icm-architect.md#english) | An agent skill that designs processes into an ICM workspace for agents that read SKILL.md. | Development | 10146 |
 | [OpenUI](docs/openui.md#english) | A generative UI framework where models stream structured UI via OpenUI Lang, with an agent skill. | Development | 21675 |
+| [Context Mode](docs/context-mode.md#english) | A local plugin for coding agents that keeps tool output in a local SQLite index and feeds back only what the agent asks for, reducing context-window usage. | Development | 35935 |
 
 </details>
 
@@ -548,7 +550,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 <a id="included-data"></a>
 
 <details>
-<summary><strong>Data processing</strong> · 23 projects</summary>
+<summary><strong>Data processing</strong> · 24 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -575,6 +577,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [Weaviate](docs/weaviate.md#english) | A database combining vector retrieval, keyword search, and model integrations. | Data processing | 16952 |
 | [Workout Guide](docs/workout-guide.md#english) | A visual exercise reference and npm dataset covering 302 movements, with illustrated frames, typed lookups, search and a static gallery for exercise-content interfaces. | Data processing | 1440 |
 | [Elasticsearch](docs/elasticsearch.md#english) | A distributed search and analytics engine and vector database that serves as a retrieval backend for RAG and vector search. | Data processing | 79257 |
+| [World Monitor](docs/worldmonitor.md#english) | A real-time data aggregation dashboard that exposes an MCP server, REST API, CLI, and multi-language SDKs so agents and scripts can query continuously updated feeds. | Data processing | 92392 |
 
 </details>
 
