@@ -9,7 +9,7 @@
 <p align="center">中英文 GitHub 工具目录。按用途查找，先看环境与限制。</p>
 
 <p align="center">
-  <a href="#included"><img src="https://img.shields.io/badge/included-432-2563eb?style=flat-square" alt="432 included projects" /></a>
+  <a href="#included"><img src="https://img.shields.io/badge/included-433-2563eb?style=flat-square" alt="433 included projects" /></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-9-0f766e?style=flat-square" alt="9 categories" /></a>
   <img src="https://img.shields.io/badge/languages-中文%20%2F%20English-7c3aed?style=flat-square" alt="Chinese and English" />
 </p>
@@ -22,7 +22,7 @@
   <img src="assets/readme/hero.zh-CN.svg" alt="按开发、AI、媒体、文档和运维等用途组织的工具目录" width="960" />
 </p>
 
-现有 **432 个已收录项目**，覆盖九类用途。每个项目用一份双语词条说明用途、功能、环境要求、使用限制、入门方式和来源。
+现有 **433 个已收录项目**，覆盖九类用途。每个项目用一份双语词条说明用途、功能、环境要求、使用限制、入门方式和来源。
 
 可以按任务寻找工具、比较使用条件，也可以挑选适合学习的源码项目。在浏览器中阅读目录，选定项目后再按其官方说明配置环境。
 
@@ -69,12 +69,12 @@
 
 ## 分类导航
 
-选择分类后展开列表。432 个项目按主要用途各列一次。
+选择分类后展开列表。433 个项目按主要用途各列一次。
 
 | 分类 | 可以找到 | 数量 |
 | --- | --- | ---: |
 | [AI 工具](#included-ai) | 模型、智能体、记忆与知识库 | [112](#included-ai) |
-| [开发辅助](#included-development) | 编码、审查、界面与工程工具 | [111](#included-development) |
+| [开发辅助](#included-development) | 编码、审查、界面与工程工具 | [112](#included-development) |
 | [图像与音视频](#included-media) | 图像、动画、音频与视频制作 | [74](#included-media) |
 | [文档与效率](#included-productivity) | 写作、笔记、办公与日常工具 | [60](#included-productivity) |
 | [自动化](#included-automation) | 任务调度、设备与应用控制 | [22](#included-automation) |
@@ -85,7 +85,7 @@
 
 <a id="included"></a>
 
-## 已收录（432）
+## 已收录（433）
 
 点击名称查看双语介绍。下表 Star 为某一时点的快照，不作实时排名。
 
@@ -214,7 +214,7 @@
 <a id="included-development"></a>
 
 <details>
-<summary><strong>开发辅助</strong> · 111 项</summary>
+<summary><strong>开发辅助</strong> · 112 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
@@ -329,6 +329,7 @@
 | [ICM Architect](docs/icm-architect.md#中文) | 把流程或问题设计成 ICM 工作区的 Agent Skill，供读取 SKILL.md 的编码代理使用。 | 开发辅助 | 10146 |
 | [OpenUI](docs/openui.md#中文) | 生成式 UI 框架，用 OpenUI Lang 让模型流式输出可渲染界面，并提供编码代理技能。 | 开发辅助 | 21675 |
 | [Context Mode](docs/context-mode.md#中文) | 面向编码智能体的本地插件，把工具输出留在本地 SQLite 索引中，只回传智能体需要的部分，从而减少上下文窗口占用。 | 开发辅助 | 35935 |
+| [Gemini DemoLab](docs/gemini-demolab.md#中文) | Gemini 团队开源的 AI 编码智能体 Skill 库，提供深度研究、前端设计与 2.5D 视差网站构建等可复用工作流。 | 开发辅助 | 7458 |
 
 </details>
 

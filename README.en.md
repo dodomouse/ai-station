@@ -9,7 +9,7 @@
 <p align="center">A bilingual GitHub tool catalog. Find a purpose, check the fit.</p>
 
 <p align="center">
-  <a href="#included"><img src="https://img.shields.io/badge/included-432-2563eb?style=flat-square" alt="432 included projects" /></a>
+  <a href="#included"><img src="https://img.shields.io/badge/included-433-2563eb?style=flat-square" alt="433 included projects" /></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-9-0f766e?style=flat-square" alt="9 categories" /></a>
   <img src="https://img.shields.io/badge/languages-中文%20%2F%20English-7c3aed?style=flat-square" alt="Chinese and English" />
 </p>
@@ -22,7 +22,7 @@
   <img src="assets/readme/hero.en.svg" alt="A catalog of tools for coding, AI, media, documents and operations" width="960" />
 </p>
 
-The catalog contains **432 included projects** across nine categories. Each project has one bilingual page covering its purpose, features, requirements, limitations, getting started and sources.
+The catalog contains **433 included projects** across nine categories. Each project has one bilingual page covering its purpose, features, requirements, limitations, getting started and sources.
 
 Use it to find tools for a task, compare setup requirements or explore code worth learning from. Read the catalog in your browser, then follow the selected project's own setup guide.
 
@@ -69,12 +69,12 @@ Each window ends on the assessment date and extends back by the relevant number 
 
 ## Browse by category
 
-Choose a category, then expand its list. Each of the 432 projects appears once in the directory, under its primary use.
+Choose a category, then expand its list. Each of the 433 projects appears once in the directory, under its primary use.
 
 | Category | Find | Count |
 | --- | --- | ---: |
 | [AI tools](#included-ai) | Models, agents, memory and knowledge bases | [112](#included-ai) |
-| [Development](#included-development) | Coding, review, interfaces and engineering | [111](#included-development) |
+| [Development](#included-development) | Coding, review, interfaces and engineering | [112](#included-development) |
 | [Images, audio and video](#included-media) | Images, animation, audio and video creation | [74](#included-media) |
 | [Documents and productivity](#included-productivity) | Writing, notes, office and everyday tools | [60](#included-productivity) |
 | [Automation](#included-automation) | Scheduling, devices and application control | [22](#included-automation) |
@@ -85,7 +85,7 @@ Choose a category, then expand its list. Each of the 432 projects appears once i
 
 <a id="included"></a>
 
-## Included (432)
+## Included (433)
 
 Open a name for its bilingual entry. Stars below are point-in-time snapshots, not a live ranking.
 
@@ -214,7 +214,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 <a id="included-development"></a>
 
 <details>
-<summary><strong>Development</strong> · 111 projects</summary>
+<summary><strong>Development</strong> · 112 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -329,6 +329,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [ICM Architect](docs/icm-architect.md#english) | An agent skill that designs processes into an ICM workspace for agents that read SKILL.md. | Development | 10146 |
 | [OpenUI](docs/openui.md#english) | A generative UI framework where models stream structured UI via OpenUI Lang, with an agent skill. | Development | 21675 |
 | [Context Mode](docs/context-mode.md#english) | A local plugin for coding agents that keeps tool output in a local SQLite index and feeds back only what the agent asks for, reducing context-window usage. | Development | 35935 |
+| [Gemini DemoLab](docs/gemini-demolab.md#english) | A library of reusable skills from the Gemini team that gives coding agents workflows for deep research, frontend design, and 2.5D parallax website building. | Development | 7458 |
 
 </details>
 
