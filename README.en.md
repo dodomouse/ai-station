@@ -9,7 +9,7 @@
 <p align="center">A bilingual GitHub tool catalog. Find a purpose, check the fit.</p>
 
 <p align="center">
-  <a href="#included"><img src="https://img.shields.io/badge/included-433-2563eb?style=flat-square" alt="433 included projects" /></a>
+  <a href="#included"><img src="https://img.shields.io/badge/included-435-2563eb?style=flat-square" alt="435 included projects" /></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-9-0f766e?style=flat-square" alt="9 categories" /></a>
   <img src="https://img.shields.io/badge/languages-中文%20%2F%20English-7c3aed?style=flat-square" alt="Chinese and English" />
 </p>
@@ -22,7 +22,7 @@
   <img src="assets/readme/hero.en.svg" alt="A catalog of tools for coding, AI, media, documents and operations" width="960" />
 </p>
 
-The catalog contains **433 included projects** across nine categories. Each project has one bilingual page covering its purpose, features, requirements, limitations, getting started and sources.
+The catalog contains **435 included projects** across nine categories. Each project has one bilingual page covering its purpose, features, requirements, limitations, getting started and sources.
 
 Use it to find tools for a task, compare setup requirements or explore code worth learning from. Read the catalog in your browser, then follow the selected project's own setup guide.
 
@@ -69,11 +69,11 @@ Each window ends on the assessment date and extends back by the relevant number 
 
 ## Browse by category
 
-Choose a category, then expand its list. Each of the 433 projects appears once in the directory, under its primary use.
+Choose a category, then expand its list. Each of the 435 projects appears once in the directory, under its primary use.
 
 | Category | Find | Count |
 | --- | --- | ---: |
-| [AI tools](#included-ai) | Models, agents, memory and knowledge bases | [112](#included-ai) |
+| [AI tools](#included-ai) | Models, agents, memory and knowledge bases | [114](#included-ai) |
 | [Development](#included-development) | Coding, review, interfaces and engineering | [112](#included-development) |
 | [Images, audio and video](#included-media) | Images, animation, audio and video creation | [74](#included-media) |
 | [Documents and productivity](#included-productivity) | Writing, notes, office and everyday tools | [60](#included-productivity) |
@@ -85,14 +85,14 @@ Choose a category, then expand its list. Each of the 433 projects appears once i
 
 <a id="included"></a>
 
-## Included (433)
+## Included (435)
 
 Open a name for its bilingual entry. Stars below are point-in-time snapshots, not a live ranking.
 
 <a id="included-ai"></a>
 
 <details>
-<summary><strong>AI tools</strong> · 112 projects</summary>
+<summary><strong>AI tools</strong> · 114 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -208,6 +208,8 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [MemoraX Code](docs/memorax-code.md#english) | Provides long-term project memory for AI coding agents, preserving engineering experience and repository knowledge for retrieval in later sessions. | AI tools | 2306 |
 | [Hermes Agent](docs/hermes-agent.md#english) | A self-improving AI agent with a built-in learning loop that creates skills from experience, persists memory, and runs across platforms and backends via a messaging gateway. | AI tools | 270331 |
 | [MiniMax Code](docs/minimax-code.md#english) | Open-source agentic coding runtime with terminal TUI, headless CLI, TypeScript/Python SDKs, an ACP server, and the Bunny multi-workline coordinator for coding tasks in terminals, CI, and editors. | AI tools | 3376 |
+| [ARTEX](docs/artex.md#english) | Self-hosted, LLM-driven autonomous penetration testing platform whose planner and workers run security tests and produce evidence-backed findings. | AI tools | 39386 |
+| [Weave Router](docs/weave-router.md#english) | Model router for agentic systems that selects among Anthropic, OpenAI, and Gemini models per request to reduce cost. | AI tools | 6339 |
 
 </details>
 
