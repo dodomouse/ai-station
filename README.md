@@ -9,7 +9,7 @@
 <p align="center">中英文 GitHub 工具目录。按用途查找，先看环境与限制。</p>
 
 <p align="center">
-  <a href="#included"><img src="https://img.shields.io/badge/included-435-2563eb?style=flat-square" alt="435 included projects" /></a>
+  <a href="#included"><img src="https://img.shields.io/badge/included-437-2563eb?style=flat-square" alt="437 included projects" /></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-9-0f766e?style=flat-square" alt="9 categories" /></a>
   <img src="https://img.shields.io/badge/languages-中文%20%2F%20English-7c3aed?style=flat-square" alt="Chinese and English" />
 </p>
@@ -22,7 +22,7 @@
   <img src="assets/readme/hero.zh-CN.svg" alt="按开发、AI、媒体、文档和运维等用途组织的工具目录" width="960" />
 </p>
 
-现有 **435 个已收录项目**，覆盖九类用途。每个项目用一份双语词条说明用途、功能、环境要求、使用限制、入门方式和来源。
+现有 **437 个已收录项目**，覆盖九类用途。每个项目用一份双语词条说明用途、功能、环境要求、使用限制、入门方式和来源。
 
 可以按任务寻找工具、比较使用条件，也可以挑选适合学习的源码项目。在浏览器中阅读目录，选定项目后再按其官方说明配置环境。
 
@@ -69,12 +69,12 @@
 
 ## 分类导航
 
-选择分类后展开列表。435 个项目按主要用途各列一次。
+选择分类后展开列表。437 个项目按主要用途各列一次。
 
 | 分类 | 可以找到 | 数量 |
 | --- | --- | ---: |
-| [AI 工具](#included-ai) | 模型、智能体、记忆与知识库 | [114](#included-ai) |
-| [开发辅助](#included-development) | 编码、审查、界面与工程工具 | [112](#included-development) |
+| [AI 工具](#included-ai) | 模型、智能体、记忆与知识库 | [115](#included-ai) |
+| [开发辅助](#included-development) | 编码、审查、界面与工程工具 | [113](#included-development) |
 | [图像与音视频](#included-media) | 图像、动画、音频与视频制作 | [74](#included-media) |
 | [文档与效率](#included-productivity) | 写作、笔记、办公与日常工具 | [60](#included-productivity) |
 | [自动化](#included-automation) | 任务调度、设备与应用控制 | [22](#included-automation) |
@@ -85,14 +85,14 @@
 
 <a id="included"></a>
 
-## 已收录（435）
+## 已收录（437）
 
 点击名称查看双语介绍。下表 Star 为某一时点的快照，不作实时排名。
 
 <a id="included-ai"></a>
 
 <details>
-<summary><strong>AI 工具</strong> · 114 项</summary>
+<summary><strong>AI 工具</strong> · 115 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
@@ -210,13 +210,14 @@
 | [MiniMax Code](docs/minimax-code.md#中文) | 开源编码智能体运行时，提供终端 TUI、无头 CLI、TypeScript/Python SDK、ACP 服务与 Bunny 多工作流协调器，帮助 AI 在终端、CI 和编辑器中完成编码任务。 | AI 工具 | 3376 |
 | [ARTEX](docs/artex.md#中文) | 自托管的 LLM 驱动自主渗透测试平台，由规划器与工作器执行安全测试并产出绑定证据的发现。 | AI 工具 | 39386 |
 | [Weave Router](docs/weave-router.md#中文) | 面向智能体系统的模型路由代理，按请求在 Anthropic、OpenAI、Gemini 模型间选择以降低成本。 | AI 工具 | 6339 |
+| [Kronos](docs/kronos.md#中文) | 面向金融 K 线序列的开源基础模型，用于 OHLCV 时序预测，并提供微调与回测流程。 | AI 工具 | 49135 |
 
 </details>
 
 <a id="included-development"></a>
 
 <details>
-<summary><strong>开发辅助</strong> · 112 项</summary>
+<summary><strong>开发辅助</strong> · 113 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
@@ -332,6 +333,7 @@
 | [OpenUI](docs/openui.md#中文) | 生成式 UI 框架，用 OpenUI Lang 让模型流式输出可渲染界面，并提供编码代理技能。 | 开发辅助 | 21675 |
 | [Context Mode](docs/context-mode.md#中文) | 面向编码智能体的本地插件，把工具输出留在本地 SQLite 索引中，只回传智能体需要的部分，从而减少上下文窗口占用。 | 开发辅助 | 35935 |
 | [Gemini DemoLab](docs/gemini-demolab.md#中文) | Gemini 团队开源的 AI 编码智能体 Skill 库，提供深度研究、前端设计与 2.5D 视差网站构建等可复用工作流。 | 开发辅助 | 7458 |
+| [Shannon](docs/shannon.md#中文) | 自主 AI 渗透测试代理，分析源代码并对运行中的 Web 应用与 API 执行真实利用，仅报告有可复现 PoC 的漏洞。 | 开发辅助 | 53527 |
 
 </details>
 
