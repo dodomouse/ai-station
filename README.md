@@ -9,7 +9,7 @@
 <p align="center">中英文 GitHub 工具目录。按用途查找，先看环境与限制。</p>
 
 <p align="center">
-  <a href="#included"><img src="https://img.shields.io/badge/included-447-2563eb?style=flat-square" alt="447 included projects" /></a>
+  <a href="#included"><img src="https://img.shields.io/badge/included-449-2563eb?style=flat-square" alt="449 included projects" /></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-9-0f766e?style=flat-square" alt="9 categories" /></a>
   <img src="https://img.shields.io/badge/languages-中文%20%2F%20English-7c3aed?style=flat-square" alt="Chinese and English" />
 </p>
@@ -22,7 +22,7 @@
   <img src="assets/readme/hero.zh-CN.svg" alt="按开发、AI、媒体、文档和运维等用途组织的工具目录" width="960" />
 </p>
 
-现有 **447 个已收录项目**，覆盖九类用途。每个项目用一份双语词条说明用途、功能、环境要求、使用限制、入门方式和来源。
+现有 **449 个已收录项目**，覆盖九类用途。每个项目用一份双语词条说明用途、功能、环境要求、使用限制、入门方式和来源。
 
 可以按任务寻找工具、比较使用条件，也可以挑选适合学习的源码项目。在浏览器中阅读目录，选定项目后再按其官方说明配置环境。
 
@@ -69,11 +69,11 @@
 
 ## 分类导航
 
-选择分类后展开列表。447 个项目按主要用途各列一次。
+选择分类后展开列表。449 个项目按主要用途各列一次。
 
 | 分类 | 可以找到 | 数量 |
 | --- | --- | ---: |
-| [AI 工具](#included-ai) | 模型、智能体、记忆与知识库 | [118](#included-ai) |
+| [AI 工具](#included-ai) | 模型、智能体、记忆与知识库 | [120](#included-ai) |
 | [开发辅助](#included-development) | 编码、审查、界面与工程工具 | [116](#included-development) |
 | [图像与音视频](#included-media) | 图像、动画、音频与视频制作 | [76](#included-media) |
 | [文档与效率](#included-productivity) | 写作、笔记、办公与日常工具 | [60](#included-productivity) |
@@ -85,14 +85,14 @@
 
 <a id="included"></a>
 
-## 已收录（447）
+## 已收录（449）
 
 点击名称查看双语介绍。下表 Star 为某一时点的快照，不作实时排名。
 
 <a id="included-ai"></a>
 
 <details>
-<summary><strong>AI 工具</strong> · 118 项</summary>
+<summary><strong>AI 工具</strong> · 120 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
@@ -214,6 +214,8 @@
 | [MiniCPM](docs/minicpm.md#中文) | 面向端侧智能体的开源稀疏 MoE 大模型，可在手机与电脑上本地推理，兼容 Codex、Claude Code 等 Agent Harness，提供工作与编码智能体能力。 | AI 工具 | 12127 |
 | [Freehand](docs/freehand.md#中文) | 把决策权交还模型的极简 Agent Harness：约 200 词提示、单个 bash 工具与模型自管上下文，用于运行前沿模型的编码与工作智能体任务。 | AI 工具 | 11675 |
 | [NVIDIA PhysicsNeMo](docs/nvidia-physicsnemo.md#中文) | 基于 PyTorch 的物理 AI 与科学机器学习框架，提供可复用组件与端到端训练配方，帮助构建和训练物理 AI 模型。 | AI 工具 | 3857 |
+| [Strata](docs/strata.md#中文) | 免费开源的本地大模型推理工具，提供 OpenAI 与 Anthropic 兼容接口，可把 Claude Code、Codex 等编程工具接到本地模型。 | AI 工具 | 66223 |
+| [EwokOS](docs/ewokos.md#中文) | 面向边缘与端侧 AI 的开源微内核操作系统，提供 CUDA 兼容的 KUDA 计算层与端侧量化大模型推理能力。 | AI 工具 | 4505 |
 
 </details>
 

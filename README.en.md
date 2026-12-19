@@ -9,7 +9,7 @@
 <p align="center">A bilingual GitHub tool catalog. Find a purpose, check the fit.</p>
 
 <p align="center">
-  <a href="#included"><img src="https://img.shields.io/badge/included-447-2563eb?style=flat-square" alt="447 included projects" /></a>
+  <a href="#included"><img src="https://img.shields.io/badge/included-449-2563eb?style=flat-square" alt="449 included projects" /></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-9-0f766e?style=flat-square" alt="9 categories" /></a>
   <img src="https://img.shields.io/badge/languages-中文%20%2F%20English-7c3aed?style=flat-square" alt="Chinese and English" />
 </p>
@@ -22,7 +22,7 @@
   <img src="assets/readme/hero.en.svg" alt="A catalog of tools for coding, AI, media, documents and operations" width="960" />
 </p>
 
-The catalog contains **447 included projects** across nine categories. Each project has one bilingual page covering its purpose, features, requirements, limitations, getting started and sources.
+The catalog contains **449 included projects** across nine categories. Each project has one bilingual page covering its purpose, features, requirements, limitations, getting started and sources.
 
 Use it to find tools for a task, compare setup requirements or explore code worth learning from. Read the catalog in your browser, then follow the selected project's own setup guide.
 
@@ -69,11 +69,11 @@ Each window ends on the assessment date and extends back by the relevant number 
 
 ## Browse by category
 
-Choose a category, then expand its list. Each of the 447 projects appears once in the directory, under its primary use.
+Choose a category, then expand its list. Each of the 449 projects appears once in the directory, under its primary use.
 
 | Category | Find | Count |
 | --- | --- | ---: |
-| [AI tools](#included-ai) | Models, agents, memory and knowledge bases | [118](#included-ai) |
+| [AI tools](#included-ai) | Models, agents, memory and knowledge bases | [120](#included-ai) |
 | [Development](#included-development) | Coding, review, interfaces and engineering | [116](#included-development) |
 | [Images, audio and video](#included-media) | Images, animation, audio and video creation | [76](#included-media) |
 | [Documents and productivity](#included-productivity) | Writing, notes, office and everyday tools | [60](#included-productivity) |
@@ -85,14 +85,14 @@ Choose a category, then expand its list. Each of the 447 projects appears once i
 
 <a id="included"></a>
 
-## Included (447)
+## Included (449)
 
 Open a name for its bilingual entry. Stars below are point-in-time snapshots, not a live ranking.
 
 <a id="included-ai"></a>
 
 <details>
-<summary><strong>AI tools</strong> · 118 projects</summary>
+<summary><strong>AI tools</strong> · 120 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -214,6 +214,8 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [MiniCPM](docs/minicpm.md#english) | An open-source sparse MoE model for on-device agents, running locally on phones and PCs and compatible with agent harnesses such as Codex and Claude Code for work and coding tasks. | AI tools | 12127 |
 | [Freehand](docs/freehand.md#english) | A minimal agent harness that hands decisions back to the model: a ~200-word prompt, a single bash tool and model-managed context for running coding and work agents on frontier models. | AI tools | 11675 |
 | [NVIDIA PhysicsNeMo](docs/nvidia-physicsnemo.md#english) | A PyTorch framework for physics AI and scientific ML with reusable components and end-to-end training recipes. | AI tools | 3857 |
+| [Strata](docs/strata.md#english) | Free open-source local inference tool with OpenAI- and Anthropic-compatible APIs for connecting coding tools such as Claude Code and Codex to a local model. | AI tools | 66223 |
+| [EwokOS](docs/ewokos.md#english) | Open-source microkernel operating system for edge and on-device AI, with a CUDA-compatible compute layer and quantized LLM inference. | AI tools | 4505 |
 
 </details>
 
