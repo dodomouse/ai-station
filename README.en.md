@@ -9,7 +9,7 @@
 <p align="center">A bilingual GitHub tool catalog. Find a purpose, check the fit.</p>
 
 <p align="center">
-  <a href="#included"><img src="https://img.shields.io/badge/included-442-2563eb?style=flat-square" alt="442 included projects" /></a>
+  <a href="#included"><img src="https://img.shields.io/badge/included-447-2563eb?style=flat-square" alt="447 included projects" /></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-9-0f766e?style=flat-square" alt="9 categories" /></a>
   <img src="https://img.shields.io/badge/languages-中文%20%2F%20English-7c3aed?style=flat-square" alt="Chinese and English" />
 </p>
@@ -22,7 +22,7 @@
   <img src="assets/readme/hero.en.svg" alt="A catalog of tools for coding, AI, media, documents and operations" width="960" />
 </p>
 
-The catalog contains **442 included projects** across nine categories. Each project has one bilingual page covering its purpose, features, requirements, limitations, getting started and sources.
+The catalog contains **447 included projects** across nine categories. Each project has one bilingual page covering its purpose, features, requirements, limitations, getting started and sources.
 
 Use it to find tools for a task, compare setup requirements or explore code worth learning from. Read the catalog in your browser, then follow the selected project's own setup guide.
 
@@ -69,30 +69,30 @@ Each window ends on the assessment date and extends back by the relevant number 
 
 ## Browse by category
 
-Choose a category, then expand its list. Each of the 442 projects appears once in the directory, under its primary use.
+Choose a category, then expand its list. Each of the 447 projects appears once in the directory, under its primary use.
 
 | Category | Find | Count |
 | --- | --- | ---: |
-| [AI tools](#included-ai) | Models, agents, memory and knowledge bases | [117](#included-ai) |
-| [Development](#included-development) | Coding, review, interfaces and engineering | [114](#included-development) |
-| [Images, audio and video](#included-media) | Images, animation, audio and video creation | [75](#included-media) |
+| [AI tools](#included-ai) | Models, agents, memory and knowledge bases | [118](#included-ai) |
+| [Development](#included-development) | Coding, review, interfaces and engineering | [116](#included-development) |
+| [Images, audio and video](#included-media) | Images, animation, audio and video creation | [76](#included-media) |
 | [Documents and productivity](#included-productivity) | Writing, notes, office and everyday tools | [60](#included-productivity) |
 | [Automation](#included-automation) | Scheduling, devices and application control | [23](#included-automation) |
 | [Deployment and operations](#included-operations) | Deployment, monitoring, systems and services | [20](#included-operations) |
-| [Data processing](#included-data) | Data queries, research and analysis | [24](#included-data) |
+| [Data processing](#included-data) | Data queries, research and analysis | [25](#included-data) |
 | [Terminal and shell](#included-terminal) | Terminals and command-line tools | [3](#included-terminal) |
 | [Knowledge and learning](#included-knowledge) | Textbooks, atlases and interactive learning | [6](#included-knowledge) |
 
 <a id="included"></a>
 
-## Included (442)
+## Included (447)
 
 Open a name for its bilingual entry. Stars below are point-in-time snapshots, not a live ranking.
 
 <a id="included-ai"></a>
 
 <details>
-<summary><strong>AI tools</strong> · 117 projects</summary>
+<summary><strong>AI tools</strong> · 118 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -213,13 +213,14 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [Kronos](docs/kronos.md#english) | Open-source foundation model for financial candlestick sequences, used for OHLCV forecasting with finetuning and backtesting pipelines. | AI tools | 49135 |
 | [MiniCPM](docs/minicpm.md#english) | An open-source sparse MoE model for on-device agents, running locally on phones and PCs and compatible with agent harnesses such as Codex and Claude Code for work and coding tasks. | AI tools | 12127 |
 | [Freehand](docs/freehand.md#english) | A minimal agent harness that hands decisions back to the model: a ~200-word prompt, a single bash tool and model-managed context for running coding and work agents on frontier models. | AI tools | 11675 |
+| [NVIDIA PhysicsNeMo](docs/nvidia-physicsnemo.md#english) | A PyTorch framework for physics AI and scientific ML with reusable components and end-to-end training recipes. | AI tools | 3857 |
 
 </details>
 
 <a id="included-development"></a>
 
 <details>
-<summary><strong>Development</strong> · 114 projects</summary>
+<summary><strong>Development</strong> · 116 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -337,13 +338,15 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [Gemini DemoLab](docs/gemini-demolab.md#english) | A library of reusable skills from the Gemini team that gives coding agents workflows for deep research, frontend design, and 2.5D parallax website building. | Development | 7458 |
 | [Shannon](docs/shannon.md#english) | Autonomous AI pentester that analyzes source code and executes real exploits against running web apps and APIs, reporting only PoC-confirmed vulnerabilities. | Development | 53527 |
 | [OpenAI Codex Plugins](docs/openai-plugins.md#english) | A curated collection of Codex plugin examples with skills, MCP configs, commands and hooks that help coding agents with design-to-code, planning, research and app building tasks. | Development | 9299 |
+| [Claude Code Best Practice](docs/shanraisshan-claude-code-best-practice.md#english) | A collection of Claude Code best practices and ready-to-use agents, commands, skills, hooks, and MCP configurations for coding agents. | Development | 73675 |
+| [Gemini API Skills](docs/google-gemini-skills.md#english) | A library of skills for the Gemini API, SDK and model interactions that helps agents generate correct API code. | Development | 6634 |
 
 </details>
 
 <a id="included-media"></a>
 
 <details>
-<summary><strong>Images, audio and video</strong> · 75 projects</summary>
+<summary><strong>Images, audio and video</strong> · 76 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -422,6 +425,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [pixelfx](docs/pixelfx.md#english) | A library of 244 code-based pixel effects with a Claude Code skill that lets agents find, export and create pixel effects. | Images, audio and video | 9876 |
 | [Awesome Fable 5.2](docs/awesome-fable-5-2.md#english) | Collects browser-playable games, 3D scenes and web works built with Claude Fable 5.2, with prompts and source links as references for AI generation tasks. | Images, audio and video | 2041 |
 | [dsh-image-gen](docs/dsh-image-gen.md#english) | Native image plugin for DeepSeek Harness that lets the agent generate, edit and compare images in chat, with 500+ prompts, gallery and multi-model workflows. | Images, audio and video | 2136 |
+| [Cinetic](docs/leonxlnx-cinetic.md#english) | A motion design skill for coding agents that turns a brief into a film with editable source code. | Images, audio and video | 4175 |
 
 </details>
 
@@ -561,7 +565,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 <a id="included-data"></a>
 
 <details>
-<summary><strong>Data processing</strong> · 24 projects</summary>
+<summary><strong>Data processing</strong> · 25 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -589,6 +593,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [Workout Guide](docs/workout-guide.md#english) | A visual exercise reference and npm dataset covering 302 movements, with illustrated frames, typed lookups, search and a static gallery for exercise-content interfaces. | Data processing | 1440 |
 | [Elasticsearch](docs/elasticsearch.md#english) | A distributed search and analytics engine and vector database that serves as a retrieval backend for RAG and vector search. | Data processing | 79257 |
 | [World Monitor](docs/worldmonitor.md#english) | A real-time data aggregation dashboard that exposes an MCP server, REST API, CLI, and multi-language SDKs so agents and scripts can query continuously updated feeds. | Data processing | 92392 |
+| [Unity Catalog](docs/unitycatalog.md#english) | An open multimodal catalog for data and AI, with an ontology exposing governed context to agents over MCP. | Data processing | 4075 |
 
 </details>
 

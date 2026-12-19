@@ -9,7 +9,7 @@
 <p align="center">中英文 GitHub 工具目录。按用途查找，先看环境与限制。</p>
 
 <p align="center">
-  <a href="#included"><img src="https://img.shields.io/badge/included-442-2563eb?style=flat-square" alt="442 included projects" /></a>
+  <a href="#included"><img src="https://img.shields.io/badge/included-447-2563eb?style=flat-square" alt="447 included projects" /></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-9-0f766e?style=flat-square" alt="9 categories" /></a>
   <img src="https://img.shields.io/badge/languages-中文%20%2F%20English-7c3aed?style=flat-square" alt="Chinese and English" />
 </p>
@@ -22,7 +22,7 @@
   <img src="assets/readme/hero.zh-CN.svg" alt="按开发、AI、媒体、文档和运维等用途组织的工具目录" width="960" />
 </p>
 
-现有 **442 个已收录项目**，覆盖九类用途。每个项目用一份双语词条说明用途、功能、环境要求、使用限制、入门方式和来源。
+现有 **447 个已收录项目**，覆盖九类用途。每个项目用一份双语词条说明用途、功能、环境要求、使用限制、入门方式和来源。
 
 可以按任务寻找工具、比较使用条件，也可以挑选适合学习的源码项目。在浏览器中阅读目录，选定项目后再按其官方说明配置环境。
 
@@ -69,30 +69,30 @@
 
 ## 分类导航
 
-选择分类后展开列表。442 个项目按主要用途各列一次。
+选择分类后展开列表。447 个项目按主要用途各列一次。
 
 | 分类 | 可以找到 | 数量 |
 | --- | --- | ---: |
-| [AI 工具](#included-ai) | 模型、智能体、记忆与知识库 | [117](#included-ai) |
-| [开发辅助](#included-development) | 编码、审查、界面与工程工具 | [114](#included-development) |
-| [图像与音视频](#included-media) | 图像、动画、音频与视频制作 | [75](#included-media) |
+| [AI 工具](#included-ai) | 模型、智能体、记忆与知识库 | [118](#included-ai) |
+| [开发辅助](#included-development) | 编码、审查、界面与工程工具 | [116](#included-development) |
+| [图像与音视频](#included-media) | 图像、动画、音频与视频制作 | [76](#included-media) |
 | [文档与效率](#included-productivity) | 写作、笔记、办公与日常工具 | [60](#included-productivity) |
 | [自动化](#included-automation) | 任务调度、设备与应用控制 | [23](#included-automation) |
 | [部署与运维](#included-operations) | 部署、监控、系统与服务管理 | [20](#included-operations) |
-| [数据处理](#included-data) | 数据查询、研究与分析流程 | [24](#included-data) |
+| [数据处理](#included-data) | 数据查询、研究与分析流程 | [25](#included-data) |
 | [终端与 Shell](#included-terminal) | 终端环境与命令行工具 | [3](#included-terminal) |
 | [知识与学习](#included-knowledge) | 教材、图谱与交互学习材料 | [6](#included-knowledge) |
 
 <a id="included"></a>
 
-## 已收录（442）
+## 已收录（447）
 
 点击名称查看双语介绍。下表 Star 为某一时点的快照，不作实时排名。
 
 <a id="included-ai"></a>
 
 <details>
-<summary><strong>AI 工具</strong> · 117 项</summary>
+<summary><strong>AI 工具</strong> · 118 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
@@ -213,13 +213,14 @@
 | [Kronos](docs/kronos.md#中文) | 面向金融 K 线序列的开源基础模型，用于 OHLCV 时序预测，并提供微调与回测流程。 | AI 工具 | 49135 |
 | [MiniCPM](docs/minicpm.md#中文) | 面向端侧智能体的开源稀疏 MoE 大模型，可在手机与电脑上本地推理，兼容 Codex、Claude Code 等 Agent Harness，提供工作与编码智能体能力。 | AI 工具 | 12127 |
 | [Freehand](docs/freehand.md#中文) | 把决策权交还模型的极简 Agent Harness：约 200 词提示、单个 bash 工具与模型自管上下文，用于运行前沿模型的编码与工作智能体任务。 | AI 工具 | 11675 |
+| [NVIDIA PhysicsNeMo](docs/nvidia-physicsnemo.md#中文) | 基于 PyTorch 的物理 AI 与科学机器学习框架，提供可复用组件与端到端训练配方，帮助构建和训练物理 AI 模型。 | AI 工具 | 3857 |
 
 </details>
 
 <a id="included-development"></a>
 
 <details>
-<summary><strong>开发辅助</strong> · 114 项</summary>
+<summary><strong>开发辅助</strong> · 116 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
@@ -337,13 +338,15 @@
 | [Gemini DemoLab](docs/gemini-demolab.md#中文) | Gemini 团队开源的 AI 编码智能体 Skill 库，提供深度研究、前端设计与 2.5D 视差网站构建等可复用工作流。 | 开发辅助 | 7458 |
 | [Shannon](docs/shannon.md#中文) | 自主 AI 渗透测试代理，分析源代码并对运行中的 Web 应用与 API 执行真实利用，仅报告有可复现 PoC 的漏洞。 | 开发辅助 | 53527 |
 | [OpenAI Codex Plugins](docs/openai-plugins.md#中文) | Codex 插件示例合集，提供带技能、MCP 配置、命令与钩子的可复用插件，帮助编码智能体完成设计转代码、规划调研与应用构建调试等具体任务。 | 开发辅助 | 9299 |
+| [Claude Code Best Practice](docs/shanraisshan-claude-code-best-practice.md#中文) | 汇集 Claude Code 最佳实践与可直接使用的 agents、commands、skills、hooks 和 MCP 配置，帮助编码智能体按工程流程完成任务。 | 开发辅助 | 73675 |
+| [Gemini API Skills](docs/google-gemini-skills.md#中文) | 面向 Gemini API、SDK 与模型交互的 skills 库，帮助智能体按最佳实践生成正确的 API 代码。 | 开发辅助 | 6634 |
 
 </details>
 
 <a id="included-media"></a>
 
 <details>
-<summary><strong>图像与音视频</strong> · 75 项</summary>
+<summary><strong>图像与音视频</strong> · 76 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
@@ -422,6 +425,7 @@
 | [pixelfx](docs/pixelfx.md#中文) | 244 种代码化像素特效库，附带 Claude Code skill，让 Agent 查找、导出并新建像素特效。 | 图像与音视频 | 9876 |
 | [Awesome Fable 5.2](docs/awesome-fable-5-2.md#中文) | 收集用 Claude Fable 5.2 制作的可在浏览器体验的游戏、3D 场景与网页作品，并提供提示词和源码链接，供 AI 生成任务参考。 | 图像与音视频 | 2041 |
 | [dsh-image-gen](docs/dsh-image-gen.md#中文) | DeepSeek Harness 的原生图像插件，让智能体在对话中生成、编辑和对比图像，内置 500+ 提示词、图库与多模型工作流。 | 图像与音视频 | 2136 |
+| [Cinetic](docs/leonxlnx-cinetic.md#中文) | 面向编码智能体的动效设计 skill，让 AI 根据 brief 生成带可编辑源码的影片。 | 图像与音视频 | 4175 |
 
 </details>
 
@@ -561,7 +565,7 @@
 <a id="included-data"></a>
 
 <details>
-<summary><strong>数据处理</strong> · 24 项</summary>
+<summary><strong>数据处理</strong> · 25 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
@@ -589,6 +593,7 @@
 | [Workout Guide](docs/workout-guide.md#中文) | 包含 302 个动作的可视化资料与 npm 数据包，提供分帧插画、类型化查询、搜索和静态画廊，适合构建运动内容界面。 | 数据处理 | 1440 |
 | [Elasticsearch](docs/elasticsearch.md#中文) | 分布式搜索与分析引擎及向量数据库，为 RAG 和向量检索等 AI 任务提供检索后端。 | 数据处理 | 79257 |
 | [World Monitor](docs/worldmonitor.md#中文) | 实时信息与数据聚合仪表盘，提供 MCP 服务器、REST API、CLI 和多语言 SDK，供智能体与脚本查询持续更新的多源数据流。 | 数据处理 | 92392 |
+| [Unity Catalog](docs/unitycatalog.md#中文) | 开放的多模态数据与 AI 治理目录，Unity Ontology 通过 MCP 为智能体提供受治理的上下文检索。 | 数据处理 | 4075 |
 
 </details>
 
