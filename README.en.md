@@ -9,7 +9,7 @@
 <p align="center">A bilingual GitHub tool catalog. Find a purpose, check the fit.</p>
 
 <p align="center">
-  <a href="#included"><img src="https://img.shields.io/badge/included-449-2563eb?style=flat-square" alt="449 included projects" /></a>
+  <a href="#included"><img src="https://img.shields.io/badge/included-450-2563eb?style=flat-square" alt="450 included projects" /></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-9-0f766e?style=flat-square" alt="9 categories" /></a>
   <img src="https://img.shields.io/badge/languages-中文%20%2F%20English-7c3aed?style=flat-square" alt="Chinese and English" />
 </p>
@@ -22,7 +22,7 @@
   <img src="assets/readme/hero.en.svg" alt="A catalog of tools for coding, AI, media, documents and operations" width="960" />
 </p>
 
-The catalog contains **449 included projects** across nine categories. Each project has one bilingual page covering its purpose, features, requirements, limitations, getting started and sources.
+The catalog contains **450 included projects** across nine categories. Each project has one bilingual page covering its purpose, features, requirements, limitations, getting started and sources.
 
 Use it to find tools for a task, compare setup requirements or explore code worth learning from. Read the catalog in your browser, then follow the selected project's own setup guide.
 
@@ -69,12 +69,12 @@ Each window ends on the assessment date and extends back by the relevant number 
 
 ## Browse by category
 
-Choose a category, then expand its list. Each of the 449 projects appears once in the directory, under its primary use.
+Choose a category, then expand its list. Each of the 450 projects appears once in the directory, under its primary use.
 
 | Category | Find | Count |
 | --- | --- | ---: |
 | [AI tools](#included-ai) | Models, agents, memory and knowledge bases | [120](#included-ai) |
-| [Development](#included-development) | Coding, review, interfaces and engineering | [116](#included-development) |
+| [Development](#included-development) | Coding, review, interfaces and engineering | [117](#included-development) |
 | [Images, audio and video](#included-media) | Images, animation, audio and video creation | [76](#included-media) |
 | [Documents and productivity](#included-productivity) | Writing, notes, office and everyday tools | [60](#included-productivity) |
 | [Automation](#included-automation) | Scheduling, devices and application control | [23](#included-automation) |
@@ -85,7 +85,7 @@ Choose a category, then expand its list. Each of the 449 projects appears once i
 
 <a id="included"></a>
 
-## Included (449)
+## Included (450)
 
 Open a name for its bilingual entry. Stars below are point-in-time snapshots, not a live ranking.
 
@@ -222,7 +222,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 <a id="included-development"></a>
 
 <details>
-<summary><strong>Development</strong> · 116 projects</summary>
+<summary><strong>Development</strong> · 117 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -342,6 +342,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [OpenAI Codex Plugins](docs/openai-plugins.md#english) | A curated collection of Codex plugin examples with skills, MCP configs, commands and hooks that help coding agents with design-to-code, planning, research and app building tasks. | Development | 9299 |
 | [Claude Code Best Practice](docs/shanraisshan-claude-code-best-practice.md#english) | A collection of Claude Code best practices and ready-to-use agents, commands, skills, hooks, and MCP configurations for coding agents. | Development | 73675 |
 | [Gemini API Skills](docs/google-gemini-skills.md#english) | A library of skills for the Gemini API, SDK and model interactions that helps agents generate correct API code. | Development | 6634 |
+| [Rattle](docs/rattle.md#english) | Rust-like dependently-typed language and end-to-end formal verification toolchain for LLM-generated code, with a proof assistant, x86 model and Agent Skills. | Development | 24366 |
 
 </details>
 

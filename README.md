@@ -9,7 +9,7 @@
 <p align="center">中英文 GitHub 工具目录。按用途查找，先看环境与限制。</p>
 
 <p align="center">
-  <a href="#included"><img src="https://img.shields.io/badge/included-449-2563eb?style=flat-square" alt="449 included projects" /></a>
+  <a href="#included"><img src="https://img.shields.io/badge/included-450-2563eb?style=flat-square" alt="450 included projects" /></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-9-0f766e?style=flat-square" alt="9 categories" /></a>
   <img src="https://img.shields.io/badge/languages-中文%20%2F%20English-7c3aed?style=flat-square" alt="Chinese and English" />
 </p>
@@ -22,7 +22,7 @@
   <img src="assets/readme/hero.zh-CN.svg" alt="按开发、AI、媒体、文档和运维等用途组织的工具目录" width="960" />
 </p>
 
-现有 **449 个已收录项目**，覆盖九类用途。每个项目用一份双语词条说明用途、功能、环境要求、使用限制、入门方式和来源。
+现有 **450 个已收录项目**，覆盖九类用途。每个项目用一份双语词条说明用途、功能、环境要求、使用限制、入门方式和来源。
 
 可以按任务寻找工具、比较使用条件，也可以挑选适合学习的源码项目。在浏览器中阅读目录，选定项目后再按其官方说明配置环境。
 
@@ -69,12 +69,12 @@
 
 ## 分类导航
 
-选择分类后展开列表。449 个项目按主要用途各列一次。
+选择分类后展开列表。450 个项目按主要用途各列一次。
 
 | 分类 | 可以找到 | 数量 |
 | --- | --- | ---: |
 | [AI 工具](#included-ai) | 模型、智能体、记忆与知识库 | [120](#included-ai) |
-| [开发辅助](#included-development) | 编码、审查、界面与工程工具 | [116](#included-development) |
+| [开发辅助](#included-development) | 编码、审查、界面与工程工具 | [117](#included-development) |
 | [图像与音视频](#included-media) | 图像、动画、音频与视频制作 | [76](#included-media) |
 | [文档与效率](#included-productivity) | 写作、笔记、办公与日常工具 | [60](#included-productivity) |
 | [自动化](#included-automation) | 任务调度、设备与应用控制 | [23](#included-automation) |
@@ -85,7 +85,7 @@
 
 <a id="included"></a>
 
-## 已收录（449）
+## 已收录（450）
 
 点击名称查看双语介绍。下表 Star 为某一时点的快照，不作实时排名。
 
@@ -222,7 +222,7 @@
 <a id="included-development"></a>
 
 <details>
-<summary><strong>开发辅助</strong> · 116 项</summary>
+<summary><strong>开发辅助</strong> · 117 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
@@ -342,6 +342,7 @@
 | [OpenAI Codex Plugins](docs/openai-plugins.md#中文) | Codex 插件示例合集，提供带技能、MCP 配置、命令与钩子的可复用插件，帮助编码智能体完成设计转代码、规划调研与应用构建调试等具体任务。 | 开发辅助 | 9299 |
 | [Claude Code Best Practice](docs/shanraisshan-claude-code-best-practice.md#中文) | 汇集 Claude Code 最佳实践与可直接使用的 agents、commands、skills、hooks 和 MCP 配置，帮助编码智能体按工程流程完成任务。 | 开发辅助 | 73675 |
 | [Gemini API Skills](docs/google-gemini-skills.md#中文) | 面向 Gemini API、SDK 与模型交互的 skills 库，帮助智能体按最佳实践生成正确的 API 代码。 | 开发辅助 | 6634 |
+| [Rattle](docs/rattle.md#中文) | 类 Rust 依赖类型语言与端到端形式化验证工具链，面向 LLM 生成代码，提供证明助手、x86 模型与 Agent Skills。 | 开发辅助 | 24366 |
 
 </details>
 
