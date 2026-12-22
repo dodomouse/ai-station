@@ -9,7 +9,7 @@
 <p align="center">A bilingual GitHub tool catalog. Find a purpose, check the fit.</p>
 
 <p align="center">
-  <a href="#included"><img src="https://img.shields.io/badge/included-450-2563eb?style=flat-square" alt="450 included projects" /></a>
+  <a href="#included"><img src="https://img.shields.io/badge/included-451-2563eb?style=flat-square" alt="451 included projects" /></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-9-0f766e?style=flat-square" alt="9 categories" /></a>
   <img src="https://img.shields.io/badge/languages-中文%20%2F%20English-7c3aed?style=flat-square" alt="Chinese and English" />
 </p>
@@ -22,7 +22,7 @@
   <img src="assets/readme/hero.en.svg" alt="A catalog of tools for coding, AI, media, documents and operations" width="960" />
 </p>
 
-The catalog contains **450 included projects** across nine categories. Each project has one bilingual page covering its purpose, features, requirements, limitations, getting started and sources.
+The catalog contains **451 included projects** across nine categories. Each project has one bilingual page covering its purpose, features, requirements, limitations, getting started and sources.
 
 Use it to find tools for a task, compare setup requirements or explore code worth learning from. Read the catalog in your browser, then follow the selected project's own setup guide.
 
@@ -69,7 +69,7 @@ Each window ends on the assessment date and extends back by the relevant number 
 
 ## Browse by category
 
-Choose a category, then expand its list. Each of the 450 projects appears once in the directory, under its primary use.
+Choose a category, then expand its list. Each of the 451 projects appears once in the directory, under its primary use.
 
 | Category | Find | Count |
 | --- | --- | ---: |
@@ -77,7 +77,7 @@ Choose a category, then expand its list. Each of the 450 projects appears once i
 | [Development](#included-development) | Coding, review, interfaces and engineering | [117](#included-development) |
 | [Images, audio and video](#included-media) | Images, animation, audio and video creation | [76](#included-media) |
 | [Documents and productivity](#included-productivity) | Writing, notes, office and everyday tools | [60](#included-productivity) |
-| [Automation](#included-automation) | Scheduling, devices and application control | [23](#included-automation) |
+| [Automation](#included-automation) | Scheduling, devices and application control | [24](#included-automation) |
 | [Deployment and operations](#included-operations) | Deployment, monitoring, systems and services | [20](#included-operations) |
 | [Data processing](#included-data) | Data queries, research and analysis | [25](#included-data) |
 | [Terminal and shell](#included-terminal) | Terminals and command-line tools | [3](#included-terminal) |
@@ -85,7 +85,7 @@ Choose a category, then expand its list. Each of the 450 projects appears once i
 
 <a id="included"></a>
 
-## Included (450)
+## Included (451)
 
 Open a name for its bilingual entry. Stars below are point-in-time snapshots, not a live ranking.
 
@@ -505,7 +505,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 <a id="included-automation"></a>
 
 <details>
-<summary><strong>Automation</strong> · 23 projects</summary>
+<summary><strong>Automation</strong> · 24 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -532,6 +532,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [麦田（Maitian）](docs/mdldm-maitian.md#english) | An Agent-driven publishing workstation for self-media creators: a publish skill lets Claude Code / Codex watch videos, draft platform-specific copy and build/validate publishing projects, while the controller auto-fills upload pages, schedules posts and aggregates traffic and conversion data. | Automation | 2398 |
 | [OpenCLI](docs/opencli.md#english) | A general browser-automation CLI for AI agents to operate websites through logged-in Chrome. | Automation | 32854 |
 | [Freefall](docs/freefall.md#english) | Voice-and-screen AI agent for macOS that can expose an MCP Server so coding agents can watch the screen, start tasks, and send commands. | Automation | 24111 |
+| [NOCA](docs/noca.md#english) | Experimental toolkit for running AI computer-use agents on isolated desktop, browser and terminal targets with audited controls. | Automation | 7794 |
 
 </details>
 
