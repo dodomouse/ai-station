@@ -297,6 +297,46 @@ The catalog contains {count} projects.
         self.assert_error("explicit authorization.recorded_at must not be in the future")
         self.assert_error("not registered with valid authorization")
 
+    def test_code2video_nano_explicit_admission_is_bound_to_identity_and_time(self):
+        self.now = datetime(2026, 12, 23, 15, tzinfo=timezone.utc)
+        self.data["evaluated_at"] = "2026-12-23T14:56:45Z"
+        self.data["metadata"].update(
+            id="code2video-nano",
+            name="code2video-nano",
+            repository="nanolize/code2video-nano",
+            repo_node_id="R_kgDOWY2c3g",
+        )
+        self.data["metadata"]["ai_task_relevance"]["source_url"] = "https://github.com/nanolize/code2video-nano/blob/main/README.md"
+        self.data["metadata"]["activity_evidence"][0].update(
+            url="https://github.com/nanolize/code2video-nano/commit/" + "a" * 40,
+            occurred_at="2026-12-18T19:24:57Z",
+        )
+        self.data["snapshot"].update(
+            full_name="nanolize/code2video-nano",
+            repo_node_id="R_kgDOWY2c3g",
+            stargazers_count=26,
+            last_success_at="2026-12-23T14:56:45Z",
+        )
+        self.data["eligibility"].update(
+            admission_basis="user_directed_exception",
+            exception_id="code2video-nano-star-2026-12-23",
+        )
+        self.policy["explicit_admissions"] = [{
+            **CHECK.CODE2VIDEO_NANO_STAR_EXCEPTION,
+            "waived_criteria": ["star_threshold"],
+            "authorization": dict(CHECK.CODE2VIDEO_NANO_STAR_AUTHORIZATION),
+            "reason": {
+                "zh-CN": "用户明确指令豁免本次 Star 门槛并单独收录；26 Star。",
+                "en": "Included under an explicit user-directed Star-threshold waiver; 26 Stars.",
+            },
+        }]
+        self.write_catalog()
+        self.assert_valid()
+        self.data["evaluated_at"] = "2026-12-23T14:56:46Z"
+        self.write_catalog()
+        self.assert_error("only to its authorized evaluation time")
+        self.assert_error("1000 Stars or qualifying monthly growth")
+
     def test_legacy_reassessment_must_meet_current_policy(self):
         original = copy.deepcopy(self.data)
         self.make_legacy()

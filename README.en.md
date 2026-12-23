@@ -9,7 +9,7 @@
 <p align="center">A bilingual GitHub tool catalog. Find a purpose, check the fit.</p>
 
 <p align="center">
-  <a href="#included"><img src="https://img.shields.io/badge/included-459-2563eb?style=flat-square" alt="459 included projects" /></a>
+  <a href="#included"><img src="https://img.shields.io/badge/included-461-2563eb?style=flat-square" alt="461 included projects" /></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-9-0f766e?style=flat-square" alt="9 categories" /></a>
   <img src="https://img.shields.io/badge/languages-中文%20%2F%20English-7c3aed?style=flat-square" alt="Chinese and English" />
 </p>
@@ -22,7 +22,7 @@
   <img src="assets/readme/hero.en.svg" alt="A catalog of tools for coding, AI, media, documents and operations" width="960" />
 </p>
 
-The catalog contains **459 included projects** across nine categories. Each project has one bilingual page covering its purpose, features, requirements, limitations, getting started and sources.
+The catalog contains **461 included projects** across nine categories. Each project has one bilingual page covering its purpose, features, requirements, limitations, getting started and sources.
 
 Use it to find tools for a task, compare setup requirements or explore code worth learning from. Read the catalog in your browser, then follow the selected project's own setup guide.
 
@@ -69,13 +69,13 @@ Each window ends on the assessment date and extends back by the relevant number 
 
 ## Browse by category
 
-Choose a category, then expand its list. Each of the 459 projects appears once in the directory, under its primary use.
+Choose a category, then expand its list. Each of the 461 projects appears once in the directory, under its primary use.
 
 | Category | Find | Count |
 | --- | --- | ---: |
 | [AI tools](#included-ai) | Models, agents, memory and knowledge bases | [120](#included-ai) |
-| [Development](#included-development) | Coding, review, interfaces and engineering | [121](#included-development) |
-| [Images, audio and video](#included-media) | Images, animation, audio and video creation | [77](#included-media) |
+| [Development](#included-development) | Coding, review, interfaces and engineering | [122](#included-development) |
+| [Images, audio and video](#included-media) | Images, animation, audio and video creation | [78](#included-media) |
 | [Documents and productivity](#included-productivity) | Writing, notes, office and everyday tools | [61](#included-productivity) |
 | [Automation](#included-automation) | Scheduling, devices and application control | [24](#included-automation) |
 | [Deployment and operations](#included-operations) | Deployment, monitoring, systems and services | [21](#included-operations) |
@@ -85,7 +85,7 @@ Choose a category, then expand its list. Each of the 459 projects appears once i
 
 <a id="included"></a>
 
-## Included (459)
+## Included (461)
 
 Open a name for its bilingual entry. Stars below are point-in-time snapshots, not a live ranking.
 
@@ -222,7 +222,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 <a id="included-development"></a>
 
 <details>
-<summary><strong>Development</strong> · 121 projects</summary>
+<summary><strong>Development</strong> · 122 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -347,13 +347,14 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [garak](docs/garak.md#english) | LLM vulnerability scanner and red-teaming kit with 190+ probes and pluggable generators, detectors, and buffs for assessing models and LLM-backed applications. | Development | 12595 |
 | [MengTo Skills](docs/mengto-skills.md#english) | A Markdown skill library for coding agents such as Codex, Claude Code, and Cursor, with reusable procedures and examples for 3D scenes, web interaction, game development, and procedural film. | Development | 13236 |
 | [Agentic Awesome Skills](docs/agentic-awesome-skills.md#english) | An installable library of 3,913+ SKILL.md skills for AI coding agents, with AAS Core for local catalog discovery, stack validation, and installation preview. | Development | 54274 |
+| [nanolize](docs/nanolize.md#english) | Lean-code skills (nano-coding and nano-code2video) and a repository rewrite toolchain for AI coding agents with behavior and video-render verification. | Development | 1953 |
 
 </details>
 
 <a id="included-media"></a>
 
 <details>
-<summary><strong>Images, audio and video</strong> · 77 projects</summary>
+<summary><strong>Images, audio and video</strong> · 78 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -434,6 +435,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [dsh-image-gen](docs/dsh-image-gen.md#english) | Native image plugin for DeepSeek Harness that lets the agent generate, edit and compare images in chat, with 500+ prompts, gallery and multi-model workflows. | Images, audio and video | 2136 |
 | [Cinetic](docs/leonxlnx-cinetic.md#english) | A motion design skill for coding agents that turns a brief into a film with editable source code. | Images, audio and video | 4175 |
 | [GNM](docs/gnm.md#english) | Parametric 3D human statistical models and a monocular image/video to 3D head mesh inference and fitting suite for computer vision and generative AI. | Images, audio and video | 8367 |
+| [code2video-nano](docs/code2video-nano.md#english) | Creative briefs and 23 baseline vs. Nano Skills procedural video rendering source comparisons across 21 Code2Video projects using Blender, ModernGL/GLSL, Three.js, and C++17. | Images, audio and video | 26 |
 
 </details>
 

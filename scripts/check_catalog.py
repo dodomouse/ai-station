@@ -37,9 +37,9 @@ POLICY = {
     "ai_task_relevance_required": True,
 }
 ACTIVITY_TYPES = {"commit", "pr", "pull_request", "issue", "release"}
-# This is the one review the user explicitly authorized despite unverified
-# Star eligibility. Policy JSON records the authorization; it cannot grant new
-# exceptions or move this approval to another repository or assessment.
+# Explicitly user-authorized reviews where only the Star threshold is waived.
+# Policy JSON records each authorization; it cannot grant new exceptions or move
+# an approval to another repository or assessment.
 SCM_STAR_EXCEPTION = {
     "exception_id": "scm-star-2026-11-17",
     "id": "scm",
@@ -51,6 +51,25 @@ SCM_STAR_AUTHORIZATION = {
     "type": "explicit_user_request",
     "instruction": "正式收录SCM",
     "recorded_at": "2026-11-17T15:22:59Z",
+}
+CODE2VIDEO_NANO_STAR_EXCEPTION = {
+    "exception_id": "code2video-nano-star-2026-12-23",
+    "id": "code2video-nano",
+    "repository": "nanolize/code2video-nano",
+    "repo_node_id": "R_kgDOWY2c3g",
+    "baseline_evaluated_at": "2026-12-23T14:56:45Z",
+}
+CODE2VIDEO_NANO_STAR_AUTHORIZATION = {
+    "type": "explicit_user_request",
+    "instruction": "豁免 Star 门槛单独收录 nanolize/code2video-nano，并将全部改动提交并推送到远端",
+    "recorded_at": "2026-12-23T14:56:45Z",
+}
+AUTHORIZED_STAR_EXCEPTIONS = {
+    SCM_STAR_EXCEPTION["exception_id"]: (SCM_STAR_EXCEPTION, SCM_STAR_AUTHORIZATION),
+    CODE2VIDEO_NANO_STAR_EXCEPTION["exception_id"]: (
+        CODE2VIDEO_NANO_STAR_EXCEPTION,
+        CODE2VIDEO_NANO_STAR_AUTHORIZATION,
+    ),
 }
 
 
@@ -191,17 +210,23 @@ def check_catalog(root, now=None):
     for record in explicit_records:
         start_errors = len(errors)
         fields = {key: required(record, key, str, policy_path) for key in SCM_STAR_EXCEPTION}
-        for key, expected in SCM_STAR_EXCEPTION.items():
-            if fields[key] != expected:
-                error(policy_path, f"explicit admission {key} is not authorized")
+        authorized = AUTHORIZED_STAR_EXCEPTIONS.get(fields["exception_id"])
+        if authorized is None:
+            if fields["exception_id"]:
+                error(policy_path, "explicit admission exception_id is not authorized")
+        else:
+            expected_fields, expected_authorization = authorized
+            for key, expected in expected_fields.items():
+                if fields[key] != expected:
+                    error(policy_path, f"explicit admission {key} is not authorized")
         baseline = timestamp(fields["baseline_evaluated_at"], "explicit baseline_evaluated_at", policy_path)
         waived = required(record, "waived_criteria", list, policy_path)
         if waived != ["star_threshold"]:
             error(policy_path, "explicit admission may waive only star_threshold")
         authorization = required(record, "authorization", dict, policy_path)
-        for key, expected in SCM_STAR_AUTHORIZATION.items():
+        for key in SCM_STAR_AUTHORIZATION:
             value = required(authorization, key, str, policy_path)
-            if value != expected:
+            if authorized is not None and value != authorized[1][key]:
                 error(policy_path, f"explicit authorization {key} is not authorized")
         timestamp(authorization.get("recorded_at"), "explicit authorization.recorded_at", policy_path)
         bilingual(required(record, "reason", dict, policy_path), policy_path)
@@ -209,7 +234,7 @@ def check_catalog(root, now=None):
         if exception_id in explicit_ids:
             error(policy_path, "duplicate explicit admission: " + str(exception_id))
         explicit_ids.add(exception_id)
-        if len(errors) == start_errors:
+        if authorized is not None and len(errors) == start_errors:
             explicit[exception_id] = (tuple(fields[key] for key in ("id", "repository", "repo_node_id")), baseline)
 
     def growth_evidence(metadata, snapshot_at, stars, evaluated_at, path):

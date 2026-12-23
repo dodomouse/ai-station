@@ -9,7 +9,7 @@
 <p align="center">中英文 GitHub 工具目录。按用途查找，先看环境与限制。</p>
 
 <p align="center">
-  <a href="#included"><img src="https://img.shields.io/badge/included-459-2563eb?style=flat-square" alt="459 included projects" /></a>
+  <a href="#included"><img src="https://img.shields.io/badge/included-461-2563eb?style=flat-square" alt="461 included projects" /></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-9-0f766e?style=flat-square" alt="9 categories" /></a>
   <img src="https://img.shields.io/badge/languages-中文%20%2F%20English-7c3aed?style=flat-square" alt="Chinese and English" />
 </p>
@@ -22,7 +22,7 @@
   <img src="assets/readme/hero.zh-CN.svg" alt="按开发、AI、媒体、文档和运维等用途组织的工具目录" width="960" />
 </p>
 
-现有 **459 个已收录项目**，覆盖九类用途。每个项目用一份双语词条说明用途、功能、环境要求、使用限制、入门方式和来源。
+现有 **461 个已收录项目**，覆盖九类用途。每个项目用一份双语词条说明用途、功能、环境要求、使用限制、入门方式和来源。
 
 可以按任务寻找工具、比较使用条件，也可以挑选适合学习的源码项目。在浏览器中阅读目录，选定项目后再按其官方说明配置环境。
 
@@ -69,13 +69,13 @@
 
 ## 分类导航
 
-选择分类后展开列表。459 个项目按主要用途各列一次。
+选择分类后展开列表。461 个项目按主要用途各列一次。
 
 | 分类 | 可以找到 | 数量 |
 | --- | --- | ---: |
 | [AI 工具](#included-ai) | 模型、智能体、记忆与知识库 | [120](#included-ai) |
-| [开发辅助](#included-development) | 编码、审查、界面与工程工具 | [121](#included-development) |
-| [图像与音视频](#included-media) | 图像、动画、音频与视频制作 | [77](#included-media) |
+| [开发辅助](#included-development) | 编码、审查、界面与工程工具 | [122](#included-development) |
+| [图像与音视频](#included-media) | 图像、动画、音频与视频制作 | [78](#included-media) |
 | [文档与效率](#included-productivity) | 写作、笔记、办公与日常工具 | [61](#included-productivity) |
 | [自动化](#included-automation) | 任务调度、设备与应用控制 | [24](#included-automation) |
 | [部署与运维](#included-operations) | 部署、监控、系统与服务管理 | [21](#included-operations) |
@@ -85,7 +85,7 @@
 
 <a id="included"></a>
 
-## 已收录（459）
+## 已收录（461）
 
 点击名称查看双语介绍。下表 Star 为某一时点的快照，不作实时排名。
 
@@ -222,7 +222,7 @@
 <a id="included-development"></a>
 
 <details>
-<summary><strong>开发辅助</strong> · 121 项</summary>
+<summary><strong>开发辅助</strong> · 122 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
@@ -347,13 +347,14 @@
 | [garak](docs/garak.md#中文) | LLM 漏洞扫描与红队评估工具，通过 190 余个探针及插件化生成器、检测器检查模型与 LLM 应用的失效风险。 | 开发辅助 | 12595 |
 | [MengTo Skills](docs/mengto-skills.md#中文) | 面向 Codex、Claude Code、Cursor 等编码代理的 Markdown 技能库，提供 3D 场景、Web 交互、游戏开发与程序化视频的可复用实现步骤和示例。 | 开发辅助 | 13236 |
 | [Agentic Awesome Skills](docs/agentic-awesome-skills.md#中文) | 面向 AI 编码代理的可安装技能库，包含 3,913 余个 SKILL.md 技能及 AAS Core 本地目录发现、技能组合校验与安装预览。 | 开发辅助 | 54274 |
+| [nanolize](docs/nanolize.md#中文) | 面向 AI 编码智能体的精简代码技能包（含 nano-coding 与 nano-code2video）与仓库重写工具链，支持行为或视频渲染验收。 | 开发辅助 | 1953 |
 
 </details>
 
 <a id="included-media"></a>
 
 <details>
-<summary><strong>图像与音视频</strong> · 77 项</summary>
+<summary><strong>图像与音视频</strong> · 78 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
@@ -434,6 +435,7 @@
 | [dsh-image-gen](docs/dsh-image-gen.md#中文) | DeepSeek Harness 的原生图像插件，让智能体在对话中生成、编辑和对比图像，内置 500+ 提示词、图库与多模型工作流。 | 图像与音视频 | 2136 |
 | [Cinetic](docs/leonxlnx-cinetic.md#中文) | 面向编码智能体的动效设计 skill，让 AI 根据 brief 生成带可编辑源码的影片。 | 图像与音视频 | 4175 |
 | [GNM](docs/gnm.md#中文) | 参数化 3D 人体统计模型与单目图像/视频到 3D 头部网格的推理拟合套件，用于计算机视觉与生成式 AI 的人体几何重建。 | 图像与音视频 | 8367 |
+| [code2video-nano](docs/code2video-nano.md#中文) | 21 个 Code2Video 程序化视频项目的创作简报与 23 组基线/Nano Skills 渲染源码对照库，覆盖 Blender、ModernGL/GLSL、Three.js 与 C++17。 | 图像与音视频 | 26 |
 
 </details>
 
