@@ -9,7 +9,7 @@
 <p align="center">A bilingual GitHub tool catalog. Find a purpose, check the fit.</p>
 
 <p align="center">
-  <a href="#included"><img src="https://img.shields.io/badge/included-451-2563eb?style=flat-square" alt="451 included projects" /></a>
+  <a href="#included"><img src="https://img.shields.io/badge/included-459-2563eb?style=flat-square" alt="459 included projects" /></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-9-0f766e?style=flat-square" alt="9 categories" /></a>
   <img src="https://img.shields.io/badge/languages-中文%20%2F%20English-7c3aed?style=flat-square" alt="Chinese and English" />
 </p>
@@ -22,7 +22,7 @@
   <img src="assets/readme/hero.en.svg" alt="A catalog of tools for coding, AI, media, documents and operations" width="960" />
 </p>
 
-The catalog contains **451 included projects** across nine categories. Each project has one bilingual page covering its purpose, features, requirements, limitations, getting started and sources.
+The catalog contains **459 included projects** across nine categories. Each project has one bilingual page covering its purpose, features, requirements, limitations, getting started and sources.
 
 Use it to find tools for a task, compare setup requirements or explore code worth learning from. Read the catalog in your browser, then follow the selected project's own setup guide.
 
@@ -69,23 +69,23 @@ Each window ends on the assessment date and extends back by the relevant number 
 
 ## Browse by category
 
-Choose a category, then expand its list. Each of the 451 projects appears once in the directory, under its primary use.
+Choose a category, then expand its list. Each of the 459 projects appears once in the directory, under its primary use.
 
 | Category | Find | Count |
 | --- | --- | ---: |
 | [AI tools](#included-ai) | Models, agents, memory and knowledge bases | [120](#included-ai) |
-| [Development](#included-development) | Coding, review, interfaces and engineering | [117](#included-development) |
-| [Images, audio and video](#included-media) | Images, animation, audio and video creation | [76](#included-media) |
-| [Documents and productivity](#included-productivity) | Writing, notes, office and everyday tools | [60](#included-productivity) |
+| [Development](#included-development) | Coding, review, interfaces and engineering | [121](#included-development) |
+| [Images, audio and video](#included-media) | Images, animation, audio and video creation | [77](#included-media) |
+| [Documents and productivity](#included-productivity) | Writing, notes, office and everyday tools | [61](#included-productivity) |
 | [Automation](#included-automation) | Scheduling, devices and application control | [24](#included-automation) |
-| [Deployment and operations](#included-operations) | Deployment, monitoring, systems and services | [20](#included-operations) |
-| [Data processing](#included-data) | Data queries, research and analysis | [25](#included-data) |
+| [Deployment and operations](#included-operations) | Deployment, monitoring, systems and services | [21](#included-operations) |
+| [Data processing](#included-data) | Data queries, research and analysis | [26](#included-data) |
 | [Terminal and shell](#included-terminal) | Terminals and command-line tools | [3](#included-terminal) |
 | [Knowledge and learning](#included-knowledge) | Textbooks, atlases and interactive learning | [6](#included-knowledge) |
 
 <a id="included"></a>
 
-## Included (451)
+## Included (459)
 
 Open a name for its bilingual entry. Stars below are point-in-time snapshots, not a live ranking.
 
@@ -222,7 +222,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 <a id="included-development"></a>
 
 <details>
-<summary><strong>Development</strong> · 117 projects</summary>
+<summary><strong>Development</strong> · 121 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -343,13 +343,17 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [Claude Code Best Practice](docs/shanraisshan-claude-code-best-practice.md#english) | A collection of Claude Code best practices and ready-to-use agents, commands, skills, hooks, and MCP configurations for coding agents. | Development | 73675 |
 | [Gemini API Skills](docs/google-gemini-skills.md#english) | A library of skills for the Gemini API, SDK and model interactions that helps agents generate correct API code. | Development | 6634 |
 | [Rattle](docs/rattle.md#english) | Rust-like dependently-typed language and end-to-end formal verification toolchain for LLM-generated code, with a proof assistant, x86 model and Agent Skills. | Development | 24366 |
+| [OpenHack](docs/openhack.md#english) | Local AI security scanner that runs agent-based source reviews and Docker-sandboxed pentests against authorized web apps with a user-configured AI provider. | Development | 5116 |
+| [garak](docs/garak.md#english) | LLM vulnerability scanner and red-teaming kit with 190+ probes and pluggable generators, detectors, and buffs for assessing models and LLM-backed applications. | Development | 12595 |
+| [MengTo Skills](docs/mengto-skills.md#english) | A Markdown skill library for coding agents such as Codex, Claude Code, and Cursor, with reusable procedures and examples for 3D scenes, web interaction, game development, and procedural film. | Development | 13236 |
+| [Agentic Awesome Skills](docs/agentic-awesome-skills.md#english) | An installable library of 3,913+ SKILL.md skills for AI coding agents, with AAS Core for local catalog discovery, stack validation, and installation preview. | Development | 54274 |
 
 </details>
 
 <a id="included-media"></a>
 
 <details>
-<summary><strong>Images, audio and video</strong> · 76 projects</summary>
+<summary><strong>Images, audio and video</strong> · 77 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -429,13 +433,14 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [Awesome Fable 5.2](docs/awesome-fable-5-2.md#english) | Collects browser-playable games, 3D scenes and web works built with Claude Fable 5.2, with prompts and source links as references for AI generation tasks. | Images, audio and video | 2041 |
 | [dsh-image-gen](docs/dsh-image-gen.md#english) | Native image plugin for DeepSeek Harness that lets the agent generate, edit and compare images in chat, with 500+ prompts, gallery and multi-model workflows. | Images, audio and video | 2136 |
 | [Cinetic](docs/leonxlnx-cinetic.md#english) | A motion design skill for coding agents that turns a brief into a film with editable source code. | Images, audio and video | 4175 |
+| [GNM](docs/gnm.md#english) | Parametric 3D human statistical models and a monocular image/video to 3D head mesh inference and fitting suite for computer vision and generative AI. | Images, audio and video | 8367 |
 
 </details>
 
 <a id="included-productivity"></a>
 
 <details>
-<summary><strong>Documents and productivity</strong> · 60 projects</summary>
+<summary><strong>Documents and productivity</strong> · 61 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -499,6 +504,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [词光 Word Atlas](docs/word-atlas.md#english) | A vocabulary web app combining illustrations, pronunciation and spaced review. | Documents and productivity | 4915 |
 | [高性价比人生指南](docs/howtolivebetter.md#english) | A Chinese reference collection on everyday systems, emergency preparation and practical life topics. | Documents and productivity | 75865 |
 | [PaperOrchestra](docs/paper-orchestra.md#english) | A multi-agent framework that turns ideas and experiment logs into submission-ready LaTeX papers with literature synthesis and figures. | Documents and productivity | 3837 |
+| [anarlog](docs/anarlog.md#english) | Local-first open-source AI meeting notepad with bot-free device audio capture, on-device transcription, local SQLite notes, and a CLI/MCP server for agents. | Documents and productivity | 13343 |
 
 </details>
 
@@ -539,7 +545,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 <a id="included-operations"></a>
 
 <details>
-<summary><strong>Deployment and operations</strong> · 20 projects</summary>
+<summary><strong>Deployment and operations</strong> · 21 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -563,13 +569,14 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [Triton Inference Server](docs/server.md#english) | An inference server for deploying and calling models from multiple machine-learning frameworks. | Deployment and operations | 11146 |
 | [wifit3](docs/wifit3.md#english) | Uses supported USB wireless adapters to analyze wireless-network state and security configuration. | Deployment and operations | 3593 |
 | [OpenSRE](docs/opensre.md#english) | Open-source AI SRE agent that investigates CI/CD failures and production alerts, gathers evidence across systems, distinguishes root causes, and pushes fixes for review; self-hosted with your own models. | Operations | 13853 |
+| [3FS (Fire-Flyer File System)](docs/3fs.md#english) | A high-performance distributed file system for AI training and inference, covering data preparation, dataloaders, parallel checkpointing, and inference KVCache storage. | Operations | 12221 |
 
 </details>
 
 <a id="included-data"></a>
 
 <details>
-<summary><strong>Data processing</strong> · 25 projects</summary>
+<summary><strong>Data processing</strong> · 26 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -598,6 +605,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [Elasticsearch](docs/elasticsearch.md#english) | A distributed search and analytics engine and vector database that serves as a retrieval backend for RAG and vector search. | Data processing | 79257 |
 | [World Monitor](docs/worldmonitor.md#english) | A real-time data aggregation dashboard that exposes an MCP server, REST API, CLI, and multi-language SDKs so agents and scripts can query continuously updated feeds. | Data processing | 92392 |
 | [Unity Catalog](docs/unitycatalog.md#english) | An open multimodal catalog for data and AI, with an ontology exposing governed context to agents over MCP. | Data processing | 4075 |
+| [Vibe-Trading](docs/vibe-trading.md#english) | A personal trading agent that drives research, factor and backtest workflows, paper and shadow accounts, portfolio management, and multi-agent Desk research via chat and CLI. | Data processing | 42541 |
 
 </details>
 

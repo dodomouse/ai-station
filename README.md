@@ -9,7 +9,7 @@
 <p align="center">中英文 GitHub 工具目录。按用途查找，先看环境与限制。</p>
 
 <p align="center">
-  <a href="#included"><img src="https://img.shields.io/badge/included-451-2563eb?style=flat-square" alt="451 included projects" /></a>
+  <a href="#included"><img src="https://img.shields.io/badge/included-459-2563eb?style=flat-square" alt="459 included projects" /></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-9-0f766e?style=flat-square" alt="9 categories" /></a>
   <img src="https://img.shields.io/badge/languages-中文%20%2F%20English-7c3aed?style=flat-square" alt="Chinese and English" />
 </p>
@@ -22,7 +22,7 @@
   <img src="assets/readme/hero.zh-CN.svg" alt="按开发、AI、媒体、文档和运维等用途组织的工具目录" width="960" />
 </p>
 
-现有 **451 个已收录项目**，覆盖九类用途。每个项目用一份双语词条说明用途、功能、环境要求、使用限制、入门方式和来源。
+现有 **459 个已收录项目**，覆盖九类用途。每个项目用一份双语词条说明用途、功能、环境要求、使用限制、入门方式和来源。
 
 可以按任务寻找工具、比较使用条件，也可以挑选适合学习的源码项目。在浏览器中阅读目录，选定项目后再按其官方说明配置环境。
 
@@ -69,23 +69,23 @@
 
 ## 分类导航
 
-选择分类后展开列表。451 个项目按主要用途各列一次。
+选择分类后展开列表。459 个项目按主要用途各列一次。
 
 | 分类 | 可以找到 | 数量 |
 | --- | --- | ---: |
 | [AI 工具](#included-ai) | 模型、智能体、记忆与知识库 | [120](#included-ai) |
-| [开发辅助](#included-development) | 编码、审查、界面与工程工具 | [117](#included-development) |
-| [图像与音视频](#included-media) | 图像、动画、音频与视频制作 | [76](#included-media) |
-| [文档与效率](#included-productivity) | 写作、笔记、办公与日常工具 | [60](#included-productivity) |
+| [开发辅助](#included-development) | 编码、审查、界面与工程工具 | [121](#included-development) |
+| [图像与音视频](#included-media) | 图像、动画、音频与视频制作 | [77](#included-media) |
+| [文档与效率](#included-productivity) | 写作、笔记、办公与日常工具 | [61](#included-productivity) |
 | [自动化](#included-automation) | 任务调度、设备与应用控制 | [24](#included-automation) |
-| [部署与运维](#included-operations) | 部署、监控、系统与服务管理 | [20](#included-operations) |
-| [数据处理](#included-data) | 数据查询、研究与分析流程 | [25](#included-data) |
+| [部署与运维](#included-operations) | 部署、监控、系统与服务管理 | [21](#included-operations) |
+| [数据处理](#included-data) | 数据查询、研究与分析流程 | [26](#included-data) |
 | [终端与 Shell](#included-terminal) | 终端环境与命令行工具 | [3](#included-terminal) |
 | [知识与学习](#included-knowledge) | 教材、图谱与交互学习材料 | [6](#included-knowledge) |
 
 <a id="included"></a>
 
-## 已收录（451）
+## 已收录（459）
 
 点击名称查看双语介绍。下表 Star 为某一时点的快照，不作实时排名。
 
@@ -222,7 +222,7 @@
 <a id="included-development"></a>
 
 <details>
-<summary><strong>开发辅助</strong> · 117 项</summary>
+<summary><strong>开发辅助</strong> · 121 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
@@ -343,13 +343,17 @@
 | [Claude Code Best Practice](docs/shanraisshan-claude-code-best-practice.md#中文) | 汇集 Claude Code 最佳实践与可直接使用的 agents、commands、skills、hooks 和 MCP 配置，帮助编码智能体按工程流程完成任务。 | 开发辅助 | 73675 |
 | [Gemini API Skills](docs/google-gemini-skills.md#中文) | 面向 Gemini API、SDK 与模型交互的 skills 库，帮助智能体按最佳实践生成正确的 API 代码。 | 开发辅助 | 6634 |
 | [Rattle](docs/rattle.md#中文) | 类 Rust 依赖类型语言与端到端形式化验证工具链，面向 LLM 生成代码，提供证明助手、x86 模型与 Agent Skills。 | 开发辅助 | 24366 |
+| [OpenHack](docs/openhack.md#中文) | 本地 AI 安全扫描器，使用所选 AI 提供方对源码进行代理审查，并在 Docker 沙箱中对已授权 Web 应用执行渗透测试与证据复核。 | 开发辅助 | 5116 |
+| [garak](docs/garak.md#中文) | LLM 漏洞扫描与红队评估工具，通过 190 余个探针及插件化生成器、检测器检查模型与 LLM 应用的失效风险。 | 开发辅助 | 12595 |
+| [MengTo Skills](docs/mengto-skills.md#中文) | 面向 Codex、Claude Code、Cursor 等编码代理的 Markdown 技能库，提供 3D 场景、Web 交互、游戏开发与程序化视频的可复用实现步骤和示例。 | 开发辅助 | 13236 |
+| [Agentic Awesome Skills](docs/agentic-awesome-skills.md#中文) | 面向 AI 编码代理的可安装技能库，包含 3,913 余个 SKILL.md 技能及 AAS Core 本地目录发现、技能组合校验与安装预览。 | 开发辅助 | 54274 |
 
 </details>
 
 <a id="included-media"></a>
 
 <details>
-<summary><strong>图像与音视频</strong> · 76 项</summary>
+<summary><strong>图像与音视频</strong> · 77 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
@@ -429,13 +433,14 @@
 | [Awesome Fable 5.2](docs/awesome-fable-5-2.md#中文) | 收集用 Claude Fable 5.2 制作的可在浏览器体验的游戏、3D 场景与网页作品，并提供提示词和源码链接，供 AI 生成任务参考。 | 图像与音视频 | 2041 |
 | [dsh-image-gen](docs/dsh-image-gen.md#中文) | DeepSeek Harness 的原生图像插件，让智能体在对话中生成、编辑和对比图像，内置 500+ 提示词、图库与多模型工作流。 | 图像与音视频 | 2136 |
 | [Cinetic](docs/leonxlnx-cinetic.md#中文) | 面向编码智能体的动效设计 skill，让 AI 根据 brief 生成带可编辑源码的影片。 | 图像与音视频 | 4175 |
+| [GNM](docs/gnm.md#中文) | 参数化 3D 人体统计模型与单目图像/视频到 3D 头部网格的推理拟合套件，用于计算机视觉与生成式 AI 的人体几何重建。 | 图像与音视频 | 8367 |
 
 </details>
 
 <a id="included-productivity"></a>
 
 <details>
-<summary><strong>文档与效率</strong> · 60 项</summary>
+<summary><strong>文档与效率</strong> · 61 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
@@ -499,6 +504,7 @@
 | [词光 Word Atlas](docs/word-atlas.md#中文) | 用插画、发音和间隔复习学习英语词汇的网页应用。 | 文档与效率 | 4915 |
 | [高性价比人生指南](docs/howtolivebetter.md#中文) | 覆盖生活开支、应急、健康、社保、就业、法律边界和家庭事务。条目说明成本、收益、证据和出处。 | 文档与效率 | 75865 |
 | [PaperOrchestra](docs/paper-orchestra.md#中文) | 多智能体框架，将想法与实验日志自动写成可提交的 LaTeX 论文并完成文献综述与图表。 | 文档与效率 | 3837 |
+| [anarlog](docs/anarlog.md#中文) | 本地优先的开源会议 AI 记事本，无机器人入会，支持设备端转写、本地 SQLite 存储与 CLI/MCP 供代理检索会议记录。 | 文档与效率 | 13343 |
 
 </details>
 
@@ -539,7 +545,7 @@
 <a id="included-operations"></a>
 
 <details>
-<summary><strong>部署与运维</strong> · 20 项</summary>
+<summary><strong>部署与运维</strong> · 21 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
@@ -563,13 +569,14 @@
 | [Triton Inference Server](docs/server.md#中文) | 统一部署和调用多种机器学习模型的推理服务器。 | 部署与运维 | 11146 |
 | [wifit3](docs/wifit3.md#中文) | 使用支持的USB无线网卡分析无线网络状态与安全配置。 | 部署与运维 | 3593 |
 | [OpenSRE](docs/opensre.md#中文) | 开源 AI SRE 智能体，自动调查 CI/CD 失败与生产告警，跨系统收集证据、区分根因并推送修复供审查，可自托管并使用自带模型。 | 部署与运维 | 13853 |
+| [3FS (Fire-Flyer File System)](docs/3fs.md#中文) | 面向 AI 训练与推理的高性能分布式文件系统，提供数据准备、训练样本加载、并行检查点与推理 KVCache 存储层。 | 部署与运维 | 12221 |
 
 </details>
 
 <a id="included-data"></a>
 
 <details>
-<summary><strong>数据处理</strong> · 25 项</summary>
+<summary><strong>数据处理</strong> · 26 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
@@ -598,6 +605,7 @@
 | [Elasticsearch](docs/elasticsearch.md#中文) | 分布式搜索与分析引擎及向量数据库，为 RAG 和向量检索等 AI 任务提供检索后端。 | 数据处理 | 79257 |
 | [World Monitor](docs/worldmonitor.md#中文) | 实时信息与数据聚合仪表盘，提供 MCP 服务器、REST API、CLI 和多语言 SDK，供智能体与脚本查询持续更新的多源数据流。 | 数据处理 | 92392 |
 | [Unity Catalog](docs/unitycatalog.md#中文) | 开放的多模态数据与 AI 治理目录，Unity Ontology 通过 MCP 为智能体提供受治理的上下文检索。 | 数据处理 | 4075 |
+| [Vibe-Trading](docs/vibe-trading.md#中文) | 个人交易智能体，以对话与 CLI 驱动投研、因子与回测、模拟盘/影子账户、组合管理及多智能体研究工作流。 | 数据处理 | 42541 |
 
 </details>
 
