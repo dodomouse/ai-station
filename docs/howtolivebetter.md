@@ -1,6 +1,6 @@
 # 高性价比人生指南
 
-[中文目录](../README.md) · [English index](../README.en.md) · [中文](#中文) · [English](#english)
+[English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
 GitHub：[eternity4719/HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter)
 

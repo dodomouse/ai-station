@@ -1,6 +1,6 @@
 # 中小学·高中知识图谱（cn-math-taxonomy）
 
-[中文目录](../README.md) · [English index](../README.en.md) · [中文](#中文) · [English](#english)
+[English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
 GitHub：[xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy)
 

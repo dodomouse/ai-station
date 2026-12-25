@@ -53,6 +53,8 @@ class CatalogChecks(unittest.TestCase):
             stars = snapshot.get("stargazers_count", 1000)
             evaluated = data.get("evaluated_at", "")
             text = f"""# Example
+[English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
+
 | 分类 / Category | AI 工具 / AI tools |
 | 状态 / Status | 已收录 / Included |
 | Star | {stars} |
@@ -71,10 +73,14 @@ Example. [Evidence](#review-evidence)
 </details>
 """
             (self.root / "docs" / (name + ".md")).write_text(text, encoding="utf-8")
-        for name in ("README.md", "README.en.md"):
-            anchor = "english" if name == "README.en.md" else "中文"
+        for name, anchor, other, language in (
+            ("README.md", "english", "README.zh-CN.md", "简体中文"),
+            ("README.zh-CN.md", "中文", "README.md", "English"),
+        ):
             count = len(records)
             text = f"""# Catalog
+<a href="{other}">{language}</a>
+
 The catalog contains {count} projects.
 ![Included](https://img.shields.io/badge/included-{count}-blue)
 ![Categories](https://img.shields.io/badge/categories-1-blue)
@@ -115,8 +121,20 @@ The catalog contains {count} projects.
         self.data["metadata"]["star_growth_evidence"] = {
             "start_at": start_at, "end_at": end_at, "start_stars": start, "end_stars": end,
             "source_url": "https://api.github.com/repos/owner/example",
-            "baseline_source_url": "https://example.org/snapshots/owner-example-2026-10-16.json",
+            "baseline_source_url": f"https://example.org/snapshots/owner-example-{start_at[:10]}.json",
         }
+
+    def weekly_growth(self):
+        self.growth(799, 999, start_at="2026-11-09T00:00:00Z")
+        growth = self.data["metadata"]["star_growth_evidence"]
+        growth.update(
+            window="7d",
+            repo_node_id="R_example",
+            artifact_url="https://github.com/owner/example/blob/" + "a" * 40 + "/src/query.py",
+            entrypoint="python src/query.py --help",
+            reusable_artifact={"zh-CN": "命令行查询工具", "en": "A command-line query tool"},
+        )
+        return growth
 
     def make_legacy(self):
         self.policy["legacy_admissions"] = [{k: self.data["metadata"][k] for k in ("id", "repository", "repo_node_id")}]
@@ -385,6 +403,100 @@ The catalog contains {count} projects.
         self.write_catalog()
         self.assert_error("at least 500 net Stars")
 
+    def test_growth_window_requires_a_recognized_string_when_present(self):
+        self.growth()
+        growth = self.data["metadata"]["star_growth_evidence"]
+        growth["window"] = "1m"
+        self.write_catalog()
+        self.assert_valid()
+        for window in ("", "30d", "7D", 7, True, None, [], {}):
+            with self.subTest(window=window):
+                growth["window"] = window
+                self.write_catalog()
+                self.assert_error("window")
+
+    def test_weekly_growth_boundary_and_exact_elapsed_time(self):
+        growth = self.weekly_growth()
+        self.write_catalog()
+        self.assert_valid()  # 200 net Stars over 168 hours.
+        growth["start_at"] = "2026-11-08T19:00:00-05:00"
+        self.write_catalog()
+        self.assert_valid()
+        growth["start_stars"] = 800
+        self.write_catalog()
+        self.assert_error("at least 200 net Stars")
+        growth["start_stars"] = 799
+        for start in ("2026-11-08T23:59:59Z", "2026-11-09T00:00:01Z"):
+            with self.subTest(start=start):
+                growth["start_at"] = start
+                self.write_catalog()
+                self.assert_error("exactly seven days")
+
+    def test_weekly_growth_requires_both_snapshots_and_artifact_evidence(self):
+        for key in self.weekly_growth():
+            with self.subTest(key=key):
+                self.weekly_growth().pop(key)
+                self.write_catalog()
+                if key == "window":
+                    self.assert_error("one calendar month")
+                else:
+                    self.assert_error(key)
+        self.weekly_growth()
+        self.data.pop("snapshot")
+        self.write_catalog()
+        self.assert_error("snapshot must be dict")
+
+    def test_weekly_growth_requires_matching_snapshot_and_reusable_artifact(self):
+        cases = [
+            ("start_stars", False, "start_stars must be int"),
+            ("end_stars", True, "end_stars must be int"),
+            ("end_stars", 998, "match snapshot Stars"),
+            ("end_at", "2026-11-15T23:59:59Z", "match snapshot"),
+            ("repo_node_id", "R_other", "repo_node_id"),
+            ("entrypoint", "  ", "entrypoint"),
+            ("entrypoint", True, "entrypoint"),
+            ("reusable_artifact", {"zh-CN": "工具"}, "en must be str"),
+            ("reusable_artifact", {"en": "Tool", "zh-CN": " "}, "zh-CN must not be empty"),
+        ]
+        for key, value, message in cases:
+            with self.subTest(key=key, value=value):
+                self.weekly_growth()[key] = value
+                self.write_catalog()
+                self.assert_error(message)
+        self.weekly_growth()
+        self.data["evaluated_at"] = "2026-11-17T00:00:00Z"
+        self.write_catalog()
+        self.assert_error("end_at must be on the evaluation's UTC date")
+
+    def test_weekly_artifact_must_identify_a_pinned_file_or_specific_release(self):
+        growth = self.weekly_growth()
+        base = "https://github.com/owner/example/"
+        for tail in ("releases/tag/v1.0", "releases/123", "blob/" + "A" * 40 + "/src/main.py#L1"):
+            with self.subTest(tail=tail):
+                growth["artifact_url"] = base.replace("owner/example", "Owner/EXAMPLE") + tail
+                self.write_catalog()
+                self.assert_valid()
+        for url in (
+            "https://github.com/owner/other/releases/tag/v1.0",
+            "https://github.com.evil.example/owner/example/releases/123",
+            "http://github.com/owner/example/releases/123",
+            base + "releases/latest", base + "releases/0", base + "releases/tag/",
+            base + "blob/main/README.md", base + "blob/" + "a" * 39 + "/query.py",
+            base + "blob/" + "a" * 40, base + "blob/" + "g" * 40 + "/query.py",
+            base + "blob/" + "a" * 40 + "/%2e%2e/query.py",
+        ):
+            with self.subTest(url=url):
+                growth["artifact_url"] = url
+                self.write_catalog()
+                self.assert_error("artifact_url")
+
+    def test_total_stars_do_not_excuse_invalid_declared_weekly_growth(self):
+        growth = self.weekly_growth()
+        self.data["snapshot"]["stargazers_count"] = growth["end_stars"] = 1000
+        growth["start_stars"] = 801
+        self.write_catalog()
+        self.assert_error("at least 200 net Stars")
+
     def test_growth_has_exact_snapshot_and_calendar_binding(self):
         self.growth()
         good = copy.deepcopy(self.data)
@@ -543,7 +655,8 @@ The catalog contains {count} projects.
         (self.root / "catalog-policy.json").unlink()
         self.assert_error("cannot read policy")
         for field, value in [("min_stars", 0), ("schema_version", True), ("activity_months", 12),
-                ("min_star_growth", 1), ("license_required", True), ("legacy_admissions", {})]:
+                ("min_star_growth", 1), ("star_growth_days", 8), ("min_weekly_star_growth", 199),
+                ("license_required", True), ("legacy_admissions", {})]:
             with self.subTest(field=field):
                 self.policy = {**CHECK.POLICY, "legacy_admissions": []}
                 self.policy[field] = value
@@ -567,7 +680,7 @@ The catalog contains {count} projects.
     def test_candidate_badges_and_four_column_navigation_rejected(self):
         self.change("README.md", "# Catalog", "# Catalog\n![Candidates](https://img.shields.io/badge/candidates-0-blue)")
         self.assert_error("candidate sections")
-        self.change("README.en.md", "| Models | [1](#included-ai) |", "| Models | [1](#included-ai) | 0 |")
+        self.change("README.zh-CN.md", "| Models | [1](#included-ai) |", "| Models | [1](#included-ai) | 0 |")
         self.assert_error("navigation must have three columns")
 
     def test_boolean_stars_and_duplicate_json_keys_rejected(self):
@@ -608,20 +721,46 @@ The catalog contains {count} projects.
         self.assert_valid()
 
     def test_broken_link_and_anchor(self):
-        self.change("README.md", "docs/example.md#中文", "docs/missing.md#english")
+        self.change("README.md", "docs/example.md#english", "docs/missing.md#english")
         self.assert_error("broken local link")
         self.change("README.md", "docs/missing.md#english", "docs/example.md#missing")
         self.assert_error("missing local anchor")
 
-    def test_counts_stars_status_and_language_drift(self):
+    def test_language_indexes_link_to_each_other(self):
+        for name, other in (("README.md", "README.zh-CN.md"), ("README.zh-CN.md", "README.md")):
+            with self.subTest(name=name):
+                self.write_catalog()
+                self.change(name, f'href="{other}"', f'href="{name}"')
+                self.assert_error(f"must link to {other}")
+
+    def test_obsolete_english_index_is_rejected(self):
+        (self.root / "README.en.md").write_text("# Old index", encoding="utf-8")
+        self.assert_error("README.en.md")
+
+    def test_index_switch_accepts_markdown_links_but_not_images(self):
+        self.change("README.md", '<a href="README.zh-CN.md">简体中文</a>', "[简体中文](README.zh-CN.md)")
+        self.assert_valid()
+        self.change("README.md", "[简体中文]", "![简体中文]")
+        self.assert_error("must link to README.zh-CN.md")
+
+    def test_featured_links_also_follow_the_index_language(self):
+        self.change("README.md", "# Catalog", "# Catalog\n[Featured](docs/example.md#中文)")
+        self.assert_error("entry link must target english")
+
+    def test_index_anchors_match_the_index_language(self):
+        for name, expected, wrong in (("README.md", "english", "中文"), ("README.zh-CN.md", "中文", "english")):
+            with self.subTest(name=name):
+                self.write_catalog()
+                self.change(name, f"docs/example.md#{expected}", f"docs/example.md#{wrong}")
+                self.assert_error(f"entry link must target {expected}")
+
+    def test_counts_stars_and_status_drift(self):
         self.change("README.md", "included-1-blue", "included-2-blue")
         self.assert_error("badge count")
         self.change("README.md", "AI tools | 1000", "AI tools | 9")
         self.assert_error("index Stars")
         self.change("docs/example.md", "已收录 / Included", "候选 / Candidate")
         self.assert_error("status header")
-        self.change("README.en.md", "docs/example.md#english", "docs/example.md#中文")
-        self.assert_error("entry link must target english")
 
     def test_duplicate_repository_and_stable_node_identity(self):
         other = copy.deepcopy(self.data)
@@ -641,7 +780,7 @@ The catalog contains {count} projects.
     def test_navigation_counts_and_duplicate_rows(self):
         self.change("README.md", "| Models | [1](#included-ai) |", "| Models | [2](#included-ai) |")
         self.assert_error("navigation count")
-        self.change("README.en.md", "| [Example](docs/example.md#english) | Purpose | AI tools | 1000 |",
+        self.change("README.md", "| [Example](docs/example.md#english) | Purpose | AI tools | 1000 |",
                     "| [Example](docs/example.md#english) | Purpose | AI tools | 1000 |\n| [Example](docs/example.md#english) | Purpose | AI tools | 1000 |")
         self.assert_error("exactly once in category lists")
 

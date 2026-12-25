@@ -1,6 +1,6 @@
 # Knowledge Work Plugins
 
-[中文目录](../README.md) · [English index](../README.en.md) · [中文](#中文) · [English](#english)
+[English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
 GitHub：[anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins)
 

@@ -1,6 +1,6 @@
 # Animate 程序化动画
 
-[中文目录](../README.md) · [English index](../README.en.md) · [中文](#中文) · [English](#english)
+[English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
 GitHub：[cth9191/animate](https://github.com/cth9191/animate)
 

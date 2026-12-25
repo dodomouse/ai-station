@@ -1,10 +1,12 @@
 {
   "schema_version": 1,
-  "policy_id": "ai-activity-stars-2026-11-17",
+  "policy_id": "ai-dictionary-2026-12-25",
   "activity_months": 3,
   "min_stars": 1000,
   "star_growth_months": 1,
   "min_star_growth": 500,
+  "star_growth_days": 7,
+  "min_weekly_star_growth": 200,
   "license_required": false,
   "ai_task_relevance_required": true,
   "transition": {

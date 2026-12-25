@@ -1,6 +1,6 @@
 # Joplin 客户端 / Joplin clients
 
-[中文目录](../README.md) · [English index](../README.en.md) · [中文](#中文) · [English](#english)
+[English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
 GitHub：[laurent22/joplin](https://github.com/laurent22/joplin)
 

@@ -1,6 +1,6 @@
 # 15 种动态设计风格
 
-[中文目录](../README.md) · [English index](../README.en.md) · [中文](#中文) · [English](#english)
+[English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
 GitHub：[Vincentwei1021/mg-styles-15](https://github.com/Vincentwei1021/mg-styles-15)
 

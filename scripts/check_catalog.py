@@ -4,7 +4,7 @@
 import argparse
 import calendar
 from collections import Counter
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 import json
 from pathlib import Path
 import re
@@ -26,13 +26,16 @@ CATEGORIES = {
 }
 JSON_BLOCK = re.compile(r"^```json\s*\n(.*?)\n```", re.M | re.S)
 LINK = re.compile(r'\]\(([^\s)]+)(?:\s+"[^"]*")?\)|(?:href|src)=[\'"]([^\'"]+)[\'"]')
+INDEX_ANCHORS = {"README.md": "english", "README.zh-CN.md": "中文"}
 POLICY = {
     "schema_version": 1,
-    "policy_id": "ai-activity-stars-2026-11-17",
+    "policy_id": "ai-dictionary-2026-12-25",
     "activity_months": 3,
     "min_stars": 1000,
     "star_growth_months": 1,
     "min_star_growth": 500,
+    "star_growth_days": 7,
+    "min_weekly_star_growth": 200,
     "license_required": False,
     "ai_task_relevance_required": True,
 }
@@ -110,6 +113,20 @@ def event_url(value, repo, event_type):
         return False
     return (parts.path[:len(prefix)].lower() == prefix.lower()
             and re.fullmatch(endings.get(event_type, r"(?!)"), parts.path[len(prefix):]) is not None)
+
+
+def artifact_url(value, repo):
+    if not web_url(value) or not isinstance(repo, str):
+        return False
+    parts = urlsplit(value)
+    prefix = "/" + repo + "/"
+    if (parts.scheme != "https" or parts.netloc.lower() != "github.com"
+            or not parts.path.lower().startswith(prefix.lower())):
+        return False
+    tail = parts.path[len(prefix):]
+    if any(segment in ("", ".", "..") for segment in unquote(tail).split("/")):
+        return False
+    return re.fullmatch(r"blob/[0-9a-fA-F]{40}/.+|releases/(?:tag/[^?#]+|[1-9][0-9]*)", tail) is not None
 
 
 def no_duplicate_keys(pairs):
@@ -240,6 +257,10 @@ def check_catalog(root, now=None):
     def growth_evidence(metadata, snapshot_at, stars, evaluated_at, path):
         start_errors = len(errors)
         growth = required(metadata, "star_growth_evidence", dict, path)
+        window = growth.get("window", "1m")
+        if window not in ("1m", "7d"):
+            error(path, "star_growth_evidence.window must be 1m or 7d")
+            return False
         start_at = timestamp(required(growth, "start_at", str, path), "star_growth_evidence.start_at", path)
         end_at = timestamp(required(growth, "end_at", str, path), "star_growth_evidence.end_at", path)
         start_stars = required(growth, "start_stars", int, path)
@@ -254,17 +275,29 @@ def check_catalog(root, now=None):
             error(path, "star growth end_at must not follow evaluation")
         if end_at and evaluated_at and end_at.date() != evaluated_at.date():
             error(path, "star growth end_at must be on the evaluation's UTC date")
-        if start_at and end_at:
-            try:
-                expected_start = months_before(end_at, POLICY["star_growth_months"])
-            except ValueError:
-                expected_start = None
-            if start_at != expected_start:
-                error(path, "star growth start_at must be exactly one calendar month before end_at")
         if end_stars is not None and end_stars != stars:
             error(path, "star growth end_stars must match snapshot Stars")
-        if start_stars is not None and end_stars is not None and end_stars - start_stars < POLICY["min_star_growth"]:
-            error(path, "star growth must be at least 500 net Stars")
+        if window == "7d":
+            minimum = POLICY["min_weekly_star_growth"]
+            if start_at and end_at and end_at - start_at != timedelta(days=POLICY["star_growth_days"]):
+                error(path, "star growth start_at must be exactly seven days before end_at")
+            if required(growth, "repo_node_id", str, path) != metadata.get("repo_node_id"):
+                error(path, "weekly growth repo_node_id must match the entry")
+            if not artifact_url(required(growth, "artifact_url", str, path), metadata.get("repository")):
+                error(path, "artifact_url must identify a pinned file or release in this repository")
+            required(growth, "entrypoint", str, path)
+            bilingual(required(growth, "reusable_artifact", dict, path), path)
+        else:
+            minimum = POLICY["min_star_growth"]
+            if start_at and end_at:
+                try:
+                    expected_start = months_before(end_at, POLICY["star_growth_months"])
+                except ValueError:
+                    expected_start = None
+                if start_at != expected_start:
+                    error(path, "star growth start_at must be exactly one calendar month before end_at")
+        if start_stars is not None and end_stars is not None and end_stars - start_stars < minimum:
+            error(path, f"star growth must be at least {minimum} net Stars")
         return len(errors) == start_errors
 
     docs = sorted((root / "docs").glob("*.md"))
@@ -347,8 +380,7 @@ def check_catalog(root, now=None):
             required(snapshot, key, bool, path)
         required(snapshot, "visibility", str, path)
         snapshot_at = timestamp(required(snapshot, "last_success_at", str, path), "snapshot.last_success_at", path)
-        # Total-Star admissions have no snapshot-age threshold. Only the monthly
-        # growth route binds its end snapshot to the evaluation's UTC date.
+        # Both growth routes bind their end snapshot to the evaluation's UTC date.
         if evaluated_at and snapshot_at and snapshot_at > evaluated_at:
             error(path, "snapshot must not be later than evaluation")
 
@@ -361,12 +393,11 @@ def check_catalog(root, now=None):
             source(relevance, "source_url", path)
             if not is_legacy and supports is not True:
                 error(path, "new entry must explicitly support AI tasks")
-        if not is_legacy:
-            growth_ok = False
-            if "star_growth_evidence" in metadata or (stars is not None and stars < POLICY["min_stars"] and not star_exception):
-                growth_ok = growth_evidence(metadata, snapshot_at, stars, evaluated_at, path)
-            if stars is not None and stars < POLICY["min_stars"] and not growth_ok and not star_exception:
-                error(path, "new entry requires at least 1000 Stars or qualifying monthly growth")
+        needs_growth = not is_legacy and not star_exception and stars is not None and stars < POLICY["min_stars"]
+        if needs_growth or "star_growth_evidence" in metadata:
+            growth_ok = growth_evidence(metadata, snapshot_at, stars, evaluated_at, path)
+            if needs_growth and not growth_ok:
+                error(path, "new entry requires at least 1000 Stars or qualifying monthly growth (500) or weekly growth (200)")
 
         activities = required(metadata, "activity_evidence", list, path) if not is_legacy or "activity_evidence" in metadata else []
         qualifying = 0
@@ -432,7 +463,9 @@ def check_catalog(root, now=None):
                 error("docs", f"duplicate {field}: {value}")
 
     expected_counts = Counter(e["category"] for e in entries.values())
-    for readme in ("README.md", "README.en.md"):
+    if (root / "README.en.md").exists():
+        error("README.en.md", "obsolete English index: use README.md")
+    for readme in INDEX_ANCHORS:
         file = root / readme
         if not file.is_file():
             error(readme, "missing catalog index")
@@ -456,7 +489,7 @@ def check_catalog(root, now=None):
                 summary_seen[section] += 1
                 if int(summary[1]) != expected_counts[section]:
                     error(readme, f"line {line_no}: category summary count differs from entries")
-            match = re.match(r"\| \[.*?\]\((docs/[^)#]+)(?:#([^)]+))?\) \|", line)
+            match = re.match(r"\| \[.*?\]\((docs/[^)#]+)(?:#[^)]+)?\) \|", line)
             if match and section:
                 path = match[1]
                 seen[path] += 1
@@ -470,9 +503,6 @@ def check_catalog(root, now=None):
                 if len(columns) < 4:
                     error(readme, f"line {line_no}: index row requires at least four columns")
                     continue
-                expected_anchor = "english" if readme == "README.en.md" else "中文"
-                if match[2] != expected_anchor:
-                    error(readme, f"line {line_no}: entry link must target {expected_anchor}")
                 if columns[-1].strip() != str(entry["stars"]):
                     error(readme, f"line {line_no}: index Stars differ for {path}")
                 if columns[-2].strip() not in CATEGORIES.get(entry["category"], ()):
@@ -514,6 +544,7 @@ def check_catalog(root, now=None):
 
     for path, text in texts.items():
         prose = re.sub(r"^```.*?^```\s*$", "", text, flags=re.M | re.S)
+        missing_indexes = INDEX_ANCHORS.keys() - {path} if path in INDEX_ANCHORS else set()
         for match in LINK.finditer(prose):
             url = match[1] or match[2]
             try:
@@ -526,14 +557,27 @@ def check_catalog(root, now=None):
             target = ((root / path).parent / unquote(parts.path)).resolve() if parts.path else root / path
             if not target.is_relative_to(root):
                 error(path, "local link escapes repository: " + url)
-            elif not target.exists():
+                continue
+            relative = target.relative_to(root).as_posix()
+            if path in INDEX_ANCHORS:
+                if relative in missing_indexes:
+                    is_link = match[0].startswith("href=") or (
+                        match[1] and re.search(r"(?<!!)\[[^\[\]\n]*$", prose[:match.start()])
+                    )
+                    if is_link:
+                        missing_indexes.remove(relative)
+                if relative in entries and unquote(parts.fragment) != INDEX_ANCHORS[path]:
+                    error(path, f"entry link must target {INDEX_ANCHORS[path]}: {url}")
+            if not target.exists():
                 error(path, "broken local link: " + url)
             elif parts.fragment and target.is_file() and target.suffix == ".md":
-                target_text = texts.get(target.relative_to(root).as_posix())
+                target_text = texts.get(relative)
                 if target_text is None:
                     target_text = target.read_text(encoding="utf-8")
                 if unquote(parts.fragment) not in anchors(target_text):
                     error(path, "missing local anchor: " + url)
+        for other in missing_indexes:
+            error(path, f"index must link to {other}")
     return errors
 
 

@@ -1,6 +1,6 @@
 # Answer me with HTML
 
-[中文目录](../README.md) · [English index](../README.en.md) · [中文](#中文) · [English](#english)
+[English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
 GitHub：[QingYunA/answer-me-with-html](https://github.com/QingYunA/answer-me-with-html)
 

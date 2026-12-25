@@ -1,6 +1,6 @@
 # Orca（智能体开发工作台）
 
-[中文目录](../README.md) · [English index](../README.en.md) · [中文](#中文) · [English](#english)
+[English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
 GitHub：[stablyai/orca](https://github.com/stablyai/orca)
 

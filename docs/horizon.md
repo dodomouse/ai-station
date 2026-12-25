@@ -1,6 +1,6 @@
 # Horizon：AI 信息聚合与双语新闻简报
 
-[中文目录](../README.md) · [English index](../README.en.md) · [中文](#中文) · [English](#english)
+[English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
 GitHub：[Thysrael/Horizon](https://github.com/Thysrael/Horizon)
 

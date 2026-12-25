@@ -1,6 +1,6 @@
 # YuE2 推理代码 / YuE2 inference code
 
-[中文目录](../README.md) · [English index](../README.en.md) · [中文](#中文) · [English](#english)
+[English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
 GitHub：[multimodal-art-projection/YuE](https://github.com/multimodal-art-projection/YuE)
 

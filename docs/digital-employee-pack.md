@@ -1,6 +1,6 @@
 # 数字员工配置包（开源样例）
 
-[中文目录](../README.md) · [English index](../README.en.md) · [中文](#中文) · [English](#english)
+[English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
 GitHub：[Hahaknight/digital-employee-pack](https://github.com/Hahaknight/digital-employee-pack)
 
