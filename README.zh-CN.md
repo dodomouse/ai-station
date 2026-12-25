@@ -9,7 +9,7 @@
 <p align="center">AI 时代开源工程双语字典。按任务查找，先看入口、环境与限制。</p>
 
 <p align="center">
-  <a href="#included"><img src="https://img.shields.io/badge/included-502-2563eb?style=flat-square" alt="502 included projects" /></a>
+  <a href="#included"><img src="https://img.shields.io/badge/included-508-2563eb?style=flat-square" alt="508 included projects" /></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-9-0f766e?style=flat-square" alt="9 categories" /></a>
   <img src="https://img.shields.io/badge/languages-English%20%2F%20%E4%B8%AD%E6%96%87-7c3aed?style=flat-square" alt="English and Chinese" />
 </p>
@@ -22,7 +22,7 @@
   <img src="assets/readme/hero.zh-CN.svg" alt="AI 时代开源工程字典：覆盖 AI 工具、开发、音视频、文档、数据、自动化与运维" width="960" />
 </p>
 
-现有 **502 个已收录项目**，覆盖九类用途。每个项目用一份双语字典词条说明用途、可调用入口、功能、环境要求、使用限制、入门方式和可核验来源。
+现有 **508 个已收录项目**，覆盖九类用途。每个项目用一份双语字典词条说明用途、可调用入口、功能、环境要求、使用限制、入门方式和可核验来源。
 
 可将其作为 AI 时代的开源工程速查字典：既覆盖 AI 原生项目，也涵盖 Codex、Claude Code、Gemini 可直接调用的 CLI/MCP/SDK 与基础工程工具。先在词条中确认环境与限制，再按上游官方说明开始使用。
 
@@ -82,13 +82,13 @@
 
 ## 分类导航
 
-选择分类后展开列表。502 个项目按主要用途各列一次。
+选择分类后展开列表。508 个项目按主要用途各列一次。
 
 | 分类 | 可以找到 | 数量 |
 | --- | --- | ---: |
 | [AI 工具](#included-ai) | 模型、智能体、记忆与知识库 | [121](#included-ai) |
 | [开发辅助](#included-development) | 编码、审查、界面与工程工具 | [125](#included-development) |
-| [图像与音视频](#included-media) | 图像、动画、音频与视频制作 | [115](#included-media) |
+| [图像与音视频](#included-media) | 图像、动画、音频与视频制作 | [121](#included-media) |
 | [文档与效率](#included-productivity) | 写作、笔记、办公与日常工具 | [61](#included-productivity) |
 | [自动化](#included-automation) | 任务调度、设备与应用控制 | [24](#included-automation) |
 | [部署与运维](#included-operations) | 部署、监控、系统与服务管理 | [21](#included-operations) |
@@ -98,7 +98,7 @@
 
 <a id="included"></a>
 
-## 已收录（502）
+## 已收录（508）
 
 点击名称查看双语介绍。下表 Star 为某一时点的快照，不作实时排名。
 
@@ -371,7 +371,7 @@
 <a id="included-media"></a>
 
 <details>
-<summary><strong>图像与音视频</strong> · 115 项</summary>
+<summary><strong>图像与音视频</strong> · 121 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
@@ -491,6 +491,12 @@
 | [PyAV](docs/pyav.md#中文) | FFmpeg 的 Pythonic 绑定库，支持通过 av.open 与 add_stream 直接从 NumPy/Pillow 帧编码视频、混流音频并导出程序动画。 | 图像与音视频 | 3363 |
 | [Synfig Studio](docs/synfig.md#中文) | 开源 2D 矢量与补间动画引擎，支持以 XML 场景文件（.sif/.sifz）配合 synfig 无头 CLI 批量渲染动画。 | 图像与音视频 | 2582 |
 | [MLT Framework](docs/mlt.md#中文) | 开源多媒体时间轴框架与 melt 命令行工具，支持脚本化多轨音视频拼接、转场、滤镜及 XML/CLI 渲染导出。 | 图像与音视频 | 1905 |
+| [React Three Fiber](docs/react-three-fiber.md#中文) | 面向 Three.js 的声明式 React 渲染器，支持编程智能体在 React 或 Remotion 中以 JSX 组件构建帧级确定性的 3D 产品动画、粒子与灯光场景。 | 图像与音视频 | 34649 |
+| [EffectCraft](docs/effectcraft.md#中文) | 纯 Rust 开源动态图形与视觉特效工作台，提供独立 effectcraft-cli 无头渲染器与 stdio MCP 服务、308 种特效、JSON .ecproj 工程及 Lottie/MP4 导出。 | 图像与音视频 | 10172 |
+| [explainer-video](docs/explainer-video.md#中文) | 面向编程智能体的开源科普与产品动画视频技能，用纯 Three.js 与 Canvas 代码零付费 API 成本复刻 Kurzgesagt、Vox、3Blue1Brown 等 100+ YouTube 3D/2D 视觉风格并本地导出 1080p MP4。 | 图像与音视频 | 6264 |
+| [Motion Design Skill](docs/motion-design-skill.md#中文) | LottieFiles 开源的编程智能体通用动效设计规则与编排技能，涵盖缓动曲线、错落入场、节奏控制与微交互反馈，适配 CSS、Framer Motion、GSAP 与 Lottie。 | 图像与音视频 | 5009 |
+| [huashu-motion](docs/huashu-motion.md#中文) | 面向产品发布宣传片与场景节奏编排的编程智能体动效技能及 om CLI 工具链，结合 Node、Chrome 与 FFmpeg 支持配乐对齐、点帧修改与并行渲染（独立于 huashu-art-motion）。 | 图像与音视频 | 3858 |
+| [motion-skills](docs/motion-skills.md#中文) | 包含 10 项核心技能并索引 19 个专项包共 56+ 项开源动效技能的编程智能体工具集，附带 npx iart-motion 本地预览点选反馈工作台，覆盖动态图形、动态排版、数据可视化与讲解短片。 | 图像与音视频 | 3685 |
 </details>
 
 <a id="included-productivity"></a>

@@ -9,7 +9,7 @@
 <p align="center">An open-source engineering dictionary for the AI era. Look up by task, verify setup and limits.</p>
 
 <p align="center">
-  <a href="#included"><img src="https://img.shields.io/badge/included-502-2563eb?style=flat-square" alt="502 included projects" /></a>
+  <a href="#included"><img src="https://img.shields.io/badge/included-508-2563eb?style=flat-square" alt="508 included projects" /></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-9-0f766e?style=flat-square" alt="9 categories" /></a>
   <img src="https://img.shields.io/badge/languages-English%20%2F%20%E4%B8%AD%E6%96%87-7c3aed?style=flat-square" alt="English and Chinese" />
 </p>
@@ -22,7 +22,7 @@
   <img src="assets/readme/hero.en.svg" alt="An open-source engineering dictionary for the AI era covering AI tools, development, media, documents, data, automation and operations" width="960" />
 </p>
 
-The catalog contains **502 included projects** across nine categories. Each project has one bilingual dictionary entry covering its purpose, callable entrypoints, features, requirements, limitations, getting started and verifiable sources.
+The catalog contains **508 included projects** across nine categories. Each project has one bilingual dictionary entry covering its purpose, callable entrypoints, features, requirements, limitations, getting started and verifiable sources.
 
 Use it as an open-source reference dictionary for the AI era—whether you are looking for an AI-native tool, a CLI/MCP/SDK building block that Codex, Claude Code or Gemini can call directly, or a source codebase worth studying. Read the entry in your browser, check its constraints, then follow the upstream setup guide.
 
@@ -82,13 +82,13 @@ Each window ends on the assessment date (UTC) and extends back by the correspond
 
 ## Browse by category
 
-Choose a category, then expand its list. Each of the 502 projects appears once in the directory, under its primary use.
+Choose a category, then expand its list. Each of the 508 projects appears once in the directory, under its primary use.
 
 | Category | Find | Count |
 | --- | --- | ---: |
 | [AI tools](#included-ai) | Models, agents, memory and knowledge bases | [121](#included-ai) |
 | [Development](#included-development) | Coding, review, interfaces and engineering | [125](#included-development) |
-| [Images, audio and video](#included-media) | Images, animation, audio and video creation | [115](#included-media) |
+| [Images, audio and video](#included-media) | Images, animation, audio and video creation | [121](#included-media) |
 | [Documents and productivity](#included-productivity) | Writing, notes, office and everyday tools | [61](#included-productivity) |
 | [Automation](#included-automation) | Scheduling, devices and application control | [24](#included-automation) |
 | [Deployment and operations](#included-operations) | Deployment, monitoring, systems and services | [21](#included-operations) |
@@ -98,7 +98,7 @@ Choose a category, then expand its list. Each of the 502 projects appears once i
 
 <a id="included"></a>
 
-## Included (502)
+## Included (508)
 
 Open a name for its bilingual entry. Stars below are point-in-time snapshots, not a live ranking.
 
@@ -371,7 +371,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 <a id="included-media"></a>
 
 <details>
-<summary><strong>Images, audio and video</strong> · 115 projects</summary>
+<summary><strong>Images, audio and video</strong> · 121 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -491,6 +491,12 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [PyAV](docs/pyav.md#english) | Pythonic bindings for FFmpeg libraries supporting frame-level video encoding from NumPy/Pillow frames, audio muxing, and programmatic animation export via av.open and add_stream. | Images, audio and video | 3363 |
 | [Synfig Studio](docs/synfig.md#english) | Open-source 2D vector and tweening animation engine supporting XML scenes (.sif/.sifz) and headless CLI rendering via `synfig`. | Images, audio and video | 2582 |
 | [MLT Framework](docs/mlt.md#english) | Open-source multimedia timeline framework and melt CLI for scripted multi-track video/audio assembly, transitions, filters, and XML/CLI rendering. | Images, audio and video | 1905 |
+| [React Three Fiber](docs/react-three-fiber.md#english) | Declarative React renderer for Three.js usable by coding agents inside React and Remotion to build frame-deterministic 3D product animations, particles, and lighting. | Images, audio and video | 34649 |
+| [EffectCraft](docs/effectcraft.md#english) | Pure-Rust open-source motion graphics and VFX studio providing a standalone effectcraft-cli headless renderer and stdio MCP server, 308 effects, JSON .ecproj projects, and Lottie/MP4 export. | Images, audio and video | 10172 |
+| [explainer-video](docs/explainer-video.md#english) | Open-source agent skill teaching coding assistants to recreate 100+ YouTube 3D and 2D explainer visual styles (such as Kurzgesagt, Vox, and 3Blue1Brown) in pure Three.js and Canvas code at zero paid API cost. | Images, audio and video | 6264 |
+| [Motion Design Skill](docs/motion-design-skill.md#english) | LottieFiles' open-source motion-design rules and choreography skill for AI coding agents covering easing curves, staggered entrances, pacing, and micro-interactions across CSS, Framer Motion, GSAP, and Lottie. | Images, audio and video | 5009 |
+| [huashu-motion](docs/huashu-motion.md#english) | Agent skill and om CLI toolchain for product launch films and beat-locked scene rhythm pacing with Node, Chrome, and FFmpeg, featuring point-at-frame studio editing (distinct from huashu-art-motion). | Images, audio and video | 3858 |
+| [motion-skills](docs/motion-skills.md#english) | Collection of 56+ open-source skills across 19 packs (10 core skills bundled) with a local npx iart-motion preview studio, teaching AI coding agents to produce motion graphics, kinetic typography, data visualizations, and animated explainers. | Images, audio and video | 3685 |
 </details>
 
 <a id="included-productivity"></a>
