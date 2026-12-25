@@ -9,7 +9,7 @@
 <p align="center">A bilingual GitHub tool catalog. Find a purpose, check the fit.</p>
 
 <p align="center">
-  <a href="#included"><img src="https://img.shields.io/badge/included-461-2563eb?style=flat-square" alt="461 included projects" /></a>
+  <a href="#included"><img src="https://img.shields.io/badge/included-465-2563eb?style=flat-square" alt="465 included projects" /></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-9-0f766e?style=flat-square" alt="9 categories" /></a>
   <img src="https://img.shields.io/badge/languages-中文%20%2F%20English-7c3aed?style=flat-square" alt="Chinese and English" />
 </p>
@@ -22,7 +22,7 @@
   <img src="assets/readme/hero.en.svg" alt="A catalog of tools for coding, AI, media, documents and operations" width="960" />
 </p>
 
-The catalog contains **461 included projects** across nine categories. Each project has one bilingual page covering its purpose, features, requirements, limitations, getting started and sources.
+The catalog contains **465 included projects** across nine categories. Each project has one bilingual page covering its purpose, features, requirements, limitations, getting started and sources.
 
 Use it to find tools for a task, compare setup requirements or explore code worth learning from. Read the catalog in your browser, then follow the selected project's own setup guide.
 
@@ -69,13 +69,13 @@ Each window ends on the assessment date and extends back by the relevant number 
 
 ## Browse by category
 
-Choose a category, then expand its list. Each of the 461 projects appears once in the directory, under its primary use.
+Choose a category, then expand its list. Each of the 465 projects appears once in the directory, under its primary use.
 
 | Category | Find | Count |
 | --- | --- | ---: |
-| [AI tools](#included-ai) | Models, agents, memory and knowledge bases | [120](#included-ai) |
-| [Development](#included-development) | Coding, review, interfaces and engineering | [122](#included-development) |
-| [Images, audio and video](#included-media) | Images, animation, audio and video creation | [78](#included-media) |
+| [AI tools](#included-ai) | Models, agents, memory and knowledge bases | [121](#included-ai) |
+| [Development](#included-development) | Coding, review, interfaces and engineering | [124](#included-development) |
+| [Images, audio and video](#included-media) | Images, animation, audio and video creation | [79](#included-media) |
 | [Documents and productivity](#included-productivity) | Writing, notes, office and everyday tools | [61](#included-productivity) |
 | [Automation](#included-automation) | Scheduling, devices and application control | [24](#included-automation) |
 | [Deployment and operations](#included-operations) | Deployment, monitoring, systems and services | [21](#included-operations) |
@@ -85,14 +85,14 @@ Choose a category, then expand its list. Each of the 461 projects appears once i
 
 <a id="included"></a>
 
-## Included (461)
+## Included (465)
 
 Open a name for its bilingual entry. Stars below are point-in-time snapshots, not a live ranking.
 
 <a id="included-ai"></a>
 
 <details>
-<summary><strong>AI tools</strong> · 120 projects</summary>
+<summary><strong>AI tools</strong> · 121 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -216,13 +216,14 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [NVIDIA PhysicsNeMo](docs/nvidia-physicsnemo.md#english) | A PyTorch framework for physics AI and scientific ML with reusable components and end-to-end training recipes. | AI tools | 3857 |
 | [Strata](docs/strata.md#english) | Free open-source local inference tool with OpenAI- and Anthropic-compatible APIs for connecting coding tools such as Claude Code and Codex to a local model. | AI tools | 66223 |
 | [EwokOS](docs/ewokos.md#english) | Open-source microkernel operating system for edge and on-device AI, with a CUDA-compatible compute layer and quantized LLM inference. | AI tools | 4505 |
+| [Pi](docs/pi.md#english) | A minimal, extensible AI agent harness and coding-agent CLI with a unified LLM API, agent runtime, TUI, and TypeScript SDK. | AI tools | 129474 |
 
 </details>
 
 <a id="included-development"></a>
 
 <details>
-<summary><strong>Development</strong> · 122 projects</summary>
+<summary><strong>Development</strong> · 124 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -348,13 +349,15 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [MengTo Skills](docs/mengto-skills.md#english) | A Markdown skill library for coding agents such as Codex, Claude Code, and Cursor, with reusable procedures and examples for 3D scenes, web interaction, game development, and procedural film. | Development | 13236 |
 | [Agentic Awesome Skills](docs/agentic-awesome-skills.md#english) | An installable library of 3,913+ SKILL.md skills for AI coding agents, with AAS Core for local catalog discovery, stack validation, and installation preview. | Development | 54274 |
 | [nanolize](docs/nanolize.md#english) | Lean-code skills (nano-coding and nano-code2video) and a repository rewrite toolchain for AI coding agents with behavior and video-render verification. | Development | 1953 |
+| [UI UX Pro Max](docs/ui-ux-pro-max-skill.md#english) | An AI coding-agent skill providing UI/UX design intelligence, searchable style and palette data, and design-system generation for building interfaces. | Development | 170348 |
+| [Reverse API Engineer](docs/reverse-api-engineer.md#english) | Captures website network traffic and uses a configured model to generate typed API clients, with agent-driven browsing and coding-assistant integration. | Development | 10262 |
 
 </details>
 
 <a id="included-media"></a>
 
 <details>
-<summary><strong>Images, audio and video</strong> · 78 projects</summary>
+<summary><strong>Images, audio and video</strong> · 79 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -436,6 +439,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [Cinetic](docs/leonxlnx-cinetic.md#english) | A motion design skill for coding agents that turns a brief into a film with editable source code. | Images, audio and video | 4175 |
 | [GNM](docs/gnm.md#english) | Parametric 3D human statistical models and a monocular image/video to 3D head mesh inference and fitting suite for computer vision and generative AI. | Images, audio and video | 8367 |
 | [code2video-nano](docs/code2video-nano.md#english) | Creative briefs and 23 baseline vs. Nano Skills procedural video rendering source comparisons across 21 Code2Video projects using Blender, ModernGL/GLSL, Three.js, and C++17. | Images, audio and video | 26 |
+| [Deep-Live-Cam](docs/deep-live-cam.md#english) | An AI media tool for real-time face swap and one-click video deepfake from a single source image, supporting live camera, image, and video output. | Images, audio and video | 102039 |
 
 </details>
 
