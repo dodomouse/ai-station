@@ -9,7 +9,7 @@
 <p align="center">中英文 GitHub 工具目录。按用途查找，先看环境与限制。</p>
 
 <p align="center">
-  <a href="#included"><img src="https://img.shields.io/badge/included-465-2563eb?style=flat-square" alt="465 included projects" /></a>
+  <a href="#included"><img src="https://img.shields.io/badge/included-472-2563eb?style=flat-square" alt="472 included projects" /></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-9-0f766e?style=flat-square" alt="9 categories" /></a>
   <img src="https://img.shields.io/badge/languages-中文%20%2F%20English-7c3aed?style=flat-square" alt="Chinese and English" />
 </p>
@@ -22,7 +22,7 @@
   <img src="assets/readme/hero.zh-CN.svg" alt="按开发、AI、媒体、文档和运维等用途组织的工具目录" width="960" />
 </p>
 
-现有 **465 个已收录项目**，覆盖九类用途。每个项目用一份双语词条说明用途、功能、环境要求、使用限制、入门方式和来源。
+现有 **472 个已收录项目**，覆盖九类用途。每个项目用一份双语词条说明用途、功能、环境要求、使用限制、入门方式和来源。
 
 可以按任务寻找工具、比较使用条件，也可以挑选适合学习的源码项目。在浏览器中阅读目录，选定项目后再按其官方说明配置环境。
 
@@ -69,13 +69,13 @@
 
 ## 分类导航
 
-选择分类后展开列表。465 个项目按主要用途各列一次。
+选择分类后展开列表。472 个项目按主要用途各列一次。
 
 | 分类 | 可以找到 | 数量 |
 | --- | --- | ---: |
 | [AI 工具](#included-ai) | 模型、智能体、记忆与知识库 | [121](#included-ai) |
-| [开发辅助](#included-development) | 编码、审查、界面与工程工具 | [124](#included-development) |
-| [图像与音视频](#included-media) | 图像、动画、音频与视频制作 | [79](#included-media) |
+| [开发辅助](#included-development) | 编码、审查、界面与工程工具 | [125](#included-development) |
+| [图像与音视频](#included-media) | 图像、动画、音频与视频制作 | [85](#included-media) |
 | [文档与效率](#included-productivity) | 写作、笔记、办公与日常工具 | [61](#included-productivity) |
 | [自动化](#included-automation) | 任务调度、设备与应用控制 | [24](#included-automation) |
 | [部署与运维](#included-operations) | 部署、监控、系统与服务管理 | [21](#included-operations) |
@@ -85,7 +85,7 @@
 
 <a id="included"></a>
 
-## 已收录（465）
+## 已收录（472）
 
 点击名称查看双语介绍。下表 Star 为某一时点的快照，不作实时排名。
 
@@ -223,7 +223,7 @@
 <a id="included-development"></a>
 
 <details>
-<summary><strong>开发辅助</strong> · 124 项</summary>
+<summary><strong>开发辅助</strong> · 125 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
@@ -318,6 +318,7 @@
 | [Univer](docs/univer.md#中文) | 用于嵌入网页的电子表格与文档 SDK，提供公式计算、渲染、编辑和程序接口，也支持无界面处理。 | 开发辅助 | 27511 |
 | [Universal Modder](docs/universal-modder.md#中文) | 提供游戏模组制作的 Agent 技能、um 命令行工具和知识库，覆盖引擎识别、资源处理与游戏内验证。 | 开发辅助 | 9725 |
 | [Unreal Engine Skills for Claude Code](docs/unreal-engine-skills.md#中文) | 指导 Claude Code 通过 MCP 操作 Unreal Editor 的技能和会话钩子。 | 开发辅助 | 1980 |
+| [unslop](docs/unslop.md#中文) | 让编码智能体检查网页的排版、配色和文案，按产品特点逐步调整界面。 | 开发辅助 | 33644 |
 | [Vercel Skills CLI](docs/vercel-skills.md#中文) | 搜索、安装和管理 AI 编程智能体技能的命令行工具，支持按项目或全局配置技能。 | 开发辅助 | 39716 |
 | [Voxel Musou](docs/voxel-musou.md#中文) | 浏览器 Three.js 体素动作游戏示例，包含多角色、章节与试炼，适合研究轻量游戏逻辑、渲染和本地进度管理。 | 开发辅助 | 178 |
 | [vphone-cli](docs/vphone-cli.md#中文) | 在Apple Silicon Mac上运行用于研究与调试的虚拟iPhone。 | 开发辅助 | 16695 |
@@ -357,7 +358,7 @@
 <a id="included-media"></a>
 
 <details>
-<summary><strong>图像与音视频</strong> · 79 项</summary>
+<summary><strong>图像与音视频</strong> · 85 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
@@ -379,6 +380,7 @@
 | [Deskworlds](docs/deskworlds.md#中文) | 在Mac桌面运行可交互的本地3D场景，也可在浏览器中体验。 | 图像与音视频 | 468 |
 | [Diagram Design](docs/diagram-design.md#中文) | 把结构、流程和比较关系制作成独立 HTML 与 SVG 图表的智能体技能。 | 图像与音视频 | 67558 |
 | [Diffusers](docs/diffusers.md#中文) | 基于 PyTorch 的扩散模型工具库，提供图像、视频和音频生成流水线。 | 图像与音视频 | 34932 |
+| [Excalidraw](docs/excalidraw.md#中文) | 用手绘风格的协作白板把文字转成可编辑的图表，支持导出 PNG、SVG 和场景文件。 | 图像与音视频 | 138032 |
 | [F5-TTS](docs/f5-tts.md#中文) | 通过参考音频生成语音，提供命令行、Gradio 界面和微调工具。 | 图像与音视频 | 15607 |
 | [faster-whisper](docs/faster-whisper.md#中文) | 基于 CTranslate2 运行 Whisper 的 Python 语音转写库。 | 图像与音视频 | 26823 |
 | [Fish Speech](docs/fish-speech.md#中文) | 提供多角色语音生成、声音克隆和语音编辑的模型与推理工具。 | 图像与音视频 | 33764 |
@@ -399,6 +401,7 @@
 | [InvokeAI](docs/invokeai.md#中文) | 面向图像创作的本地 AI 应用，结合画布编辑、节点工作流和模型管理。 | 图像与音视频 | 29105 |
 | [Lemo-Opuscar](docs/lemo-opuscar.md#中文) | 提供动画风格指南、提示词、示例代码和短片。当前 README 列出 99 种风格。 | 图像与音视频 | 16446 |
 | [LivePortrait](docs/liveportrait.md#中文) | 用驱动视频或运动模板为人物及动物肖像生成动画。 | 图像与音视频 | 19514 |
+| [Lottie Web](docs/lottie-web.md#中文) | 在浏览器里播放 Lottie JSON 动画，支持按帧定位和分段播放，方便智能体检查视频合成效果。 | 图像与音视频 | 33391 |
 | [LTX-2](docs/ltx-2.md#中文) | 用于同步音视频生成、视频转换和局部片段重生成的 Python 工具库。 | 图像与音视频 | 10280 |
 | [Mac Duo](docs/mac-duo.md#中文) | 根据 MacBook 屏幕开合角度，为实时桌面画面添加倾斜、模糊和渐暗效果。 | 图像与音视频 | 1236 |
 | [MCP for Blender](docs/mcp-for-blender.md#中文) | 通过 MCP 把 Agent 连接到 Blender，用自然语言组织场景、模型、材质和渲染，并接入可选素材服务。 | 图像与音视频 | 34616 |
@@ -406,10 +409,14 @@
 | [MyGo Music](docs/mygo-music.md#中文) | 原生桌面音乐播放器，支持本地音乐、歌词、播放列表和插件。插件可接入音乐目录、播客和电台。 | 图像与音视频 | 1408 |
 | [Open Generative AI](docs/open-generative-ai.md#中文) | 可自行部署的 AI 图像和视频创作界面，连接 MuAPI 云模型；桌面版还提供本地推理引擎接入。 | 图像与音视频 | 35058 |
 | [OpenCreator](docs/opencreator.md#中文) | 以对话与可视化工作区组织内容制作，管理生成任务、素材、字幕和版本。 | 图像与音视频 | 14380 |
+| [OpenDesign](docs/open-design.md#中文) | 让智能体依据设计规范制作网页原型、演示文稿和动态视频，支持预览和交付源文件。 | 图像与音视频 | 113471 |
+| [Papercraft](docs/papercraft.md#中文) | 让智能体用 Three.js 或 Canvas 制作立体纸艺场景，模拟纸片沿折痕立起的动画。 | 图像与音视频 | 5244 |
 | [Photo Relic Editorial：照片与纸上印迹](docs/photo-relic-editorial.md#中文) | 上方保持真实照片，下方将源图轮廓、光线和配色提炼为纸张版画式印迹。 | 图像与音视频 | 454 |
 | [Photo-to-Zine：照片明信片正反面](docs/photo-to-zine-postcard.md#中文) | 保留原照，结合手绘元素、三个色块与协调的背面，生成 2:3 明信片正反面。 | 图像与音视频 | 289 |
 | [PhotoPrism](docs/photoprism.md#中文) | PhotoPrism 是自托管的照片与视频管理工具，可自动生成标签、识别人脸，并按内容及元数据筛选素材。 | 图像与音视频 | 40456 |
 | [Qwen-Image](docs/qwen-image.md#中文) | 提供文生图和图像编辑模型及示例，支持画面中的文字生成和多图编辑。 | 图像与音视频 | 8487 |
+| [Real-ESRGAN](docs/real-esrgan.md#中文) | 用预训练超分辨率模型修复和放大低清图像，提供通用照片和动漫素材模型。 | 图像与音视频 | 38382 |
+| [rembg](docs/rembg.md#中文) | 用分割模型批量移除图片背景，输出透明图片或前景蒙版。 | 图像与音视频 | 26376 |
 | [Remotion](docs/remotion.md#中文) | 用 React 和网页技术制作视频，支持编码智能体生成工程、交互预览和批量渲染。 | 图像与音视频 | 73840 |
 | [SAM 3](docs/sam3.md#中文) | 按文字、点、框或掩码提示分割图像与视频，并跟踪视频中的目标。 | 图像与音视频 | 12319 |
 | [SCM](docs/scm.md#中文) | 在 Mac 本地索引图片、截图和视频。按画面描述、可见文字或对白查找素材，并跳转到匹配的视频时间位置。 | 图像与音视频 | 529 |

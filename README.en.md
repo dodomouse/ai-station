@@ -9,7 +9,7 @@
 <p align="center">A bilingual GitHub tool catalog. Find a purpose, check the fit.</p>
 
 <p align="center">
-  <a href="#included"><img src="https://img.shields.io/badge/included-465-2563eb?style=flat-square" alt="465 included projects" /></a>
+  <a href="#included"><img src="https://img.shields.io/badge/included-472-2563eb?style=flat-square" alt="472 included projects" /></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-9-0f766e?style=flat-square" alt="9 categories" /></a>
   <img src="https://img.shields.io/badge/languages-中文%20%2F%20English-7c3aed?style=flat-square" alt="Chinese and English" />
 </p>
@@ -22,7 +22,7 @@
   <img src="assets/readme/hero.en.svg" alt="A catalog of tools for coding, AI, media, documents and operations" width="960" />
 </p>
 
-The catalog contains **465 included projects** across nine categories. Each project has one bilingual page covering its purpose, features, requirements, limitations, getting started and sources.
+The catalog contains **472 included projects** across nine categories. Each project has one bilingual page covering its purpose, features, requirements, limitations, getting started and sources.
 
 Use it to find tools for a task, compare setup requirements or explore code worth learning from. Read the catalog in your browser, then follow the selected project's own setup guide.
 
@@ -69,13 +69,13 @@ Each window ends on the assessment date and extends back by the relevant number 
 
 ## Browse by category
 
-Choose a category, then expand its list. Each of the 465 projects appears once in the directory, under its primary use.
+Choose a category, then expand its list. Each of the 472 projects appears once in the directory, under its primary use.
 
 | Category | Find | Count |
 | --- | --- | ---: |
 | [AI tools](#included-ai) | Models, agents, memory and knowledge bases | [121](#included-ai) |
-| [Development](#included-development) | Coding, review, interfaces and engineering | [124](#included-development) |
-| [Images, audio and video](#included-media) | Images, animation, audio and video creation | [79](#included-media) |
+| [Development](#included-development) | Coding, review, interfaces and engineering | [125](#included-development) |
+| [Images, audio and video](#included-media) | Images, animation, audio and video creation | [85](#included-media) |
 | [Documents and productivity](#included-productivity) | Writing, notes, office and everyday tools | [61](#included-productivity) |
 | [Automation](#included-automation) | Scheduling, devices and application control | [24](#included-automation) |
 | [Deployment and operations](#included-operations) | Deployment, monitoring, systems and services | [21](#included-operations) |
@@ -85,7 +85,7 @@ Choose a category, then expand its list. Each of the 465 projects appears once i
 
 <a id="included"></a>
 
-## Included (465)
+## Included (472)
 
 Open a name for its bilingual entry. Stars below are point-in-time snapshots, not a live ranking.
 
@@ -223,7 +223,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 <a id="included-development"></a>
 
 <details>
-<summary><strong>Development</strong> · 124 projects</summary>
+<summary><strong>Development</strong> · 125 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -318,6 +318,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [Univer](docs/univer.md#english) | An embeddable spreadsheet and document SDK with formulas, rendering, editing and programmatic APIs, including headless processing. | Development | 27511 |
 | [Universal Modder](docs/universal-modder.md#english) | Combines agent skills, the um CLI and a knowledge base for engine discovery, asset processing and in-game validation during mod development. | Development | 9725 |
 | [Unreal Engine Skills for Claude Code](docs/unreal-engine-skills.md#english) | Skills and session hooks that guide Claude Code in operating Unreal Editor through MCP. | Development | 1980 |
+| [unslop](docs/unslop.md#english) | Guide a coding agent through a UI review and refine typography, color and copy to fit the product. | Development | 33644 |
 | [Vercel Skills CLI](docs/vercel-skills.md#english) | A CLI for discovering, installing and managing AI coding-agent skills at project or global scope. | Development | 39716 |
 | [Voxel Musou](docs/voxel-musou.md#english) | A browser Three.js voxel-action game with multiple characters, chapters and trials, useful for studying lightweight gameplay, rendering and local progress management. | Development | 178 |
 | [vphone-cli](docs/vphone-cli.md#english) | Runs a virtual iPhone on Apple Silicon Macs for research and debugging. | Development | 16695 |
@@ -357,7 +358,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 <a id="included-media"></a>
 
 <details>
-<summary><strong>Images, audio and video</strong> · 79 projects</summary>
+<summary><strong>Images, audio and video</strong> · 85 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -379,6 +380,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [Deskworlds](docs/deskworlds.md#english) | Runs interactive local 3D scenes on the Mac desktop and in a browser. | Images, audio and video | 468 |
 | [Diagram Design](docs/diagram-design.md#english) | An agent skill for producing standalone HTML and SVG diagrams of structures, processes and comparisons. | Images, audio and video | 67558 |
 | [Diffusers](docs/diffusers.md#english) | A PyTorch-based diffusion library with pipelines for image, video, and audio generation. | Images, audio and video | 34932 |
+| [Excalidraw](docs/excalidraw.md#english) | Turn text into editable diagrams on a collaborative whiteboard and export PNG, SVG or scene files. | Images, audio and video | 138032 |
 | [F5-TTS](docs/f5-tts.md#english) | Generate speech from reference audio using command-line tools, a Gradio interface, and fine-tuning utilities. | Images, audio and video | 15607 |
 | [faster-whisper](docs/faster-whisper.md#english) | A Python speech-transcription library that runs Whisper through CTranslate2. | Images, audio and video | 26823 |
 | [Fish Speech](docs/fish-speech.md#english) | Models and inference tools for speech with multiple characters, voice cloning, and audio editing. | Images, audio and video | 33764 |
@@ -399,6 +401,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [InvokeAI](docs/invokeai.md#english) | A local AI application for image creation, combining canvas editing, node workflows, and model management. | Images, audio and video | 29105 |
 | [Lemo-Opuscar](docs/lemo-opuscar.md#english) | A motion-design library of style guides, prompts, code examples and demonstration films; the current README lists 99 styles. | Images, audio and video | 16446 |
 | [LivePortrait](docs/liveportrait.md#english) | Animate human and animal portraits using driving video or motion templates. | Images, audio and video | 19514 |
+| [Lottie Web](docs/lottie-web.md#english) | Play Lottie JSON in a browser and let agents inspect a video composition frame by frame or by segment. | Images, audio and video | 33391 |
 | [LTX-2](docs/ltx-2.md#english) | A Python toolkit for synchronized audio-video generation, video transformations, and regenerating selected segments. | Images, audio and video | 10280 |
 | [Mac Duo](docs/mac-duo.md#english) | Applies tilt, blur and dimming to live desktop content as a MacBook lid moves. | Images, audio and video | 1236 |
 | [MCP for Blender](docs/mcp-for-blender.md#english) | Connects agents to Blender through MCP for scenes, models, materials and rendering, with optional asset-service integrations. | Images, audio and video | 34616 |
@@ -406,10 +409,14 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [MyGo Music](docs/mygo-music.md#english) | A native desktop music player for local files, lyrics and playlists, with plugins for catalogs, podcasts and radio. | Images, audio and video | 1408 |
 | [Open Generative AI](docs/open-generative-ai.md#english) | A self-hostable interface for AI image and video creation through MuAPI cloud models, with local inference-engine integrations in the desktop app. | Images, audio and video | 35058 |
 | [OpenCreator](docs/opencreator.md#english) | Organizes content creation through conversation and a visual workspace, managing runs, media, subtitles and revisions. | Images, audio and video | 14380 |
+| [OpenDesign](docs/open-design.md#english) | Use agents and a shared design system to create and preview web prototypes, slide decks and motion videos. | Images, audio and video | 113471 |
+| [Papercraft](docs/papercraft.md#english) | Build pop-up paper scenes with an agent using Three.js or Canvas and animate pieces folding up along creases. | Images, audio and video | 5244 |
 | [Photo Relic Editorial：照片与纸上印迹](docs/photo-relic-editorial.md#english) | A photo-layout skill that pairs a photographic upper section with paper-like abstract editorial elements below. | Images, audio and video | 454 |
 | [Photo-to-Zine：照片明信片正反面](docs/photo-to-zine-postcard.md#english) | A photo-preserving postcard workflow with doodles, color swatches and front/back layouts. | Images, audio and video | 289 |
 | [PhotoPrism](docs/photoprism.md#english) | PhotoPrism is a self-hosted photo and video manager that generates labels, recognizes faces, and filters media by content and metadata. | Images, audio and video | 40456 |
 | [Qwen-Image](docs/qwen-image.md#english) | Models and examples for text-to-image generation and image editing, including text rendering within images and editing with multiple input images. | Images, audio and video | 8487 |
+| [Real-ESRGAN](docs/real-esrgan.md#english) | Restore and enlarge low-resolution images with pretrained super-resolution models for photos and anime. | Images, audio and video | 38382 |
+| [rembg](docs/rembg.md#english) | Remove backgrounds in batches with segmentation models and export transparent images or foreground masks. | Images, audio and video | 26376 |
 | [Remotion](docs/remotion.md#english) | Creates videos with React and web technology, with coding-agent workflows, interactive previews and batch rendering. | Images, audio and video | 73840 |
 | [SAM 3](docs/sam3.md#english) | Segment images and videos using text, points, boxes, or masks, and track objects across video frames. | Images, audio and video | 12319 |
 | [SCM](docs/scm.md#english) | Index photos, screenshots, and videos locally on a Mac. Search by visual descriptions, visible text, or dialogue, and jump to matching moments in videos. | Images, audio and video | 529 |
