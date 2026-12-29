@@ -9,7 +9,7 @@
 <p align="center">An open-source engineering dictionary for the AI era. Look up by task, verify setup and limits.</p>
 
 <p align="center">
-  <a href="#included"><img src="https://img.shields.io/badge/included-508-2563eb?style=flat-square" alt="508 included projects" /></a>
+  <a href="#included"><img src="https://img.shields.io/badge/included-517-2563eb?style=flat-square" alt="517 included projects" /></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-9-0f766e?style=flat-square" alt="9 categories" /></a>
   <img src="https://img.shields.io/badge/languages-English%20%2F%20%E4%B8%AD%E6%96%87-7c3aed?style=flat-square" alt="English and Chinese" />
 </p>
@@ -22,7 +22,7 @@
   <img src="assets/readme/hero.en.svg" alt="An open-source engineering dictionary for the AI era covering AI tools, development, media, documents, data, automation and operations" width="960" />
 </p>
 
-The catalog contains **508 included projects** across nine categories. Each project has one bilingual dictionary entry covering its purpose, callable entrypoints, features, requirements, limitations, getting started and verifiable sources.
+The catalog contains **517 included projects** across nine categories. Each project has one bilingual dictionary entry covering its purpose, callable entrypoints, features, requirements, limitations, getting started and verifiable sources.
 
 Use it as an open-source reference dictionary for the AI era—whether you are looking for an AI-native tool, a CLI/MCP/SDK building block that Codex, Claude Code or Gemini can call directly, or a source codebase worth studying. Read the entry in your browser, check its constraints, then follow the upstream setup guide.
 
@@ -82,13 +82,13 @@ Each window ends on the assessment date (UTC) and extends back by the correspond
 
 ## Browse by category
 
-Choose a category, then expand its list. Each of the 508 projects appears once in the directory, under its primary use.
+Choose a category, then expand its list. Each of the 517 projects appears once in the directory, under its primary use.
 
 | Category | Find | Count |
 | --- | --- | ---: |
 | [AI tools](#included-ai) | Models, agents, memory and knowledge bases | [121](#included-ai) |
 | [Development](#included-development) | Coding, review, interfaces and engineering | [125](#included-development) |
-| [Images, audio and video](#included-media) | Images, animation, audio and video creation | [121](#included-media) |
+| [Images, audio and video](#included-media) | Images, animation, audio and video creation | [130](#included-media) |
 | [Documents and productivity](#included-productivity) | Writing, notes, office and everyday tools | [61](#included-productivity) |
 | [Automation](#included-automation) | Scheduling, devices and application control | [24](#included-automation) |
 | [Deployment and operations](#included-operations) | Deployment, monitoring, systems and services | [21](#included-operations) |
@@ -98,7 +98,7 @@ Choose a category, then expand its list. Each of the 508 projects appears once i
 
 <a id="included"></a>
 
-## Included (508)
+## Included (517)
 
 Open a name for its bilingual entry. Stars below are point-in-time snapshots, not a live ranking.
 
@@ -371,7 +371,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 <a id="included-media"></a>
 
 <details>
-<summary><strong>Images, audio and video</strong> · 121 projects</summary>
+<summary><strong>Images, audio and video</strong> · 130 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -497,6 +497,15 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [Motion Design Skill](docs/motion-design-skill.md#english) | LottieFiles' open-source motion-design rules and choreography skill for AI coding agents covering easing curves, staggered entrances, pacing, and micro-interactions across CSS, Framer Motion, GSAP, and Lottie. | Images, audio and video | 5009 |
 | [huashu-motion](docs/huashu-motion.md#english) | Agent skill and om CLI toolchain for product launch films and beat-locked scene rhythm pacing with Node, Chrome, and FFmpeg, featuring point-at-frame studio editing (distinct from huashu-art-motion). | Images, audio and video | 3858 |
 | [motion-skills](docs/motion-skills.md#english) | Collection of 56+ open-source skills across 19 packs (10 core skills bundled) with a local npx iart-motion preview studio, teaching AI coding agents to produce motion graphics, kinetic typography, data visualizations, and animated explainers. | Images, audio and video | 3685 |
+| [OpenUSD](docs/openusd.md#english) | Exchanges animated scenes between 3D tools and converts USD files with usdcat. | Images, audio and video | 7837 |
+| [Infinigen](docs/infinigen.md#english) | Generates seeded 3D scenes and renders images, depth and normals for computer vision. | Images, audio and video | 7829 |
+| [BlenderGIS](docs/blendergis.md#english) | Imports maps, roads, buildings and elevation data into georeferenced Blender scenes. | Images, audio and video | 10008 |
+| [MoGe](docs/moge.md#english) | Estimates depth, surface normals and field of view from one image and exports GLB or PLY. | Images, audio and video | 3331 |
+| [Camera Shakify](docs/camera-shakify.md#english) | Adds adjustable shake to Blender cameras to simulate handheld shots. | Images, audio and video | 1370 |
+| [SAM 3D Objects](docs/sam-3d-objects.md#english) | Reconstructs 3D props from a photo and object masks, estimating shape, texture and pose. | Images, audio and video | 7991 |
+| [MPFB](docs/mpfb2.md#english) | Creates editable human meshes in Blender with adjustable scale and body proportions. | Images, audio and video | 1030 |
+| [FreeMoCap](docs/freemocap.md#english) | Reconstructs 3D body motion from multiple camera views and exports MediaPipe results to Blender. | Images, audio and video | 11218 |
+| [MMAudio](docs/mmaudio.md#english) | Generates synchronized sound effects from video and text prompts, exporting FLAC audio and an MP4 with sound. | Images, audio and video | 2519 |
 </details>
 
 <a id="included-productivity"></a>

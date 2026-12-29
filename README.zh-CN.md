@@ -9,7 +9,7 @@
 <p align="center">AI 时代开源工程双语字典。按任务查找，先看入口、环境与限制。</p>
 
 <p align="center">
-  <a href="#included"><img src="https://img.shields.io/badge/included-508-2563eb?style=flat-square" alt="508 included projects" /></a>
+  <a href="#included"><img src="https://img.shields.io/badge/included-517-2563eb?style=flat-square" alt="517 included projects" /></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-9-0f766e?style=flat-square" alt="9 categories" /></a>
   <img src="https://img.shields.io/badge/languages-English%20%2F%20%E4%B8%AD%E6%96%87-7c3aed?style=flat-square" alt="English and Chinese" />
 </p>
@@ -22,7 +22,7 @@
   <img src="assets/readme/hero.zh-CN.svg" alt="AI 时代开源工程字典：覆盖 AI 工具、开发、音视频、文档、数据、自动化与运维" width="960" />
 </p>
 
-现有 **508 个已收录项目**，覆盖九类用途。每个项目用一份双语字典词条说明用途、可调用入口、功能、环境要求、使用限制、入门方式和可核验来源。
+现有 **517 个已收录项目**，覆盖九类用途。每个项目用一份双语字典词条说明用途、可调用入口、功能、环境要求、使用限制、入门方式和可核验来源。
 
 可将其作为 AI 时代的开源工程速查字典：既覆盖 AI 原生项目，也涵盖 Codex、Claude Code、Gemini 可直接调用的 CLI/MCP/SDK 与基础工程工具。先在词条中确认环境与限制，再按上游官方说明开始使用。
 
@@ -82,13 +82,13 @@
 
 ## 分类导航
 
-选择分类后展开列表。508 个项目按主要用途各列一次。
+选择分类后展开列表。517 个项目按主要用途各列一次。
 
 | 分类 | 可以找到 | 数量 |
 | --- | --- | ---: |
 | [AI 工具](#included-ai) | 模型、智能体、记忆与知识库 | [121](#included-ai) |
 | [开发辅助](#included-development) | 编码、审查、界面与工程工具 | [125](#included-development) |
-| [图像与音视频](#included-media) | 图像、动画、音频与视频制作 | [121](#included-media) |
+| [图像与音视频](#included-media) | 图像、动画、音频与视频制作 | [130](#included-media) |
 | [文档与效率](#included-productivity) | 写作、笔记、办公与日常工具 | [61](#included-productivity) |
 | [自动化](#included-automation) | 任务调度、设备与应用控制 | [24](#included-automation) |
 | [部署与运维](#included-operations) | 部署、监控、系统与服务管理 | [21](#included-operations) |
@@ -98,7 +98,7 @@
 
 <a id="included"></a>
 
-## 已收录（508）
+## 已收录（517）
 
 点击名称查看双语介绍。下表 Star 为某一时点的快照，不作实时排名。
 
@@ -371,7 +371,7 @@
 <a id="included-media"></a>
 
 <details>
-<summary><strong>图像与音视频</strong> · 121 项</summary>
+<summary><strong>图像与音视频</strong> · 130 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
@@ -497,6 +497,15 @@
 | [Motion Design Skill](docs/motion-design-skill.md#中文) | LottieFiles 开源的编程智能体通用动效设计规则与编排技能，涵盖缓动曲线、错落入场、节奏控制与微交互反馈，适配 CSS、Framer Motion、GSAP 与 Lottie。 | 图像与音视频 | 5009 |
 | [huashu-motion](docs/huashu-motion.md#中文) | 面向产品发布宣传片与场景节奏编排的编程智能体动效技能及 om CLI 工具链，结合 Node、Chrome 与 FFmpeg 支持配乐对齐、点帧修改与并行渲染（独立于 huashu-art-motion）。 | 图像与音视频 | 3858 |
 | [motion-skills](docs/motion-skills.md#中文) | 包含 10 项核心技能并索引 19 个专项包共 56+ 项开源动效技能的编程智能体工具集，附带 npx iart-motion 本地预览点选反馈工作台，覆盖动态图形、动态排版、数据可视化与讲解短片。 | 图像与音视频 | 3685 |
+| [OpenUSD](docs/openusd.md#中文) | 在三维软件之间交换场景和动画数据，用 usdcat 批量转换 USD 文件。 | 图像与音视频 | 7837 |
+| [Infinigen](docs/infinigen.md#中文) | 按随机种子生成三维场景，为视觉训练渲染图像、深度和法线。 | 图像与音视频 | 7829 |
+| [BlenderGIS](docs/blendergis.md#中文) | 把地图、道路、建筑和高程数据导入 Blender，搭建有地理坐标的三维场景。 | 图像与音视频 | 10008 |
+| [MoGe](docs/moge.md#中文) | 从单张照片估计深度、表面法线和相机视场角，可导出 GLB 或 PLY。 | 图像与音视频 | 3331 |
+| [Camera Shakify](docs/camera-shakify.md#中文) | 给 Blender 相机叠加可调节的抖动，模拟手持拍摄。 | 图像与音视频 | 1370 |
+| [SAM 3D Objects](docs/sam-3d-objects.md#中文) | 从单张照片和物体掩码重建三维道具，估计形状、纹理和姿态。 | 图像与音视频 | 7991 |
+| [MPFB](docs/mpfb2.md#中文) | 在 Blender 中生成人体基础网格，按场景比例调整角色体型。 | 图像与音视频 | 1030 |
+| [FreeMoCap](docs/freemocap.md#中文) | 从多机位视频重建人体三维运动轨迹，可将 MediaPipe 结果导出到 Blender。 | 图像与音视频 | 11218 |
+| [MMAudio](docs/mmaudio.md#中文) | 根据视频画面和文字提示合成同步音效，输出 FLAC 音频和带声音的 MP4 视频。 | 图像与音视频 | 2519 |
 </details>
 
 <a id="included-productivity"></a>
