@@ -9,7 +9,7 @@
 <p align="center">AI 时代开源工程双语字典。按任务查找，先看入口、环境与限制。</p>
 
 <p align="center">
-  <a href="#included"><img src="https://img.shields.io/badge/included-517-2563eb?style=flat-square" alt="517 included projects" /></a>
+  <a href="#included"><img src="https://img.shields.io/badge/included-523-2563eb?style=flat-square" alt="523 included projects" /></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-9-0f766e?style=flat-square" alt="9 categories" /></a>
   <img src="https://img.shields.io/badge/languages-English%20%2F%20%E4%B8%AD%E6%96%87-7c3aed?style=flat-square" alt="English and Chinese" />
 </p>
@@ -22,7 +22,7 @@
   <img src="assets/readme/hero.zh-CN.svg" alt="AI 时代开源工程字典：覆盖 AI 工具、开发、音视频、文档、数据、自动化与运维" width="960" />
 </p>
 
-现有 **517 个已收录项目**，覆盖九类用途。每个项目用一份双语字典词条说明用途、可调用入口、功能、环境要求、使用限制、入门方式和可核验来源。
+现有 **523 个已收录项目**，覆盖九类用途。每个项目用一份双语字典词条说明用途、可调用入口、功能、环境要求、使用限制、入门方式和可核验来源。
 
 可将其作为 AI 时代的开源工程速查字典：既覆盖 AI 原生项目，也涵盖 Codex、Claude Code、Gemini 可直接调用的 CLI/MCP/SDK 与基础工程工具。先在词条中确认环境与限制，再按上游官方说明开始使用。
 
@@ -77,35 +77,36 @@
 | 代码检索 → 编写与审查 → 沙箱执行 → 部署监控 | [开发辅助](#included-development) → [部署与运维](#included-operations) |
 | 抓取解析资料 → 向量/图谱索引 → 评测 RAG 与 Agent | [数据处理](#included-data) → [AI 工具](#included-ai) |
 | 学习架构原理 → 运行配套实验 → 构建智能体技能 | [知识与学习](#included-knowledge) → [开发辅助](#included-development) |
+| 设计机器人 → 处理传感器数据 → 仿真训练 → 验证运动控制 | [开发辅助](#included-development) → [数据处理](#included-data) → [AI 工具](#included-ai) → [自动化](#included-automation) |
 
 <a id="categories"></a>
 
 ## 分类导航
 
-选择分类后展开列表。517 个项目按主要用途各列一次。
+选择分类后展开列表。523 个项目按主要用途各列一次。
 
 | 分类 | 可以找到 | 数量 |
 | --- | --- | ---: |
-| [AI 工具](#included-ai) | 模型、智能体、记忆与知识库 | [121](#included-ai) |
-| [开发辅助](#included-development) | 编码、审查、界面与工程工具 | [125](#included-development) |
-| [图像与音视频](#included-media) | 图像、动画、音频与视频制作 | [130](#included-media) |
-| [文档与效率](#included-productivity) | 写作、笔记、办公与日常工具 | [61](#included-productivity) |
-| [自动化](#included-automation) | 任务调度、设备与应用控制 | [24](#included-automation) |
+| [AI 工具](#included-ai) | 模型、智能体、记忆与知识库 | [125](#included-ai) |
+| [开发辅助](#included-development) | 编码、审查、界面与工程工具 | [130](#included-development) |
+| [图像与音视频](#included-media) | 图像、动画、音频与视频制作 | [125](#included-media) |
+| [文档与效率](#included-productivity) | 写作、笔记、办公与日常工具 | [58](#included-productivity) |
+| [自动化](#included-automation) | 任务调度、设备与应用控制 | [27](#included-automation) |
 | [部署与运维](#included-operations) | 部署、监控、系统与服务管理 | [21](#included-operations) |
-| [数据处理](#included-data) | 数据查询、研究与分析流程 | [26](#included-data) |
+| [数据处理](#included-data) | 数据查询、研究与分析流程 | [28](#included-data) |
 | [终端与 Shell](#included-terminal) | 终端环境与命令行工具 | [3](#included-terminal) |
 | [知识与学习](#included-knowledge) | 教材、图谱与交互学习材料 | [6](#included-knowledge) |
 
 <a id="included"></a>
 
-## 已收录（517）
+## 已收录（523）
 
 点击名称查看双语介绍。下表 Star 为某一时点的快照，不作实时排名。
 
 <a id="included-ai"></a>
 
 <details>
-<summary><strong>AI 工具</strong> · 121 项</summary>
+<summary><strong>AI 工具</strong> · 125 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
@@ -189,7 +190,6 @@
 | [Rakazo](docs/rakazo.md#中文) | 可自行部署的 AI 团队工作台，集中管理长期记忆、例行任务与智能体电脑。 | AI 工具 | 8776 |
 | [Ruflo](docs/ruflo.md#中文) | 为编码智能体提供任务编排、共享记忆和 MCP 工具集成。 | AI 工具 | 81892 |
 | [SGLang](docs/sglang.md#中文) | 面向语言、多模态和扩散模型的推理框架。 | AI 工具 | 38977 |
-| [Skid Homework](docs/skid-homework.md#中文) | 在浏览器中调用多模态模型分析题目图片、PDF 和文本，辅助理解解题过程。 | AI 工具 | 1947 |
 | [smolagents](docs/smolagents.md#中文) | 让智能体用代码表达操作，支持多种模型、MCP 工具和沙箱执行环境。 | AI 工具 | 30404 |
 | [StarNet](docs/starnet.md#中文) | 以像素空间站界面管理多个在本机工作的智能体。 | AI 工具 | 1854 |
 | [Suparagent](docs/suparagent.md#中文) | 为多个具名智能体提供会话、工作区、记忆、例行任务与审批界面。 | AI 工具 | 7087 |
@@ -230,13 +230,18 @@
 | [Strata](docs/strata.md#中文) | 免费开源的本地大模型推理工具，提供 OpenAI 与 Anthropic 兼容接口，可把 Claude Code、Codex 等编程工具接到本地模型。 | AI 工具 | 66223 |
 | [EwokOS](docs/ewokos.md#中文) | 面向边缘与端侧 AI 的开源微内核操作系统，提供 CUDA 兼容的 KUDA 计算层与端侧量化大模型推理能力。 | AI 工具 | 4505 |
 | [Pi](docs/pi.md#中文) | 极简可扩展的 AI 智能体框架与编码助手 CLI，提供统一多模型 API、工具调用运行时、TUI 与 TypeScript SDK。 | AI 工具 | 129474 |
+| [Ultralytics YOLO](docs/ultralytics.md#中文) | 检测机器人画面中的目标，训练自定义类别并导出部署模型。 | AI 工具 | 64619 |
+| [MuJoCo](docs/mujoco.md#中文) | 模拟机器人关节动力学和接触，生成控制测试与强化学习所需的状态轨迹。 | AI 工具 | 19383 |
+| [Isaac Lab](docs/isaac-lab.md#中文) | 在仿真中训练和评估机器人策略，比较不同训练阶段的动作表现。 | AI 工具 | 8996 |
+| [Genesis World](docs/genesis.md#中文) | 用 Python 模拟机器人与刚体、布料及流体的交互，生成运动和传感器数据。 | AI 工具 | 30578 |
+| [LeRobot](docs/lerobot.md#中文) | 整理机器人示范数据，用 PyTorch 训练动作策略并在仿真环境中评估。 | AI 工具 | 29776 |
 
 </details>
 
 <a id="included-development"></a>
 
 <details>
-<summary><strong>开发辅助</strong> · 125 项</summary>
+<summary><strong>开发辅助</strong> · 130 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
@@ -300,7 +305,6 @@
 | [Open Code Review](docs/open-code-review.md#中文) | 读取 Git 差异或整份文件，让可配置模型生成带行号的代码审查意见。 | 开发辅助 | 52711 |
 | [OpenCompass](docs/opencompass.md#中文) | 通过统一流程配置模型推理、基准评测和结果汇总。 | 开发辅助 | 7599 |
 | [OpenSmash-Ultimate](docs/opensmash-ultimate.md#中文) | 通过静态重编译研究让用户自备的特定 Switch 游戏在桌面平台运行。 | 开发辅助 | 188 |
-| [OpenTest（功能待公开）](docs/opentest.md#中文) | 公开 README 仅有 OpenTest 标志和 Coming soon。尚无功能说明，暂无法判断项目用途。 | 开发辅助 | 3 |
 | [Orca（智能体开发工作台）](docs/orca.md#中文) | 统一管理多个编程智能体的开发工作台。提供并行工作目录、终端、差异审查、手机端及 SSH 远程环境。 | 开发辅助 | 125338 |
 | [Outlines](docs/outlines.md#中文) | 用 Python 类型、Pydantic 模型和约束生成定义语言模型输出结构。 | 开发辅助 | 16013 |
 | [Pipecat](docs/pipecat.md#中文) | 用 Python 编排实时语音与多模态智能体的处理流水线。 | 开发辅助 | 17304 |
@@ -365,13 +369,19 @@
 | [nanolize](docs/nanolize.md#中文) | 面向 AI 编码智能体的精简代码技能包（含 nano-coding 与 nano-code2video）与仓库重写工具链，支持行为或视频渲染验收。 | 开发辅助 | 1953 |
 | [UI UX Pro Max](docs/ui-ux-pro-max-skill.md#中文) | 面向 AI 编程助手的 UI/UX 设计技能，提供风格、配色、字体与行业规则检索及设计系统生成，指导助手完成界面设计与实现。 | 开发辅助 | 170348 |
 | [Reverse API Engineer](docs/reverse-api-engineer.md#中文) | 捕获网站网络流量并由配置模型生成带类型 API 客户端的工具，支持 AI 代理自动浏览与编码助手集成。 | 开发辅助 | 10262 |
+| [KiCad](docs/kicad.md#中文) | 设计机器人控制板的原理图和 PCB，用命令行检查布线规则并导出制造文件。 | 开发辅助 | 3380 |
+| [FreeCAD](docs/freecad.md#中文) | 以参数化模型设计机器人支架、底盘和外壳，并生成工程图。 | 开发辅助 | 37122 |
+| [PlatformIO Core](docs/platformio-core.md#中文) | 用统一的命令行管理嵌入式依赖，为多种控制板构建和测试固件。 | 开发辅助 | 9747 |
+| [Zephyr](docs/zephyr.md#中文) | 为资源受限的传感器和控制节点开发实时固件，在 QEMU 中运行示例。 | 开发辅助 | 17451 |
+| [ESP-IDF](docs/esp-idf.md#中文) | 为 ESP32 系列传感器与通信节点配置和编译固件，生成引导程序与分区表。 | 开发辅助 | 19871 |
+| [ROS 2](docs/ros2.md#中文) | 通过源码清单搭建机器人开发环境，连接感知、规划和控制节点。 | 开发辅助 | 6559 |
 
 </details>
 
 <a id="included-media"></a>
 
 <details>
-<summary><strong>图像与音视频</strong> · 130 项</summary>
+<summary><strong>图像与音视频</strong> · 125 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
@@ -403,8 +413,6 @@
 | [GPT-SoVITS](docs/gpt-sovits.md#中文) | 提供声音克隆、语音合成和少样本微调的 WebUI 与训练工具。 | 图像与音视频 | 65252 |
 | [Handy](docs/handy.md#中文) | 通过快捷键录音，在本地识别语音，再把文字粘贴到当前输入位置。可选择 Whisper 或 Parakeet 等模型。 | 图像与音视频 | 38948 |
 | [Hex](docs/hex.md#中文) | 在本机把语音转成文字并输入当前应用。支持词汇表、转写历史、文本处理步骤和录音文件转写。 | 图像与音视频 | 7045 |
-| [Heytea Doodle Poster：实物照片与小人涂鸦](docs/heytea-style.md#中文) | heytea-doodle-poster 技能保留实物摄影质感，加入黑色简笔小人、留白和可选标题。 | 图像与音视频 | 350 |
-| [Holo Card Studio](docs/holo-card-studio.md#中文) | 把分层图片制作成可旋转的全息卡网页和可编辑Blender工程。 | 图像与音视频 | 2106 |
 | [HolyArrs](docs/holyarrs.md#中文) | 在自托管网页中管理媒体请求、筛选规则、字幕和文件入库。可连接现有下载器与媒体服务器。 | 图像与音视频 | 1325 |
 | [Huashu Design](docs/huashu-design.md#中文) | 面向智能体的 HTML 原生设计技能。可制作网页、App 原型、可编辑 PPTX、动画和信息图。 | 图像与音视频 | 29538 |
 | [Hunyuan3D 2](docs/hunyuan3d-2.md#中文) | 通过形状生成和纹理合成两个阶段，把图像转换为带纹理的 3D 资产。 | 图像与音视频 | 15462 |
@@ -424,8 +432,6 @@
 | [OpenCreator](docs/opencreator.md#中文) | 以对话与可视化工作区组织内容制作，管理生成任务、素材、字幕和版本。 | 图像与音视频 | 14380 |
 | [OpenDesign](docs/open-design.md#中文) | 让智能体依据设计规范制作网页原型、演示文稿和动态视频，支持预览和交付源文件。 | 图像与音视频 | 113471 |
 | [Papercraft](docs/papercraft.md#中文) | 让智能体用 Three.js 或 Canvas 制作立体纸艺场景，模拟纸片沿折痕立起的动画。 | 图像与音视频 | 5244 |
-| [Photo Relic Editorial：照片与纸上印迹](docs/photo-relic-editorial.md#中文) | 上方保持真实照片，下方将源图轮廓、光线和配色提炼为纸张版画式印迹。 | 图像与音视频 | 454 |
-| [Photo-to-Zine：照片明信片正反面](docs/photo-to-zine-postcard.md#中文) | 保留原照，结合手绘元素、三个色块与协调的背面，生成 2:3 明信片正反面。 | 图像与音视频 | 289 |
 | [PhotoPrism](docs/photoprism.md#中文) | PhotoPrism 是自托管的照片与视频管理工具，可自动生成标签、识别人脸，并按内容及元数据筛选素材。 | 图像与音视频 | 40456 |
 | [Qwen-Image](docs/qwen-image.md#中文) | 提供文生图和图像编辑模型及示例，支持画面中的文字生成和多图编辑。 | 图像与音视频 | 8487 |
 | [Real-ESRGAN](docs/real-esrgan.md#中文) | 用预训练超分辨率模型修复和放大低清图像，提供通用照片和动漫素材模型。 | 图像与音视频 | 38382 |
@@ -447,7 +453,6 @@
 | [代码手绘插画与动画](docs/anidoodle.md#中文) | 以代码描述笔画，提供 32 种插画风格和逐笔绘制示例。 | 图像与音视频 | 1693 |
 | [手绘口播视频](docs/sweety-handdraw-video.md#中文) | Agent 整理内容、口播和分镜，本地工具执行描线、填色、手写文字与声音对齐。 | 图像与音视频 | 1218 |
 | [拾景纸刊：照片与撕纸拼贴](docs/gathered-scenes-zine-skill.md#中文) | scenes-gathered-zine-v1-3 保留照片片段，延展插画、结构色和撕纸边界，默认 3:5。 | 图像与音视频 | 5660 |
-| [照片转海报：厚涂微缩景观与水彩旅行卡](docs/photo-to-poster-skills.md#中文) | 将参考照片整体重绘为厚涂微缩景观或水彩旅行卡。两个技能同属一个仓库，默认均为 3:4 竖图。 | 图像与音视频 | 36 |
 | [花叔艺术动画](docs/huashu-art-motion.md#中文) | 当前 README 列出 36 种艺术风格、9 种解说语法和 8 种参数化片段。 | 图像与音视频 | 6941 |
 | [ffmpeg-skill](docs/ffmpeg-skill.md#中文) | 给编程智能体使用的本地视频编辑技能，用 FFmpeg 剪辑并自动校验成片。 | 图像与音视频 | 10542 |
 | [AutoClip](docs/autoclip.md#中文) | AutoClip 把播客、访谈、直播等长视频自动剪成带字幕、封面与标题的短视频，导出到抖音、小红书、TikTok、Reels 与 YouTube Shorts。 | 图像与音视频 | 15521 |
@@ -511,18 +516,16 @@
 <a id="included-productivity"></a>
 
 <details>
-<summary><strong>文档与效率</strong> · 61 项</summary>
+<summary><strong>文档与效率</strong> · 58 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
 | [Aerial TV](docs/aerial-tv.md#中文) | Android TV 桌面启动器，提供应用网格、文件夹、HDMI 入口、壁纸屏保和手机遥控管理。 | 文档与效率 | 12155 |
 | [AirCursor](docs/aircursor.md#中文) | 把支持头部追踪的耳机动作转换为Mac鼠标移动与点击。 | 文档与效率 | 226 |
-| [Animated Resume Claude Skill](docs/animated-resume-claude-skill.md#中文) | 引导 AI 助手把简历事实整理为结构化资料，再生成带职业关卡、动画头像和项目关系图的单页 HTML 作品集。 | 文档与效率 | 2 |
 | [Anki Desktop](docs/anki.md#中文) | 用记忆卡片与间隔重复安排复习。 | 文档与效率 | 32834 |
 | [Answer me with HTML](docs/answer-me-with-html.md#中文) | 供 AI Agent 使用的技能和本地渲染 CLI，将 Markdown 回答转换为包含图表、代码和交互反馈的单页 HTML。 | 文档与效率 | 6390 |
 | [Anthropic Skills](docs/anthropic-skills.md#中文) | Anthropic 的智能体技能示例仓库；本条重点收录当前采用 Apache 2.0 的 Word、PDF、PowerPoint 和表格文档技能及辅助脚本。 | 文档与效率 | 196194 |
 | [best-skills](docs/best-skills.md#中文) | 收集采用 SKILL.md 格式的智能体工作流程。覆盖论文、专利、汇报、自媒体、图表和代码文档。 | 文档与效率 | 3176 |
-| [Call Notes to Actions](docs/call-notes-to-actions-skill.md#中文) | 将会议转录或零散笔记整理成摘要、决策、行动表和跟进邮件草稿的轻量智能体技能。 | 文档与效率 | 0 |
 | [CCBaga](docs/ccbaga.md#中文) | 管理本机 Claude 身份配置、客户端工具和配套浏览器环境。 | 文档与效率 | 3618 |
 | [Clash 客户端导航（clashbk）](docs/clash.md#中文) | 汇总 Clash 相关客户端的项目入口、下载地址和教程。另列已停更版本的备份入口，属于导航资料库。 | 文档与效率 | 11389 |
 | [Claude PowerPoint Skill](docs/claude-powerpoint-skill.md#中文) | 为 AI 编程助手提供 PowerPoint 构建、检查和逐页渲染复核流程，支持跨平台生成 PPTX 及 Windows 下操作桌面 PowerPoint。 | 文档与效率 | 6 |
@@ -566,7 +569,6 @@
 | [人生进阶指南](docs/up.md#中文) | 开放书稿从英语学习扩展到终身学习、AI 协作、项目实践与复盘。 | 文档与效率 | 70565 |
 | [妙言 / MiaoYan](docs/miaoyan.md#中文) | Swift 原生 macOS Markdown 笔记应用，管理本地文件与文件夹，支持双向链接、公式、Mermaid、历史记录和演示。 | 文档与效率 | 8781 |
 | [投资入门指南](docs/investing-for-beginners.md#中文) | 官方定位是中文投资入门资料，主题包含美股、期权和加密资产。 | 文档与效率 | 4539 |
-| [数字员工配置包（开源样例）](docs/digital-employee-pack.md#中文) | 面向 AI Agent 的三个中文办公技能样例，帮助整理周报、会议纪要和 PPT 逐页内容大纲。 | 文档与效率 | 0 |
 | [狗头军师](docs/goutoujunshi.md#中文) | 可分析用户叙述、聊天截图和已导出文本，给出回复草案与行动选项。 | 文档与效率 | 9693 |
 | [百智办公 MonkeyAI（MonkeyCode）](docs/monkeycode.md#中文) | 面向团队 AI 办公的服务端与管理后台，统一配置模型、知识库、技能和 MCP 连接器，供兼容客户端执行办公、编程与设计任务。 | 文档与效率 | 5244 |
 | [知了 Cicada](docs/cicada.md#中文) | 为会议和直播提供双语字幕、同声传译与会议纪要。直接读取系统声音，支持转写搜索和记录导出。 | 文档与效率 | 2347 |
@@ -582,7 +584,7 @@
 <a id="included-automation"></a>
 
 <details>
-<summary><strong>自动化</strong> · 24 项</summary>
+<summary><strong>自动化</strong> · 27 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
@@ -602,14 +604,17 @@
 | [Playwright MCP](docs/playwright-mcp.md#中文) | 通过 MCP 为 AI 提供浏览器导航、页面结构读取和交互工具。 | 自动化 | 39780 |
 | [Reason Network](docs/reason-network.md#中文) | 每台电脑运行后台程序，共享团队 Agent 会话的人员、设备、项目、分支与工作概况。 | 自动化 | 1748 |
 | [Stagehand](docs/stagehand.md#中文) | 为浏览器智能体提供交互、观察和结构化数据提取 SDK。 | 自动化 | 26077 |
-| [Voice Control Agent](docs/voice-control-agent.md#中文) | 为 Mac 上的 Codex 桌面会话提供本机唤醒、语音输入和回复朗读入口。 | 自动化 | 5 |
-| [XGIMI Agent](docs/xgimi-agent.md#中文) | macOS 菜单栏与 Agent 技能，通过局域网控制用户自己的极米投影仪，提供遥控、截图与实验性蓝牙唤醒。 | 自动化 | 7 |
 | [XiaoZhi ESP32](docs/xiaozhi-esp32.md#中文) | 面向 ESP32 设备的语音交互固件，将语音模型和 MCP 设备控制接到硬件上。 | 自动化 | 33330 |
 | [LoopForge](docs/loopforge.md#中文) | 自托管的编码 Agent 交付编排平台，用 SOP、Docker 沙箱与人工审批组织 CodeBuddy、Codex、Claude Code 等执行器完成需求交付。 | 自动化 | 3731 |
 | [麦田（Maitian）](docs/mdldm-maitian.md#中文) | 给自媒体创作者的 Agent 驱动多平台发布工作台：发布 skill 让 Claude Code / Codex 看片、写各平台文案、生成并校验发布工程，中控自动填写上传页、定时发布并汇总各平台数据与转化。 | 自动化 | 2398 |
 | [OpenCLI](docs/opencli.md#中文) | 通用浏览器自动化 CLI，让 AI 代理通过已登录的 Chrome 操作网站并生成站点适配器。 | 自动化 | 32854 |
 | [Freefall](docs/freefall.md#中文) | macOS 上的语音与屏幕 AI Agent，可通过 MCP Server 供编码 Agent 观察屏幕、发起任务并发送命令。 | 自动化 | 24111 |
 | [NOCA](docs/noca.md#中文) | 面向研究者的实验性计算机使用工具包，让 AI 智能体在隔离目标机的桌面、浏览器与终端执行任务并审计操作。 | 自动化 | 7794 |
+| [ODrive](docs/odrive.md#中文) | 为旧款 ODrive v3.x 无刷电机控制器构建固件并生成主机端接口文件。 | 自动化 | 3909 |
+| [ros2_control](docs/ros2-control.md#中文) | 在 ROS 2 中管理机器人控制器，检查关节状态和指令接口。 | 自动化 | 1111 |
+| [Nav2](docs/nav2.md#中文) | 为 ROS 2 移动机器人规划路径，绕开障碍物并导航至目标位姿。 | 自动化 | 5275 |
+| [MoveIt 2](docs/moveit2.md#中文) | 为 ROS 2 机械臂规划运动轨迹，在三维场景中检查碰撞。 | 自动化 | 2189 |
+| [PX4 Autopilot](docs/px4-autopilot.md#中文) | 在 Gazebo 中运行飞控软件，检查模拟飞行器的传感器数据和状态。 | 自动化 | 13361 |
 
 </details>
 
@@ -647,7 +652,7 @@
 <a id="included-data"></a>
 
 <details>
-<summary><strong>数据处理</strong> · 26 项</summary>
+<summary><strong>数据处理</strong> · 28 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
@@ -657,7 +662,6 @@
 | [Claude SEO](docs/claude-seo.md#中文) | 在 Claude Code 中检查网站技术 SEO、内容和结构化数据，并整理改进建议。 | 数据处理 | 30107 |
 | [Crawl4AI](docs/crawl4ai.md#中文) | 把网页抓取为 Markdown 或结构化数据，支持自行部署和托管 API。 | 数据处理 | 87470 |
 | [Datasets](docs/datasets.md#中文) | 加载、转换和流式读取机器学习数据集的 Python 库。 | 数据处理 | 22151 |
-| [easyquotation](docs/easyquotation.md#中文) | 封装新浪、腾讯和集思录部分接口的 Python 行情库，用于单只、多只股票及市场快照读取。 | 数据处理 | 5478 |
 | [Faiss](docs/faiss.md#中文) | 用于稠密向量相似度搜索和聚类的库。 | 数据处理 | 41767 |
 | [FiftyOne](docs/fiftyone.md#中文) | FiftyOne 将本地图片和视频整理为可筛选的数据集。它提供 Python 接口与可视化应用，用于检索、标注和模型评估。 | 数据处理 | 11315 |
 | [Firecrawl](docs/firecrawl.md#中文) | 提供网页搜索、抓取、交互与文档解析接口，为 AI 整理网页内容。 | 数据处理 | 202520 |
@@ -677,6 +681,9 @@
 | [World Monitor](docs/worldmonitor.md#中文) | 实时信息与数据聚合仪表盘，提供 MCP 服务器、REST API、CLI 和多语言 SDK，供智能体与脚本查询持续更新的多源数据流。 | 数据处理 | 92392 |
 | [Unity Catalog](docs/unitycatalog.md#中文) | 开放的多模态数据与 AI 治理目录，Unity Ontology 通过 MCP 为智能体提供受治理的上下文检索。 | 数据处理 | 4075 |
 | [Vibe-Trading](docs/vibe-trading.md#中文) | 个人交易智能体，以对话与 CLI 驱动投研、因子与回测、模拟盘/影子账户、组合管理及多智能体研究工作流。 | 数据处理 | 42541 |
+| [librealsense](docs/librealsense.md#中文) | 从 RealSense 相机采集彩色帧、深度帧和标定参数，供机器人感知使用。 | 数据处理 | 9152 |
+| [OpenCV](docs/opencv.md#中文) | 处理机器人相机图像，从标定板照片估计相机内参并校正镜头畸变。 | 数据处理 | 92247 |
+| [Open3D](docs/open3d.md#中文) | 对三维点云降采样、配准并重建场景，为机器人建图和感知准备数据。 | 数据处理 | 14409 |
 
 </details>
 

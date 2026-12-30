@@ -82,7 +82,6 @@ TradingAgents-CN 是面向 A 股的多智能体研究辅助系统。当前默认
 
 - [Vibe Research](vibe-research.md#中文)侧重自选、持仓、报告库及研究工作台，可按工作流需求比较。
 - [AI Berkshire](ai-berkshire.md#中文)是依托编码助手运行的研究技能，部署方式不同。
-- [easyquotation](easyquotation.md#中文)是行情读取库，适合程序接入，不提供上述完整研究界面。
 
 以上不代表功能等价或已验证集成。
 
@@ -156,7 +155,6 @@ This import did not run the application, configure credentials, call models or e
 
 - [Vibe Research](vibe-research.md#english) focuses on watchlists, holdings, report storage and research workflows.
 - [AI Berkshire](ai-berkshire.md#english) supplies research skills for coding assistants and has a different setup model.
-- [easyquotation](easyquotation.md#english) retrieves market data inside Python programs without the full research interface described above.
 
 These comparisons do not establish feature parity or tested integration.
 
@@ -231,8 +229,7 @@ The earlier verification level was `docs`. Only documentation and selected code 
     },
     "alternatives": [
       "vibe-research",
-      "ai-berkshire",
-      "easyquotation"
+      "ai-berkshire"
     ],
     "editorial": {
       "status": "reviewed",

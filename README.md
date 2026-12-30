@@ -9,7 +9,7 @@
 <p align="center">An open-source engineering dictionary for the AI era. Look up by task, verify setup and limits.</p>
 
 <p align="center">
-  <a href="#included"><img src="https://img.shields.io/badge/included-517-2563eb?style=flat-square" alt="517 included projects" /></a>
+  <a href="#included"><img src="https://img.shields.io/badge/included-523-2563eb?style=flat-square" alt="523 included projects" /></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-9-0f766e?style=flat-square" alt="9 categories" /></a>
   <img src="https://img.shields.io/badge/languages-English%20%2F%20%E4%B8%AD%E6%96%87-7c3aed?style=flat-square" alt="English and Chinese" />
 </p>
@@ -22,7 +22,7 @@
   <img src="assets/readme/hero.en.svg" alt="An open-source engineering dictionary for the AI era covering AI tools, development, media, documents, data, automation and operations" width="960" />
 </p>
 
-The catalog contains **517 included projects** across nine categories. Each project has one bilingual dictionary entry covering its purpose, callable entrypoints, features, requirements, limitations, getting started and verifiable sources.
+The catalog contains **523 included projects** across nine categories. Each project has one bilingual dictionary entry covering its purpose, callable entrypoints, features, requirements, limitations, getting started and verifiable sources.
 
 Use it as an open-source reference dictionary for the AI era—whether you are looking for an AI-native tool, a CLI/MCP/SDK building block that Codex, Claude Code or Gemini can call directly, or a source codebase worth studying. Read the entry in your browser, check its constraints, then follow the upstream setup guide.
 
@@ -77,35 +77,36 @@ Each window ends on the assessment date (UTC) and extends back by the correspond
 | Search codebase → Edit & review → Run in sandbox → Deploy & monitor | [Development](#included-development) → [Deployment and operations](#included-operations) |
 | Crawl & parse sources → Index vectors/graphs → Evaluate RAG/agents | [Data processing](#included-data) → [AI tools](#included-ai) |
 | Learn architecture → Run labs → Build agent skills | [Knowledge and learning](#included-knowledge) → [Development](#included-development) |
+| Design a robot → Process sensor data → Train in simulation → Test motion control | [Development](#included-development) → [Data processing](#included-data) → [AI tools](#included-ai) → [Automation](#included-automation) |
 
 <a id="categories"></a>
 
 ## Browse by category
 
-Choose a category, then expand its list. Each of the 517 projects appears once in the directory, under its primary use.
+Choose a category, then expand its list. Each of the 523 projects appears once in the directory, under its primary use.
 
 | Category | Find | Count |
 | --- | --- | ---: |
-| [AI tools](#included-ai) | Models, agents, memory and knowledge bases | [121](#included-ai) |
-| [Development](#included-development) | Coding, review, interfaces and engineering | [125](#included-development) |
-| [Images, audio and video](#included-media) | Images, animation, audio and video creation | [130](#included-media) |
-| [Documents and productivity](#included-productivity) | Writing, notes, office and everyday tools | [61](#included-productivity) |
-| [Automation](#included-automation) | Scheduling, devices and application control | [24](#included-automation) |
+| [AI tools](#included-ai) | Models, agents, memory and knowledge bases | [125](#included-ai) |
+| [Development](#included-development) | Coding, review, interfaces and engineering | [130](#included-development) |
+| [Images, audio and video](#included-media) | Images, animation, audio and video creation | [125](#included-media) |
+| [Documents and productivity](#included-productivity) | Writing, notes, office and everyday tools | [58](#included-productivity) |
+| [Automation](#included-automation) | Scheduling, devices and application control | [27](#included-automation) |
 | [Deployment and operations](#included-operations) | Deployment, monitoring, systems and services | [21](#included-operations) |
-| [Data processing](#included-data) | Data queries, research and analysis | [26](#included-data) |
+| [Data processing](#included-data) | Data queries, research and analysis | [28](#included-data) |
 | [Terminal and shell](#included-terminal) | Terminals and command-line tools | [3](#included-terminal) |
 | [Knowledge and learning](#included-knowledge) | Textbooks, atlases and interactive learning | [6](#included-knowledge) |
 
 <a id="included"></a>
 
-## Included (517)
+## Included (523)
 
 Open a name for its bilingual entry. Stars below are point-in-time snapshots, not a live ranking.
 
 <a id="included-ai"></a>
 
 <details>
-<summary><strong>AI tools</strong> · 121 projects</summary>
+<summary><strong>AI tools</strong> · 125 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -189,7 +190,6 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [Rakazo](docs/rakazo.md#english) | A self-hostable AI team workspace with persistent memory, routines and agent computers. | AI tools | 8776 |
 | [Ruflo](docs/ruflo.md#english) | Provides task orchestration, shared memory and MCP tool integration for coding agents. | AI tools | 81892 |
 | [SGLang](docs/sglang.md#english) | An inference framework for language, multimodal, and diffusion models. | AI tools | 38977 |
-| [Skid Homework](docs/skid-homework.md#english) | A browser-based study assistant that uses multimodal models to analyze question images, PDFs and text and explain solutions. | AI tools | 1947 |
 | [smolagents](docs/smolagents.md#english) | Lets agents express actions as code, with multiple models, MCP tools and sandboxed execution options. | AI tools | 30404 |
 | [StarNet](docs/starnet.md#english) | A desktop workspace that represents working agents as a pixel-art space station. | AI tools | 1854 |
 | [Suparagent](docs/suparagent.md#english) | A workspace for named agents with conversations, workspaces, memory, routines and approval controls. | AI tools | 7087 |
@@ -230,13 +230,18 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [Strata](docs/strata.md#english) | Free open-source local inference tool with OpenAI- and Anthropic-compatible APIs for connecting coding tools such as Claude Code and Codex to a local model. | AI tools | 66223 |
 | [EwokOS](docs/ewokos.md#english) | Open-source microkernel operating system for edge and on-device AI, with a CUDA-compatible compute layer and quantized LLM inference. | AI tools | 4505 |
 | [Pi](docs/pi.md#english) | A minimal, extensible AI agent harness and coding-agent CLI with a unified LLM API, agent runtime, TUI, and TypeScript SDK. | AI tools | 129474 |
+| [Ultralytics YOLO](docs/ultralytics.md#english) | Detects objects in robot camera frames, trains on custom classes and exports models for deployment. | AI tools | 64619 |
+| [MuJoCo](docs/mujoco.md#english) | Simulates articulated robots and contacts to generate state trajectories for control tests and reinforcement learning. | AI tools | 19383 |
+| [Isaac Lab](docs/isaac-lab.md#english) | Trains robot policies in simulation and compares behavior across checkpoints. | AI tools | 8996 |
+| [Genesis World](docs/genesis.md#english) | Simulates robots interacting with rigid bodies, cloth and fluids in Python to produce motion and sensor data. | AI tools | 30578 |
+| [LeRobot](docs/lerobot.md#english) | Organizes robot demonstrations, trains policies in PyTorch and evaluates them in simulation. | AI tools | 29776 |
 
 </details>
 
 <a id="included-development"></a>
 
 <details>
-<summary><strong>Development</strong> · 125 projects</summary>
+<summary><strong>Development</strong> · 130 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -300,7 +305,6 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [Open Code Review](docs/open-code-review.md#english) | Reviews Git diffs or whole files with a configurable model and produces line-level findings. | Development | 52711 |
 | [OpenCompass](docs/opencompass.md#english) | Configures model inference, benchmark evaluation and result summaries in a common workflow. | Development | 7599 |
 | [OpenSmash-Ultimate](docs/opensmash-ultimate.md#english) | A static-recompilation project for running a specific, user-supplied Switch game on desktop platforms. | Development | 188 |
-| [OpenTest（功能待公开）](docs/opentest.md#english) | A public repository whose available introduction only announces a forthcoming project. | Development | 3 |
 | [Orca（智能体开发工作台）](docs/orca.md#english) | A coding-agent workspace with multiple project views, terminals, change review, remote SSH and mobile companions. | Development | 125338 |
 | [Outlines](docs/outlines.md#english) | Defines model output structures using Python types, Pydantic models and constrained generation. | Development | 16013 |
 | [Pipecat](docs/pipecat.md#english) | A Python framework for composing processing pipelines for real-time voice and multimodal agents. | Development | 17304 |
@@ -365,13 +369,19 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [nanolize](docs/nanolize.md#english) | Lean-code skills (nano-coding and nano-code2video) and a repository rewrite toolchain for AI coding agents with behavior and video-render verification. | Development | 1953 |
 | [UI UX Pro Max](docs/ui-ux-pro-max-skill.md#english) | An AI coding-agent skill providing UI/UX design intelligence, searchable style and palette data, and design-system generation for building interfaces. | Development | 170348 |
 | [Reverse API Engineer](docs/reverse-api-engineer.md#english) | Captures website network traffic and uses a configured model to generate typed API clients, with agent-driven browsing and coding-assistant integration. | Development | 10262 |
+| [KiCad](docs/kicad.md#english) | Designs robot controller schematics and PCBs, checks layout rules and exports fabrication files. | Development | 3380 |
+| [FreeCAD](docs/freecad.md#english) | Models brackets, chassis and enclosures parametrically and produces technical drawings. | Development | 37122 |
+| [PlatformIO Core](docs/platformio-core.md#english) | Manages embedded dependencies and builds and tests firmware across controller boards from one CLI. | Development | 9747 |
+| [Zephyr](docs/zephyr.md#english) | Provides an RTOS for constrained sensors and controllers with samples that run in QEMU. | Development | 17451 |
+| [ESP-IDF](docs/esp-idf.md#english) | Builds ESP32 sensor and communication firmware along with a bootloader and partition table. | Development | 19871 |
+| [ROS 2](docs/ros2.md#english) | Builds a robotics workspace from a source manifest and connects perception, planning and control nodes. | Development | 6559 |
 
 </details>
 
 <a id="included-media"></a>
 
 <details>
-<summary><strong>Images, audio and video</strong> · 130 projects</summary>
+<summary><strong>Images, audio and video</strong> · 125 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -403,8 +413,6 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [GPT-SoVITS](docs/gpt-sovits.md#english) | A WebUI and training toolkit for voice cloning, speech synthesis, and fine-tuning with small datasets. | Images, audio and video | 65252 |
 | [Handy](docs/handy.md#english) | Shortcut-driven local speech recognition that pastes text into the current field, with model choices including Whisper and Parakeet. | Images, audio and video | 38948 |
 | [Hex](docs/hex.md#english) | On-device dictation that pastes into the active application, with vocabulary, history, processing steps and file transcription. | Images, audio and video | 7045 |
-| [Heytea Doodle Poster：实物照片与小人涂鸦](docs/heytea-style.md#english) | A food and product-image workflow that combines photography, black stick figures and open space. | Images, audio and video | 350 |
-| [Holo Card Studio](docs/holo-card-studio.md#english) | Builds layered images into interactive holographic-card pages and editable Blender projects. | Images, audio and video | 2106 |
 | [HolyArrs](docs/holyarrs.md#english) | A self-hosted web application for media requests, selection rules, subtitles and library imports, connecting existing downloaders and media servers. | Images, audio and video | 1325 |
 | [Huashu Design](docs/huashu-design.md#english) | An agent skill for producing HTML designs, app prototypes, presentations, animations and explanatory graphics. | Images, audio and video | 29538 |
 | [Hunyuan3D 2](docs/hunyuan3d-2.md#english) | Convert images into textured 3D assets through separate shape-generation and texture-synthesis stages. | Images, audio and video | 15462 |
@@ -424,8 +432,6 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [OpenCreator](docs/opencreator.md#english) | Organizes content creation through conversation and a visual workspace, managing runs, media, subtitles and revisions. | Images, audio and video | 14380 |
 | [OpenDesign](docs/open-design.md#english) | Use agents and a shared design system to create and preview web prototypes, slide decks and motion videos. | Images, audio and video | 113471 |
 | [Papercraft](docs/papercraft.md#english) | Build pop-up paper scenes with an agent using Three.js or Canvas and animate pieces folding up along creases. | Images, audio and video | 5244 |
-| [Photo Relic Editorial：照片与纸上印迹](docs/photo-relic-editorial.md#english) | A photo-layout skill that pairs a photographic upper section with paper-like abstract editorial elements below. | Images, audio and video | 454 |
-| [Photo-to-Zine：照片明信片正反面](docs/photo-to-zine-postcard.md#english) | A photo-preserving postcard workflow with doodles, color swatches and front/back layouts. | Images, audio and video | 289 |
 | [PhotoPrism](docs/photoprism.md#english) | PhotoPrism is a self-hosted photo and video manager that generates labels, recognizes faces, and filters media by content and metadata. | Images, audio and video | 40456 |
 | [Qwen-Image](docs/qwen-image.md#english) | Models and examples for text-to-image generation and image editing, including text rendering within images and editing with multiple input images. | Images, audio and video | 8487 |
 | [Real-ESRGAN](docs/real-esrgan.md#english) | Restore and enlarge low-resolution images with pretrained super-resolution models for photos and anime. | Images, audio and video | 38382 |
@@ -447,7 +453,6 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [代码手绘插画与动画](docs/anidoodle.md#english) | A code-based drawing and animation toolkit for stylized illustrations, characters and interactive browser output. | Images, audio and video | 1693 |
 | [手绘口播视频](docs/sweety-handdraw-video.md#english) | A workflow for illustrated narration with local tracing, fills, handwriting and audio alignment, with newer portrait-film tooling. | Images, audio and video | 1218 |
 | [拾景纸刊：照片与撕纸拼贴](docs/gathered-scenes-zine-skill.md#english) | A photo-collage skill that arranges fragments, illustration, structural colors and torn-paper elements, with an additional Live Photo workflow. | Images, audio and video | 5660 |
-| [照片转海报：厚涂微缩景观与水彩旅行卡](docs/photo-to-poster-skills.md#english) | Photo-based prompts and workflows for painted miniature posters and watercolor travel-card imagery. | Images, audio and video | 36 |
 | [花叔艺术动画](docs/huashu-art-motion.md#english) | An agent-oriented toolkit of art-motion styles, explanatory patterns and reusable animation clips. | Images, audio and video | 6941 |
 | [ffmpeg-skill](docs/ffmpeg-skill.md#english) | A local video editing skill for coding agents that edits footage with FFmpeg and verifies its own output. | Images, audio and video | 10542 |
 | [AutoClip](docs/autoclip.md#english) | AutoClip turns podcasts, interviews, and stream replays into ready-to-post short videos with captions, covers, and titles for Douyin, Xiaohongshu, TikTok, Reels, and YouTube Shorts. | Images, audio and video | 15521 |
@@ -511,18 +516,16 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 <a id="included-productivity"></a>
 
 <details>
-<summary><strong>Documents and productivity</strong> · 61 projects</summary>
+<summary><strong>Documents and productivity</strong> · 58 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
 | [Aerial TV](docs/aerial-tv.md#english) | An Android TV launcher with app grids, folders, HDMI shortcuts, wallpaper screensavers and phone-based remote management. | Documents and productivity | 12155 |
 | [AirCursor](docs/aircursor.md#english) | Turns motion from head-tracking headphones into Mac pointer movement and clicks. | Documents and productivity | 226 |
-| [Animated Resume Claude Skill](docs/animated-resume-claude-skill.md#english) | Guides an AI assistant to turn resume facts into structured profile data and generate a single-page HTML portfolio with career levels, an animated avatar and a project graph. | Documents and productivity | 2 |
 | [Anki Desktop](docs/anki.md#english) | Schedules flashcard reviews with spaced repetition. | Documents and productivity | 32834 |
 | [Answer me with HTML](docs/answer-me-with-html.md#english) | An AI agent skill and local rendering CLI that turn Markdown answers into single-page HTML with diagrams, code and reader feedback. | Documents and productivity | 6390 |
 | [Anthropic Skills](docs/anthropic-skills.md#english) | Anthropic’s agent-skill example repository; this entry focuses on the currently Apache-2.0-licensed Word, PDF, PowerPoint and spreadsheet skills and helper scripts. | Documents and productivity | 196194 |
 | [best-skills](docs/best-skills.md#english) | A collection of agent workflows for papers, patents, presentations, graphics, code and document processing. | Documents and productivity | 3176 |
-| [Call Notes to Actions](docs/call-notes-to-actions-skill.md#english) | A lightweight agent skill that turns meeting transcripts or rough notes into summaries, decisions, action tables and follow-up email drafts. | Documents and productivity | 0 |
 | [CCBaga](docs/ccbaga.md#english) | Manages local Claude identity configuration, client tooling and a companion browser environment. | Documents and productivity | 3618 |
 | [Clash 客户端导航（clashbk）](docs/clash.md#english) | A directory of proxy clients, download links, tutorials and historical backups. | Documents and productivity | 11389 |
 | [Claude PowerPoint Skill](docs/claude-powerpoint-skill.md#english) | An AI coding-agent skill for building, linting and visually reviewing PowerPoint decks, with cross-platform PPTX generation and live PowerPoint automation on Windows. | Documents and productivity | 6 |
@@ -566,7 +569,6 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [人生进阶指南](docs/up.md#english) | An open-content learning book covering English, lifelong learning, projects and AI-assisted work. | Documents and productivity | 70565 |
 | [妙言 / MiaoYan](docs/miaoyan.md#english) | A native Swift macOS Markdown notebook with local files and folders, links, formulas, Mermaid, history and presentation support. | Documents and productivity | 8781 |
 | [投资入门指南](docs/investing-for-beginners.md#english) | Chinese introductory material on financial concepts, US markets, options and cryptocurrencies. | Documents and productivity | 4539 |
-| [数字员工配置包（开源样例）](docs/digital-employee-pack.md#english) | Three open-source Chinese office-work skill samples for AI agents: weekly reports, meeting minutes and slide-by-slide presentation outlines. | Documents and productivity | 0 |
 | [狗头军师](docs/goutoujunshi.md#english) | An agent skill that uses user-supplied stories or conversation material to draft replies and possible next steps. | Documents and productivity | 9693 |
 | [百智办公 MonkeyAI（MonkeyCode）](docs/monkeycode.md#english) | Server and administration console for team AI work, managing models, knowledge bases, skills and MCP connectors for compatible clients handling office, coding and design tasks. | Documents and productivity | 5244 |
 | [知了 Cicada](docs/cicada.md#english) | Live bilingual captions, interpreting and meeting notes for calls and streams, with transcript search and exports. | Documents and productivity | 2347 |
@@ -582,7 +584,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 <a id="included-automation"></a>
 
 <details>
-<summary><strong>Automation</strong> · 24 projects</summary>
+<summary><strong>Automation</strong> · 27 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -602,14 +604,17 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [Playwright MCP](docs/playwright-mcp.md#english) | Provides browser navigation, page-structure reading and interaction tools to AI through MCP. | Automation | 39780 |
 | [Reason Network](docs/reason-network.md#english) | A background network for communication between agent sessions across teammates, devices and projects. | Automation | 1748 |
 | [Stagehand](docs/stagehand.md#english) | Provides browser-agent SDKs for interaction, observation and structured data extraction. | Automation | 26077 |
-| [Voice Control Agent](docs/voice-control-agent.md#english) | A Mac voice entry point for a Codex desktop conversation, with local wake-word detection and spoken replies. | Automation | 5 |
-| [XGIMI Agent](docs/xgimi-agent.md#english) | A macOS menu-bar app and agent skill for LAN control of the user's XGIMI projector, with remote input, screenshots and experimental Bluetooth wake. | Automation | 7 |
 | [XiaoZhi ESP32](docs/xiaozhi-esp32.md#english) | Voice-interaction firmware that connects ESP32 hardware to voice models and MCP device control. | Automation | 33330 |
 | [LoopForge](docs/loopforge.md#english) | Self-hosted orchestration platform that runs coding agents through SOPs, Docker sandboxes and human approval gates to deliver requirements. | Automation | 3731 |
 | [麦田（Maitian）](docs/mdldm-maitian.md#english) | An Agent-driven publishing workstation for self-media creators: a publish skill lets Claude Code / Codex watch videos, draft platform-specific copy and build/validate publishing projects, while the controller auto-fills upload pages, schedules posts and aggregates traffic and conversion data. | Automation | 2398 |
 | [OpenCLI](docs/opencli.md#english) | A general browser-automation CLI for AI agents to operate websites through logged-in Chrome. | Automation | 32854 |
 | [Freefall](docs/freefall.md#english) | Voice-and-screen AI agent for macOS that can expose an MCP Server so coding agents can watch the screen, start tasks, and send commands. | Automation | 24111 |
 | [NOCA](docs/noca.md#english) | Experimental toolkit for running AI computer-use agents on isolated desktop, browser and terminal targets with audited controls. | Automation | 7794 |
+| [ODrive](docs/odrive.md#english) | Builds firmware and host interface files for legacy ODrive v3.x brushless motor controllers. | Automation | 3909 |
+| [ros2_control](docs/ros2-control.md#english) | Manages ROS 2 robot controllers and exposes joint state and command interfaces. | Automation | 1111 |
+| [Nav2](docs/nav2.md#english) | Plans routes and guides ROS 2 mobile robots around obstacles to a target pose. | Automation | 5275 |
+| [MoveIt 2](docs/moveit2.md#english) | Plans ROS 2 robot arm trajectories and checks for collisions in a 3D scene. | Automation | 2189 |
+| [PX4 Autopilot](docs/px4-autopilot.md#english) | Runs autopilot software in Gazebo to inspect simulated vehicle state and sensor data. | Automation | 13361 |
 
 </details>
 
@@ -647,7 +652,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 <a id="included-data"></a>
 
 <details>
-<summary><strong>Data processing</strong> · 26 projects</summary>
+<summary><strong>Data processing</strong> · 28 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -657,7 +662,6 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [Claude SEO](docs/claude-seo.md#english) | Audits technical SEO, content and structured data inside Claude Code and organizes improvement recommendations. | Data processing | 30107 |
 | [Crawl4AI](docs/crawl4ai.md#english) | Crawls web pages into Markdown or structured data through self-hosted and hosted options. | Data processing | 87470 |
 | [Datasets](docs/datasets.md#english) | A Python library for loading, transforming, and streaming machine-learning datasets. | Data processing | 22151 |
-| [easyquotation](docs/easyquotation.md#english) | A Python library wrapping selected Sina, Tencent and Jisilu endpoints for symbol quotes and market snapshots. | Data processing | 5478 |
 | [Faiss](docs/faiss.md#english) | A library for similarity search and clustering of dense vectors. | Data processing | 41767 |
 | [FiftyOne](docs/fiftyone.md#english) | FiftyOne organizes local images and videos into datasets that you can filter and explore. Its Python API and visual application support search, annotation, and model evaluation. | Data processing | 11315 |
 | [Firecrawl](docs/firecrawl.md#english) | Provides web search, scraping, interaction and document-parsing APIs for AI-ready web content. | Data processing | 202520 |
@@ -677,6 +681,9 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [World Monitor](docs/worldmonitor.md#english) | A real-time data aggregation dashboard that exposes an MCP server, REST API, CLI, and multi-language SDKs so agents and scripts can query continuously updated feeds. | Data processing | 92392 |
 | [Unity Catalog](docs/unitycatalog.md#english) | An open multimodal catalog for data and AI, with an ontology exposing governed context to agents over MCP. | Data processing | 4075 |
 | [Vibe-Trading](docs/vibe-trading.md#english) | A personal trading agent that drives research, factor and backtest workflows, paper and shadow accounts, portfolio management, and multi-agent Desk research via chat and CLI. | Data processing | 42541 |
+| [librealsense](docs/librealsense.md#english) | Captures color, depth and calibration data from RealSense cameras for robot perception. | Data processing | 9152 |
+| [OpenCV](docs/opencv.md#english) | Processes robot camera images, estimates intrinsics from calibration targets and corrects lens distortion. | Data processing | 92247 |
+| [Open3D](docs/open3d.md#english) | Downsamples and registers point clouds and reconstructs scenes for robot mapping and perception. | Data processing | 14409 |
 
 </details>
 

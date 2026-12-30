@@ -66,11 +66,7 @@ scenes-gathered-zine-v1-3 保留照片片段，延展插画、结构色和撕纸
 
 安装与入门入口：[Zeejay0/gathered-scenes-zine-skill](https://github.com/Zeejay0/gathered-scenes-zine-skill)。查看仓库说明及技能文件，核对支持的助手和生图后端。知识卡未保存具体安装命令。
 
-#### 6. 替代选择
-
-- [wnby/photo-relic-editorial](photo-relic-editorial.md#中文)：本项目把照片片段与插画、色块和撕纸边缘组合；后者强调照片与下方纸上印迹的上下关系。
-
-#### 7. 复核说明
+#### 6. 复核说明
 
 - 知识库记录日期：2026-11-06；卡片最后确认日期：2026-11-06。
 
@@ -104,12 +100,6 @@ The current custom license is limited to personal non-commercial use; commercial
 ### Getting started
 
 Read the [official documentation](https://github.com/Zeejay0/gathered-scenes-zine-skill/blob/main/README.md) for the current installation or reading entry point. This import did not install the project, invoke its workflows or test its output.
-
-### Related entries
-
-- [Photo Relic Editorial](photo-relic-editorial.md#english)
-
-Related entries can serve different needs; this list does not claim feature parity.
 
 ### Review and provenance
 
@@ -171,9 +161,7 @@ The current custom license permits personal non-commercial use; commercial and o
         "Explore illustrated memory collages"
       ]
     },
-    "alternatives": [
-      "photo-relic-editorial"
-    ],
+    "alternatives": [],
     "editorial": {
       "status": "draft",
       "reviewed_at": {
