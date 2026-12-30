@@ -90,8 +90,8 @@ This review covers documentation and implementation evidence. The upstream proje
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkzMTc5MjgyNA==",
     "category": "development",
     "summary": {
-      "zh-CN": "使用 Dart 为移动端、网页和桌面端构建应用的 UI 工具包。",
-      "en": "A Dart UI toolkit for building mobile, web and desktop applications."
+      "zh-CN": "基于 Dart 的跨平台 UI 开发 SDK，提供组件布局、渲染引擎、调试与测试工具，支持构建 Android、iOS、Web 与桌面端应用。",
+      "en": "Dart UI SDK and toolchain for building, rendering, debugging, and testing native-compiled applications across Android, iOS, web, Windows, macOS, and Linux."
     },
     "editorial": {
       "status": "reviewed",
@@ -166,6 +166,38 @@ This review covers documentation and implementation evidence. The upstream proje
       "content_review_url": "https://www.woshipm.com/ai/6487701.html",
       "content_review_kind": "author-attributed public article",
       "wechat_direct_body_read": false
+    },
+    "ai_profile": {
+      "subdomain": "ui-frontend-design",
+      "interfaces": [
+        "cli"
+      ],
+      "capabilities": [
+        "cross-platform-ui-rendering",
+        "widget-layout-composition",
+        "mobile-desktop-web-compilation",
+        "ui-debugging-and-testing"
+      ],
+      "inputs": [
+        "source-code"
+      ],
+      "outputs": [
+        "desktop-screen",
+        "html-css"
+      ],
+      "platforms": [
+        "cross-platform",
+        "android",
+        "ios",
+        "browser",
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

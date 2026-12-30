@@ -118,8 +118,8 @@ Reviewed against public articles and official GitHub documentation; upstream sof
     "repo_node_id": "R_kgDOOmBWgw",
     "category": "ai",
     "summary": {
-      "zh-CN": "标准化 AI 智能体与用户界面的事件交互协议，帮助构建与驱动智能体应用。",
-      "en": "An event-based protocol that standardizes how AI agents connect to user-facing applications."
+      "zh-CN": "标准化 AI 智能体与前端界面双向事件流的协议规范及 Python/TS/.NET SDK，支持流式输出、共享状态增量同步与人工中断确认。",
+      "en": "Event-based agent-to-UI protocol specification with Python, TypeScript, and .NET SDKs for streaming typed events, shared state, tool calls, and human interrupts."
     },
     "editorial": {
       "status": "reviewed",
@@ -159,7 +159,37 @@ Reviewed against public articles and official GitHub documentation; upstream sof
         "title": "Discovery article",
         "url": "https://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&mid=2247538734&idx=1&sn=663aff51de396b45a5d7825f27439e6c&chksm=f9a28be7ced502f1d2d79aee06cdc63c341d4aef6baba8f94daeef6405661ea49ce76ea67c3c"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "api-sdk-protocols",
+      "interfaces": [
+        "python-sdk",
+        "js-ts-sdk",
+        "http-api",
+        "cli"
+      ],
+      "capabilities": [
+        "agent-ui-event-streaming",
+        "shared-state-json-patch-sync",
+        "human-in-the-loop-interrupts",
+        "frontend-tool-call-bridging",
+        "sse-and-protobuf-transport"
+      ],
+      "inputs": [
+        "json-yaml",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "json-yaml",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform",
+        "browser"
+      ],
+      "callable_entrypoint": "npx create-ag-ui-app@latest",
+      "constraints": []
+    }
   },
   "snapshot": {
     "full_name": "ag-ui-protocol/ag-ui",

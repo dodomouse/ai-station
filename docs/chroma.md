@@ -110,8 +110,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOII5zmA",
     "category": "data",
     "summary": {
-      "zh-CN": "管理文档、向量嵌入和元数据的检索数据库。",
-      "en": "A retrieval database for documents, vector embeddings, and metadata."
+      "zh-CN": "支持本地嵌入与客户端-服务器模式的开源向量检索数据库，提供 Python 与 JS/TS SDK，支持集合管理、自动嵌入、语义召回与元数据过滤。",
+      "en": "Open-source vector retrieval database with Python and JS/TS SDKs (embedded or client-server HTTP) for collection storage, automatic embeddings, semantic search, and metadata filters."
     },
     "editorial": {
       "status": "reviewed",
@@ -151,7 +151,42 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "Documentation",
         "url": "https://docs.trychroma.com"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "databases-search-analytics",
+      "interfaces": [
+        "python-sdk",
+        "js-ts-sdk",
+        "http-api",
+        "cli"
+      ],
+      "capabilities": [
+        "vector-embedding-collection-storage",
+        "semantic-similarity-retrieval",
+        "metadata-and-content-filtered-search",
+        "embedded-and-client-server-modes"
+      ],
+      "inputs": [
+        "text",
+        "vector-embedding",
+        "json-yaml"
+      ],
+      "outputs": [
+        "json-yaml",
+        "vector-embedding"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows",
+        "docker"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "chroma-core/chroma",

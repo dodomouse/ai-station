@@ -90,8 +90,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDOMq4NxA",
     "category": "automation",
     "summary": {
-      "zh-CN": "面向 ESP32 设备的语音交互固件，将语音模型和 MCP 设备控制接到硬件上。",
-      "en": "Voice-interaction firmware that connects ESP32 hardware to voice models and MCP device control."
+      "zh-CN": "基于 ESP-IDF 的 ESP32 语音交互固件，支持离线唤醒、Opus 音频流传输、摄像头输入以及通过 MCP 控制扬声器、灯光与 GPIO。",
+      "en": "ESP-IDF C++ voice-assistant firmware for ESP32 boards featuring offline wake words, Opus WebSocket/MQTT audio transport, camera input, and on-device MCP GPIO control."
     },
     "editorial": {
       "status": "reviewed",
@@ -159,6 +159,37 @@ This review checked official documentation, license text and maintenance changes
       "source_url": "https://github.com/trending/c%2B%2B?since=monthly",
       "selection_threshold": 1000,
       "ranking_scope": "Selected GitHub Trending language and overall charts; not a global growth ranking."
+    },
+    "ai_profile": {
+      "subdomain": "embedded-firmware-eda",
+      "interfaces": [
+        "c-cpp-sdk",
+        "mcp-server"
+      ],
+      "capabilities": [
+        "esp32-voice-assistant-firmware",
+        "offline-wake-word-opus-streaming",
+        "mcp-gpio-peripheral-control",
+        "websocket-mqtt-voice-transport"
+      ],
+      "inputs": [
+        "audio",
+        "image",
+        "sensor-telemetry"
+      ],
+      "outputs": [
+        "audio",
+        "firmware-binary",
+        "sensor-telemetry"
+      ],
+      "platforms": [
+        "embedded-mcu"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-hardware-device",
+        "online-service-dependent"
+      ]
     }
   },
   "snapshot": {

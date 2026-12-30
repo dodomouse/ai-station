@@ -126,8 +126,8 @@ Reviewed against GitHub API metadata and the official README; upstream software 
     "repo_node_id": "R_kgDONj5t8Q",
     "category": "media",
     "summary": {
-      "zh-CN": "面向 Kokoro-82M 的容器化与本地化 OpenAI 兼容 TTS 服务，提供 /v1/audio/speech 与词级时间戳 /dev/captioned_speech 接口，支持 CPU、CUDA、ROCm 与 Apple Silicon MPS。",
-      "en": "Dockerized and local OpenAI-compatible TTS server for Kokoro-82M offering /v1/audio/speech and word-timestamped /dev/captioned_speech across CPU, CUDA, ROCm, and Apple Silicon MPS."
+      "zh-CN": "面向 Kokoro-82M 的本地与 Docker TTS 服务，提供 OpenAI 兼容接口、词级时间戳字幕与音色混合，支持 CPU/GPU/MPS。",
+      "en": "Docker and local FastAPI server for Kokoro-82M offering OpenAI-compatible /v1/audio/speech, word-timestamped /dev/captioned_speech, and voice blending on CPU/GPU/MPS."
     },
     "editorial": {
       "status": "reviewed",
@@ -171,7 +171,44 @@ Reviewed against GitHub API metadata and the official README; upstream software 
         "title": "Release v0.11.0",
         "url": "https://github.com/remsky/Kokoro-FastAPI/releases/tag/v0.11.0"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "tts-speech-voice",
+      "interfaces": [
+        "http-api",
+        "docker-service",
+        "web-ui"
+      ],
+      "capabilities": [
+        "openai-compatible-tts-server",
+        "word-level-timestamp-captions",
+        "weighted-multi-voice-blending",
+        "ssml-and-websocket-streaming",
+        "cpu-cuda-rocm-mps-inference"
+      ],
+      "inputs": [
+        "text",
+        "json-yaml"
+      ],
+      "outputs": [
+        "audio",
+        "subtitle-srt",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "docker",
+        "linux",
+        "macos",
+        "windows",
+        "cuda-gpu",
+        "apple-silicon"
+      ],
+      "callable_entrypoint": "docker run -p 8880:8880 ghcr.io/remsky/kokoro-fastapi-cpu:latest",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "remsky/Kokoro-FastAPI",

@@ -69,8 +69,8 @@ The GitHub snapshot on 2026-12-25 recorded 113,471 stars, meeting the total-star
     "repo_node_id": "R_kgDOSOgY8g",
     "category": "media",
     "summary": {
-      "zh-CN": "让智能体依据设计规范制作网页原型、演示文稿和动态视频，支持预览和交付源文件。",
-      "en": "Use agents and a shared design system to create and preview web prototypes, slide decks and motion videos."
+      "zh-CN": "支持桌面端、Web 与 MCP 接入的智能体设计工作台，从参考截图提取 DESIGN.md 规范并生成可预览的 HTML/CSS 原型、演示稿与视频。",
+      "en": "Agentic design studio (desktop app, web UI, and MCP server) extracting DESIGN.md rules from screenshots to generate and preview HTML/CSS prototypes, decks, and videos."
     },
     "editorial": {
       "status": "reviewed",
@@ -110,7 +110,41 @@ The GitHub snapshot on 2026-12-25 recorded 113,471 stars, meeting the total-star
         "title": "仓库数据 / Repository metadata",
         "url": "https://api.github.com/repos/nexu-io/open-design"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "ui-frontend-design",
+      "interfaces": [
+        "desktop-app",
+        "web-ui",
+        "mcp-server"
+      ],
+      "capabilities": [
+        "screenshot-to-design-md-extraction",
+        "agentic-html-css-prototyping",
+        "slide-deck-and-motion-preview",
+        "mcp-design-token-retrieval"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "image",
+        "markdown"
+      ],
+      "outputs": [
+        "html-css",
+        "markdown",
+        "video"
+      ],
+      "platforms": [
+        "macos",
+        "windows",
+        "linux",
+        "browser"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "nexu-io/open-design",

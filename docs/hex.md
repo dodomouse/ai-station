@@ -73,8 +73,8 @@ The original WeChat article is dated 2026-11-09 in the public index. Its author-
     "repo_node_id": "R_kgDOTcCg9w",
     "category": "media",
     "summary": {
-      "zh-CN": "在本机把语音转成文字并输入当前应用。支持词汇表、转写历史、文本处理步骤和录音文件转写。",
-      "en": "On-device dictation that pastes into the active application, with vocabulary, history, processing steps and file transcription."
+      "zh-CN": "跨平台本地语音听写与录音文件转写工具，提供桌面端、CLI、本地认证 API 与 TypeScript SDK，支持自定义词表、转写历史与文本处理管道。",
+      "en": "Cross-platform on-device dictation app, CLI, local API, and TypeScript SDK with active-app pasting, custom vocabulary, text-processing steps, and file transcription."
     },
     "editorial": {
       "status": "reviewed",
@@ -145,6 +145,39 @@ The original WeChat article is dated 2026-11-09 in the public index. Its author-
       },
       "index_url": "https://www.noking.tech/github-radar/",
       "body_verification": "author_published_mirror"
+    },
+    "ai_profile": {
+      "subdomain": "asr-audio-music",
+      "interfaces": [
+        "desktop-app",
+        "cli",
+        "http-api",
+        "js-ts-sdk"
+      ],
+      "capabilities": [
+        "on-device-voice-dictation",
+        "audio-file-transcription",
+        "custom-vocabulary-boosting",
+        "transcript-post-processing-pipeline",
+        "local-authenticated-asr-api"
+      ],
+      "inputs": [
+        "audio"
+      ],
+      "outputs": [
+        "text",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

@@ -92,8 +92,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDOQBjiAQ",
     "category": "ai",
     "summary": {
-      "zh-CN": "提供按专业角色组织的 AI 智能体指令、工作步骤和交付模板。",
-      "en": "Provides AI-agent instructions, workflows and deliverable templates organized by professional role."
+      "zh-CN": "按专业角色组织的 AI 智能体指令集与宿主转换安装脚本，为工程、设计、测试等领域定义标准任务流程与交付模板。",
+      "en": "Role-based AI agent instruction library and host-conversion scripts providing workflows, output specs, and deliverable templates across engineering and design."
     },
     "editorial": {
       "status": "reviewed",
@@ -161,6 +161,32 @@ This review checked official documentation, license text and maintenance changes
       "source_url": "https://github.com/trending/shell?since=monthly",
       "selection_threshold": 1000,
       "ranking_scope": "Selected GitHub Trending language and overall charts; not a global growth ranking."
+    },
+    "ai_profile": {
+      "subdomain": "agent-skills-prompts",
+      "interfaces": [
+        "agent-skill",
+        "cli"
+      ],
+      "capabilities": [
+        "role-based-agent-instructions",
+        "deliverable-template-scaffolding",
+        "multi-host-skill-conversion",
+        "domain-workflow-playbooks"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "markdown"
+      ],
+      "outputs": [
+        "markdown",
+        "source-code"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": []
     }
   },
   "snapshot": {

@@ -89,8 +89,8 @@ This review covers documentation and implementation evidence. The upstream proje
     "repo_node_id": "R_kgDOVL9UxQ",
     "category": "ai",
     "summary": {
-      "zh-CN": "面向 DeepSeek 模型的推理实现，提供高性能计算与分布式执行组件。",
-      "en": "An inference implementation for DeepSeek models with optimized compute and distributed execution components."
+      "zh-CN": "面向 DeepSeek 模型（如 V4.1 Flash）的离线分布式推理引擎，提供高性能执行核心及 Linux 下 NVIDIA CUDA 与华为昇腾 CANN 路径。",
+      "en": "Offline distributed LLM inference engine and high-performance compute kernels for DeepSeek models (such as DeepSeek V4.1 Flash) targeting Linux NVIDIA CUDA and Huawei Ascend CANN."
     },
     "editorial": {
       "status": "reviewed",
@@ -163,6 +163,35 @@ This review covers documentation and implementation evidence. The upstream proje
       "content_review_url": "https://www.woshipm.com/ai/6486928.html",
       "content_review_kind": "author-attributed public article",
       "wechat_direct_body_read": false
+    },
+    "ai_profile": {
+      "subdomain": "llm-inference-serving",
+      "interfaces": [
+        "python-sdk",
+        "c-cpp-sdk"
+      ],
+      "capabilities": [
+        "deepseek-offline-distributed-inference",
+        "cuda-and-ascend-cann-compute-kernels",
+        "high-throughput-batch-model-execution"
+      ],
+      "inputs": [
+        "model-weights",
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "platforms": [
+        "linux",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "linux-only",
+        "requires-gpu",
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

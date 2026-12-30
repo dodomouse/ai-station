@@ -90,8 +90,8 @@ This review covers documentation and implementation evidence. The upstream proje
     "repo_node_id": "R_kgDOSWroNQ",
     "category": "productivity",
     "summary": {
-      "zh-CN": "通过精听、跟读、复述和复习流程练习英语听说。",
-      "en": "An English listening and speaking app organized around intensive listening, shadowing, retelling and review."
+      "zh-CN": "面向 iOS 与 Android 的英语听说训练移动应用，围绕逐句精听、跟读、复述、语境卡片与可选 AI 讲解组织复习流程。",
+      "en": "Mobile app for iOS and Android structuring English listening and speaking practice around sentence playback, shadowing, retelling, flashcards, and AI explanations."
     },
     "editorial": {
       "status": "reviewed",
@@ -175,6 +175,35 @@ This review covers documentation and implementation evidence. The upstream proje
       "content_review_url": null,
       "content_review_kind": "secondary article index only",
       "wechat_direct_body_read": false
+    },
+    "ai_profile": {
+      "subdomain": "personal-productivity-utilities",
+      "interfaces": [
+        "mobile-app"
+      ],
+      "capabilities": [
+        "english-listening-practice",
+        "sentence-level-shadowing",
+        "contextual-flashcards",
+        "ai-passage-explanation",
+        "progress-tracking"
+      ],
+      "inputs": [
+        "audio",
+        "text"
+      ],
+      "outputs": [
+        "text",
+        "audio"
+      ],
+      "platforms": [
+        "ios",
+        "android"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

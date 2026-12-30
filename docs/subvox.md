@@ -90,8 +90,8 @@ This review covers documentation and implementation evidence. The upstream proje
     "repo_node_id": "R_kgDOVdrchw",
     "category": "media",
     "summary": {
-      "zh-CN": "研究 AirPods 头部运动数据能否识别无声口型的小词汇量实验原型。",
-      "en": "A small-vocabulary prototype testing whether AirPods head-motion data can identify silently mouthed words."
+      "zh-CN": "基于动态时间规整与统计评估的 macOS 实验原型应用，研究 AirPods 头部运动传感数据能否识别小词汇量无声口型。",
+      "en": "Experimental macOS desktop prototype testing whether AirPods head-motion telemetry can classify small-vocabulary silently mouthed words via dynamic time warping."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,6 +165,33 @@ This review covers documentation and implementation evidence. The upstream proje
       "content_review_url": "https://www.woshipm.com/share/6491690.html",
       "content_review_kind": "author-attributed public article",
       "wechat_direct_body_read": false
+    },
+    "ai_profile": {
+      "subdomain": "asr-audio-music",
+      "interfaces": [
+        "desktop-app"
+      ],
+      "capabilities": [
+        "silent-speech-head-motion-matching",
+        "dynamic-time-warping-classification",
+        "small-vocabulary-statistical-evaluation"
+      ],
+      "inputs": [
+        "sensor-telemetry"
+      ],
+      "outputs": [
+        "text",
+        "system-metrics"
+      ],
+      "platforms": [
+        "macos"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "macos-only",
+        "requires-hardware-device",
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

@@ -85,8 +85,8 @@ From the source root, run `python build_scripts/build_usd.py /path/to/install` a
     "repo_node_id": "MDEwOlJlcG9zaXRvcnk1ODE2ODE0Mw==",
     "category": "media",
     "summary": {
-      "zh-CN": "在三维软件之间交换场景和动画数据，用 usdcat 批量转换 USD 文件。",
-      "en": "Exchanges animated scenes between 3D tools and converts USD files with usdcat."
+      "zh-CN": "皮克斯开源的通用场景描述（OpenUSD）C++/Python SDK 与 CLI 工具（usdcat），用于三维场景分层合成、动画交换与格式转换。",
+      "en": "Pixar's C++/Python Universal Scene Description (OpenUSD) SDK and CLI tools (usdcat, usdview) for composing, inspecting, flattening, and exchanging 3D scenes."
     },
     "editorial": {
       "status": "reviewed",
@@ -130,7 +130,40 @@ From the source root, run `python build_scripts/build_usd.py /path/to/install` a
         "title": "Sphere sample",
         "url": "https://github.com/PixarAnimationStudios/OpenUSD/blob/c90657089762f2031ee24a0f253b545c18c53840/extras/usd/tutorials/convertingLayerFormats/Sphere.usda"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "3d-graphics-spatial",
+      "interfaces": [
+        "c-cpp-sdk",
+        "python-sdk",
+        "cli",
+        "desktop-app"
+      ],
+      "capabilities": [
+        "usd-3d-scene-composition",
+        "usda-usdc-layer-conversion",
+        "time-sampled-animation-interchange",
+        "layer-flattening-inspection"
+      ],
+      "inputs": [
+        "3d-mesh-scene",
+        "text"
+      ],
+      "outputs": [
+        "3d-mesh-scene",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": "usdcat",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "PixarAnimationStudios/OpenUSD",

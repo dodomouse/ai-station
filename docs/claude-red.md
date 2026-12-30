@@ -90,8 +90,8 @@ This review covers documentation and implementation evidence. The upstream proje
     "repo_node_id": "R_kgDORd96qw",
     "category": "development",
     "summary": {
-      "zh-CN": "面向授权安全研究和 CTF 的 Claude Code 技能集合。",
-      "en": "A Claude Code skill collection for authorized security research and CTF work."
+      "zh-CN": "面向授权安全研究、REST/gRPC/WebSocket API 授权审计与 CTF 竞赛的 Claude Code 技能集合，按测试领域组织操作步骤与参考资料。",
+      "en": "Claude Code agent-skill collection providing structured testing playbooks and reference procedures across web, REST/gRPC/WebSocket API security audits, and CTF challenges."
     },
     "editorial": {
       "status": "reviewed",
@@ -175,6 +175,30 @@ This review covers documentation and implementation evidence. The upstream proje
       "content_review_url": null,
       "content_review_kind": "secondary article index only",
       "wechat_direct_body_read": false
+    },
+    "ai_profile": {
+      "subdomain": "code-review-testing-security",
+      "interfaces": [
+        "agent-skill"
+      ],
+      "capabilities": [
+        "authorized-security-research-playbooks",
+        "rest-grpc-websocket-api-auth-testing",
+        "ctf-challenge-analysis-workflows"
+      ],
+      "inputs": [
+        "source-code",
+        "url-webpage",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "markdown"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": []
     }
   },
   "snapshot": {

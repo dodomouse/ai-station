@@ -114,8 +114,8 @@ Reviewed against official GitHub repository documentation and API snapshot; upst
     "repo_node_id": "MDEwOlJlcG9zaXRvcnk1MzgwOTA5MA==",
     "category": "media",
     "summary": {
-      "zh-CN": "开源 JavaScript/TypeScript 动画引擎（v5），支持 CSS、SVG、HTML、Canvas2D、WebGL 与 WebGPU，供编程智能体生成程序化动效并可配合无头浏览器与 FFmpeg 导出视频。",
-      "en": "Open-source JavaScript/TypeScript animation engine (v5) targeting CSS, SVG, HTML, Canvas2D, WebGL, and WebGPU for agent-generated programmatic motion graphics and headless video capture."
+      "zh-CN": "MIT 开源 JS/TS 动画引擎（v5），统一驱动 CSS、SVG、DOM、Canvas2D、WebGL 与 WebGPU 动画，可结合无头浏览器导出视频。",
+      "en": "MIT-licensed JavaScript/TypeScript animation engine (v5) driving CSS, SVG, DOM, Canvas2D, WebGL, and WebGPU timelines for programmatic web motion and headless video capture."
     },
     "editorial": {
       "status": "reviewed",
@@ -159,7 +159,37 @@ Reviewed against official GitHub repository documentation and API snapshot; upst
         "title": "Release v5.1.0",
         "url": "https://github.com/juliangarnier/anime/releases/tag/v5.1.0"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "video-animation-engines",
+      "interfaces": [
+        "js-ts-sdk"
+      ],
+      "capabilities": [
+        "declarative-timeline-and-stagger-animation",
+        "svg-dom-css-property-interpolation",
+        "canvas2d-webgl-webgpu-motion-control",
+        "headless-frame-capture-compatibility"
+      ],
+      "inputs": [
+        "source-code",
+        "html-css",
+        "svg-diagram"
+      ],
+      "outputs": [
+        "html-css",
+        "svg-diagram"
+      ],
+      "platforms": [
+        "browser",
+        "cross-platform"
+      ],
+      "callable_entrypoint": "import { animate, stagger } from 'animejs'",
+      "constraints": [
+        "requires-browser-runtime",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "juliangarnier/anime",

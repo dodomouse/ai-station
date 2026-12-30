@@ -90,8 +90,8 @@ This review covers documentation and implementation evidence. The upstream proje
     "repo_node_id": "R_kgDOU-3mFg",
     "category": "productivity",
     "summary": {
-      "zh-CN": "在 macOS 屏幕顶部暂存截图、复制文本和链接，便于拖放与再次使用。",
-      "en": "A macOS shelf for screenshots, copied text and links, with drag-and-drop reuse."
+      "zh-CN": "在 macOS 屏幕顶部暂存截图、复制文本、Markdown 笔记和链接的桌面工具，支持预览标注、置顶与多选拖放复用。",
+      "en": "macOS 14+ top-of-screen desktop shelf app for staging screenshots, copied text, Markdown notes, and links with markup, pinning, and multi-item drag-and-drop."
     },
     "editorial": {
       "status": "reviewed",
@@ -176,6 +176,38 @@ This review covers documentation and implementation evidence. The upstream proje
       "content_review_url": "https://www.woshipm.com/share/6477077.html",
       "content_review_kind": "author-attributed public article",
       "wechat_direct_body_read": false
+    },
+    "ai_profile": {
+      "subdomain": "personal-productivity-utilities",
+      "interfaces": [
+        "desktop-app"
+      ],
+      "capabilities": [
+        "macos-screen-top-drag-shelf",
+        "screenshot-preview-and-markup",
+        "clipboard-markdown-link-staging",
+        "multi-item-drag-and-drop"
+      ],
+      "inputs": [
+        "image",
+        "text",
+        "markdown",
+        "url-webpage"
+      ],
+      "outputs": [
+        "image",
+        "text",
+        "markdown"
+      ],
+      "platforms": [
+        "macos",
+        "apple-silicon"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "macos-only",
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

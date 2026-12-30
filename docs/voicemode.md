@@ -167,7 +167,39 @@ Reviewed against GitHub API metadata and the official README; upstream software 
         "title": "Release v9.3.0",
         "url": "https://github.com/mbailey/voicemode/releases/tag/v9.3.0"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "tts-speech-voice",
+      "interfaces": [
+        "mcp-server",
+        "cli"
+      ],
+      "capabilities": [
+        "two-way-agent-voice-chat",
+        "local-kokoro-tts-playback",
+        "local-whispercpp-stt-capture",
+        "mcp-voice-tool-integration"
+      ],
+      "inputs": [
+        "audio",
+        "text"
+      ],
+      "outputs": [
+        "audio",
+        "text"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows",
+        "cross-platform"
+      ],
+      "callable_entrypoint": "uvx --from voice-mode voicemode-mcp-launcher",
+      "constraints": [
+        "requires-hardware-device",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "mbailey/voicemode",

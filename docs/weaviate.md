@@ -114,8 +114,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "MDEwOlJlcG9zaXRvcnk1NTA3MjY3Nw==",
     "category": "data",
     "summary": {
-      "zh-CN": "结合向量检索、关键词搜索和模型集成的数据库。",
-      "en": "A database combining vector retrieval, keyword search, and model integrations."
+      "zh-CN": "支持 Docker 与 Kubernetes 部署的混合向量数据库，结合向量检索、关键词过滤、内置模型向量化、重排序与多租户生成式检索。",
+      "en": "Docker and Kubernetes vector search database combining dense embeddings, keyword queries, metadata filtering, built-in model vectorization, reranking, and multi-tenant RAG."
     },
     "editorial": {
       "status": "reviewed",
@@ -159,7 +159,38 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "Model providers",
         "url": "https://docs.weaviate.io/weaviate/model-providers"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "databases-search-analytics",
+      "interfaces": [
+        "http-api",
+        "docker-service"
+      ],
+      "capabilities": [
+        "hybrid-vector-keyword-search",
+        "integrated-model-vectorization",
+        "generative-rag-reranking",
+        "multi-tenant-vector-storage"
+      ],
+      "inputs": [
+        "text",
+        "vector-embedding",
+        "json-yaml"
+      ],
+      "outputs": [
+        "json-yaml",
+        "vector-embedding",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform",
+        "docker"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "weaviate/weaviate",

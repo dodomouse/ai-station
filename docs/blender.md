@@ -162,7 +162,43 @@ Reviewed against official GitHub documentation and repository source; upstream s
         "title": "Blender Reference Manual",
         "url": "https://docs.blender.org/manual/en/latest/index.html"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "3d-graphics-spatial",
+      "interfaces": [
+        "desktop-app",
+        "cli",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "headless-3d-animation-and-frame-rendering",
+        "bpy-python-scene-and-mesh-automation",
+        "rigging-physics-and-grease-pencil-2d",
+        "nonlinear-video-sequence-editing",
+        "cycles-and-eevee-rendering-pipeline"
+      ],
+      "inputs": [
+        "3d-mesh-scene",
+        "source-code",
+        "image",
+        "video"
+      ],
+      "outputs": [
+        "3d-mesh-scene",
+        "image",
+        "video"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows",
+        "cross-platform"
+      ],
+      "callable_entrypoint": "blender -b -P script.py",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "blender/blender",

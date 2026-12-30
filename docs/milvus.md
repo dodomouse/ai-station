@@ -114,8 +114,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkyMDg3Mjg3NzI=",
     "category": "data",
     "summary": {
-      "zh-CN": "存储向量与标量数据，并提供相似度检索的数据库。",
-      "en": "A database that stores vectors and scalar data and provides similarity search."
+      "zh-CN": "开源向量数据库（支持本地 Lite、单机与分布式部署及 PyMilvus SDK），提供稠密/稀疏向量索引、标量元数据过滤与 RAG 混合检索。",
+      "en": "Open-source vector database (Lite, standalone, and distributed modes with PyMilvus SDK) supporting dense/sparse vector indexing, metadata filters, and hybrid RAG search."
     },
     "editorial": {
       "status": "reviewed",
@@ -159,7 +159,41 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "Milvus Lite",
         "url": "https://milvus.io/docs/milvus_lite.md"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "databases-search-analytics",
+      "interfaces": [
+        "python-sdk",
+        "http-api",
+        "grpc-api",
+        "docker-service"
+      ],
+      "capabilities": [
+        "dense-sparse-vector-indexing",
+        "hybrid-similarity-fulltext-search",
+        "scalar-metadata-filtering",
+        "embedded-lite-and-distributed-modes"
+      ],
+      "inputs": [
+        "vector-embedding",
+        "sql-tabular-data",
+        "json-yaml"
+      ],
+      "outputs": [
+        "json-yaml",
+        "sql-tabular-data"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "docker"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "milvus-io/milvus",

@@ -1,4 +1,4 @@
-# 中小学·高中知识图谱（cn-math-taxonomy）
+# cn-math-taxonomy
 
 [English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
@@ -12,9 +12,6 @@ GitHub：[xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-
 | 许可证 / License | CC-BY-NC-4.0（非商业） / CC-BY-NC-4.0 (non-commercial) |
 | 评估时间 / Evaluated at | 2026-11-15T11:54:08.129868Z |
 | 快照时间 / Snapshot fetched at | 2026-11-15T10:48:17.864Z |
-
-
-
 
 历史资格见[收录依据](#review-evidence)中的 `eligibility_history`。 / Earlier decisions are retained in `eligibility_history` in the [review evidence](#review-evidence).
 
@@ -114,8 +111,6 @@ GitHub：[xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-
 - README 会更新。采用工具前复核平台、接口、额度、收费和许可。
 - 问法匹配属于用途归纳，不证明用户已使用项目，也不证明项目效果。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/029_xiaoyang111222-cn-math-taxonomy.md`。
-
 ## English
 
 ### Current catalog status
@@ -173,7 +168,7 @@ Earlier assessment, superseded by the 2026-11-17 promotion: CC BY-NC 4.0 applied
   "metadata": {
     "schema_version": 1,
     "id": "cn-math-taxonomy",
-    "name": "中小学·高中知识图谱（cn-math-taxonomy）",
+    "name": "cn-math-taxonomy",
     "repository": "xiaoyang111222/cn-math-taxonomy",
     "repo_node_id": "R_kgDOVONPVA",
     "category": "productivity",
@@ -197,8 +192,8 @@ Earlier assessment, superseded by the 2026-11-17 promotion: CC BY-NC 4.0 applied
       ]
     },
     "summary": {
-      "zh-CN": "按知识点和先修关系组织中小学至高中多学科资料。提供图谱浏览、题库和自适应前置诊断，追溯基础知识薄弱点。",
-      "en": "A Chinese school-subject knowledge graph with prerequisites, question banks and diagnostic learning paths."
+      "zh-CN": "支持离线 PWA 的中小学至高中多学科静态知识图谱与自适应前置诊断网页工具，包含先修关系、课标映射、练习题库与学习路径导出。",
+      "en": "Offline-capable static PWA and JSON knowledge graph mapping Chinese K-12 school subjects, hard/soft prerequisites, curriculum standards, question banks, and adaptive diagnostics."
     },
     "use_cases": {
       "zh-CN": [
@@ -275,6 +270,36 @@ Earlier assessment, superseded by the 2026-11-17 promotion: CC BY-NC 4.0 applied
         "en": "Current licensing applies CC BY-NC 4.0 to the data, question bank, diagnostic code and docs. Retained as a non-commercial candidate."
       },
       "historical": true
+    },
+    "ai_profile": {
+      "subdomain": "ai-books-courses-atlases",
+      "interfaces": [
+        "web-ui",
+        "dataset-corpus"
+      ],
+      "capabilities": [
+        "k12-prerequisite-knowledge-graph",
+        "adaptive-root-cause-prerequisite-diagnosis",
+        "curriculum-aligned-question-bank",
+        "offline-pwa-learning-path-export"
+      ],
+      "inputs": [
+        "json-yaml"
+      ],
+      "outputs": [
+        "json-yaml",
+        "html-css",
+        "image"
+      ],
+      "platforms": [
+        "browser",
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "non-commercial-license",
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

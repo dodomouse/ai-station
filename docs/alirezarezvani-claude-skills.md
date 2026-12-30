@@ -92,8 +92,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDOQFGGXQ",
     "category": "ai",
     "summary": {
-      "zh-CN": "为 AI 智能体提供跨工程、产品、营销、财务和合规领域的技能、角色指令及辅助脚本。",
-      "en": "Provides skills, role instructions and helper scripts for AI agents across engineering, product, marketing, finance and compliance."
+      "zh-CN": "跨工程、产品、营销、财务与合规领域的 AI 编码智能体技能包与标准库 Python 脚本集，含 DCF 估值、预算差异分析、国际化校验与 FMEA 计算。",
+      "en": "Multi-domain AI coding-agent skill pack, role playbooks, and stdlib Python scripts covering engineering, product, marketing, DCF/financial analysis, i18n checks, and FMEA."
     },
     "editorial": {
       "status": "reviewed",
@@ -182,6 +182,36 @@ This review checked official documentation, license text and maintenance changes
       "source_title": "办公室 Skill 从夯到拉(纯主观)",
       "source_pages": [
         4
+      ]
+    },
+    "ai_profile": {
+      "subdomain": "agent-skills-prompts",
+      "interfaces": [
+        "agent-skill",
+        "cli"
+      ],
+      "capabilities": [
+        "multi-domain-role-skill-pack",
+        "dcf-and-financial-ratio-analysis",
+        "i18n-key-and-pseudo-locale-validation",
+        "fmea-risk-priority-calculation"
+      ],
+      "inputs": [
+        "sql-tabular-data",
+        "json-yaml",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "markdown",
+        "json-yaml",
+        "sql-tabular-data"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
       ]
     }
   },

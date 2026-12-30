@@ -74,8 +74,8 @@ The activity date records when the PR opened. Merge status was not checked.
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkzMTA4NTEzMA==",
     "category": "media",
     "summary": {
-      "zh-CN": "在浏览器里播放 Lottie JSON 动画，支持按帧定位和分段播放，方便智能体检查视频合成效果。",
-      "en": "Play Lottie JSON in a browser and let agents inspect a video composition frame by frame or by segment."
+      "zh-CN": "在浏览器中以 SVG、Canvas 或 HTML 渲染 Lottie JSON 动画的 JS 库，支持按帧精确定位与分段播放以辅助视频合成检查。",
+      "en": "JavaScript browser animation library (lottie-web) rendering Lottie JSON via SVG, Canvas, or HTML with frame-accurate seeking for web and agent video compositions."
     },
     "editorial": {
       "status": "reviewed",
@@ -119,7 +119,37 @@ The activity date records when the PR opened. Merge status was not checked.
         "title": "第三方智能体技能 / Third-party motion-stack skill",
         "url": "https://github.com/ANVEAI/motion-pack/blob/33f36b3f1a3c69a12352cf2a55e29b446cfeb991/skills/motion-stack/SKILL.md"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "video-animation-engines",
+      "interfaces": [
+        "js-ts-sdk"
+      ],
+      "capabilities": [
+        "lottie-json-playback",
+        "svg-canvas-html-rendering",
+        "frame-accurate-animation-seeking",
+        "browser-motion-compositing"
+      ],
+      "inputs": [
+        "json-yaml",
+        "image"
+      ],
+      "outputs": [
+        "svg-diagram",
+        "html-css",
+        "browser-dom"
+      ],
+      "platforms": [
+        "browser",
+        "cross-platform"
+      ],
+      "callable_entrypoint": "lottie.loadAnimation",
+      "constraints": [
+        "requires-browser-runtime",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "airbnb/lottie-web",

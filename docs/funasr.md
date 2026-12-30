@@ -112,8 +112,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOIfjisw",
     "category": "media",
     "summary": {
-      "zh-CN": "集成语音识别、语音检测、标点和说话人处理的音频工具集。",
-      "en": "An audio toolkit combining speech recognition, voice activity detection, punctuation, and speaker processing."
+      "zh-CN": "集成离线与流式语音识别、VAD 语音检测、标点恢复及说话人处理的音频工具集，提供 Python AutoModel 接口与导出 JSON/SRT 的 CLI。",
+      "en": "Python AutoModel SDK and funasr CLI combining offline and streaming speech recognition, VAD, punctuation restoration, timestamps, and speaker processing into JSON or SRT."
     },
     "editorial": {
       "status": "reviewed",
@@ -153,7 +153,37 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "GitHub 仓库元数据 / Repository metadata",
         "url": "https://api.github.com/repos/modelscope/FunASR"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "asr-audio-music",
+      "interfaces": [
+        "cli",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "offline-streaming-speech-recognition",
+        "voice-activity-detection",
+        "punctuation-restoration",
+        "speaker-diarization",
+        "srt-json-batch-transcription"
+      ],
+      "inputs": [
+        "audio"
+      ],
+      "outputs": [
+        "text",
+        "subtitle-srt",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": "funasr audio.wav --output-format json",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "modelscope/FunASR",

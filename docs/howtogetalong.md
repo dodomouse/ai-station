@@ -1,4 +1,4 @@
-# 人情世故指南
+# HowToGetAlong
 
 [English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
@@ -90,8 +90,6 @@ GitHub：[kkk-bot/HowToGetAlong](https://github.com/kkk-bot/HowToGetAlong)
 - [仓库元数据](https://api.github.com/repos/kkk-bot/HowToGetAlong)，仓库 ID：`1401782342`。
 - 本次读取的 README Git blob SHA：`ed2cb3bfa3356526b9a141cddfdf5c944f5a84b0`。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/039_kkk-bot-HowToGetAlong.md`。
-
 ## English
 
 ### Current catalog status
@@ -147,7 +145,7 @@ GitHub metadata was fetched at 2026-11-15T10:48:20.349Z. [Shared metadata](#revi
   "metadata": {
     "schema_version": 1,
     "id": "howtogetalong",
-    "name": "人情世故指南",
+    "name": "HowToGetAlong",
     "repository": "kkk-bot/HowToGetAlong",
     "repo_node_id": "R_kgDOU42ARg",
     "category": "productivity",
@@ -167,8 +165,8 @@ GitHub metadata was fetched at 2026-11-15T10:48:20.349Z. [Shared metadata](#revi
       ]
     },
     "summary": {
-      "zh-CN": "10 章 77 条经验建议，覆盖合作、求助、拒绝、金钱、礼节与冲突。",
-      "en": "A Chinese guide to everyday interactions, requests, refusals, money etiquette and conflict."
+      "zh-CN": "含 10 章 77 条场景经验的中文人际沟通知识库（提供在线/离线阅读、PDF 与智能体技能），覆盖合作、求助、拒绝、金钱边界与冲突表达。",
+      "en": "Structured Chinese interpersonal guide (10 chapters, 77 entries in Markdown/PDF) and agent skill for cooperation, requests, refusals, money boundaries, and conflict."
     },
     "use_cases": {
       "zh-CN": [
@@ -242,6 +240,35 @@ GitHub metadata was fetched at 2026-11-15T10:48:20.349Z. [Shared metadata](#revi
       "english_scope": "editorial_digest",
       "source_card_preserved": true,
       "historical": true
+    },
+    "ai_profile": {
+      "subdomain": "personal-productivity-utilities",
+      "interfaces": [
+        "documentation-book",
+        "agent-skill"
+      ],
+      "capabilities": [
+        "interpersonal-communication-playbook",
+        "request-and-refusal-phrasing",
+        "workplace-conflict-boundary-guidance",
+        "scenario-grounded-agent-qa"
+      ],
+      "inputs": [
+        "text",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "markdown",
+        "pdf-document",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

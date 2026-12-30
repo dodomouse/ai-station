@@ -122,8 +122,8 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
     "repo_node_id": "R_kgDORujw8g",
     "category": "media",
     "summary": {
-      "zh-CN": "参数化 3D 人体统计模型与单目图像/视频到 3D 头部网格的推理拟合套件，用于计算机视觉与生成式 AI 的人体几何重建。",
-      "en": "Parametric 3D human statistical models and a monocular image/video to 3D head mesh inference and fitting suite for computer vision and generative AI."
+      "zh-CN": "Google 开源的参数化 3D 人体与头部统计模型（支持 NumPy/JAX/PyTorch/TF）及单目图像/视频到带表情 3D 头部网格的推理拟合套件。",
+      "en": "Python parametric 3D human statistical models (GNM Head and Body across NumPy, JAX, PyTorch, and TensorFlow) plus monocular image/video-to-3D head mesh fitting."
     },
     "editorial": {
       "status": "reviewed",
@@ -163,7 +163,38 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
         "title": "GitHub Trending daily",
         "url": "https://github.com/trending?since=daily"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "3d-graphics-spatial",
+      "interfaces": [
+        "python-sdk"
+      ],
+      "capabilities": [
+        "parametric-3d-human-modeling",
+        "monocular-3d-head-mesh-fitting",
+        "facial-expression-pose-disentanglement",
+        "multi-backend-numpy-jax-pytorch-tf"
+      ],
+      "inputs": [
+        "image",
+        "video",
+        "model-weights"
+      ],
+      "outputs": [
+        "3d-mesh-scene"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "google/GNM",

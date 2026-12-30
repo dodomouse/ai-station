@@ -114,8 +114,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOKePR1A",
     "category": "media",
     "summary": {
-      "zh-CN": "提供多角色语音生成、声音克隆和语音编辑的模型与推理工具。",
-      "en": "Models and inference tools for speech with multiple characters, voice cloning, and audio editing."
+      "zh-CN": "支持多角色配音、跨语种声音克隆、情感标签控制与 Drama 3 多轮局部语音编辑的模型推理套件，提供 CLI、API、Docker 与 WebUI。",
+      "en": "Multi-speaker TTS and cross-lingual voice-cloning suite with CLI, HTTP API, Docker Compose, and WebUI, supporting emotion tags and Drama 3 multi-turn audio editing."
     },
     "editorial": {
       "status": "reviewed",
@@ -159,7 +159,41 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "官方安装与设备说明 / Official installation and device requirements",
         "url": "https://speech.fish.audio/install/"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "tts-speech-voice",
+      "interfaces": [
+        "cli",
+        "http-api",
+        "web-ui",
+        "docker-service",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "multi-character-tts",
+        "cross-lingual-voice-cloning",
+        "emotion-tag-prosody-control",
+        "instruction-based-audio-editing"
+      ],
+      "inputs": [
+        "text",
+        "audio",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "audio"
+      ],
+      "platforms": [
+        "linux",
+        "cuda-gpu",
+        "docker"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-gpu",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "fishaudio/fish-speech",

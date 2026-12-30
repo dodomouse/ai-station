@@ -5,7 +5,10 @@ from datetime import datetime, timezone
 import importlib.util
 import json
 from pathlib import Path
+import subprocess
+import sys
 import tempfile
+from unittest.mock import patch
 import unittest
 
 REPO = Path(__file__).resolve().parents[1]
@@ -22,6 +25,11 @@ class CatalogChecks(unittest.TestCase):
         self.root = Path(self.temp.name)
         (self.root / "docs").mkdir()
         self.policy = {**CHECK.POLICY, "legacy_admissions": []}
+        # Synthetic catalogs have their own immutable ledger. RepositoryChecks
+        # below exercises the real digest without this patch.
+        ledger = patch.object(CHECK, "LEGACY_SHA256", CHECK.legacy_digest([]))
+        ledger.start()
+        self.addCleanup(ledger.stop)
         self.data = {
             "evaluated_at": "2026-11-16T00:00:00Z",
             "eligibility": {"status": "eligible", "reasons": []},
@@ -78,26 +86,44 @@ Example. [Evidence](#review-evidence)
             ("README.zh-CN.md", "中文", "README.md", "English"),
         ):
             count = len(records)
+            en = name == "README.md"
+            lang = "en" if en else "zh-CN"
+            label, unit = ("AI tools", "projects") if en else ("AI 工具", "项")
+            intro = f"The catalog contains {count} projects." if en else f"现有 **{count} 个已收录项目**。"
+            browse = f"Each of the {count} projects appears once." if en else f"{count} 个项目按主要用途各列一次。"
+            heading = f"Included ({count})" if en else f"已收录（{count}）"
+            featured = records[0].get("metadata")
+            first = featured.get("id", "example") if isinstance(featured, dict) else "example"
             text = f"""# Catalog
 <a href="{other}">{language}</a>
 
-The catalog contains {count} projects.
-![Included](https://img.shields.io/badge/included-{count}-blue)
-![Categories](https://img.shields.io/badge/categories-1-blue)
-| [AI tools](#included-ai) | Models | [{count}](#included-ai) |
+{intro}
+<img src="https://img.shields.io/badge/included-{count}-blue" alt="{count} included projects" />
+<img src="https://img.shields.io/badge/categories-1-blue" alt="1 categories" />
+<a id="featured"></a>
+[Featured](docs/{first}.md#{anchor})
+<a id="categories"></a>
+{browse}
+| [{label}](#included-ai) | {"Models" if en else "模型"} | [{count}](#included-ai) |
 <a id="included"></a>
 
-## Included ({count})
+## {heading}
 <a id="included-ai"></a>
+
 <details>
-<summary>AI tools · {count} projects</summary>
+<summary><strong>{label}</strong> · {count} {unit}</summary>
+
+{CHECK.TABLE_HEADERS[lang]}
+| --- | --- | --- | ---: |
 """
             for index, data in enumerate(records):
                 metadata = data.get("metadata") if isinstance(data.get("metadata"), dict) else {}
                 snapshot = data.get("snapshot") if isinstance(data.get("snapshot"), dict) else {}
                 entry = metadata.get("id", "example" if index == 0 else "other")
-                text += f"| [Example](docs/{entry}.md#{anchor}) | Purpose | AI tools | {snapshot.get('stargazers_count', 1000)} |\n"
-            (self.root / name).write_text(text + "</details>\n", encoding="utf-8")
+                title = metadata.get("name", "") if en else metadata.get("name_zh", metadata.get("name", ""))
+                purpose = metadata.get("summary", {}).get(lang, "")
+                text += f"| [{title}](docs/{entry}.md#{anchor}) | {purpose} | {label} | {snapshot.get('stargazers_count', 1000)} |\n"
+            (self.root / name).write_text(text + "\n</details>\n", encoding="utf-8")
         (self.root / "catalog-policy.json").write_text(json.dumps(self.policy), encoding="utf-8")
 
     def change(self, path, old, new):
@@ -139,6 +165,8 @@ The catalog contains {count} projects.
     def make_legacy(self):
         self.policy["legacy_admissions"] = [{k: self.data["metadata"][k] for k in ("id", "repository", "repo_node_id")}]
         self.policy["legacy_admissions"][0]["baseline_evaluated_at"] = self.data["evaluated_at"]
+        record = self.policy["legacy_admissions"][0]
+        CHECK.LEGACY_SHA256 = CHECK.legacy_digest([tuple(record.values())])
         self.data["metadata"].pop("ai_task_relevance")
         self.data["metadata"]["activity_evidence"] = []
         self.data["snapshot"]["stargazers_count"] = 2
@@ -680,7 +708,7 @@ The catalog contains {count} projects.
     def test_candidate_badges_and_four_column_navigation_rejected(self):
         self.change("README.md", "# Catalog", "# Catalog\n![Candidates](https://img.shields.io/badge/candidates-0-blue)")
         self.assert_error("candidate sections")
-        self.change("README.zh-CN.md", "| Models | [1](#included-ai) |", "| Models | [1](#included-ai) | 0 |")
+        self.change("README.zh-CN.md", "| 模型 | [1](#included-ai) |", "| 模型 | [1](#included-ai) | 0 |")
         self.assert_error("navigation must have three columns")
 
     def test_boolean_stars_and_duplicate_json_keys_rejected(self):
@@ -774,18 +802,225 @@ The catalog contains {count} projects.
     def test_evidence_fold_and_short_row(self):
         self.change("docs/example.md", "<details>", "")
         self.assert_error("details block")
-        self.change("README.md", " | Purpose | AI tools | 1000 |", " |")
-        self.assert_error("index row requires at least four columns")
+        self.write_catalog()
+        self.change("README.md", " | Example | AI tools | 1000 |", " |")
+        self.assert_error("index row requires exactly four columns")
+
+    def test_legacy_ledger_is_immutable(self):
+        self.make_legacy()
+        fixed = self.policy["legacy_admissions"][0]
+        for records in ([], [dict(fixed, baseline_evaluated_at="2026-11-15T00:00:00Z")],
+                        [fixed, dict(fixed, id="extra", repository="x/y", repo_node_id="R_x")]):
+            with self.subTest(records=records):
+                self.policy["legacy_admissions"] = records
+                self.write_catalog()
+                self.assert_error("fixed 275-record ledger")
+
+    def test_legacy_rename_needs_stable_identifiers_and_new_evidence(self):
+        original = copy.deepcopy(self.data)
+        self.make_legacy()
+        self.data["metadata"]["current_repository"] = "org/new"
+        self.write_catalog()
+        self.assert_valid()
+        self.data["metadata"]["current_repository"] = "bad/repo/path"
+        self.write_catalog()
+        self.assert_error("current_repository must be owner/name")
+        self.data = original
+        meta = self.data["metadata"]
+        meta["repository"] = self.data["snapshot"]["full_name"] = "org/new"
+        meta["activity_evidence"][0]["url"] = "https://github.com/org/new/commit/" + "a" * 40
+        self.write_catalog()
+        self.assert_error("legacy admission identity mismatch")
+        self.data["evaluated_at"] = "2026-11-17T01:00:00Z"
+        self.write_catalog()
+        self.assert_valid()
+        self.data["snapshot"]["stargazers_count"] = 10
+        self.write_catalog()
+        self.assert_error("requires at least 1000 Stars")
+        meta["repo_node_id"] = self.data["snapshot"]["repo_node_id"] = "R_different"
+        self.write_catalog()
+        self.assert_error("legacy admission identity mismatch")
+        meta["id"] = "other"
+        meta["repository"] = self.data["snapshot"]["full_name"] = "owner/example"
+        self.write_catalog()
+        self.assert_error("legacy admission identity mismatch")
+
+    def test_configuration_json_outside_review_fold(self):
+        path = "docs/example.md"
+        sample = '\n```json\n{"sample": true}\n```\n'
+        for heading in ("## 中文", "## English"):
+            self.change(path, heading, heading + sample)
+        self.change(path, "<details>", "<details open>")
+        self.assert_valid()
+        self.change(path, "</details>", sample + "</details>")
+        self.assert_error("exactly one JSON evidence block")
+
+    def test_current_repository_cannot_shadow_another_entry(self):
+        other = self.second_entry()
+        self.data["metadata"]["current_repository"] = "OWNER/Other"
+        self.write_catalog([self.data, other])
+        self.assert_error("duplicate current_repository")
+
+    def test_alternatives_are_unique_known_ids(self):
+        for value in ("example", [1], [""], [" "], ["example"], ["other"], ["other", "other"]):
+            with self.subTest(value=value):
+                self.data["metadata"]["alternatives"] = value
+                self.write_catalog()
+                self.assert_error("alternatives")
+
+    def test_profile_types_and_ontology(self):
+        valid = dict(subdomain="tools", interfaces=["cli"], capabilities=["read-text", "write-text"],
+                     inputs=["text"], outputs=["text"], platforms=["linux"], constraints=[],
+                     callable_entrypoint=None)
+        ontology = dict(subdomains={"tools": "Tools"}, interfaces=["cli"], modalities=["text"],
+                        platforms=["linux"], constraints=["requires-api-key"])
+        directory = self.root / "knowledge-graph"
+        directory.mkdir()
+        (directory / "ontology.json").write_text(json.dumps(ontology), encoding="utf-8")
+        meta = self.data["metadata"]
+        meta["ai_profile"] = valid
+        self.write_catalog()
+        self.assert_valid()
+        for field, value in (("subdomain", "missing"), ("interfaces", []), ("interfaces", ["api"]),
+                             ("capabilities", [""]), ("capabilities", []), ("inputs", ["file"]),
+                             ("outputs", [None]), ("platforms", ["other"]), ("constraints", ["invalid"]),
+                             ("callable_entrypoint", 123)):
+            with self.subTest(field=field):
+                meta["ai_profile"] = {**valid, field: value}
+                self.write_catalog()
+                self.assert_error("ai_profile." + field)
+        meta["ai_profile"] = []
+        self.write_catalog()
+        self.assert_error("ai_profile must be dict")
+
+    def test_profile_keys_and_capability_contract(self):
+        profile = dict(subdomain="tools", interfaces=["cli"], inputs=["text"], outputs=["text"],
+                       platforms=["linux"], constraints=[], callable_entrypoint="tool --help")
+        self.data["metadata"]["ai_profile"] = profile
+        for count in (2, 8, 1, 9):
+            with self.subTest(count=count):
+                profile["capabilities"] = [f"tool-{i}" for i in range(count)]
+                self.write_catalog()
+                if count in (2, 8):
+                    self.assert_valid()
+                else:
+                    self.assert_error("ai_profile.capabilities must contain 2..8 items")
+        for slug in ("Title", "a_b", "a b", "-a", "a-", "a--b", "read\n"):
+            with self.subTest(slug=slug):
+                profile["capabilities"] = ["parse-3d", slug]
+                self.write_catalog()
+                self.assert_error("invalid capability slug")
+        profile.update(capabilities=["parse-3d", "render"], entrypoint="typo")
+        self.write_catalog()
+        self.assert_error("ai_profile unexpected keys: ['entrypoint']")
+
+    def test_index_metadata_is_safe_for_single_line_table_rows(self):
+        meta = self.data["metadata"]
+        for field in ("name", "name_zh", "summary.en", "summary.zh-CN"):
+            summary = field.startswith("summary.")
+            target = meta["summary"] if summary else meta
+            key = field.split(".")[-1]
+            for char in ("\r\n" if summary else "\r\n[]"):
+                with self.subTest(field=field, char=char):
+                    with patch.dict(target, {key: "left" + char + "right"}):
+                        self.write_catalog()
+                        self.assert_error(f"metadata.{field} must be a single line")
+
+    def test_index_text_labels_and_totals(self):
+        for readme, old, new, error in (
+            ("README.md", "1 included projects", "7 included projects", "badge alt"),
+            ("README.md", "Each of the 1 projects", "Each of the 9 projects", "browse project count"),
+            ("README.zh-CN.md", "1 个项目按", "2 个项目按", "browse project count"),
+            ("README.zh-CN.md", "1 categories", "8 categories", "badge alt"),
+            ("README.md", "[AI tools](#included-ai)", "[AI 工具](#included-ai)", "navigation category label"),
+            ("README.zh-CN.md", " | 示例 | AI 工具 |", " | 错误 | AI 工具 |", "index summary"),
+            ("README.md", "| [Example]", "| [Wrong]", "index name"),
+            ("README.md", " | AI tools | 1000", " | AI 工具 | 1000", "category label"),
+            ("README.zh-CN.md", " | AI 工具 | 1000", " | AI tools | 1000", "category label"),
+            ("README.md", " | 1000 |", " | 1000 | extra |", "exactly four columns"),
+            ("README.md", CHECK.SEPARATOR, "| --- | --- |", "header or separator"),
+            ("README.md", "\n\n</details>", "\n</details>", "blank line before"),
+            ("README.md", "\n</details>", "\nstray text\n</details>", "continuous category table"),
+        ):
+            with self.subTest(readme=readme, old=old):
+                self.write_catalog()
+                self.change(readme, old, new)
+                self.assert_error(error)
+
+    def second_entry(self):
+        other = copy.deepcopy(self.data)
+        other["metadata"].update(id="other", name="Another", repository="owner/other", repo_node_id="R_2")
+        other["snapshot"].update(full_name="owner/other", repo_node_id="R_2")
+        other["metadata"]["activity_evidence"][0]["url"] = "https://github.com/owner/other/commit/" + "e" * 40
+        return other
+
+    def test_contiguous_tables_featured_and_order(self):
+        self.write_catalog([self.data, self.second_entry()])
+        self.assert_valid()
+        path = "README.zh-CN.md"
+        self.change(path, "| [Another]", "\n| [Another]")
+        self.assert_error("continuous category table")
+        self.change(path, "\n\n| [Another]", "\n| [Another]")
+        self.change(path, "[Featured](docs/example", "[Featured](docs/other")
+        self.assert_error("featured entries differ")
+        rows = [line for line in (self.root / path).read_text(encoding="utf-8").splitlines()
+                if line.startswith("| [") and "docs/" in line]
+        self.change(path, "\n".join(rows), "\n".join(reversed(rows)))
+        self.assert_error("category entry order differs")
+
+    def test_sync_is_read_only_in_check_mode_and_write_is_idempotent(self):
+        def sync(flag):
+            return subprocess.run([sys.executable, "-B", REPO / "scripts/sync_readme.py",
+                                   "--root", self.root, flag], capture_output=True, text=True)
+
+        self.data["metadata"]["alternatives"] = ["other"]
+        other = self.second_entry()
+        other["metadata"].pop("alternatives")
+        self.write_catalog([self.data, other])
+        self.change("docs/example.md", '"name": "Example",', '"name": "Example", "name_zh": "示例名称",')
+        self.change("docs/example.md", '"en": "Example"', '"en": "Text | JSON"')
+        self.change("README.md", "Each of the 2", "Each of the 8")
+        self.change("README.zh-CN.md", "2 included projects", "8 included projects")
+        self.change("README.zh-CN.md", "| [Another]", "\n| [Another]")
+        before = {p: p.read_bytes() for p in self.root.glob("README*")}
+        self.assertEqual(1, sync("--check").returncode)
+        self.assertEqual(before, {p: p.read_bytes() for p in before})
+        result = sync("--write")
+        self.assertEqual(0, result.returncode, result.stderr)
+        self.assert_valid()
+        for path in before:
+            text = path.read_text(encoding="utf-8")
+            self.assertLess(text.index("| [Another]"), text.index("| [示例名称]" if "zh-CN" in path.name else "| [Example]"))
+            self.assertIn("[Featured](docs/example", text)
+        self.assertEqual(0, sync("--check").returncode)
+        self.assertEqual("", sync("--write").stdout)
+
+    def test_sync_refuses_partial_writes_if_second_index_is_malformed(self):
+        self.change("README.md", "1 included projects", "8 included projects")
+        self.change("README.zh-CN.md", "</details>", "")
+        before = {p: p.read_bytes() for p in self.root.glob("README*")}
+        result = subprocess.run([sys.executable, "-B", REPO / "scripts/sync_readme.py",
+                                 "--root", self.root, "--write"], capture_output=True)
+        self.assertNotEqual(0, result.returncode)
+        self.assertEqual(before, {p: p.read_bytes() for p in before})
 
     def test_navigation_counts_and_duplicate_rows(self):
         self.change("README.md", "| Models | [1](#included-ai) |", "| Models | [2](#included-ai) |")
         self.assert_error("navigation count")
-        self.change("README.md", "| [Example](docs/example.md#english) | Purpose | AI tools | 1000 |",
-                    "| [Example](docs/example.md#english) | Purpose | AI tools | 1000 |\n| [Example](docs/example.md#english) | Purpose | AI tools | 1000 |")
+        self.change("README.md", "| [Example](docs/example.md#english) | Example | AI tools | 1000 |",
+                    "| [Example](docs/example.md#english) | Example | AI tools | 1000 |\n| [Example](docs/example.md#english) | Example | AI tools | 1000 |")
         self.assert_error("exactly once in category lists")
 
 
 class RepositoryChecks(unittest.TestCase):
+    def test_fixed_ledger_digest_is_independent_of_order(self):
+        policy = json.loads((REPO / "catalog-policy.json").read_text(encoding="utf-8"))
+        rows = [(r["id"], r["repository"], r["repo_node_id"], r["baseline_evaluated_at"])
+                for r in policy["legacy_admissions"]]
+        self.assertEqual(275, len(rows))
+        self.assertEqual(CHECK.LEGACY_SHA256, CHECK.legacy_digest(reversed(rows)))
+        self.assertNotEqual(CHECK.LEGACY_SHA256, CHECK.legacy_digest(rows[:-1]))
+
     def test_real_repository(self):
         self.assertEqual([], CHECK.check_catalog(REPO))
 

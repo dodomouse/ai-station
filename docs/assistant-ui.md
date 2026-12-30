@@ -112,8 +112,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOKwunUQ",
     "category": "development",
     "summary": {
-      "zh-CN": "为 React 应用构建 AI 对话界面的 TypeScript 组件库。",
-      "en": "A TypeScript component library for building AI chat interfaces in React applications."
+      "zh-CN": "面向 React 的 TypeScript AI 对话界面组件库与 CLI 脚手架，支持流式消息、附件、工具结果渲染与 Vercel AI SDK 接入。",
+      "en": "TypeScript/React UI component library and CLI scaffolder (`npx assistant-ui@latest`) for streaming AI chat threads, attachments, tool-result UIs, and Vercel AI SDK backends."
     },
     "editorial": {
       "status": "reviewed",
@@ -153,7 +153,36 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "GitHub 仓库元数据 / Repository metadata",
         "url": "https://api.github.com/repos/assistant-ui/assistant-ui"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "ui-frontend-design",
+      "interfaces": [
+        "js-ts-sdk",
+        "cli"
+      ],
+      "capabilities": [
+        "react-ai-chat-thread-components",
+        "tool-call-generative-ui-rendering",
+        "streaming-markdown-and-attachment-input",
+        "vercel-ai-sdk-runtime-adapters"
+      ],
+      "inputs": [
+        "json-yaml",
+        "text"
+      ],
+      "outputs": [
+        "html-css",
+        "source-code"
+      ],
+      "platforms": [
+        "browser",
+        "cross-platform"
+      ],
+      "callable_entrypoint": "npx assistant-ui@latest init",
+      "constraints": [
+        "requires-browser-runtime"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "assistant-ui/assistant-ui",

@@ -90,8 +90,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDOQqSjUg",
     "category": "operations",
     "summary": {
-      "zh-CN": "在自有 Docker 或 Kubernetes 基础设施上管理 AI 智能体的隔离执行环境。",
-      "en": "Manages isolated execution environments for AI agents on self-hosted Docker or Kubernetes infrastructure."
+      "zh-CN": "基于 Docker 与 Kubernetes 的自托管智能体隔离沙箱运行时，提供多语言 SDK、CLI 与 MCP 接口管理命令执行、文件与网络策略。",
+      "en": "Self-hosted Docker and Kubernetes sandbox runtime (opensandbox-server) exposing SDKs, CLI, and MCP tools for isolated AI agent command execution, file I/O, and browsers."
     },
     "editorial": {
       "status": "reviewed",
@@ -160,6 +160,41 @@ This review checked official documentation, license text and maintenance changes
       "source_url": "https://github.com/trending/go?since=monthly",
       "selection_threshold": 1000,
       "ranking_scope": "Selected GitHub Trending language and overall charts; not a global growth ranking."
+    },
+    "ai_profile": {
+      "subdomain": "devops-containers-infra",
+      "interfaces": [
+        "cli",
+        "python-sdk",
+        "http-api",
+        "mcp-server",
+        "docker-service"
+      ],
+      "capabilities": [
+        "agent-sandbox-lifecycle-management",
+        "isolated-command-file-execution",
+        "docker-and-kubernetes-backends",
+        "sandbox-network-egress-policy",
+        "browser-sandbox-integration"
+      ],
+      "inputs": [
+        "source-code",
+        "json-yaml"
+      ],
+      "outputs": [
+        "text",
+        "json-yaml"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "docker"
+      ],
+      "callable_entrypoint": "uvx opensandbox-server",
+      "constraints": [
+        "requires-docker",
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

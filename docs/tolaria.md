@@ -190,6 +190,40 @@ This review checked official documentation, license text and maintenance changes
       "submitted_date": "2026-11-17",
       "source_url": "https://github.com/refactoringhq/tolaria",
       "repository_url": "https://github.com/refactoringhq/tolaria"
+    },
+    "ai_profile": {
+      "subdomain": "documents-office-publishing",
+      "interfaces": [
+        "desktop-app",
+        "mcp-server",
+        "mobile-app"
+      ],
+      "capabilities": [
+        "git-backed-markdown-knowledge-base",
+        "embedded-coding-agent-panel",
+        "mcp-note-search-and-editing",
+        "local-and-cloud-model-chat"
+      ],
+      "inputs": [
+        "markdown",
+        "natural-language-prompt",
+        "git-diff"
+      ],
+      "outputs": [
+        "markdown",
+        "git-diff",
+        "text"
+      ],
+      "platforms": [
+        "macos",
+        "windows",
+        "linux",
+        "ios"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

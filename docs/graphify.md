@@ -104,8 +104,6 @@ GitHub：[Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)
 - README 会更新。采用工具前复核平台、接口、额度、收费和许可。
 - 问法匹配属于用途归纳，不证明用户已使用项目，也不证明项目效果。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/014_Graphify-Labs-graphify.md`。
-
 ## English
 
 Builds queryable graphs from code and other materials, supporting relationship exploration and visual explanations.
@@ -179,8 +177,8 @@ GitHub metadata was fetched at 2026-11-15T10:48:15.450Z. [Shared metadata](#revi
       ]
     },
     "summary": {
-      "zh-CN": "把源码、文档及多媒体资料组织成可查询知识图谱。提供关系解释、路径查询、子图检索和交互图页面。",
-      "en": "Builds queryable graphs from code and other materials, supporting relationship exploration and visual explanations."
+      "zh-CN": "集成 graphify CLI、技能与 MCP 接口的知识图谱工具，对源码 AST、文档与多媒体建图，支持路径追踪、节点解释与交互式 HTML 报告。",
+      "en": "CLI, /graphify skill, and MCP server that builds queryable AST and multimodal knowledge graphs from code, docs, and media with path tracing and interactive HTML reports."
     },
     "use_cases": {
       "zh-CN": [
@@ -262,6 +260,43 @@ GitHub metadata was fetched at 2026-11-15T10:48:15.450Z. [Shared metadata](#revi
       "pending_reasons": [],
       "english_scope": "editorial_digest",
       "source_card_preserved": true
+    },
+    "ai_profile": {
+      "subdomain": "code-search-ast-graph",
+      "interfaces": [
+        "cli",
+        "agent-skill",
+        "mcp-server",
+        "web-ui"
+      ],
+      "capabilities": [
+        "tree-sitter-code-knowledge-graph",
+        "multimodal-document-graph-indexing",
+        "relationship-path-and-node-explanation",
+        "extracted-vs-inferred-provenance",
+        "incremental-git-hook-updates"
+      ],
+      "inputs": [
+        "source-code",
+        "markdown",
+        "pdf-document",
+        "image"
+      ],
+      "outputs": [
+        "json-yaml",
+        "html-css",
+        "markdown"
+      ],
+      "platforms": [
+        "cross-platform",
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "callable_entrypoint": "graphify",
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

@@ -59,8 +59,8 @@ Discovery uses a third-party WeChat article index; the original article body was
     "repo_node_id": "R_kgDOUjqjyA",
     "category": "ai",
     "summary": {
-      "zh-CN": "Android 聊天辅助浮层，使用无障碍与 OCR 获取当前聊天上下文，生成分析和回复草稿，由用户选择插入。",
-      "en": "An Android chat-assistance overlay that uses accessibility and OCR to read current conversation context, analyze it and draft replies for user-selected insertion."
+      "zh-CN": "基于无障碍服务与本地截图 OCR 的 Android 聊天辅助浮窗应用，读取当前对话上下文并调用所配模型生成关系分析与可选插入的回复草稿。",
+      "en": "Android floating chat-assistant app reading conversation screens via Accessibility and local OCR to analyze context with a configured LLM and draft selectable replies."
     },
     "editorial": {
       "status": "reviewed",
@@ -128,6 +128,33 @@ Discovery uses a third-party WeChat article index; the original article body was
         "https://github.com/jev-chat/jev-chat-jarvis/blob/main/cn/README.md",
         "https://github.com/jev-chat/jev-chat-jarvis/releases/tag/v1.7",
         "https://github.com/jev-chat/jev-chat-jarvis/blob/bd3fe42eebd04b58b2b1d4a7f5310fddfb0bb91b/LICENSE"
+      ]
+    },
+    "ai_profile": {
+      "subdomain": "ai-chat-workspaces",
+      "interfaces": [
+        "mobile-app"
+      ],
+      "capabilities": [
+        "android-overlay-chat-assistant",
+        "local-screenshot-ocr-extraction",
+        "accessibility-context-capture",
+        "user-confirmed-reply-drafting"
+      ],
+      "inputs": [
+        "desktop-screen",
+        "image",
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "platforms": [
+        "android"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key"
       ]
     }
   },

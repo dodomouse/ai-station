@@ -60,8 +60,8 @@ Discovery uses a third-party WeChat article index; the original article body was
     "repo_node_id": "R_kgDOPQrONg",
     "category": "ai",
     "summary": {
-      "zh-CN": "企业文档知识库与 RAG 问答服务，整合文档解析、检索、Agent 和 Wiki 工作流。",
-      "en": "An enterprise-document knowledge base and RAG service combining parsing, retrieval, agents and wiki workflows."
+      "zh-CN": "支持 Docker 与 SQLite Lite 部署的企业文档知识库及 RAG 服务，整合文档解析、RRF 混合检索、智能体问答与 Wiki 工作流。",
+      "en": "Self-hostable Docker/SQLite enterprise document knowledge base and RAG service combining multi-format parsing, RRF hybrid retrieval, human-in-the-loop agents, and wikis."
     },
     "editorial": {
       "status": "reviewed",
@@ -140,6 +140,41 @@ Discovery uses a third-party WeChat article index; the original article body was
         "https://raw.githubusercontent.com/Tencent/WeKnora/main/README.md",
         "https://github.com/Tencent/WeKnora/releases/tag/v0.9.0",
         "https://github.com/Tencent/WeKnora/blob/7d064bc3a259f87634840199f565ec4dd644ba1e/LICENSE"
+      ]
+    },
+    "ai_profile": {
+      "subdomain": "rag-evaluation-safety",
+      "interfaces": [
+        "web-ui",
+        "http-api",
+        "docker-service",
+        "desktop-app"
+      ],
+      "capabilities": [
+        "enterprise-document-rag",
+        "rrf-hybrid-knowledge-retrieval",
+        "agentic-qa-human-in-the-loop",
+        "knowledge-wiki-organization"
+      ],
+      "inputs": [
+        "pdf-document",
+        "office-doc-ppt-xlsx",
+        "markdown",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "text",
+        "markdown",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "docker"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key",
+        "local-offline-capable"
       ]
     }
   },

@@ -104,8 +104,6 @@ GitHub：[simonlin1212/Vibe-Research](https://github.com/simonlin1212/Vibe-Resea
 - README 会更新。采用工具前复核平台、接口、额度、收费和许可。
 - 问法匹配属于用途归纳，不证明用户已使用项目，也不证明项目效果。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/022_simonlin1212-Vibe-Research.md`。
-
 ## English
 
 A research workspace for watchlists, holdings, company and sector studies, reports and backtesting across supported markets.
@@ -179,8 +177,8 @@ GitHub metadata was fetched at 2026-11-15T10:48:17.178Z. [Shared metadata](#revi
       ]
     },
     "summary": {
-      "zh-CN": "面向 A 股、美股和港股的投研工作台。整合自选、持仓、每日复盘、产业与公司研究、历史回测和研报库。",
-      "en": "A research workspace for watchlists, holdings, company and sector studies, reports and backtesting across supported markets."
+      "zh-CN": "提供本地网页、CLI 与 MCP 接口的 A 股/美股/港股投研工作台，整合自选持仓、公司与产业研究、PDF/Word 研报问答和历史回测。",
+      "en": "Local web, CLI, and MCP equity research workspace for A-share, US, and HK stocks with watchlists, holdings, company/sector studies, PDF/Word report Q&A, and backtesting."
     },
     "use_cases": {
       "zh-CN": [
@@ -262,6 +260,43 @@ GitHub metadata was fetched at 2026-11-15T10:48:17.178Z. [Shared metadata](#revi
       "pending_reasons": [],
       "english_scope": "editorial_digest",
       "source_card_preserved": true
+    },
+    "ai_profile": {
+      "subdomain": "finance-quant-research",
+      "interfaces": [
+        "web-ui",
+        "cli",
+        "mcp-server"
+      ],
+      "capabilities": [
+        "multi-market-equity-research",
+        "portfolio-watchlist-tracking",
+        "pdf-word-report-citation-qa",
+        "conversational-strategy-backtesting",
+        "mcp-financial-research-tools"
+      ],
+      "inputs": [
+        "sql-tabular-data",
+        "pdf-document",
+        "office-doc-ppt-xlsx",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "markdown",
+        "sql-tabular-data",
+        "text"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows",
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key",
+        "online-service-dependent"
+      ]
     }
   },
   "snapshot": {

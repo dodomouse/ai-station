@@ -90,8 +90,8 @@ This review covers documentation and implementation evidence. The upstream proje
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkxMTA0NDY4NDQ=",
     "category": "productivity",
     "summary": {
-      "zh-CN": "支持实时预览与文件管理的跨平台 Markdown 编辑器。",
-      "en": "A cross-platform Markdown editor with live preview and file management."
+      "zh-CN": "面向 macOS、Windows 与 Linux 的跨平台桌面 Markdown 编辑器，支持实时预览、代码块、表格、数学公式、主题切换与项目侧栏文件检索。",
+      "en": "Cross-platform desktop Markdown editor for macOS, Windows, and Linux featuring real-time live preview, code blocks, tables, math formulas, themes, and file search."
     },
     "editorial": {
       "status": "reviewed",
@@ -164,6 +164,36 @@ This review covers documentation and implementation evidence. The upstream proje
       "content_review_url": null,
       "content_review_kind": "secondary article index only",
       "wechat_direct_body_read": false
+    },
+    "ai_profile": {
+      "subdomain": "documents-office-publishing",
+      "interfaces": [
+        "desktop-app"
+      ],
+      "capabilities": [
+        "wysiwyg-markdown-live-preview",
+        "math-formula-table-editing",
+        "code-block-highlighting",
+        "project-sidebar-file-search"
+      ],
+      "inputs": [
+        "markdown"
+      ],
+      "outputs": [
+        "markdown",
+        "html-css",
+        "pdf-document"
+      ],
+      "platforms": [
+        "cross-platform",
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

@@ -116,8 +116,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOKzRn1w",
     "category": "development",
     "summary": {
-      "zh-CN": "提供数组计算、自动微分和神经网络组件的机器学习框架。",
-      "en": "A machine-learning framework providing array computation, automatic differentiation, and neural-network components."
+      "zh-CN": "针对 Apple Silicon 统一内存优化（亦支持 Linux CUDA/CPU）的 Python/C++ 机器学习数组与自动微分框架。",
+      "en": "Python and C++ ML array framework optimized for Apple Silicon unified memory (plus Linux CUDA/CPU), featuring NumPy-like ops, autodiff, and lazy graph execution."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,7 +165,37 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "Examples",
         "url": "https://github.com/ml-explore/mlx-examples"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "llm-training-quantization",
+      "interfaces": [
+        "python-sdk",
+        "c-cpp-sdk"
+      ],
+      "capabilities": [
+        "unified-memory-array-computation",
+        "automatic-differentiation",
+        "lazy-computation-graph-optimization",
+        "neural-network-optimizer-primitives"
+      ],
+      "inputs": [
+        "source-code",
+        "model-weights"
+      ],
+      "outputs": [
+        "model-weights"
+      ],
+      "platforms": [
+        "macos",
+        "apple-silicon",
+        "linux",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "ml-explore/mlx",

@@ -13,7 +13,7 @@ GitHub：[espressif/esp-idf](https://github.com/espressif/esp-idf)
 
 ## 中文
 
-编码智能体可用 `idf.py build` 编译机器人外围节点的应用，检查指定芯片的构建结果和镜像文件。
+ESP-IDF 是乐鑫面向 ESP32 系列芯片的官方物联网与嵌入式开发框架（基于 FreeRTOS）；编码智能体可用 `idf.py set-target` 与 `idf.py build` 配置并编译嵌入式、无线通信或机器人外设固件，检查引导程序、分区表与应用镜像。
 
 ### 主要功能
 
@@ -39,7 +39,7 @@ GitHub：[espressif/esp-idf](https://github.com/espressif/esp-idf)
 
 ## English
 
-A coding agent can run `idf.py build` to compile a robot peripheral application and inspect the resulting images for a selected chip.
+ESP-IDF is Espressif's official FreeRTOS-based embedded development framework for ESP32-series SoCs; a coding agent can run `idf.py set-target` and `idf.py build` to configure and compile IoT, wireless, or robotics peripheral firmware and inspect the resulting images.
 
 ### Features
 
@@ -85,8 +85,8 @@ Copy `examples/get-started/hello_world` outside the framework tree. In the copy,
     "repo_node_id": "MDEwOlJlcG9zaXRvcnk2NTg5OTQ3Ng==",
     "category": "development",
     "summary": {
-      "zh-CN": "为 ESP32 系列传感器与通信节点配置和编译固件，生成引导程序与分区表。",
-      "en": "Builds ESP32 sensor and communication firmware along with a bootloader and partition table."
+      "zh-CN": "乐鑫官方 ESP32 系列嵌入式开发框架与 idf.py CLI，基于 FreeRTOS 支持芯片目标配置、menuconfig 及固件与引导程序编译。",
+      "en": "Official Espressif FreeRTOS C/C++ SDK and idf.py CLI for target selection, menuconfig, and compiling firmware, bootloaders, and partition tables for ESP32 SoCs."
     },
     "editorial": {
       "status": "reviewed",
@@ -126,7 +126,38 @@ Copy `examples/get-started/hello_world` outside the framework tree. In the copy,
         "title": "Hello World",
         "url": "https://github.com/espressif/esp-idf/blob/a49e5531691ca5205c2bba87236967e0823f00cd/examples/get-started/hello_world/README.md"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "embedded-firmware-eda",
+      "interfaces": [
+        "cli",
+        "c-cpp-sdk"
+      ],
+      "capabilities": [
+        "esp32-firmware-compilation",
+        "freertos-embedded-development",
+        "chip-target-configuration",
+        "menuconfig-feature-selection",
+        "bootloader-partition-generation"
+      ],
+      "inputs": [
+        "source-code"
+      ],
+      "outputs": [
+        "firmware-binary"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows",
+        "embedded-mcu"
+      ],
+      "callable_entrypoint": "idf.py build",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "espressif/esp-idf",

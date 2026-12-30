@@ -113,8 +113,8 @@ Public articles published or authorized by the author were also checked for attr
       ]
     },
     "summary": {
-      "zh-CN": "围绕独立工作区组织智能体任务、记忆、技能和长期运行。",
-      "en": "Organizes agent tasks, memory, skills and long-running work around separate workspaces."
+      "zh-CN": "支持桌面端、Web、CLI、消息渠道与 MCP 的多工作区智能体工作台，按独立工作区隔离文件与可编辑项目记忆，统一管理技能与长时任务。",
+      "en": "Cross-platform multi-workspace AI agent workbench (desktop, Web UI, CLI, IM, and MCP) with per-project file/memory isolation, editable memory, skills, and tasks."
     },
     "use_cases": {
       "zh-CN": [
@@ -208,6 +208,40 @@ Public articles published or authorized by the author were also checked for attr
         "en": "Provides a runtime backend, memory management, multiple interfaces and installable releases."
       },
       "low_star": false
+    },
+    "ai_profile": {
+      "subdomain": "ai-chat-workspaces",
+      "interfaces": [
+        "desktop-app",
+        "web-ui",
+        "cli",
+        "mcp-server"
+      ],
+      "capabilities": [
+        "workspace-isolated-agent-management",
+        "inspectable-project-memory-editing",
+        "long-running-agent-task-routing",
+        "multi-channel-web-cli-im-access"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "markdown",
+        "source-code"
+      ],
+      "outputs": [
+        "text",
+        "markdown",
+        "source-code"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key"
+      ]
     }
   },
   "snapshot": {

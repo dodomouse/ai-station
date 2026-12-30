@@ -90,8 +90,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDOPAsbmQ",
     "category": "ai",
     "summary": {
-      "zh-CN": "将模型下载、聊天会话和本地推理嵌入应用的 Rust 引擎，提供多语言绑定。",
-      "en": "A Rust engine with language bindings for embedding model downloads, chat sessions and local inference in applications."
+      "zh-CN": "可嵌入应用的 Rust 本地推理引擎，提供 Swift、Python 与 TypeScript 绑定，支持结构化输出、工具调用及 OpenAI 兼容服务。",
+      "en": "Embeddable Rust local inference engine with Swift, Python, and TypeScript bindings, supporting model downloads, structured output, tool calls, and OpenAI-compatible HTTP."
     },
     "editorial": {
       "status": "reviewed",
@@ -160,6 +160,41 @@ This review checked official documentation, license text and maintenance changes
       "source_url": "https://github.com/trending/rust?since=monthly",
       "selection_threshold": 1000,
       "ranking_scope": "Selected GitHub Trending language and overall charts; not a global growth ranking."
+    },
+    "ai_profile": {
+      "subdomain": "llm-inference-serving",
+      "interfaces": [
+        "rust-crate",
+        "python-sdk",
+        "js-ts-sdk",
+        "cli",
+        "http-api"
+      ],
+      "capabilities": [
+        "embedded-local-llm-inference",
+        "multi-language-engine-bindings",
+        "structured-output-tool-calling",
+        "openai-compatible-local-server"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "model-weights",
+        "json-yaml"
+      ],
+      "outputs": [
+        "text",
+        "json-yaml"
+      ],
+      "platforms": [
+        "macos",
+        "apple-silicon",
+        "linux",
+        "cross-platform"
+      ],
+      "callable_entrypoint": "cargo run --release -p cli",
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

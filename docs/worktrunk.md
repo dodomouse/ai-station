@@ -111,8 +111,8 @@ Public articles published or authorized by the author were also checked for attr
       ]
     },
     "summary": {
-      "zh-CN": "简化 Git worktree 的切换、查看和清理，支持并行编码任务。",
-      "en": "Simplifies switching, inspecting and removing Git worktrees for parallel coding tasks."
+      "zh-CN": "提供 wt / git-wt 命令与 Shell 集成的并行 Git worktree 管理工具，支持列表状态查看、目录切换、生命周期钩子与强删前恢复备份。",
+      "en": "Cross-platform CLI (wt / git-wt) and shell integration for switching, inspecting, running hooks on, and safely removing parallel Git worktrees with scoped recovery backups."
     },
     "use_cases": {
       "zh-CN": [
@@ -206,6 +206,36 @@ Public articles published or authorized by the author were also checked for attr
         "en": "Implements worktree status, lifecycle and recovery operations for concurrent development."
       },
       "low_star": false
+    },
+    "ai_profile": {
+      "subdomain": "coding-agents-ide",
+      "interfaces": [
+        "cli"
+      ],
+      "capabilities": [
+        "git-worktree-lifecycle-management",
+        "parallel-branch-status-inspection",
+        "worktree-shell-switching-hooks",
+        "pre-removal-recovery-backups"
+      ],
+      "inputs": [
+        "source-code",
+        "git-diff"
+      ],
+      "outputs": [
+        "text",
+        "git-diff"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows",
+        "cross-platform"
+      ],
+      "callable_entrypoint": "git-wt",
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

@@ -112,8 +112,8 @@ Public articles published or authorized by the author were also checked for attr
       ]
     },
     "summary": {
-      "zh-CN": "记录编码智能体的工作观察，在后续会话中检索和恢复相关记忆。",
-      "en": "Records coding-agent observations and retrieves relevant memory in later sessions."
+      "zh-CN": "由宿主生命周期钩子、本地后台 worker、观察器与搜索界面组成的编码智能体记忆插件，自动记录工作观察并在后续 Claude Code/Codex 会话中检索恢复上下文。",
+      "en": "Coding-agent memory plugin combining lifecycle hooks, a local background worker, an LLM observer, and a search UI to record session observations and inject cross-session context."
     },
     "use_cases": {
       "zh-CN": [
@@ -207,6 +207,39 @@ Public articles published or authorized by the author were also checked for attr
         "en": "Implements session capture, storage, retrieval and resumption, with documented installation and service boundaries."
       },
       "low_star": false
+    },
+    "ai_profile": {
+      "subdomain": "agent-memory-context",
+      "interfaces": [
+        "ide-plugin",
+        "cli",
+        "web-ui",
+        "http-api"
+      ],
+      "capabilities": [
+        "lifecycle-hook-observation-capture",
+        "background-session-memory-summarization",
+        "cross-session-context-injection",
+        "memory-search-and-session-continuation"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "source-code",
+        "json-yaml"
+      ],
+      "outputs": [
+        "markdown",
+        "json-yaml"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key"
+      ]
     }
   },
   "snapshot": {

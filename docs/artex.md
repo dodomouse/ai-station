@@ -130,8 +130,8 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
     "repo_node_id": "R_kgDOVBmRqg",
     "category": "ai",
     "summary": {
-      "zh-CN": "自托管的 LLM 驱动自主渗透测试平台，由规划器与工作器执行安全测试并产出绑定证据的发现。",
-      "en": "Self-hosted, LLM-driven autonomous penetration testing platform whose planner and workers run security tests and produce evidence-backed findings."
+      "zh-CN": "基于 Docker/Go 自托管的 LLM 自主渗透测试平台，通过规划器/工作器、MITM 流量录制代理、资产图与范围审批闸门产出绑定证据的安全发现。",
+      "en": "Self-hosted Docker/Go autonomous penetration-testing platform with planner/worker agents, recording MITM proxy, asset/exploration graphs, scope gates, and verified HTTP findings."
     },
     "editorial": {
       "status": "reviewed",
@@ -171,7 +171,41 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
         "title": "GitHub Trending daily",
         "url": "https://github.com/trending?since=daily"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "code-review-testing-security",
+      "interfaces": [
+        "web-ui",
+        "docker-service",
+        "browser-extension"
+      ],
+      "capabilities": [
+        "autonomous-planner-worker-pentesting",
+        "mitm-http-evidence-binding",
+        "asset-and-coverage-graph-tracking",
+        "scope-gate-and-human-approval-brakes",
+        "multi-provider-llm-failover"
+      ],
+      "inputs": [
+        "url-webpage",
+        "source-code",
+        "json-yaml"
+      ],
+      "outputs": [
+        "json-yaml",
+        "markdown"
+      ],
+      "platforms": [
+        "linux",
+        "docker",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": "docker compose up -d",
+      "constraints": [
+        "requires-docker"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "BaaRai/ARTEX",

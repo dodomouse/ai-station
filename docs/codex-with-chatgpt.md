@@ -90,8 +90,8 @@ This review covers documentation and implementation evidence. The upstream proje
     "repo_node_id": "R_kgDOUHFJRw",
     "category": "development",
     "summary": {
-      "zh-CN": "用只读 MCP 连接将 ChatGPT 网页的规划与审查接入 Codex 工作区。",
-      "en": "Connects ChatGPT web planning and review to a Codex workspace through a read-only MCP bridge."
+      "zh-CN": "基于 Node.js 与 cloudflared 的只读 MCP 桥接服务，向 ChatGPT 网页端开放本地 Codex 工作区文件读取、代码搜索与执行记录。",
+      "en": "Node.js read-only MCP server and `cloudflared` tunnel bridge exposing local Codex workspace file reads, code search, and execution logs to ChatGPT Web for planning and review."
     },
     "editorial": {
       "status": "reviewed",
@@ -176,6 +176,36 @@ This review covers documentation and implementation evidence. The upstream proje
       "content_review_url": null,
       "content_review_kind": "secondary article index only",
       "wechat_direct_body_read": false
+    },
+    "ai_profile": {
+      "subdomain": "mcp-servers-bridges",
+      "interfaces": [
+        "mcp-server",
+        "cli"
+      ],
+      "capabilities": [
+        "readonly-mcp-workspace-file-inspection",
+        "local-codebase-search-for-chatgpt-web",
+        "execution-history-bridging"
+      ],
+      "inputs": [
+        "source-code",
+        "text"
+      ],
+      "outputs": [
+        "text",
+        "json-yaml"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows",
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "online-service-dependent"
+      ]
     }
   },
   "snapshot": {

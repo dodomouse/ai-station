@@ -103,8 +103,6 @@ GitHub：[debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)
 - README 会更新。采用工具前复核平台、接口、额度、收费和许可。
 - 问法匹配属于用途归纳，不证明用户已使用项目，也不证明项目效果。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/009_debpalash-VoiceStudio.md`。
-
 ## English
 
 Voice software for cloning, speech design, transcription and dubbing, with batch processing and agent interfaces.
@@ -182,7 +180,7 @@ GitHub metadata was fetched at 2026-11-15T10:48:13.877Z. [Shared metadata](#revi
     },
     "summary": {
       "zh-CN": "在本地运行语音克隆、声音设计、转录和视频配音。另提供听写、有声书、批量任务及本地 API 与 MCP 接口。",
-      "en": "Voice software for cloning, speech design, transcription and dubbing, with batch processing and agent interfaces."
+      "en": "Local multi-engine voice desktop app, HTTP API, and MCP server for reference voice cloning, text-prompted voice design, transcription, batch audiobooks, and video dubbing."
     },
     "use_cases": {
       "zh-CN": [
@@ -264,6 +262,47 @@ GitHub metadata was fetched at 2026-11-15T10:48:13.877Z. [Shared metadata](#revi
       "pending_reasons": [],
       "english_scope": "editorial_digest",
       "source_card_preserved": true
+    },
+    "ai_profile": {
+      "subdomain": "tts-speech-voice",
+      "interfaces": [
+        "desktop-app",
+        "http-api",
+        "mcp-server",
+        "docker-service",
+        "mobile-app"
+      ],
+      "capabilities": [
+        "reference-audio-voice-cloning",
+        "text-prompted-voice-design",
+        "time-aligned-video-dubbing",
+        "local-speech-transcription",
+        "batch-audiobook-narration",
+        "mcp-and-http-voice-automation"
+      ],
+      "inputs": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "outputs": [
+        "audio",
+        "video",
+        "text"
+      ],
+      "platforms": [
+        "macos",
+        "apple-silicon",
+        "windows",
+        "linux",
+        "docker",
+        "android",
+        "ios"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

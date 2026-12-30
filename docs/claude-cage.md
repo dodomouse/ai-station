@@ -92,8 +92,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDOVeN7AA",
     "category": "operations",
     "summary": {
-      "zh-CN": "用于运行 Claude Code 和相关开发工具的桌面工作台，管理本地虚拟机、项目共享与独立网络配置，也可连接自有 Linux 服务器。",
-      "en": "A desktop workbench for Claude Code and related development tools, managing local VMs, project sharing and separate network configuration, with connections to self-hosted Linux servers."
+      "zh-CN": "用于运行 Claude Code 与开发工具的桌面虚拟机及远程 SSH 工作台，集中管理客机终端/浏览器、按需项目目录共享、独立代理出口巡检与手机配对审批。",
+      "en": "Desktop VM and SSH workbench for Claude Code managing isolated guest terminals/browsers, shared project folders, dedicated proxy egress health checks, and mobile session approvals."
     },
     "editorial": {
       "status": "reviewed",
@@ -199,6 +199,34 @@ This review checked official documentation, license text and maintenance changes
       "submitted_date": "2026-11-17",
       "source_url": "https://github.com/Lee-xeo/Claude-Cage",
       "repository_url": "https://github.com/Lee-xeo/Claude-Cage"
+    },
+    "ai_profile": {
+      "subdomain": "devops-containers-infra",
+      "interfaces": [
+        "desktop-app"
+      ],
+      "capabilities": [
+        "local-vm-and-ssh-coding-workbench",
+        "proxy-egress-health-gatekeeping",
+        "selective-host-directory-sharing",
+        "mobile-paired-session-approval"
+      ],
+      "inputs": [
+        "source-code",
+        "json-yaml"
+      ],
+      "outputs": [
+        "desktop-screen",
+        "source-code"
+      ],
+      "platforms": [
+        "macos",
+        "apple-silicon",
+        "windows",
+        "linux"
+      ],
+      "callable_entrypoint": null,
+      "constraints": []
     }
   },
   "snapshot": {

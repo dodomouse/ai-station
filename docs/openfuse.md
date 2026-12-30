@@ -1,4 +1,4 @@
-# OpenFuse（原OpenMuse）
+# OpenFuse
 
 [English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
@@ -79,7 +79,7 @@ Discovered through a third-party index of 逛逛GitHub articles. The index recor
   "metadata": {
     "schema_version": 1,
     "id": "openfuse",
-    "name": "OpenFuse（原OpenMuse）",
+    "name": "OpenFuse",
     "repository": "CopilotKit/openfuse",
     "repo_node_id": "R_kgDOUcNbCg",
     "category": "ai",
@@ -99,8 +99,8 @@ Discovered through a third-party index of 逛逛GitHub articles. The index recor
       ]
     },
     "summary": {
-      "zh-CN": "提供带浏览器、终端和文件工作区的个人智能体应用模板。",
-      "en": "Provides a personal-agent application template with a browser, terminal and file workspace."
+      "zh-CN": "提供 Web、React Native 移动端与任务后端的个人智能体应用模板，内置持久化浏览器、终端、可选 Linux 工作区、人工接管及邮件日历适配。",
+      "en": "Personal AI agent starter (Web, React Native mobile, and backend worker) bundling a persistent browser, terminal, Linux workspace, live takeover, and mail/calendar."
     },
     "use_cases": {
       "zh-CN": [
@@ -182,6 +182,41 @@ Discovered through a third-party index of 逛逛GitHub articles. The index recor
         "en": "Implements backend execution and cross-platform UI with explicit alpha verification boundaries."
       },
       "low_star": false
+    },
+    "ai_profile": {
+      "subdomain": "ai-chat-workspaces",
+      "interfaces": [
+        "web-ui",
+        "mobile-app",
+        "http-api"
+      ],
+      "capabilities": [
+        "personal-agent-workspace-template",
+        "persistent-browser-terminal-takeover",
+        "email-and-calendar-adapters",
+        "web-and-react-native-clients"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "url-webpage",
+        "text"
+      ],
+      "outputs": [
+        "text",
+        "browser-dom"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "browser",
+        "ios",
+        "android"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key",
+        "source-available-components"
+      ]
     }
   },
   "snapshot": {

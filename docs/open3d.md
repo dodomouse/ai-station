@@ -85,8 +85,8 @@ Run `pip install open3d`. In Python, run `import open3d as o3d`, `p = o3d.io.rea
     "repo_node_id": "MDEwOlJlcG9zaXRvcnk3NTQxMzEzMA==",
     "category": "data",
     "summary": {
-      "zh-CN": "对三维点云降采样、配准并重建场景，为机器人建图和感知准备数据。",
-      "en": "Downsamples and registers point clouds and reconstructs scenes for robot mapping and perception."
+      "zh-CN": "开源 C++ 与 Python 三维数据处理库（open3d），支持点云读写、体素降采样、表面法线估计、多视角点云配准、三维表面重建与网格可视化。",
+      "en": "Open-source C++ and Python 3D data processing library (open3d) for point-cloud downsampling, normal estimation, ICP registration, reconstruction, and visualization."
     },
     "editorial": {
       "status": "reviewed",
@@ -126,7 +126,40 @@ Run `pip install open3d`. In Python, run `import open3d as o3d`, `p = o3d.io.rea
         "title": "Point cloud tutorial",
         "url": "https://github.com/isl-org/Open3D/blob/d40a92d1f0631093bb624a79da2f56242b1be72b/docs/jupyter/geometry/pointcloud.ipynb"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "3d-graphics-spatial",
+      "interfaces": [
+        "python-sdk",
+        "c-cpp-sdk"
+      ],
+      "capabilities": [
+        "point-cloud-voxel-downsampling",
+        "surface-normal-estimation",
+        "multi-view-point-cloud-registration",
+        "3d-scene-surface-reconstruction",
+        "point-cloud-mesh-visualization"
+      ],
+      "inputs": [
+        "point-cloud",
+        "3d-mesh-scene",
+        "image"
+      ],
+      "outputs": [
+        "point-cloud",
+        "3d-mesh-scene"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": "import open3d as o3d",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "isl-org/Open3D",

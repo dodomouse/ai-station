@@ -112,8 +112,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDONZUqgg",
     "category": "ai",
     "summary": {
-      "zh-CN": "让智能体用代码表达操作，支持多种模型、MCP 工具和沙箱执行环境。",
-      "en": "Lets agents express actions as code, with multiple models, MCP tools and sandboxed execution options."
+      "zh-CN": "Hugging Face 轻量 Python 智能体库，提供代码驱动的 CodeAgent、MCP/Hub 工具接入及 Docker/E2B/Modal 沙箱执行。",
+      "en": "Hugging Face Python agent SDK featuring CodeAgent and ToolCallingAgent to express actions as Python code, load MCP/Hub tools, and run inside Docker/E2B/Modal sandboxes."
     },
     "editorial": {
       "status": "reviewed",
@@ -157,7 +157,39 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "官方文档 / official docs",
         "url": "https://huggingface.co/docs/smolagents/index"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "agent-orchestration-framework",
+      "interfaces": [
+        "python-sdk"
+      ],
+      "capabilities": [
+        "code-executing-agent-loop",
+        "structured-tool-calling-agent",
+        "mcp-hub-tool-integration",
+        "sandboxed-python-execution"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "source-code",
+        "text"
+      ],
+      "outputs": [
+        "source-code",
+        "text",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "docker",
+        "apple-silicon"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "huggingface/smolagents",

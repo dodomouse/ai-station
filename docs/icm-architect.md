@@ -124,8 +124,8 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
     "repo_node_id": "R_kgDOTcgS0w",
     "category": "development",
     "summary": {
-      "zh-CN": "把流程或问题设计成 ICM 工作区的 Agent Skill，供读取 SKILL.md 的编码代理使用。",
-      "en": "An agent skill that designs processes into an ICM workspace for agents that read SKILL.md."
+      "zh-CN": "遵循 Agent Skills 标准的文件夹架构设计技能（附 Python 校验脚本），将任务或既有目录构建/重构为自描述的 Markdown ICM 工作区。",
+      "en": "Agent skill (SKILL.md) and Python stdlib checks that design or restructure tasks and repos into self-describing folder-and-Markdown ICM workspaces verified by walk tests."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,7 +165,37 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
         "title": "GitHub Trending daily",
         "url": "https://github.com/trending?since=daily"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "agent-skills-prompts",
+      "interfaces": [
+        "agent-skill",
+        "cli"
+      ],
+      "capabilities": [
+        "filesystem-agent-workspace-design",
+        "repository-audit-and-restructuring",
+        "self-describing-markdown-contracts",
+        "memoryless-agent-walk-testing",
+        "link-index-and-graph-validation"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "markdown",
+        "source-code"
+      ],
+      "outputs": [
+        "markdown",
+        "html-css"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": "gemini skills install",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "RinDig/icm-architect",

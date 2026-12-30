@@ -101,8 +101,6 @@ GitHub：[xstongxue/best-skills](https://github.com/xstongxue/best-skills)
 - README 会更新。采用工具前复核平台、接口、额度、收费和许可。
 - 问法匹配属于用途归纳，不证明用户已使用项目，也不证明项目效果。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/030_xstongxue-best-skills.md`。
-
 ## English
 
 A collection of agent workflows for papers, patents, presentations, graphics, code and document processing.
@@ -169,8 +167,8 @@ GitHub metadata was fetched at 2026-11-15T10:48:18.535Z. [Shared metadata](#revi
       ]
     },
     "summary": {
-      "zh-CN": "收集采用 SKILL.md 格式的智能体工作流程。覆盖论文、专利、汇报、自媒体、图表和代码文档。",
-      "en": "A collection of agent workflows for papers, patents, presentations, graphics, code and document processing."
+      "zh-CN": "采用 SKILL.md 格式的智能体技能集，覆盖论文、发明专利、汇报自媒体、Draw.io/Excalidraw 绘图及 Office/PDF 文档处理。",
+      "en": "`SKILL.md` coding-agent skill collection and helper scripts covering academic papers, Chinese patents, presentations, Draw.io/Excalidraw diagrams, and Office/PDF processing."
     },
     "use_cases": {
       "zh-CN": [
@@ -252,6 +250,38 @@ GitHub metadata was fetched at 2026-11-15T10:48:18.535Z. [Shared metadata](#revi
       "pending_reasons": [],
       "english_scope": "editorial_digest",
       "source_card_preserved": true
+    },
+    "ai_profile": {
+      "subdomain": "agent-skills-prompts",
+      "interfaces": [
+        "agent-skill",
+        "cli"
+      ],
+      "capabilities": [
+        "academic-paper-and-patent-writing-workflows",
+        "drawio-and-excalidraw-diagram-generation",
+        "office-word-excel-ppt-processing",
+        "pdf-extraction-watermark-and-ocr",
+        "project-architecture-doc-generation"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "office-doc-ppt-xlsx",
+        "pdf-document",
+        "source-code"
+      ],
+      "outputs": [
+        "markdown",
+        "office-doc-ppt-xlsx",
+        "pdf-document",
+        "svg-diagram"
+      ],
+      "platforms": [
+        "cross-platform",
+        "windows"
+      ],
+      "callable_entrypoint": null,
+      "constraints": []
     }
   },
   "snapshot": {

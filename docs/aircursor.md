@@ -107,8 +107,8 @@ Public articles published or authorized by the author were also checked for attr
       ]
     },
     "summary": {
-      "zh-CN": "把支持头部追踪的耳机动作转换为Mac鼠标移动与点击。",
-      "en": "Turns motion from head-tracking headphones into Mac pointer movement and clicks."
+      "zh-CN": "本地运行的 macOS 菜单栏桌面工具，将 AirPods/Beats 耳机头部追踪传感器动作转换为免手动鼠标指针移动、停留点击与点头手势。",
+      "en": "Local macOS menu-bar desktop utility converting head-tracking motion from AirPods or Beats headphones into hands-free pointer movement, dwell clicks, and nod gestures."
     },
     "use_cases": {
       "zh-CN": [
@@ -200,6 +200,34 @@ Public articles published or authorized by the author were also checked for attr
         "en": "Despite a low star count, it implements native input control, dwell clicks, onboarding calibration and updates for a clear hands-free use case."
       },
       "low_star": true
+    },
+    "ai_profile": {
+      "subdomain": "personal-productivity-utilities",
+      "interfaces": [
+        "desktop-app"
+      ],
+      "capabilities": [
+        "head-tracking-pointer-control",
+        "dwell-click-and-nod-gestures",
+        "motion-sensor-calibration",
+        "hands-free-macos-accessibility"
+      ],
+      "inputs": [
+        "sensor-telemetry"
+      ],
+      "outputs": [
+        "desktop-screen"
+      ],
+      "platforms": [
+        "macos",
+        "apple-silicon"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "macos-only",
+        "requires-hardware-device",
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

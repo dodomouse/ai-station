@@ -156,6 +156,37 @@ Discovery uses a third-party WeChat article index; the original article body was
         "https://github.com/storytold/artcraft/commit/69f53c2f0358a91a5e35e5a7b3a91677320c3112",
         "https://github.com/storytold/artcraft/blob/69f53c2f0358a91a5e35e5a7b3a91677320c3112/LICENSE-APACHE"
       ]
+    },
+    "ai_profile": {
+      "subdomain": "image-generation-vision",
+      "interfaces": [
+        "desktop-app"
+      ],
+      "capabilities": [
+        "2d-canvas-and-3d-scene-composition",
+        "generative-image-and-video-orchestration",
+        "multimodal-asset-pipeline-organization"
+      ],
+      "inputs": [
+        "image",
+        "3d-mesh-scene",
+        "natural-language-prompt",
+        "video"
+      ],
+      "outputs": [
+        "image",
+        "video",
+        "3d-mesh-scene"
+      ],
+      "platforms": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key"
+      ]
     }
   },
   "snapshot": {

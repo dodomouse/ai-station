@@ -73,8 +73,8 @@ The project appears in the account's [author-published article dated 2026-11-16]
     "repo_node_id": "R_kgDOVnleRw",
     "category": "automation",
     "summary": {
-      "zh-CN": "让团队成员和智能体在频道与私信中协作。为智能体配置角色、模型、预算、工具和执行环境。",
-      "en": "Team chat where people and agents share channels and direct messages, with per-agent roles, models, budgets, tools and execution environments."
+      "zh-CN": "可自托管的 Web 与桌面团队协作聊天平台，让成员与智能体共享频道和私信，支持按智能体配置角色、模型、预算、定时流程、审批卡与 MCP 工具。",
+      "en": "Self-hosted web and desktop team-chat workspace where humans and AI agents collaborate in channels/DMs with per-agent models, budgets, routines, approvals, and MCP."
     },
     "editorial": {
       "status": "reviewed",
@@ -151,6 +151,42 @@ The project appears in the account's [author-published article dated 2026-11-16]
       "article_url": "https://www.woshipm.com/ai/6494405.html",
       "published_date": "2026-11-16",
       "body_verification": "author_published_article"
+    },
+    "ai_profile": {
+      "subdomain": "ai-chat-workspaces",
+      "interfaces": [
+        "web-ui",
+        "desktop-app",
+        "docker-service"
+      ],
+      "capabilities": [
+        "human-agent-channel-collaboration",
+        "per-agent-budget-and-role-control",
+        "scheduled-agent-routines",
+        "approval-card-workflows",
+        "mcp-tool-integration"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "markdown",
+        "json-yaml"
+      ],
+      "outputs": [
+        "text",
+        "markdown",
+        "json-yaml"
+      ],
+      "platforms": [
+        "linux",
+        "docker",
+        "macos",
+        "windows",
+        "browser"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-docker"
+      ]
     }
   },
   "snapshot": {

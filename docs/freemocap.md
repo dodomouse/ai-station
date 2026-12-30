@@ -85,8 +85,8 @@ Run `pip install 'freemocap[cpu]'` or `pip install 'freemocap[cuda]'`, then laun
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkzNTczNjI4MDM=",
     "category": "media",
     "summary": {
-      "zh-CN": "从多机位视频重建人体三维运动轨迹，可将 MediaPipe 结果导出到 Blender。",
-      "en": "Reconstructs 3D body motion from multiple camera views and exports MediaPipe results to Blender."
+      "zh-CN": "无标记三维动作捕捉界面与 Python 工具（freemocap），支持多机位标定、MediaPipe 关键点三角测量、骨架重建与 Blender 导出。",
+      "en": "Markerless 3D motion-capture GUI and Python toolkit (freemocap, export_to_blender()) for multi-camera calibration, MediaPipe triangulation, and Blender .blend export."
     },
     "editorial": {
       "status": "reviewed",
@@ -130,7 +130,39 @@ Run `pip install 'freemocap[cpu]'` or `pip install 'freemocap[cuda]'`, then laun
         "title": "Blender export",
         "url": "https://github.com/freemocap/freemocap/blob/18901a2f4a1007aee25184de8ba37e7c535356b3/freemocap/core/blender/export_to_blender.py"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "3d-graphics-spatial",
+      "interfaces": [
+        "desktop-app",
+        "cli",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "markerless-3d-motion-capture",
+        "multi-camera-calibration",
+        "mediapipe-landmark-triangulation",
+        "skeleton-trajectory-reconstruction",
+        "blender-scene-export"
+      ],
+      "inputs": [
+        "video"
+      ],
+      "outputs": [
+        "3d-mesh-scene"
+      ],
+      "platforms": [
+        "cross-platform",
+        "macos",
+        "windows",
+        "linux",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": "freemocap",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "freemocap/freemocap",

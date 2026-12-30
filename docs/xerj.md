@@ -92,8 +92,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDOTJJATQ",
     "category": "ai",
     "summary": {
-      "zh-CN": "面向 AI 智能体的开源搜索引擎，索引代码、文档和日志，提供全文、向量与混合检索。",
-      "en": "An open-source search engine for AI agents, indexing code, documents and logs for full-text, vector and hybrid retrieval."
+      "zh-CN": "基于本地 Rust 引擎（Apache-2.0 源码）的智能体搜索引擎，索引代码、文档与日志并通过 CLI、MCP 及 Elasticsearch 兼容接口提供混合检索。",
+      "en": "Local Rust search engine (Apache-2.0 source) indexing code, documents, and logs for BM25, vector, and hybrid retrieval via CLI, MCP, and an Elasticsearch-compatible API."
     },
     "editorial": {
       "status": "reviewed",
@@ -162,6 +162,42 @@ This review checked official documentation, license text and maintenance changes
       "source_url": "https://github.com/trending/rust?since=monthly",
       "selection_threshold": 1000,
       "ranking_scope": "Selected GitHub Trending language and overall charts; not a global growth ranking."
+    },
+    "ai_profile": {
+      "subdomain": "databases-search-analytics",
+      "interfaces": [
+        "cli",
+        "mcp-server",
+        "http-api",
+        "rust-crate"
+      ],
+      "capabilities": [
+        "hybrid-bm25-vector-search",
+        "code-definition-and-log-indexing",
+        "mcp-agent-search-memory",
+        "elasticsearch-compatible-api"
+      ],
+      "inputs": [
+        "source-code",
+        "markdown",
+        "text",
+        "vector-embedding"
+      ],
+      "outputs": [
+        "json-yaml",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable",
+        "source-available-components"
+      ]
     }
   },
   "snapshot": {

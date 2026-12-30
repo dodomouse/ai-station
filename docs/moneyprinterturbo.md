@@ -92,8 +92,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDOLeediw",
     "category": "media",
     "summary": {
-      "zh-CN": "将主题或关键词转成脚本、配音、素材和字幕，并合成短视频。",
-      "en": "Turns topics or keywords into scripts, narration, assets and subtitles, then composes short videos."
+      "zh-CN": "提供 WebUI、API、CLI 与 Docker 部署的短视频自动化生成系统，可将主题或自定义文稿转化为脚本、TTS 配音、字幕与多画幅成片。",
+      "en": "Python short-video automation pipeline (WebUI, REST API, CLI, and Docker) turning topics or scripts into TTS voiceovers, subtitles, matched footage, and MP4 videos."
     },
     "editorial": {
       "status": "reviewed",
@@ -161,6 +161,43 @@ This review checked official documentation, license text and maintenance changes
       "source_url": "https://github.com/trending/python?since=monthly",
       "selection_threshold": 1000,
       "ranking_scope": "Selected GitHub Trending language and overall charts; not a global growth ranking."
+    },
+    "ai_profile": {
+      "subdomain": "video-animation-engines",
+      "interfaces": [
+        "web-ui",
+        "http-api",
+        "cli",
+        "docker-service"
+      ],
+      "capabilities": [
+        "topic-to-short-video-pipeline",
+        "automated-script-and-tts-narration",
+        "subtitle-alignment-burning",
+        "multi-aspect-ratio-video-compositing"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "text",
+        "video",
+        "audio"
+      ],
+      "outputs": [
+        "video",
+        "audio",
+        "subtitle-srt"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows",
+        "docker"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key"
+      ]
     }
   },
   "snapshot": {

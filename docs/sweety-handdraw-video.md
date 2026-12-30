@@ -1,4 +1,4 @@
-# 手绘口播视频
+# Sweety Handdraw Video
 
 [English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
@@ -79,8 +79,6 @@ Agent 整理内容、口播和分镜，本地工具执行描线、填色、手�
 - [仓库元数据](https://api.github.com/repos/threerocks/sweety-handdraw-video)，仓库 ID：`1415556604`。
 - 本次读取的 README Git blob SHA：`cecc0ecaf31244a4e26dfd5f0f8173994bae02e0`。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/048_threerocks-sweety-handdraw-video.md`。
-
 ## English
 
 A workflow for illustrated narration with local tracing, fills, handwriting and audio alignment, with newer portrait-film tooling.
@@ -129,7 +127,7 @@ Recent commits include portrait-film workflow fixes. The original card remains h
   "metadata": {
     "schema_version": 1,
     "id": "sweety-handdraw-video",
-    "name": "手绘口播视频",
+    "name": "Sweety Handdraw Video",
     "repository": "threerocks/sweety-handdraw-video",
     "repo_node_id": "R_kgDOVF-t_A",
     "category": "media",
@@ -149,8 +147,8 @@ Recent commits include portrait-film workflow fixes. The original card remains h
       ]
     },
     "summary": {
-      "zh-CN": "Agent 整理内容、口播和分镜，本地工具执行描线、填色、手写文字与声音对齐。",
-      "en": "A workflow for illustrated narration with local tracing, fills, handwriting and audio alignment, with newer portrait-film tooling."
+      "zh-CN": "面向 Claude Code 与 Codex 的手绘口播视频技能及 Python/FFmpeg 本地渲染管线，执行描线、填色、手写文字与旁白时间轴对齐。",
+      "en": "Coding-agent skill and local Python/FFmpeg pipeline turning narrated scripts and storyboards into stroke-traced, color-filled hand-drawn MP4 videos and SRT subtitles."
     },
     "use_cases": {
       "zh-CN": [
@@ -236,6 +234,37 @@ Recent commits include portrait-film workflow fixes. The original card remains h
         "zh-CN": "最新提交包含肖像影片流程修正。原中文卡保留当时范围，英文摘要补充该方向；未运行渲染。",
         "en": "Recent commits include portrait-film workflow fixes. The original card remains historical, and the English digest mentions this addition without claiming a rendering test."
       }
+    },
+    "ai_profile": {
+      "subdomain": "video-animation-engines",
+      "interfaces": [
+        "agent-skill",
+        "cli"
+      ],
+      "capabilities": [
+        "hand-drawn-stroke-animation",
+        "audio-timestamp-scene-alignment",
+        "handwriting-caption-rendering",
+        "mp4-srt-storyboard-export"
+      ],
+      "inputs": [
+        "text",
+        "image",
+        "audio"
+      ],
+      "outputs": [
+        "video",
+        "subtitle-srt",
+        "image"
+      ],
+      "platforms": [
+        "macos",
+        "linux"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

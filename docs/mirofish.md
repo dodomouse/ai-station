@@ -109,8 +109,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDOQdLIuw",
     "category": "ai",
     "summary": {
-      "zh-CN": "根据输入资料构建多智能体模拟环境，探索群体互动和不同情景。",
-      "en": "Builds multi-agent simulation environments from input materials to explore group interactions and scenarios."
+      "zh-CN": "基于 Node.js、Python 与 Docker 的多智能体群体模拟平台，从种子资料抽取实体与角色设定，运行带记忆的多轮情景推演并生成分析报告。",
+      "en": "Node.js, Python, and Docker multi-agent social simulation platform extracting personas from seed documents, running memory-backed scenarios, and generating reports."
     },
     "editorial": {
       "status": "reviewed",
@@ -175,6 +175,43 @@ This review checked official documentation, license text and maintenance changes
       "source_url": "https://github.com/trending/python?since=monthly",
       "selection_threshold": 1000,
       "ranking_scope": "Selected GitHub Trending language and overall charts; not a global growth ranking."
+    },
+    "ai_profile": {
+      "subdomain": "agent-orchestration-framework",
+      "interfaces": [
+        "web-ui",
+        "http-api",
+        "docker-service"
+      ],
+      "capabilities": [
+        "seed-document-persona-extraction",
+        "multi-agent-social-simulation",
+        "persistent-simulation-memory",
+        "scenario-report-generation",
+        "interactive-persona-chat"
+      ],
+      "inputs": [
+        "text",
+        "markdown",
+        "pdf-document"
+      ],
+      "outputs": [
+        "markdown",
+        "text",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows",
+        "docker"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key",
+        "online-service-dependent"
+      ]
     }
   },
   "snapshot": {

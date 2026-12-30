@@ -77,8 +77,6 @@ GitHub：[JohnHeibel/ClaudeAnimationBase](https://github.com/JohnHeibel/ClaudeAn
 - [仓库元数据](https://api.github.com/repos/JohnHeibel/ClaudeAnimationBase)，仓库 ID：`1384159311`。
 - 本次读取的 README Git blob SHA：`53816fa825aad75212c43f6145abdd77d55c2064`。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/050_JohnHeibel-ClaudeAnimationBase.md`。
-
 ## English
 
 A p5.js and p5.brush animation starter with drawing primitives, character scenes, timelines and MP4 rendering.
@@ -147,8 +145,8 @@ GitHub metadata was fetched at 2026-11-15T10:48:22.225Z. [Shared metadata](#revi
       ]
     },
     "summary": {
-      "zh-CN": "以 p5.js 与 p5.brush 绘制角色，提供 Clawd 角色、核心绘画工具和时间线。",
-      "en": "A p5.js and p5.brush animation starter with drawing primitives, character scenes, timelines and MP4 rendering."
+      "zh-CN": "基于 Node.js、p5.js 与 p5.brush 的手绘角色动画起始工程，提供 Clawd 角色、时间线、接触表检查及无头 Chrome/FFmpeg MP4 渲染。",
+      "en": "Node.js, p5.js, and `p5.brush` 2D hand-drawn character animation starter project for coding agents with Clawd rigs, timelines, contact-sheet QA, and headless Chrome/FFmpeg MP4 export."
     },
     "use_cases": {
       "zh-CN": [
@@ -230,6 +228,36 @@ GitHub metadata was fetched at 2026-11-15T10:48:22.225Z. [Shared metadata](#revi
       "pending_reasons": [],
       "english_scope": "editorial_digest",
       "source_card_preserved": true
+    },
+    "ai_profile": {
+      "subdomain": "video-animation-engines",
+      "interfaces": [
+        "cli",
+        "js-ts-sdk"
+      ],
+      "capabilities": [
+        "p5-brush-hand-drawn-character-animation",
+        "shot-timeline-and-contact-sheet-qa",
+        "browser-preview-and-headless-mp4-rendering"
+      ],
+      "inputs": [
+        "source-code",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "video",
+        "image",
+        "html-css"
+      ],
+      "platforms": [
+        "cross-platform",
+        "browser"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-browser-runtime",
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

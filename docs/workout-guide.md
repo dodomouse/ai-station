@@ -163,6 +163,35 @@ Discovery uses a third-party WeChat article index; the original article body was
         "https://github.com/bryllim/workout-guide/releases/tag/v1.0.0",
         "https://github.com/bryllim/workout-guide/blob/aac599224bb9780305239607ef98540b7e0ce389/LICENSE"
       ]
+    },
+    "ai_profile": {
+      "subdomain": "ai-books-courses-atlases",
+      "interfaces": [
+        "js-ts-sdk",
+        "dataset-corpus",
+        "web-ui"
+      ],
+      "capabilities": [
+        "exercise-movement-dataset-lookup",
+        "illustrated-frame-sequence-assets",
+        "typed-fitness-search-sdk"
+      ],
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "json-yaml",
+        "image",
+        "html-css"
+      ],
+      "platforms": [
+        "cross-platform",
+        "browser"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

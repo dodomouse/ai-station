@@ -85,8 +85,8 @@ Enable the add-on and select a camera. Click the plus button in the Camera Shaki
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkzODAzNjIzNTQ=",
     "category": "media",
     "summary": {
-      "zh-CN": "给 Blender 相机叠加可调节的抖动，模拟手持拍摄。",
-      "en": "Adds adjustable shake to Blender cameras to simulate handheld shots."
+      "zh-CN": "Blender 相机抖动插件与 bpy 接口（camera_shake_add），支持在三维镜头上叠加多组可调强度、速度与时间偏移的手持运镜抖动。",
+      "en": "Blender add-on and `bpy` Python operator (`bpy.ops.object.camera_shake_add()`) for layering empirically captured handheld camera-shake animations onto 3D shots."
     },
     "editorial": {
       "status": "reviewed",
@@ -126,7 +126,37 @@ Enable the add-on and select a camera. Click the plus button in the Camera Shaki
         "title": "Camera panel and operators",
         "url": "https://github.com/EatTheFuture/camera_shakify/blob/a59d9f91dd899dd5e8539dec1e7d5d2c69516920/__init__.py"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "3d-graphics-spatial",
+      "interfaces": [
+        "blender-addon",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "handheld-camera-shake-simulation",
+        "multi-layer-shake-influence-blending",
+        "bpy-automated-shot-variation"
+      ],
+      "inputs": [
+        "3d-mesh-scene",
+        "source-code"
+      ],
+      "outputs": [
+        "3d-mesh-scene",
+        "video"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows",
+        "cross-platform"
+      ],
+      "callable_entrypoint": "bpy.ops.object.camera_shake_add()",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "EatTheFuture/camera_shakify",

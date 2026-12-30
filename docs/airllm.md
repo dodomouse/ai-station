@@ -92,8 +92,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDOJueYYw",
     "category": "ai",
     "summary": {
-      "zh-CN": "通过逐层加载和卸载模型权重降低大语言模型的显存需求，并提供部分模型的流式 LoRA 训练接口。",
-      "en": "Reduce LLM VRAM demand by loading and offloading weights layer by layer, with streamed LoRA training interfaces for selected models."
+      "zh-CN": "基于 PyTorch 与 Apple Silicon MLX 的 Python 推理库（AutoModel），逐层流式加载权重以降低显存占用，含流式 LoRA 示例。",
+      "en": "Python/PyTorch (and Apple Silicon MLX) inference library (`AutoModel`) that splits and streams LLM weights layer by layer to cut VRAM usage, with streamed LoRA examples."
     },
     "editorial": {
       "status": "reviewed",
@@ -161,6 +161,37 @@ This review checked official documentation, license text and maintenance changes
       "source_url": "https://github.com/trending/jupyter-notebook?since=monthly",
       "selection_threshold": 1000,
       "ranking_scope": "Selected GitHub Trending language and overall charts; not a global growth ranking."
+    },
+    "ai_profile": {
+      "subdomain": "llm-inference-serving",
+      "interfaces": [
+        "python-sdk"
+      ],
+      "capabilities": [
+        "layer-wise-weight-sharding-inference",
+        "low-vram-disk-offloading",
+        "block-wise-weight-compression",
+        "streamed-lora-adapter-training"
+      ],
+      "inputs": [
+        "model-weights",
+        "text"
+      ],
+      "outputs": [
+        "text",
+        "model-weights"
+      ],
+      "platforms": [
+        "linux",
+        "windows",
+        "macos",
+        "apple-silicon",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": "AutoModel",
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

@@ -126,8 +126,8 @@ Reviewed against public articles and official GitHub documentation; upstream sof
     "repo_node_id": "R_kgDOV7QhCQ",
     "category": "ai",
     "summary": {
-      "zh-CN": "用纯 x86-64 汇编实现大模型推理与小模型训练，零 libc、零运行时依赖。",
-      "en": "LLM inference and small-model training in pure x86-64 assembly, with zero libc and zero runtime dependencies."
+      "zh-CN": "纯 x86-64 汇编大模型推理与 Mini-GPT 训练实现（含 asm-llm 静态 ELF 与裸机镜像），零依赖运行 Qwen3-0.6B。",
+      "en": "Pure x86-64 NASM assembly LLM runtime and Mini-GPT trainer (asm-llm CLI and bootable bare-metal OS) running Qwen3-0.6B with zero libc or Python dependencies."
     },
     "editorial": {
       "status": "reviewed",
@@ -167,7 +167,36 @@ Reviewed against public articles and official GitHub documentation; upstream sof
         "title": "Discovery article",
         "url": "https://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&mid=2247538941&idx=1&sn=6c04462ac32a533255973dcb78036af3&chksm=f9a28b34ced50222ef78da88436873f703781bbe9850faf73fb86597063f5adfbb903ef2bdf7"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "llm-inference-serving",
+      "interfaces": [
+        "cli"
+      ],
+      "capabilities": [
+        "x86-64-assembly-llm-inference",
+        "zero-dependency-static-elf",
+        "bare-metal-bootable-llm",
+        "mini-gpt-tui-training",
+        "asmbin-weight-conversion"
+      ],
+      "inputs": [
+        "model-weights",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "text",
+        "model-weights"
+      ],
+      "platforms": [
+        "linux"
+      ],
+      "callable_entrypoint": "./build/asm-llm -m models/qwen3-0.6b-q8_0.asmbin --chat -t 16",
+      "constraints": [
+        "linux-only",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "alesha-pro/llm.asm",

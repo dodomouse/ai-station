@@ -92,8 +92,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDOIAstBQ",
     "category": "media",
     "summary": {
-      "zh-CN": "将音频转写为文本的多语言语音识别模型与工具，支持语言检测和将语音翻译为英语。",
-      "en": "A multilingual speech-recognition model and toolkit for transcription, language detection and speech translation into English."
+      "zh-CN": "OpenAI 开源的多语言语音识别模型，提供 whisper CLI 与 Python 接口及 MIT 权重，支持本地音频转写、语种识别与译成英文。",
+      "en": "OpenAI MIT-licensed whisper CLI and Python SDK (load_model, transcribe) for local multilingual speech transcription, language detection, and translation into English."
     },
     "editorial": {
       "status": "reviewed",
@@ -161,6 +161,36 @@ This review checked official documentation, license text and maintenance changes
       "source_url": "https://github.com/trending/python?since=monthly&spoken_language_code=en",
       "selection_threshold": 1000,
       "ranking_scope": "Selected GitHub Trending language and overall charts; not a global growth ranking."
+    },
+    "ai_profile": {
+      "subdomain": "asr-audio-music",
+      "interfaces": [
+        "cli",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "multilingual-speech-transcription",
+        "spoken-language-detection",
+        "speech-to-english-translation",
+        "local-pytorch-asr-inference"
+      ],
+      "inputs": [
+        "audio",
+        "model-weights"
+      ],
+      "outputs": [
+        "text",
+        "subtitle-srt",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": "whisper",
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

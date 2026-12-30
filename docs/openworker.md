@@ -128,8 +128,8 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
     "repo_node_id": "R_kgDOTdnv7w",
     "category": "ai",
     "summary": {
-      "zh-CN": "本地运行的桌面 AI 助手，附带用于构建智能体应用的 Harness SDK 与审批/沙箱治理。",
-      "en": "A local-first desktop AI coworker with a harness SDK and approval/sandbox governance."
+      "zh-CN": "本地优先的桌面 AI 办公助手与 TypeScript/Rust 智能体 SDK，支持本地或云模型、MCP 连接器、分级人工审批治理与命令沙箱。",
+      "en": "Local-first desktop AI coworker app and TypeScript/Rust Harness SDK combining Ollama/cloud models, MCP connectors, approval governance, and command sandboxing."
     },
     "editorial": {
       "status": "reviewed",
@@ -169,7 +169,42 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
         "title": "GitHub Trending daily",
         "url": "https://github.com/trending?since=daily"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "ai-chat-workspaces",
+      "interfaces": [
+        "desktop-app",
+        "js-ts-sdk"
+      ],
+      "capabilities": [
+        "local-first-desktop-ai-coworker",
+        "progressive-approval-governance",
+        "sandboxed-file-command-execution",
+        "mcp-workspace-connectors",
+        "typescript-rust-agent-harness-sdk"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "markdown",
+        "source-code",
+        "office-doc-ppt-xlsx"
+      ],
+      "outputs": [
+        "markdown",
+        "office-doc-ppt-xlsx",
+        "text"
+      ],
+      "platforms": [
+        "macos",
+        "apple-silicon",
+        "windows",
+        "linux"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "andrewyng/openworker",

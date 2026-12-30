@@ -131,6 +131,38 @@ Discovery uses a third-party WeChat article index; the original article body was
         "https://github.com/rehan-remade/universal-modder/commit/0d65ff96d3d519263355366adf0899acd5cb76bf",
         "https://github.com/rehan-remade/universal-modder/blob/3c4ac6c38e411b8c543bce217eae197039516bfc/LICENSE"
       ]
+    },
+    "ai_profile": {
+      "subdomain": "3d-graphics-spatial",
+      "interfaces": [
+        "cli",
+        "agent-skill"
+      ],
+      "capabilities": [
+        "game-engine-mod-discovery",
+        "game-asset-conversion-pipeline",
+        "in-game-mod-validation",
+        "modding-knowledge-base-sync"
+      ],
+      "inputs": [
+        "firmware-binary",
+        "3d-mesh-scene",
+        "image",
+        "audio"
+      ],
+      "outputs": [
+        "3d-mesh-scene",
+        "image",
+        "audio",
+        "source-code"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

@@ -126,8 +126,8 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
     "repo_node_id": "R_kgDOSt4eIQ",
     "category": "ai",
     "summary": {
-      "zh-CN": "开源编码智能体运行时，提供终端 TUI、无头 CLI、TypeScript/Python SDK、ACP 服务与 Bunny 多工作流协调器，帮助 AI 在终端、CI 和编辑器中完成编码任务。",
-      "en": "Open-source agentic coding runtime with terminal TUI, headless CLI, TypeScript/Python SDKs, an ACP server, and the Bunny multi-workline coordinator for coding tasks in terminals, CI, and editors."
+      "zh-CN": "开源编码智能体运行时，提供 mcode 终端 TUI、无头 CLI、TS/Python SDK 与 ACP 服务，支持程序化工具调用与多工作流协调。",
+      "en": "Open-source agentic coding runtime (mcode TUI, headless CLI, TS/Python SDKs, and ACP server) featuring WASM programmatic tool calling and multi-workline coordination."
     },
     "editorial": {
       "status": "reviewed",
@@ -167,7 +167,44 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
         "title": "GitHub Trending daily",
         "url": "https://github.com/trending?since=daily"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "coding-agents-ide",
+      "interfaces": [
+        "cli",
+        "js-ts-sdk",
+        "python-sdk",
+        "desktop-app"
+      ],
+      "capabilities": [
+        "terminal-and-headless-coding-agent",
+        "quickjs-programmatic-tool-calling",
+        "automated-diff-code-review",
+        "multi-workline-task-coordination",
+        "token-budget-context-compaction"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "source-code",
+        "git-diff",
+        "image"
+      ],
+      "outputs": [
+        "source-code",
+        "git-diff",
+        "text",
+        "markdown"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "callable_entrypoint": "mcode exec",
+      "constraints": [
+        "requires-api-key"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "MiniMax-AI/minimax-code",

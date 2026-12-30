@@ -1,4 +1,4 @@
-# dsh-superagent 研究原型
+# dsh-superagent Prototype
 
 [English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
@@ -98,8 +98,6 @@ GitHub：[deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/d
 - README 会更新。采用工具前复核平台、接口、额度、收费和许可。
 - 问法匹配属于用途归纳，不证明用户已使用项目，也不证明项目效果。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/010_deepseek-ai-dsh-superagent-prototype.md`。
-
 ## English
 
 Research code for an agent that monitors one GitHub repository and optionally Feishu, then works on authorized tasks.
@@ -146,7 +144,7 @@ GitHub metadata was fetched at 2026-11-15T10:48:14.655Z. [Shared metadata](#revi
   "metadata": {
     "schema_version": 1,
     "id": "dsh-superagent-prototype",
-    "name": "dsh-superagent 研究原型",
+    "name": "dsh-superagent Prototype",
     "repository": "deepseek-ai/dsh-superagent-prototype",
     "repo_node_id": "R_kgDOVd9sjw",
     "category": "ai",
@@ -168,8 +166,8 @@ GitHub metadata was fetched at 2026-11-15T10:48:14.655Z. [Shared metadata](#revi
       ]
     },
     "summary": {
-      "zh-CN": "面向单个 GitHub 仓库的主动编码智能体研究原型。监听 GitHub 和可选飞书消息，按授权创建并执行工作项。",
-      "en": "Research code for an agent that monitors one GitHub repository and optionally Feishu, then works on authorized tasks."
+      "zh-CN": "基于 DeepSeek Harness 的单 GitHub 仓库主动编码智能体研究原型与 Web 人工面板，监听 GitHub/飞书请求并在隔离会话目录中执行授权工作项。",
+      "en": "DeepSeek Harness single-repo proactive coding-agent research prototype and web human-triage panel monitoring GitHub (and optional Feishu) events to run isolated work items."
     },
     "use_cases": {
       "zh-CN": [
@@ -251,6 +249,39 @@ GitHub metadata was fetched at 2026-11-15T10:48:14.655Z. [Shared metadata](#revi
       "pending_reasons": [],
       "english_scope": "editorial_digest",
       "source_card_preserved": true
+    },
+    "ai_profile": {
+      "subdomain": "coding-agents-ide",
+      "interfaces": [
+        "web-ui",
+        "http-api"
+      ],
+      "capabilities": [
+        "github-and-feishu-event-work-item-trigger",
+        "policy-authorized-proactive-agent-dispatch",
+        "isolated-directory-coding-session-execution",
+        "human-triage-web-dashboard"
+      ],
+      "inputs": [
+        "source-code",
+        "git-diff",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "source-code",
+        "git-diff",
+        "markdown"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key",
+        "online-service-dependent"
+      ]
     }
   },
   "snapshot": {

@@ -85,8 +85,8 @@ Run `pip install -e ".[dev]"` in the source directory, then `python examples/tut
     "repo_node_id": "R_kgDOKnOxWA",
     "category": "ai",
     "summary": {
-      "zh-CN": "用 Python 模拟机器人与刚体、布料及流体的交互，生成运动和传感器数据。",
-      "en": "Simulates robots interacting with rigid bodies, cloth and fluids in Python to produce motion and sensor data."
+      "zh-CN": "基于 Python 的具身智能与多物理求解器仿真引擎，支持刚体、布料与流体交互、批量并行环境，以及深度相机、激光雷达与触觉传感器模拟。",
+      "en": "Python physics and embodied-AI simulator combining rigid-body, cloth, and fluid solvers with batched robot environments and simulated depth, lidar, and tactile sensors."
     },
     "editorial": {
       "status": "reviewed",
@@ -126,7 +126,40 @@ Run `pip install -e ".[dev]"` in the source directory, then `python examples/tut
         "title": "Robot control example",
         "url": "https://github.com/Genesis-Embodied-AI/genesis-world/blob/4fd12e8d9eab9045bdd16d2df628e204b01bfef2/examples/tutorials/control_your_robot.py"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "robotics-simulation-control",
+      "interfaces": [
+        "python-sdk"
+      ],
+      "capabilities": [
+        "multi-solver-physics-simulation",
+        "rigid-cloth-fluid-dynamics",
+        "batched-robot-environments",
+        "simulated-depth-lidar-tactile-sensors",
+        "joint-force-control-inspection"
+      ],
+      "inputs": [
+        "source-code",
+        "3d-mesh-scene"
+      ],
+      "outputs": [
+        "sensor-telemetry",
+        "3d-mesh-scene",
+        "image"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": "python examples/tutorials/control_your_robot.py",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "Genesis-Embodied-AI/genesis-world",

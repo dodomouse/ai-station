@@ -60,8 +60,8 @@ Discovery uses a third-party WeChat article index; the original article body was
     "repo_node_id": "R_kgDOVevQxw",
     "category": "development",
     "summary": {
-      "zh-CN": "把技术栈描述转换为带服务图标和连线的架构图，支持 SVG、HTML、PNG 和明暗主题，适合项目说明与设计文档。",
-      "en": "Turns stack descriptions into architecture diagrams with service icons and connections, exporting SVG, HTML and PNG in light or dark themes for project documentation."
+      "zh-CN": "面向编码助手的架构图生成技能与 Python 工具，将技术栈描述转换为带服务图标和连线的明暗主题 SVG、HTML 与 PNG 架构图。",
+      "en": "Coding-agent skill and Python diagram generator turning tech-stack descriptions into service-icon architecture diagrams exported as light or dark SVG, HTML, and PNG."
     },
     "editorial": {
       "status": "reviewed",
@@ -139,6 +139,36 @@ Discovery uses a third-party WeChat article index; the original article body was
         "https://raw.githubusercontent.com/caru-ini/stack-diagram/main/README.md",
         "https://github.com/caru-ini/stack-diagram/releases/tag/v0.6.0",
         "https://github.com/caru-ini/stack-diagram/blob/9175bde8449cc8f5390d6eb72ecc2e1f5bfe21f3/LICENSE"
+      ]
+    },
+    "ai_profile": {
+      "subdomain": "diagrams-visualization",
+      "interfaces": [
+        "agent-skill",
+        "cli"
+      ],
+      "capabilities": [
+        "tech-stack-architecture-diagrams",
+        "service-icon-graph-layout",
+        "svg-html-png-diagram-export",
+        "light-dark-theme-rendering"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "text",
+        "json-yaml"
+      ],
+      "outputs": [
+        "svg-diagram",
+        "html-css",
+        "image"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "online-service-dependent"
       ]
     }
   },

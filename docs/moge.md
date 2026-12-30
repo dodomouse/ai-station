@@ -85,8 +85,8 @@ Install with `pip install git+https://github.com/microsoft/MoGe.git`. Run `moge 
     "repo_node_id": "R_kgDOM11vRQ",
     "category": "media",
     "summary": {
-      "zh-CN": "从单张照片估计深度、表面法线和相机视场角，可导出 GLB 或 PLY。",
-      "en": "Estimates depth, surface normals and field of view from one image and exports GLB or PLY."
+      "zh-CN": "微软开源的单目三维几何估计 CLI 与 PyTorch 库（moge infer），从单张照片预测逐像素深度图、表面法线与相机视场角并导出 GLB 或 PLY。",
+      "en": "Microsoft's PyTorch monocular 3D geometry CLI and library (moge infer) estimating per-pixel depth, surface normals, and camera FOV from one photo with GLB/PLY export."
     },
     "editorial": {
       "status": "reviewed",
@@ -126,7 +126,39 @@ Install with `pip install git+https://github.com/microsoft/MoGe.git`. Run `moge 
         "title": "Inference CLI",
         "url": "https://github.com/microsoft/MoGe/blob/7ff472ddecc2f05fa2efc5396337b3e0de5f7247/moge/scripts/infer.py"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "3d-graphics-spatial",
+      "interfaces": [
+        "cli",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "monocular-depth-normal-estimation",
+        "camera-fov-estimation",
+        "single-image-to-glb-mesh",
+        "point-cloud-ply-export"
+      ],
+      "inputs": [
+        "image"
+      ],
+      "outputs": [
+        "3d-mesh-scene",
+        "point-cloud",
+        "image"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": "moge infer -i frame.jpg --version v2 -o out --maps --glb",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "microsoft/MoGe",

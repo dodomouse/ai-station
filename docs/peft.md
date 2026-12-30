@@ -114,8 +114,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOIf9iDA",
     "category": "ai",
     "summary": {
-      "zh-CN": "通过训练部分参数适配预训练模型的库。",
-      "en": "A library for adapting pretrained models by training a subset of parameters."
+      "zh-CN": "Hugging Face 参数高效微调 Python 库，提供 LoRA、提示学习与量化适配器训练，无缝集成 Transformers 与 Diffusers。",
+      "en": "Hugging Face Python SDK for parameter-efficient fine-tuning (LoRA, HRA, prompt tuning, and quantized adapters) across Transformers, Diffusers, and Accelerate models."
     },
     "editorial": {
       "status": "reviewed",
@@ -159,7 +159,39 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "Adapter concepts",
         "url": "https://huggingface.co/docs/peft/en/conceptual_guides/adapter"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "llm-training-quantization",
+      "interfaces": [
+        "python-sdk"
+      ],
+      "capabilities": [
+        "lora-parameter-efficient-finetuning",
+        "quantized-base-model-adaptation",
+        "prompt-and-prefix-tuning",
+        "lightweight-adapter-checkpointing",
+        "transformers-diffusers-integration"
+      ],
+      "inputs": [
+        "model-weights",
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "model-weights"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "huggingface/peft",

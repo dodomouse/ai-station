@@ -59,8 +59,8 @@ Discovery uses a third-party WeChat article index; the original article body was
     "repo_node_id": "R_kgDOVBqNYQ",
     "category": "development",
     "summary": {
-      "zh-CN": "将《塞尔达传说：织梦岛》Switch 版本重编译为桌面或移动端原生程序，提供图形、输入和平台兼容代码。",
-      "en": "Recompiles the Switch edition of Link's Awakening into native desktop or mobile programs with graphics, input and platform compatibility code."
+      "zh-CN": "静态重编译工具与跨平台运行层，将自备《塞尔达传说：织梦岛》Switch 版重编译为 Windows、Linux、Apple Silicon 与移动端原生应用。",
+      "en": "Static recompilation runtime translating user-supplied Switch Link's Awakening binaries into native Windows, Linux, Apple Silicon macOS, Android, and iOS executables."
     },
     "editorial": {
       "status": "reviewed",
@@ -129,6 +129,39 @@ Discovery uses a third-party WeChat article index; the original article body was
         "https://raw.githubusercontent.com/peiikai/LASRecomp/main/README.md",
         "https://github.com/peiikai/LASRecomp/releases/tag/beta_6",
         "https://github.com/peiikai/LASRecomp/blob/33784c2ad6ce7f802eb4b78139fb578633e60aa4/LICENSE"
+      ]
+    },
+    "ai_profile": {
+      "subdomain": "api-sdk-protocols",
+      "interfaces": [
+        "desktop-app",
+        "mobile-app",
+        "cli"
+      ],
+      "capabilities": [
+        "static-binary-recompilation",
+        "cross-platform-vulkan-metal-rendering",
+        "controller-and-touch-input-layer",
+        "native-desktop-mobile-porting"
+      ],
+      "inputs": [
+        "firmware-binary"
+      ],
+      "outputs": [
+        "firmware-binary",
+        "desktop-screen"
+      ],
+      "platforms": [
+        "windows",
+        "linux",
+        "macos",
+        "apple-silicon",
+        "android",
+        "ios"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
       ]
     }
   },

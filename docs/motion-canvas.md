@@ -117,8 +117,8 @@ Reviewed against official GitHub documentation and repository source; upstream s
     "repo_node_id": "R_kgDOHw0mqg",
     "category": "media",
     "summary": {
-      "zh-CN": "开源 TypeScript 生成器驱动的 2D 矢量程序化动画库与实时编辑器，支持配音同步动态图形制作。",
-      "en": "Open-source TypeScript generator-based 2D vector programmatic animation library and real-time editor for audio-synced motion graphics."
+      "zh-CN": "开源 TypeScript 生成器驱动的 2D 矢量程序化动画库与实时可视化编辑器，支持配音同步动态图形制作与视频导出。",
+      "en": "Open-source TypeScript generator-based 2D vector programmatic animation library and real-time Vite editor for audio-synced motion graphics and explainer videos."
     },
     "editorial": {
       "status": "reviewed",
@@ -158,7 +158,42 @@ Reviewed against official GitHub documentation and repository source; upstream s
         "title": "Quickstart Guide",
         "url": "https://motion-canvas.io/docs/quickstart"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "video-animation-engines",
+      "interfaces": [
+        "js-ts-sdk",
+        "web-ui",
+        "cli"
+      ],
+      "capabilities": [
+        "typescript-generator-2d-animation",
+        "audio-synced-timeline-editing",
+        "vite-live-preview-studio",
+        "image-sequence-ffmpeg-export"
+      ],
+      "inputs": [
+        "source-code",
+        "audio",
+        "image"
+      ],
+      "outputs": [
+        "video",
+        "image"
+      ],
+      "platforms": [
+        "cross-platform",
+        "browser",
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "callable_entrypoint": "npm init @motion-canvas@latest",
+      "constraints": [
+        "requires-browser-runtime",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "motion-canvas/motion-canvas",

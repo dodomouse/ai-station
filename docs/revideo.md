@@ -166,7 +166,41 @@ Reviewed against official GitHub documentation and API snapshots; upstream softw
         "title": "Issue #402",
         "url": "https://github.com/midrender/revideo/issues/402"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "video-animation-engines",
+      "interfaces": [
+        "js-ts-sdk",
+        "cli",
+        "web-ui"
+      ],
+      "capabilities": [
+        "typescript-generator-video-scenes",
+        "headless-mp4-gif-rendering",
+        "audio-synced-animation",
+        "react-player-live-preview"
+      ],
+      "inputs": [
+        "source-code",
+        "audio",
+        "video",
+        "image"
+      ],
+      "outputs": [
+        "video",
+        "image"
+      ],
+      "platforms": [
+        "cross-platform",
+        "docker",
+        "browser"
+      ],
+      "callable_entrypoint": "renderVideo()",
+      "constraints": [
+        "requires-browser-runtime",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "midrender/revideo",

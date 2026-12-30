@@ -1,4 +1,4 @@
-# TimesFM（开源代码与 ≤2.5 权重）
+# TimesFM
 
 [English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
@@ -54,13 +54,13 @@ Discovery uses an author-attributed public repost with corroborated repository l
   "metadata": {
     "schema_version": 1,
     "id": "timesfm",
-    "name": "TimesFM（开源代码与 ≤2.5 权重）",
+    "name": "TimesFM",
     "repository": "google-research/timesfm",
     "repo_node_id": "R_kgDOL1Au9w",
     "category": "ai",
     "summary": {
-      "zh-CN": "Google Research 的时间序列预测代码库，提供预训练模型调用、分位数预测和协变量支持；本词条收录 Apache-2.0 源代码及 2.5 或更早的开源权重。",
-      "en": "Google Research's time-series forecasting codebase provides pretrained-model inference, quantile forecasts and covariate support. This entry covers Apache-2.0 source code and open weights through version 2.5."
+      "zh-CN": "Google Research 时间序列预测库（PyTorch/Flax/MLX），支持分位数预测与协变量，涵盖 Apache-2.0 代码及 ≤2.5 权重。",
+      "en": "Google Research Python time-series forecasting SDK (PyTorch/Flax/MLX) for pretrained quantile and covariate forecasts, covering Apache-2.0 code and <=2.5 open weights."
     },
     "editorial": {
       "status": "reviewed",
@@ -131,6 +131,41 @@ Discovery uses an author-attributed public repost with corroborated repository l
         "https://raw.githubusercontent.com/google-research/timesfm/master/README.md",
         "https://github.com/google-research/timesfm/commit/c22c05b60a9dac9e46d629f618fdbe259fd522dd",
         "https://github.com/google-research/timesfm/blob/918df02c9d366b2145bc5876135fa2131d3ed2a6/LICENSE"
+      ]
+    },
+    "aliases": {
+      "zh-CN": [
+        "TimesFM（开源代码与 ≤2.5 权重）"
+      ],
+      "en": []
+    },
+    "ai_profile": {
+      "subdomain": "databases-search-analytics",
+      "interfaces": [
+        "python-sdk"
+      ],
+      "capabilities": [
+        "pretrained-time-series-forecasting",
+        "quantile-uncertainty-forecasting",
+        "covariate-conditioned-prediction",
+        "pytorch-flax-mlx-inference"
+      ],
+      "inputs": [
+        "sql-tabular-data",
+        "model-weights"
+      ],
+      "outputs": [
+        "sql-tabular-data"
+      ],
+      "platforms": [
+        "cross-platform",
+        "cuda-gpu",
+        "apple-silicon"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable",
+        "non-commercial-license"
       ]
     }
   },

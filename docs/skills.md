@@ -1,4 +1,4 @@
-# Skills For Real Engineers（Matt Pocock）
+# Skills For Real Engineers
 
 [English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
@@ -102,8 +102,6 @@ GitHub：[mattpocock/skills](https://github.com/mattpocock/skills)
 - README 会更新。采用工具前复核平台、接口、额度、收费和许可。
 - 问法匹配属于用途归纳，不证明用户已使用项目，也不证明项目效果。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/017_mattpocock-skills.md`。
-
 ## English
 
 Composable coding-assistant skills for requirements, architecture, implementation, review and refactoring.
@@ -151,7 +149,7 @@ GitHub metadata was fetched at 2026-11-15T10:48:15.523Z. [Shared metadata](#revi
   "metadata": {
     "schema_version": 1,
     "id": "skills",
-    "name": "Skills For Real Engineers（Matt Pocock）",
+    "name": "Skills For Real Engineers",
     "repository": "mattpocock/skills",
     "repo_node_id": "R_kgDORHkddg",
     "category": "development",
@@ -171,8 +169,8 @@ GitHub metadata was fetched at 2026-11-15T10:48:15.523Z. [Shared metadata](#revi
       ]
     },
     "summary": {
-      "zh-CN": "面向编程智能体的工程技能集合。覆盖需求澄清、架构决策、测试驱动开发、重构和任务组织。",
-      "en": "Composable coding-assistant skills for requirements, architecture, implementation, review and refactoring."
+      "zh-CN": "面向编程智能体的工程技能集合，覆盖需求访谈、领域架构建模、规格拆解、测试驱动开发、故障诊断与代码审查。",
+      "en": "Composable coding-assistant skills for requirements interviews, domain modeling, spec-to-ticket decomposition, TDD implementation, debugging, and code review."
     },
     "use_cases": {
       "zh-CN": [
@@ -255,6 +253,33 @@ GitHub metadata was fetched at 2026-11-15T10:48:15.523Z. [Shared metadata](#revi
       "pending_reasons": [],
       "english_scope": "editorial_digest",
       "source_card_preserved": true
+    },
+    "ai_profile": {
+      "subdomain": "agent-skills-prompts",
+      "interfaces": [
+        "agent-skill"
+      ],
+      "capabilities": [
+        "requirements-interview-adr",
+        "domain-architecture-modeling",
+        "spec-to-ticket-decomposition",
+        "tdd-red-green-refactor",
+        "systematic-bug-diagnosis"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "source-code",
+        "markdown"
+      ],
+      "outputs": [
+        "markdown",
+        "source-code"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": []
     }
   },
   "snapshot": {

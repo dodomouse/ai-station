@@ -161,6 +161,43 @@ This review checked official documentation, license text and maintenance changes
       "source_url": "https://github.com/trending/python?since=monthly",
       "selection_threshold": 1000,
       "ranking_scope": "Selected GitHub Trending language and overall charts; not a global growth ranking."
+    },
+    "ai_profile": {
+      "subdomain": "llm-inference-serving",
+      "interfaces": [
+        "python-sdk",
+        "http-api",
+        "cli",
+        "docker-service"
+      ],
+      "capabilities": [
+        "pagedattention-kv-cache-serving",
+        "continuous-request-batching",
+        "openai-compatible-model-api",
+        "distributed-multimodal-inference",
+        "quantized-model-execution"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "image",
+        "video",
+        "model-weights"
+      ],
+      "outputs": [
+        "text",
+        "json-yaml",
+        "vector-embedding"
+      ],
+      "platforms": [
+        "linux",
+        "cuda-gpu",
+        "docker"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-gpu",
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

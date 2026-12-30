@@ -122,8 +122,8 @@ Reviewed against public articles and official GitHub documentation; upstream sof
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkxMjE5NTM5NzI=",
     "category": "ai",
     "summary": {
-      "zh-CN": "面向边缘与端侧 AI 的开源微内核操作系统，提供 CUDA 兼容的 KUDA 计算层与端侧量化大模型推理能力。",
-      "en": "Open-source microkernel operating system for edge and on-device AI, with a CUDA-compatible compute layer and quantized LLM inference."
+      "zh-CN": "面向边缘与端侧 AI 的自研微内核操作系统，内置兼容 CUDA 驱动接口的 KUDA 计算层、kudacc 编译器与量化大模型本地推理服务。",
+      "en": "Microkernel OS for edge AI with a CUDA-compatible KUDA compute layer, kudacc compiler, and on-device quantized LLM inference via an OpenAI-compatible HTTP subset."
     },
     "editorial": {
       "status": "reviewed",
@@ -163,7 +163,40 @@ Reviewed against public articles and official GitHub documentation; upstream sof
         "title": "Discovery article",
         "url": "https://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&mid=2247539226&idx=1&sn=1cbcba55d4b161348169504c2f52c978&chksm=f9a289d3ced500c5b04ce3fea18fe9373f7ea3953904730e057c998c5e3db59bba3bc6a0d0a6"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "llm-inference-serving",
+      "interfaces": [
+        "c-cpp-sdk",
+        "cli",
+        "http-api"
+      ],
+      "capabilities": [
+        "microkernel-edge-os",
+        "cuda-compatible-kuda-runtime",
+        "on-device-quantized-llm-inference",
+        "openai-compatible-serving",
+        "device-kernel-compilation"
+      ],
+      "inputs": [
+        "source-code",
+        "model-weights",
+        "text"
+      ],
+      "outputs": [
+        "firmware-binary",
+        "text",
+        "json-yaml"
+      ],
+      "platforms": [
+        "embedded-mcu",
+        "cross-platform"
+      ],
+      "callable_entrypoint": "make && make run",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "MisaZhu/ewokos",

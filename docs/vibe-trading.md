@@ -122,8 +122,8 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
     "repo_node_id": "R_kgDOR2y1_A",
     "category": "data",
     "summary": {
-      "zh-CN": "个人交易智能体，以对话与 CLI 驱动投研、因子与回测、模拟盘/影子账户、组合管理及多智能体研究工作流。",
-      "en": "A personal trading agent that drives research, factor and backtest workflows, paper and shadow accounts, portfolio management, and multi-agent Desk research via chat and CLI."
+      "zh-CN": "提供网页对话、CLI、REST API 与 MCP 的个人交易智能体，驱动行情图表、因子与滑点回测、模拟盘/影子账户及多智能体投研。",
+      "en": "Personal trading agent with web chat, CLI, REST API, and MCP tools for price charting, factor/cost backtesting, paper/shadow accounts, and multi-agent Desk research."
     },
     "editorial": {
       "status": "reviewed",
@@ -163,7 +163,42 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
         "title": "GitHub Trending daily",
         "url": "https://github.com/trending?since=daily"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "finance-quant-research",
+      "interfaces": [
+        "cli",
+        "web-ui",
+        "http-api",
+        "mcp-server"
+      ],
+      "capabilities": [
+        "conversational-quant-backtesting",
+        "factor-slippage-cost-analysis",
+        "paper-and-shadow-portfolio-tracking",
+        "multi-agent-desk-research",
+        "persistent-investment-thesis-memory"
+      ],
+      "inputs": [
+        "sql-tabular-data",
+        "natural-language-prompt",
+        "text"
+      ],
+      "outputs": [
+        "markdown",
+        "pdf-document",
+        "sql-tabular-data",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": "vibe-trading connector list --evidence",
+      "constraints": [
+        "requires-api-key",
+        "online-service-dependent"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "HKUDS/Vibe-Trading",

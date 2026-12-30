@@ -69,8 +69,8 @@ The GitHub snapshot on 2026-12-25 recorded 26,376 stars, meeting the total-star 
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkyODY1MDAxMDE=",
     "category": "media",
     "summary": {
-      "zh-CN": "用分割模型批量移除图片背景，输出透明图片或前景蒙版。",
-      "en": "Remove backgrounds in batches with segmentation models and export transparent images or foreground masks."
+      "zh-CN": "提供 CLI、Python 库与 HTTP 服务的图像抠图工具，基于分割模型批量移除背景、监控目录并导出透明图或前景蒙版。",
+      "en": "CLI, Python library, and HTTP service using ONNX segmentation models to batch-remove image backgrounds, watch folders, and export transparent PNGs or foreground masks."
     },
     "editorial": {
       "status": "reviewed",
@@ -110,7 +110,35 @@ The GitHub snapshot on 2026-12-25 recorded 26,376 stars, meeting the total-star 
         "title": "仓库数据 / Repository metadata",
         "url": "https://api.github.com/repos/danielgatis/rembg"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "image-generation-vision",
+      "interfaces": [
+        "cli",
+        "python-sdk",
+        "http-api"
+      ],
+      "capabilities": [
+        "image-background-removal",
+        "foreground-alpha-mask-export",
+        "batch-folder-watch-processing",
+        "local-onnx-segmentation"
+      ],
+      "inputs": [
+        "image"
+      ],
+      "outputs": [
+        "image"
+      ],
+      "platforms": [
+        "cross-platform",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": "rembg i",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "danielgatis/rembg",

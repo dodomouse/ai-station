@@ -121,8 +121,8 @@ The [GitHub API](https://api.github.com/repos/k2-fsa/sherpa-onnx) recorded 16874
     "repo_node_id": "R_kgDOH6w6Yw",
     "category": "media",
     "summary": {
-      "zh-CN": "用本地 ONNX 模型合成中英文旁白，支持语音识别、说话人分离和强制对齐。",
-      "en": "Generate Mandarin or English narration with local ONNX models, transcribe speech, identify speaker turns and align transcripts."
+      "zh-CN": "基于本地 ONNX 模型的跨平台语音工具包，提供 Python/C++ 接口与离线脚本，支持中英文语音合成、语音识别、说话人分离与强制对齐。",
+      "en": "Offline ONNX speech toolkit with Python/C++ SDKs and CLI scripts for local Mandarin and English TTS, speech recognition, speaker diarization, and forced alignment."
     },
     "editorial": {
       "status": "reviewed",
@@ -166,7 +166,43 @@ The [GitHub API](https://api.github.com/repos/k2-fsa/sherpa-onnx) recorded 16874
         "title": "TTS models",
         "url": "https://github.com/k2-fsa/sherpa-onnx/releases/tag/tts-models"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "tts-speech-voice",
+      "interfaces": [
+        "python-sdk",
+        "c-cpp-sdk",
+        "cli"
+      ],
+      "capabilities": [
+        "offline-onnx-tts-synthesis",
+        "local-speech-recognition",
+        "speaker-diarization",
+        "transcript-forced-alignment"
+      ],
+      "inputs": [
+        "text",
+        "audio",
+        "model-weights"
+      ],
+      "outputs": [
+        "audio",
+        "text",
+        "subtitle-srt"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows",
+        "android",
+        "ios"
+      ],
+      "callable_entrypoint": "python3 offline-tts.py",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "k2-fsa/sherpa-onnx",

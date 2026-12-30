@@ -60,8 +60,8 @@ Discovery uses a third-party WeChat article index; the original article body was
     "repo_node_id": "R_kgDOMI8ZRg",
     "category": "development",
     "summary": {
-      "zh-CN": "基于 Rust GPUI 的桌面界面组件库，提供表格、编辑器、布局、可访问性支持与可选 JavaScript 宿主。",
-      "en": "A Rust GPUI desktop component library with tables, editors, layouts, accessibility support and an optional JavaScript host."
+      "zh-CN": "跨平台 Rust GPUI 桌面界面组件库（含可选 JavaScript 宿主），提供表格、编辑器、导航布局、RTL 与无障碍访问组件。",
+      "en": "Cross-platform Rust GPUI desktop UI component crate with optional JavaScript hosting, providing tables, editors, navigation, RTL layouts, and accessibility primitives."
     },
     "editorial": {
       "status": "reviewed",
@@ -147,6 +147,35 @@ Discovery uses a third-party WeChat article index; the original article body was
         "https://raw.githubusercontent.com/longbridge/gpui-kit/main/README.md",
         "https://github.com/longbridge/gpui-kit/releases/tag/v0.10.0",
         "https://github.com/longbridge/gpui-kit/blob/70a70565b6d037e41fecfe1a65645ff29cfa368d/LICENSE-APACHE"
+      ]
+    },
+    "ai_profile": {
+      "subdomain": "ui-frontend-design",
+      "interfaces": [
+        "rust-crate",
+        "js-ts-sdk"
+      ],
+      "capabilities": [
+        "rust-gpui-desktop-components",
+        "data-table-and-editor-widgets",
+        "accessible-rtl-layout-primitives",
+        "optional-javascript-ui-host"
+      ],
+      "inputs": [
+        "source-code"
+      ],
+      "outputs": [
+        "desktop-screen"
+      ],
+      "platforms": [
+        "cross-platform",
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
       ]
     }
   },

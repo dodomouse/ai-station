@@ -183,6 +183,35 @@ This review checked official documentation, license text and maintenance changes
       "source_pages": [
         4
       ]
+    },
+    "ai_profile": {
+      "subdomain": "agent-skills-prompts",
+      "interfaces": [
+        "cli",
+        "agent-skill",
+        "web-ui"
+      ],
+      "capabilities": [
+        "claude-code-component-cli-installer",
+        "skill-subagent-hook-mcp-catalog",
+        "api-security-review-agent-workflow",
+        "invoice-extraction-and-csv-organization"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "json-yaml",
+        "pdf-document"
+      ],
+      "outputs": [
+        "json-yaml",
+        "markdown",
+        "sql-tabular-data"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": "npx claude-code-templates@latest",
+      "constraints": []
     }
   },
   "snapshot": {

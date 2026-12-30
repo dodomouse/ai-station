@@ -1,4 +1,4 @@
-# 人生进阶指南
+# Up
 
 [English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
@@ -92,8 +92,6 @@ GitHub：[byoungd/up](https://github.com/byoungd/up)
 - [仓库元数据](https://api.github.com/repos/byoungd/up)，仓库 ID：`92807616`。
 - 本次读取的 README Git blob SHA：`caf504fb25884305e7f1a379f6f671660c46d493`。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/040_byoungd-up.md`。
-
 ## English
 
 ### Current catalog status
@@ -151,7 +149,7 @@ Licensing separates MIT code from CC BY-NC content. The earlier assessment retai
   "metadata": {
     "schema_version": 1,
     "id": "up",
-    "name": "人生进阶指南",
+    "name": "Up",
     "repository": "byoungd/up",
     "repo_node_id": "MDEwOlJlcG9zaXRvcnk5MjgwNzYxNg==",
     "category": "productivity",
@@ -171,8 +169,8 @@ Licensing separates MIT code from CC BY-NC content. The earlier assessment retai
       ]
     },
     "summary": {
-      "zh-CN": "开放书稿从英语学习扩展到终身学习、AI 协作、项目实践与复盘。",
-      "en": "An open-content learning book covering English, lifelong learning, projects and AI-assisted work."
+      "zh-CN": "提供中英文 Markdown/EPUB/PDF 书稿、诊断练习表与复盘模板的开放学习手册，覆盖英语进阶、AI 协作学习与项目实践。",
+      "en": "Bilingual open-content handbook (Markdown, EPUB, PDF) with diagnostic worksheets and review templates for English mastery, AI-assisted study, and project-based learning."
     },
     "use_cases": {
       "zh-CN": [
@@ -250,6 +248,34 @@ Licensing separates MIT code from CC BY-NC content. The earlier assessment retai
         "en": "Licensing separates MIT code from CC BY-NC content. This remains a reading-resource candidate."
       },
       "historical": true
+    },
+    "ai_profile": {
+      "subdomain": "ai-books-courses-atlases",
+      "interfaces": [
+        "documentation-book"
+      ],
+      "capabilities": [
+        "english-proficiency-worksheets",
+        "ai-assisted-learning-playbooks",
+        "project-retrospective-templates",
+        "bilingual-epub-pdf-handbook"
+      ],
+      "inputs": [
+        "markdown",
+        "text"
+      ],
+      "outputs": [
+        "markdown",
+        "pdf-document"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "non-commercial-license",
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

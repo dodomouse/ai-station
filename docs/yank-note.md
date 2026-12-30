@@ -90,8 +90,8 @@ This review covers documentation and implementation evidence. The upstream proje
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkxMTkzMzYyOTM=",
     "category": "productivity",
     "summary": {
-      "zh-CN": "以本地 Markdown 文件保存笔记的可扩展编辑器。",
-      "en": "An extensible editor that stores notes as local Markdown files."
+      "zh-CN": "基于 Monaco 的跨平台本地 Markdown 桌面编辑器，支持图表与 KaTeX 公式渲染、版本历史、可运行代码块、插件扩展及可选 AI 辅助。",
+      "en": "Cross-platform Monaco-based desktop Markdown editor storing plain local files with diagrams, KaTeX math, version history, executable code blocks, plugins, and optional AI."
     },
     "editorial": {
       "status": "reviewed",
@@ -175,6 +175,38 @@ This review covers documentation and implementation evidence. The upstream proje
       "content_review_url": null,
       "content_review_kind": "secondary article index only",
       "wechat_direct_body_read": false
+    },
+    "ai_profile": {
+      "subdomain": "documents-office-publishing",
+      "interfaces": [
+        "desktop-app"
+      ],
+      "capabilities": [
+        "local-markdown-monaco-editing",
+        "executable-markdown-code-blocks",
+        "diagram-and-katex-rendering",
+        "plugin-extensible-note-taking"
+      ],
+      "inputs": [
+        "markdown",
+        "source-code",
+        "text"
+      ],
+      "outputs": [
+        "markdown",
+        "html-css",
+        "text"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

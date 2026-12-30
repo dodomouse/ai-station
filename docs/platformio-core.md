@@ -13,7 +13,7 @@ GitHub：[platformio/platformio-core](https://github.com/platformio/platformio-c
 
 ## 中文
 
-编码智能体可用 `pio run -e` 逐个编译机器人项目中的控制板环境，比较固件产物和编译错误。
+编码智能体可用 `pio run -e` 按配置逐个编译多开发板嵌入式工程环境，比较固件产物和编译错误。
 
 ### 主要功能
 
@@ -39,7 +39,7 @@ GitHub：[platformio/platformio-core](https://github.com/platformio/platformio-c
 
 ## English
 
-A coding agent can use `pio run -e` to build each controller environment in a robotics project and compare firmware artifacts and compiler errors.
+A coding agent can use `pio run -e` to build each board environment declared in an embedded project and compare firmware artifacts and compiler errors.
 
 ### Features
 
@@ -85,8 +85,8 @@ Run `python -m pip install platformio` in a virtual environment. In an existing 
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkxOTYwNjI5OQ==",
     "category": "development",
     "summary": {
-      "zh-CN": "用统一的命令行管理嵌入式依赖，为多种控制板构建和测试固件。",
-      "en": "Manages embedded dependencies and builds and tests firmware across controller boards from one CLI."
+      "zh-CN": "跨平台嵌入式开发命令行工具（pio），通过 platformio.ini 统一管理工具链与依赖，支持多开发板固件编译、单元测试、静态分析与持续集成。",
+      "en": "Cross-platform embedded development CLI (pio) managing toolchains, library dependencies, multi-board firmware builds, unit testing, static analysis, and CI."
     },
     "editorial": {
       "status": "reviewed",
@@ -130,7 +130,39 @@ Run `python -m pip install platformio` in a virtual environment. In an existing 
         "title": "Python package",
         "url": "https://github.com/platformio/platformio-core/blob/51adc042f209fd76704b7870d848e895f0ea7f40/pyproject.toml"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "embedded-firmware-eda",
+      "interfaces": [
+        "cli",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "multi-board-firmware-compilation",
+        "embedded-toolchain-dependency-management",
+        "embedded-unit-testing",
+        "firmware-static-analysis-ci"
+      ],
+      "inputs": [
+        "source-code",
+        "json-yaml"
+      ],
+      "outputs": [
+        "firmware-binary",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows",
+        "embedded-mcu"
+      ],
+      "callable_entrypoint": "pio run -e uno",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "platformio/platformio-core",

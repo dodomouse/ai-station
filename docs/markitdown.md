@@ -114,8 +114,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDONO810w",
     "category": "productivity",
     "summary": {
-      "zh-CN": "将多种文件转换为 Markdown 的 Python 工具。",
-      "en": "A Python tool that converts multiple file formats to Markdown."
+      "zh-CN": "微软开源的 Python CLI 与 SDK，将 Office、PDF、HTML 等多种文件转换为保留标题、列表、表格和链接的 Markdown。",
+      "en": "Microsoft's Python CLI and SDK converting Office documents, PDFs, HTML, and media files into structured Markdown preserving headings, tables, lists, and links."
     },
     "editorial": {
       "status": "reviewed",
@@ -159,7 +159,39 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "Security considerations",
         "url": "https://github.com/microsoft/markitdown#security-considerations"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "documents-office-publishing",
+      "interfaces": [
+        "cli",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "office-pdf-to-markdown-conversion",
+        "html-table-heading-preservation",
+        "optional-image-captioning",
+        "optional-audio-transcription"
+      ],
+      "inputs": [
+        "office-doc-ppt-xlsx",
+        "pdf-document",
+        "html-css",
+        "image"
+      ],
+      "outputs": [
+        "markdown"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "microsoft/markitdown",

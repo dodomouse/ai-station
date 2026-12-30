@@ -59,8 +59,8 @@ Discovery uses a third-party WeChat article index; the original article body was
     "repo_node_id": "R_kgDOKznBOA",
     "category": "ai",
     "summary": {
-      "zh-CN": "模型运行与微调工具，覆盖语言、扩散、语音和嵌入模型，并提供本地桌面/Studio 工作流。",
-      "en": "Tools for running and fine-tuning language, diffusion, speech and embedding models, including local desktop/Studio workflows."
+      "zh-CN": "面向语言、扩散、语音与嵌入模型的 Python 高效运行与微调工具库，并附带本地桌面/Studio 可视化工作流。",
+      "en": "Python library and local Unsloth Studio workflow for memory-efficient running and fine-tuning of language, diffusion, speech, and embedding models."
     },
     "editorial": {
       "status": "reviewed",
@@ -141,6 +141,42 @@ Discovery uses a third-party WeChat article index; the original article body was
         "https://raw.githubusercontent.com/unslothai/unsloth/main/README.md",
         "https://github.com/unslothai/unsloth/commit/c08bbec4a3e1ba7566bb37d677b0a8853804a1c8",
         "https://github.com/unslothai/unsloth/blob/7cd8ff4126f704a5af2f6b0423b37758b491ff9d/LICENSE"
+      ]
+    },
+    "ai_profile": {
+      "subdomain": "llm-training-quantization",
+      "interfaces": [
+        "python-sdk",
+        "web-ui",
+        "desktop-app"
+      ],
+      "capabilities": [
+        "memory-efficient-lora-finetuning",
+        "multimodal-diffusion-speech-training",
+        "local-model-inference-runner",
+        "unsloth-studio-gui-workflow"
+      ],
+      "inputs": [
+        "model-weights",
+        "text",
+        "image",
+        "json-yaml"
+      ],
+      "outputs": [
+        "model-weights",
+        "text",
+        "image"
+      ],
+      "platforms": [
+        "linux",
+        "windows",
+        "macos",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-gpu",
+        "local-offline-capable"
       ]
     }
   },

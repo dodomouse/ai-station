@@ -112,8 +112,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOJlox8w",
     "category": "ai",
     "summary": {
-      "zh-CN": "支持模型对话、智能体协作和工具集成的 AI 工作台，可自行部署。",
-      "en": "An AI workspace for model conversations, agent collaboration, and tool integrations, with a self-hosting option."
+      "zh-CN": "支持 Docker 自托管的 Web AI 工作台，集成多模型对话、自定义角色、多智能体团队协作以及 MCP 与 Skills 插件扩展。",
+      "en": "Self-hostable web and Docker AI workspace supporting multi-provider model chat, custom agent roles, multi-agent collaboration, and MCP/Skills integrations."
     },
     "editorial": {
       "status": "reviewed",
@@ -153,7 +153,44 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "GitHub 仓库元数据 / Repository metadata",
         "url": "https://api.github.com/repos/lobehub/lobehub"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "ai-chat-workspaces",
+      "interfaces": [
+        "web-ui",
+        "docker-service"
+      ],
+      "capabilities": [
+        "multi-model-chat-workspace",
+        "multi-agent-collaboration",
+        "mcp-and-skills-extension",
+        "self-hosted-team-portal"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "text",
+        "image",
+        "pdf-document"
+      ],
+      "outputs": [
+        "text",
+        "markdown",
+        "image"
+      ],
+      "platforms": [
+        "cross-platform",
+        "docker",
+        "linux",
+        "macos",
+        "windows",
+        "browser"
+      ],
+      "callable_entrypoint": "docker compose up -d",
+      "constraints": [
+        "requires-api-key",
+        "requires-docker"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "lobehub/lobehub",

@@ -172,6 +172,39 @@ Discovery source: [the author-attributed five-project article](https://www.woshi
       "zh-CN": "面向编码智能体的影片制作技能。用网页画布或 Three.js 编排画面与声音，通过浏览器和 FFmpeg 输出 MP4。 官方说明、使用入口和实现差异可复核。",
       "en": "An agent skill for making films with code, using browser scenes, sound design and FFmpeg to produce MP4 files. Official documentation, usage entry points and implementation changes are inspectable.",
       "verification_level": "docs"
+    },
+    "ai_profile": {
+      "subdomain": "video-animation-engines",
+      "interfaces": [
+        "agent-skill",
+        "cli"
+      ],
+      "capabilities": [
+        "canvas-and-threejs-programmatic-filmmaking",
+        "quick-and-film-mode-storyboarding",
+        "audio-mixing-and-loudness-normalization",
+        "frame-capture-and-ffmpeg-mp4-rendering"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "source-code",
+        "audio"
+      ],
+      "outputs": [
+        "video",
+        "html-css"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows",
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-browser-runtime",
+        "requires-gpu"
+      ]
     }
   },
   "snapshot": {

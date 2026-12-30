@@ -114,8 +114,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkyNjIyOTYxMjI=",
     "category": "productivity",
     "summary": {
-      "zh-CN": "识别图像文字并解析文档结构的 OCR 工具集。",
-      "en": "An OCR toolkit for recognizing image text and parsing document structure."
+      "zh-CN": "多语言 Python OCR 与文档解析工具集（PaddleOCR / PP-StructureV3），识别文字、表格、公式与版式并导出结构化文本。",
+      "en": "Multilingual Python OCR and document-parsing toolkit (PaddleOCR / PP-StructureV3) extracting text, tables, formulas, and layouts from scans into Markdown or JSON."
     },
     "editorial": {
       "status": "reviewed",
@@ -159,7 +159,41 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "Document parsing",
         "url": "https://www.paddleocr.ai/latest/en/version3.x/pipeline_usage/PP-StructureV3.html"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "image-generation-vision",
+      "interfaces": [
+        "python-sdk",
+        "cli",
+        "http-api"
+      ],
+      "capabilities": [
+        "multilingual-ocr-text-recognition",
+        "document-layout-table-parsing",
+        "math-formula-recognition",
+        "scan-to-markdown-json-export"
+      ],
+      "inputs": [
+        "image",
+        "pdf-document"
+      ],
+      "outputs": [
+        "markdown",
+        "json-yaml",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "PaddlePaddle/PaddleOCR",

@@ -114,8 +114,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOIjFiOQ",
     "category": "automation",
     "summary": {
-      "zh-CN": "用 TypeScript 集成组件和可视化流程构建 AI 自动化。",
-      "en": "Builds AI automation with TypeScript integrations and a visual workflow editor."
+      "zh-CN": "可自托管的可视化 AI 工作流自动化平台，支持将 TypeScript 集成组件发布为 MCP 工具，并提供循环分支、重试与人工审批节点。",
+      "en": "Self-hosted or cloud visual AI workflow automation platform with TypeScript integration pieces exposed as MCP tools, branching, retries, and human approvals."
     },
     "editorial": {
       "status": "reviewed",
@@ -163,7 +163,40 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "官方文档 / official docs",
         "url": "https://www.activepieces.com/docs"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "workflow-scheduling-iot",
+      "interfaces": [
+        "web-ui",
+        "mcp-server",
+        "js-ts-sdk",
+        "docker-service"
+      ],
+      "capabilities": [
+        "visual-workflow-orchestration",
+        "mcp-tool-exposure",
+        "saas-connector-automation",
+        "human-in-the-loop-approval",
+        "branching-and-retry-control"
+      ],
+      "inputs": [
+        "json-yaml",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "json-yaml",
+        "text"
+      ],
+      "platforms": [
+        "docker",
+        "browser",
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-browser-runtime"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "activepieces/activepieces",

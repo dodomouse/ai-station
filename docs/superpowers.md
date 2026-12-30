@@ -90,8 +90,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDOP_gcWw",
     "category": "development",
     "summary": {
-      "zh-CN": "为编码智能体提供需求澄清、任务规划、测试和代码审查技能。",
-      "en": "Provides coding agents with skills for requirements, planning, testing and code review."
+      "zh-CN": "面向编码智能体的可组合技能套件，将需求澄清、实施计划、子智能体协作、系统化调试与代码审查串联成规范流程。",
+      "en": "Composable Agent Skills suite equipping coding agents with structured design discussion, implementation planning, subagent coordination, debugging, and review checks."
     },
     "editorial": {
       "status": "reviewed",
@@ -159,6 +159,32 @@ This review checked official documentation, license text and maintenance changes
       "source_url": "https://github.com/trending/shell?since=monthly",
       "selection_threshold": 1000,
       "ranking_scope": "Selected GitHub Trending language and overall charts; not a global growth ranking."
+    },
+    "ai_profile": {
+      "subdomain": "agent-skills-prompts",
+      "interfaces": [
+        "agent-skill"
+      ],
+      "capabilities": [
+        "structured-spec-and-planning",
+        "subagent-task-coordination",
+        "systematic-debugging-workflow",
+        "code-review-completion-gates"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "source-code",
+        "markdown"
+      ],
+      "outputs": [
+        "markdown",
+        "source-code"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": []
     }
   },
   "snapshot": {

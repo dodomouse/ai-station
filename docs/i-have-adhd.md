@@ -90,8 +90,8 @@ This review covers documentation and implementation evidence. The upstream proje
     "repo_node_id": "R_kgDOScw2eQ",
     "category": "productivity",
     "summary": {
-      "zh-CN": "调整编码智能体的回答格式，使行动步骤和关键信息更容易找到。",
-      "en": "Adjusts coding-agent responses to make actions and key information easier to find."
+      "zh-CN": "面向多宿主编码智能体的回答格式插件与会话注入规则集（支持 OpenCode 等），强制先给出可执行动作再列出简明步骤，降低阅读负担。",
+      "en": "Prompt rule pack and multi-host coding-agent plugin (including OpenCode) that formats agent responses to lead with immediate actions and concise, scannable steps."
     },
     "editorial": {
       "status": "reviewed",
@@ -166,6 +166,32 @@ This review covers documentation and implementation evidence. The upstream proje
       "content_review_url": "https://www.woshipm.com/share/6473850.html",
       "content_review_kind": "author-attributed public article",
       "wechat_direct_body_read": false
+    },
+    "ai_profile": {
+      "subdomain": "agent-skills-prompts",
+      "interfaces": [
+        "agent-skill",
+        "ide-plugin"
+      ],
+      "capabilities": [
+        "action-first-response-formatting",
+        "concise-stepwise-agent-output",
+        "multi-agent-session-rule-injection"
+      ],
+      "inputs": [
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "markdown",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

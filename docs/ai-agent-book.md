@@ -1,4 +1,4 @@
-# AI Agent 工程实践书
+# AI Agent Engineering Book
 
 [English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
@@ -85,13 +85,13 @@ This review covers documentation and implementation evidence. The upstream proje
   "metadata": {
     "schema_version": 1,
     "id": "ai-agent-book",
-    "name": "AI Agent 工程实践书",
+    "name": "AI Agent Engineering Book",
     "repository": "bojieli/ai-agent-book",
     "repo_node_id": "R_kgDOPsVO8g",
     "category": "knowledge",
     "summary": {
-      "zh-CN": "通过公开教材、配套实验和技能包学习 AI Agent 的设计与工程实现。",
-      "en": "An open textbook with companion experiments and skills for learning AI agent design and engineering."
+      "zh-CN": "开源《AI Agent 工程实践书》在线教材、电子书、分章 Python 实验与 22 个配套技能包，系统覆盖上下文、记忆、工具调用、评测与持续改进。",
+      "en": "Open online/e-book textbook, runnable Python chapter experiments, and 22 companion agent skills covering context, memory, tool use, evaluation, and continual learning."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,6 +165,42 @@ This review covers documentation and implementation evidence. The upstream proje
       "content_review_url": "https://www.woshipm.com/ai/6477469.html",
       "content_review_kind": "author-attributed public article",
       "wechat_direct_body_read": false
+    },
+    "aliases": {
+      "zh-CN": [
+        "AI Agent 工程实践书"
+      ],
+      "en": []
+    },
+    "ai_profile": {
+      "subdomain": "ai-books-courses-atlases",
+      "interfaces": [
+        "documentation-book",
+        "agent-skill",
+        "web-ui"
+      ],
+      "capabilities": [
+        "agent-engineering-textbook",
+        "context-and-memory-architecture-labs",
+        "agent-evaluation-skill-playbooks",
+        "chapter-runnable-experiments"
+      ],
+      "inputs": [
+        "markdown",
+        "source-code"
+      ],
+      "outputs": [
+        "markdown",
+        "pdf-document"
+      ],
+      "platforms": [
+        "cross-platform",
+        "browser"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

@@ -69,8 +69,8 @@ The GitHub snapshot on 2026-12-25 recorded 33,644 stars, meeting the total-star 
     "repo_node_id": "R_kgDOVb-mOA",
     "category": "development",
     "summary": {
-      "zh-CN": "让编码智能体检查网页的排版、配色和文案，按产品特点逐步调整界面。",
-      "en": "Guide a coding agent through a UI review and refine typography, color and copy to fit the product."
+      "zh-CN": "面向 Codex、Claude Code 与 Antigravity 的界面审查技能（$unslop），分轮优化 React、Vue 与 HTML/CSS 排版配色与文案。",
+      "en": "Coding-agent UI review skill ($unslop) for Codex, Claude Code, and Antigravity that critiques spacing, typography, color, and copy across React, Vue, and HTML/CSS pages."
     },
     "editorial": {
       "status": "reviewed",
@@ -110,7 +110,37 @@ The GitHub snapshot on 2026-12-25 recorded 33,644 stars, meeting the total-star 
         "title": "仓库数据 / Repository metadata",
         "url": "https://api.github.com/repos/heydamir/unslop"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "ui-frontend-design",
+      "interfaces": [
+        "agent-skill"
+      ],
+      "capabilities": [
+        "ui-spacing-typography-audit",
+        "iterative-frontend-redesign",
+        "product-aligned-copy-palette-tuning",
+        "live-page-capture-review"
+      ],
+      "inputs": [
+        "html-css",
+        "source-code",
+        "url-webpage",
+        "image"
+      ],
+      "outputs": [
+        "html-css",
+        "source-code",
+        "video"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": "$unslop",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "heydamir/unslop",

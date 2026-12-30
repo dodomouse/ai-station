@@ -116,8 +116,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOJK5PTA",
     "category": "development",
     "summary": {
-      "zh-CN": "用 Python 类型、Pydantic 模型和约束生成定义语言模型输出结构。",
-      "en": "Defines model output structures using Python types, Pydantic models and constrained generation."
+      "zh-CN": "面向本地与 API 大模型的 Python 结构化约束生成库，基于类型声明、Pydantic 模型与函数签名强制输出合法的 JSON 与工具调用结构。",
+      "en": "Python structured-generation SDK constraining local and API LLM decoding to valid Python types, classification labels, Pydantic schemas, JSON, and tool-call payloads."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,7 +165,38 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "输出类型指南 / output-type guide",
         "url": "https://dottxt-ai.github.io/outlines/latest/features/core/output_types/#basic-python-types"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "llm-inference-serving",
+      "interfaces": [
+        "python-sdk"
+      ],
+      "capabilities": [
+        "constrained-structured-llm-generation",
+        "pydantic-json-schema-enforcement",
+        "classification-and-regex-decoding",
+        "function-signature-tool-schemas"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "source-code",
+        "json-yaml"
+      ],
+      "outputs": [
+        "json-yaml",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "dottxt-ai/outlines",

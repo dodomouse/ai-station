@@ -119,7 +119,7 @@ Reviewed against official GitHub repository documentation, API snapshot, and pub
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkxNzI1MjE5MjY=",
     "category": "media",
     "summary": {
-      "zh-CN": "面向 Three.js 的声明式 React 渲染器，支持编程智能体在 React 或 Remotion 中以 JSX 组件构建帧级确定性的 3D 产品动画、粒子与灯光场景。",
+      "zh-CN": "Three.js 的声明式 React 渲染器，支持编程智能体在 React 或 Remotion 中以 JSX 构建帧级确定性 3D 场景与动画。",
       "en": "Declarative React renderer for Three.js usable by coding agents inside React and Remotion to build frame-deterministic 3D product animations, particles, and lighting."
     },
     "editorial": {
@@ -164,7 +164,40 @@ Reviewed against official GitHub repository documentation, API snapshot, and pub
         "title": "Discovery post (X)",
         "url": "https://x.com/wuyi_ai/status/2134535268153852140"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "3d-graphics-spatial",
+      "interfaces": [
+        "js-ts-sdk"
+      ],
+      "capabilities": [
+        "declarative-react-3d-rendering",
+        "frame-loop-3d-animation",
+        "remotion-3d-scene-composition",
+        "webgl-webgpu-jsx-components"
+      ],
+      "inputs": [
+        "source-code",
+        "3d-mesh-scene",
+        "image"
+      ],
+      "outputs": [
+        "3d-mesh-scene",
+        "html-css",
+        "video"
+      ],
+      "platforms": [
+        "browser",
+        "cross-platform",
+        "ios",
+        "android"
+      ],
+      "callable_entrypoint": "@react-three/fiber",
+      "constraints": [
+        "requires-browser-runtime",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "pmndrs/react-three-fiber",

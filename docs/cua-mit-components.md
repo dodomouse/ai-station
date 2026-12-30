@@ -1,4 +1,4 @@
-# Cua（MIT 桌面自动化组件）
+# Cua (MIT Desktop Automation Components)
 
 [English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
@@ -55,13 +55,13 @@ Discovery uses a third-party WeChat article index; the original article body was
   "metadata": {
     "schema_version": 1,
     "id": "cua-mit-components",
-    "name": "Cua（MIT 桌面自动化组件）",
+    "name": "Cua (MIT Desktop Automation Components)",
     "repository": "trycua/cua",
     "repo_node_id": "R_kgDONyaAvQ",
     "category": "automation",
     "summary": {
-      "zh-CN": "收录 Cua 的 MIT 许可 SDK、CLI、Driver 和 Lume，用于 Agent 截图、输入控制及本地虚拟电脑管理。",
-      "en": "Covers Cua's MIT-licensed SDK, CLI, Driver and Lume components for agent screenshots, input control and local virtual-computer management."
+      "zh-CN": "Cua 仓库中 MIT 许可的 Python SDK、CLI、跨平台系统 Driver 与 Apple Silicon Lume 虚拟机工具，供智能体截图与键鼠自动化。",
+      "en": "MIT-licensed Python SDK, CLI, cross-platform OS Driver, and Apple Silicon Lume VM manager from Cua for AI agent screenshots, mouse/keyboard control, and virtual desktops."
     },
     "editorial": {
       "status": "reviewed",
@@ -143,6 +143,43 @@ Discovery uses a third-party WeChat article index; the original article body was
         "https://raw.githubusercontent.com/trycua/cua/main/README.md",
         "https://github.com/trycua/cua/commit/d88757e613c6a5f60508533bd3bb71fb383140cf",
         "https://github.com/trycua/cua/blob/72273ef7da372ddb0477151cd9e2ae3772593110/LICENSE.md"
+      ]
+    },
+    "aliases": {
+      "zh-CN": [
+        "Cua（MIT 桌面自动化组件）"
+      ],
+      "en": []
+    },
+    "ai_profile": {
+      "subdomain": "desktop-mobile-automation",
+      "interfaces": [
+        "python-sdk",
+        "cli"
+      ],
+      "capabilities": [
+        "agent-computer-use-screen-and-input-driver",
+        "apple-silicon-macos-vm-management",
+        "cross-platform-gui-automation"
+      ],
+      "inputs": [
+        "desktop-screen",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "image",
+        "desktop-screen",
+        "json-yaml"
+      ],
+      "platforms": [
+        "macos",
+        "apple-silicon",
+        "linux",
+        "windows"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "source-available-components"
       ]
     }
   },

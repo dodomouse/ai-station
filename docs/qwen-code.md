@@ -90,8 +90,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDOPB-92Q",
     "category": "ai",
     "summary": {
-      "zh-CN": "跨终端、编辑器和桌面的 AI 编程智能体，可理解仓库、修改代码并调用开发工具。",
-      "en": "An AI coding agent for terminals, editors and desktops that explores repositories, edits code and invokes development tools."
+      "zh-CN": "跨 qwen 命令行、编辑器与桌面的 AI 编程智能体，支持多模型接口、子智能体、Skills、MCP 工具及无界面模式。",
+      "en": "AI coding agent across the qwen CLI, editors, and desktop with multi-provider LLM endpoints, subagents, Skills, MCP tools, and headless execution."
     },
     "editorial": {
       "status": "reviewed",
@@ -159,6 +159,41 @@ This review checked official documentation, license text and maintenance changes
       "source_url": "https://github.com/trending/typescript?since=monthly",
       "selection_threshold": 1000,
       "ranking_scope": "Selected GitHub Trending language and overall charts; not a global growth ranking."
+    },
+    "ai_profile": {
+      "subdomain": "coding-agents-ide",
+      "interfaces": [
+        "cli",
+        "desktop-app",
+        "ide-plugin"
+      ],
+      "capabilities": [
+        "repository-code-editing",
+        "subagent-task-delegation",
+        "mcp-and-skill-extension",
+        "headless-coding-automation"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "source-code",
+        "git-diff"
+      ],
+      "outputs": [
+        "source-code",
+        "git-diff",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": "qwen",
+      "constraints": [
+        "requires-api-key",
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

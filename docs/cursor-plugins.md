@@ -126,8 +126,8 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
     "repo_node_id": "R_kgDOQ_aGvg",
     "category": "development",
     "summary": {
-      "zh-CN": "Cursor 官方插件规范与插件集合，面向 AI 编码智能体，提供开发工具、集成与效率类插件，帮助智能体完成代码审查、分支管理与第三方服务操作等任务。",
-      "en": "Official Cursor plugin specification and plugin collection for AI coding agents, offering developer, integration, and productivity plugins for code review, branch management, and third-party service operations."
+      "zh-CN": "Cursor 官方 `.cursor-plugin/plugin.json` 插件规范、脚手架与插件目录，面向编码智能体提供代码审查、CI 流程及外部 SaaS 集成插件。",
+      "en": "Official `.cursor-plugin/plugin.json` manifest specification, plugin scaffolder, and catalog of Cursor coding-agent plugins for code review, CI workflows, and SaaS integrations."
     },
     "editorial": {
       "status": "reviewed",
@@ -167,7 +167,38 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
         "title": "GitHub Trending daily",
         "url": "https://github.com/trending?since=daily"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "coding-agents-ide",
+      "interfaces": [
+        "ide-plugin",
+        "agent-skill"
+      ],
+      "capabilities": [
+        "cursor-plugin-manifest-specification",
+        "plugin-scaffolding-and-validation",
+        "saas-and-devtools-agent-integrations",
+        "code-review-and-ci-workflow-plugins"
+      ],
+      "inputs": [
+        "json-yaml",
+        "source-code",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "json-yaml",
+        "source-code",
+        "markdown"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows",
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": []
+    }
   },
   "snapshot": {
     "full_name": "cursor/plugins",

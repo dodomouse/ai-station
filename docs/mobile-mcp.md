@@ -90,8 +90,8 @@ This review covers documentation and implementation evidence. The upstream proje
     "repo_node_id": "R_kgDOOQVw5Q",
     "category": "automation",
     "summary": {
-      "zh-CN": "通过 MCP 让智能体操作 Android 与 iOS 应用、模拟器及真实设备。",
-      "en": "An MCP server for agent interaction with Android and iOS apps, simulators and real devices."
+      "zh-CN": "基于 Node.js 的移动端自动化 MCP 服务，让 AI 智能体读取无障碍树与屏幕截图并在 Android/iOS 模拟器与真机上执行点击与输入操作。",
+      "en": "Node.js MCP server letting AI agents inspect accessibility trees and screenshots, tap controls, and enter text across Android and iOS simulators and real devices."
     },
     "editorial": {
       "status": "reviewed",
@@ -176,6 +176,37 @@ This review covers documentation and implementation evidence. The upstream proje
       "content_review_url": "https://www.woshipm.com/share/6470286.html",
       "content_review_kind": "author-attributed public article",
       "wechat_direct_body_read": false
+    },
+    "ai_profile": {
+      "subdomain": "desktop-mobile-automation",
+      "interfaces": [
+        "mcp-server"
+      ],
+      "capabilities": [
+        "android-ios-ui-automation",
+        "accessibility-tree-inspection",
+        "mobile-screenshot-tap-input",
+        "simulator-and-real-device-control"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "desktop-screen"
+      ],
+      "outputs": [
+        "image",
+        "json-yaml"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows",
+        "android",
+        "ios"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

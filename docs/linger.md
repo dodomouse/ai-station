@@ -124,8 +124,8 @@ Reviewed against public articles and official GitHub documentation; upstream sof
     "repo_node_id": "R_kgDOVo5wFA",
     "category": "ai",
     "summary": {
-      "zh-CN": "可完全运行在本机 PC 的开源个人 Agent，提供本地大模型推理、长期记忆、桌面自动化与多 Agent 协作。",
-      "en": "An open-source personal agent that runs fully on your PC, with local model inference, long-term memory, desktop automation and agent teams."
+      "zh-CN": "运行在本机的开源个人智能体（桌面端与 Docker），内置 PolyStrata 分层本地推理、Wiki 长期记忆、桌面/浏览器自动化与多智能体协作。",
+      "en": "Local-first personal agent app and Docker server featuring PolyStrata MoE offloading, nightly Wiki memory, desktop and Chrome automation, and multi-agent team workflows."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,7 +165,45 @@ Reviewed against public articles and official GitHub documentation; upstream sof
         "title": "Discovery article",
         "url": "https://mp.weixin.qq.com/s?__biz=MzIyOTY1ODAzNQ==&mid=2247489583&idx=1&sn=f696ab80e2aeacce57a1c6a63a02a229&chksm=e8be04f3dfc98de5f912e3da89572e367a783b330faa9cac869d44e57b401bf31d71b9678a47"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "ai-chat-workspaces",
+      "interfaces": [
+        "desktop-app",
+        "web-ui",
+        "browser-extension",
+        "docker-service"
+      ],
+      "capabilities": [
+        "polystrata-moe-local-llm-offloading",
+        "hardware-aware-model-autopilot",
+        "nightly-wiki-long-term-memory",
+        "desktop-and-chrome-session-automation",
+        "multi-agent-team-delegation"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "desktop-screen",
+        "browser-dom",
+        "audio"
+      ],
+      "outputs": [
+        "markdown",
+        "desktop-screen",
+        "text"
+      ],
+      "platforms": [
+        "macos",
+        "apple-silicon",
+        "windows",
+        "linux",
+        "docker"
+      ],
+      "callable_entrypoint": "docker compose up --build --detach --wait",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "simplexai-labs/linger",

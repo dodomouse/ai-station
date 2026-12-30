@@ -99,8 +99,6 @@ GitHub：[github/spec-kit](https://github.com/github/spec-kit)
 - README 会更新。采用工具前复核平台、接口、额度、收费和许可。
 - 问法匹配属于用途归纳，不证明用户已使用项目，也不证明项目效果。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/013_github-spec-kit.md`。
-
 ## English
 
 A toolkit for specification-driven development, connecting requirements, plans, tasks and implementation through agent workflows.
@@ -174,7 +172,7 @@ GitHub metadata was fetched at 2026-11-15T10:48:14.753Z. [Shared metadata](#revi
     },
     "summary": {
       "zh-CN": "提供规格驱动开发的 CLI、技能和模板。把需求规格转换为计划、任务和代码，并支持检查与缺陷修复流程。",
-      "en": "A toolkit for specification-driven development, connecting requirements, plans, tasks and implementation through agent workflows."
+      "en": "Specification-driven development CLI, agent skills, and templates connecting product specs to plans, tasks, implementation, convergence checks, and bug-fix workflows."
     },
     "use_cases": {
       "zh-CN": [
@@ -256,6 +254,38 @@ GitHub metadata was fetched at 2026-11-15T10:48:14.753Z. [Shared metadata](#revi
       "pending_reasons": [],
       "english_scope": "editorial_digest",
       "source_card_preserved": true
+    },
+    "ai_profile": {
+      "subdomain": "agent-skills-prompts",
+      "interfaces": [
+        "cli",
+        "agent-skill"
+      ],
+      "capabilities": [
+        "spec-driven-development",
+        "plan-and-task-decomposition",
+        "bug-fix-verification-workflow",
+        "multi-agent-template-bundles"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "markdown",
+        "source-code"
+      ],
+      "outputs": [
+        "markdown",
+        "source-code"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows",
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

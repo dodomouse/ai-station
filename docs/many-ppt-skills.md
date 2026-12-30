@@ -92,8 +92,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDOTmBScw",
     "category": "knowledge",
     "summary": {
-      "zh-CN": "面向智能体的 AI 幻灯片工具登记册和查询脚本，按可编辑性、备注、模板与交付格式筛选技能及视觉样式。",
-      "en": "An AI slide-tool registry and query toolkit for agents, filtering skills and visual styles by editability, notes, templates and delivery format."
+      "zh-CN": "面向智能体的 AI 幻灯片技能登记册与 Python 查询脚本，按可编辑性、讲稿备注、模板与交付格式对比筛选 HTML/PPTX 演示工具。",
+      "en": "Python query CLI (scripts/pick.py) and AI slide-tool registry helping agents filter HTML and PPTX presentation skills by editability, notes, templates, and styles."
     },
     "editorial": {
       "status": "reviewed",
@@ -211,6 +211,38 @@ This review checked official documentation, license text and maintenance changes
       "source_title": "办公室 Skill 从夯到拉(纯主观)",
       "source_pages": [
         2
+      ]
+    },
+    "ai_profile": {
+      "subdomain": "documents-office-publishing",
+      "interfaces": [
+        "cli",
+        "dataset-corpus"
+      ],
+      "capabilities": [
+        "slide-skill-registry-query",
+        "html-vs-pptx-route-comparison",
+        "visual-style-catalog-filtering",
+        "catalog-stats-refresh"
+      ],
+      "inputs": [
+        "text",
+        "json-yaml"
+      ],
+      "outputs": [
+        "text",
+        "markdown",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": "python scripts/pick.py route",
+      "constraints": [
+        "local-offline-capable"
       ]
     }
   },

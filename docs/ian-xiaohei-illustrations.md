@@ -109,8 +109,6 @@ GitHub：[helloianneo/ian-xiaohei-illustrations](https://github.com/helloianneo/
 - README 会更新。采用工具前复核平台、接口、额度、收费和许可。
 - 问法匹配属于用途归纳，不证明用户已使用项目，也不证明项目效果。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/015_helloianneo-ian-xiaohei-illustrations.md`。
-
 ## English
 
 ### Current catalog status
@@ -188,8 +186,8 @@ The latest five default-branch commits show README/contact edits in the window, 
       ]
     },
     "summary": {
-      "zh-CN": "为中文正文生成白底手绘“小黑”风格的 PNG 插图。技能先提炼文章观点，再规划分镜并生成配图。",
-      "en": "A Codex-oriented skill for turning Chinese article concepts into white-background hand-drawn Xiaohei illustrations."
+      "zh-CN": "面向 Codex 的中文文章配图技能，先提炼核心概念规划分镜清单，再生成并校验 16:9 白底手绘“小黑”风格隐喻 PNG 插图。",
+      "en": "Codex agent skill that plans article shot lists and generates 16:9 white-background hand-drawn Xiaohei metaphor PNG illustrations with concise Chinese callout checks."
     },
     "use_cases": {
       "zh-CN": [
@@ -266,6 +264,34 @@ The latest five default-branch commits show README/contact edits in the window, 
         "en": "The latest five default-branch commits show README/contact edits in the window, not confirmed functional maintenance."
       },
       "historical": true
+    },
+    "ai_profile": {
+      "subdomain": "image-generation-vision",
+      "interfaces": [
+        "agent-skill"
+      ],
+      "capabilities": [
+        "article-illustration-shot-planning",
+        "hand-drawn-metaphor-illustration",
+        "chinese-callout-annotation-qa",
+        "existing-image-caption-cleanup"
+      ],
+      "inputs": [
+        "markdown",
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "image",
+        "markdown"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key"
+      ]
     }
   },
   "snapshot": {

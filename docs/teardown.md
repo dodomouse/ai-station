@@ -1,4 +1,4 @@
-# Teardown：交互式机械拆解与3D演示
+# Teardown
 
 [English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
@@ -88,8 +88,6 @@ GitHub：[elvarofficial/teardown](https://github.com/elvarofficial/teardown)
 - README Git blob SHA：`ba138fb0f6cfd3cd62ac5ed021e2c16374dad645`；SKILL.md Git blob SHA：`9505e4aa15caa097260cd982d1a91312dd45859a`。
 - 更新时按仓库 ID `1439522537` 去重，复核默认分支、提交、能力与依赖，同步本卡和用途索引，更新最后确认日期。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/051_elvarofficial-teardown.md`。
-
 ## English
 
 A Claude Code skill for interactive 3D mechanism explanations, exploded views, sections and recorded video.
@@ -136,7 +134,7 @@ GitHub metadata was fetched at 2026-11-15T10:48:22.290Z. [Shared metadata](#revi
   "metadata": {
     "schema_version": 1,
     "id": "teardown",
-    "name": "Teardown：交互式机械拆解与3D演示",
+    "name": "Teardown",
     "repository": "elvarofficial/teardown",
     "repo_node_id": "R_kgDOVc1e6Q",
     "category": "media",
@@ -157,7 +155,7 @@ GitHub metadata was fetched at 2026-11-15T10:48:22.290Z. [Shared metadata](#revi
     },
     "summary": {
       "zh-CN": "面向 Claude Code 的 3D 机械原理演示技能。支持部件拆解、剖视、联动、自动演示与人工交互，可构建离线 HTML 并录制 MP4。",
-      "en": "A Claude Code skill for interactive 3D mechanism explanations, exploded views, sections and recorded video."
+      "en": "Claude Code skill and Three.js/Playwright pipeline building interactive 3D mechanical explainers with exploded/section views, offline HTML bundles, and 60 fps MP4 capture."
     },
     "use_cases": {
       "zh-CN": [
@@ -239,6 +237,40 @@ GitHub metadata was fetched at 2026-11-15T10:48:22.290Z. [Shared metadata](#revi
       "pending_reasons": [],
       "english_scope": "editorial_digest",
       "source_card_preserved": true
+    },
+    "ai_profile": {
+      "subdomain": "3d-graphics-spatial",
+      "interfaces": [
+        "agent-skill",
+        "cli"
+      ],
+      "capabilities": [
+        "interactive-3d-mechanism-explainers",
+        "exploded-and-cross-section-views",
+        "kinematic-linkage-simulation",
+        "standalone-offline-html-bundling",
+        "playwright-60fps-mp4-capture"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "image",
+        "text"
+      ],
+      "outputs": [
+        "html-css",
+        "3d-mesh-scene",
+        "video",
+        "image"
+      ],
+      "platforms": [
+        "cross-platform",
+        "browser"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-browser-runtime",
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

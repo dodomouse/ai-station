@@ -1,4 +1,4 @@
-# OpenBot application template
+# OpenBot Application Template
 
 [English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
@@ -87,13 +87,13 @@ This review checked official documentation, license text and maintenance changes
   "metadata": {
     "schema_version": 1,
     "id": "copilotkit-openbot",
-    "name": "OpenBot application template",
+    "name": "OpenBot Application Template",
     "repository": "CopilotKit/OpenBot",
     "repo_node_id": "R_kgDOT6ln0w",
     "category": "ai",
     "summary": {
-      "zh-CN": "用于构建 AI 助手工作区的开源应用模板。连接模型、AG-UI 智能体和 MCP 工具。运行依赖单独许可的 CopilotKit Intelligence。",
-      "en": "An open-source application template for AI coworker workspaces connecting models, AG-UI agents and MCP tools; operation requires separately licensed CopilotKit Intelligence."
+      "zh-CN": "基于 Bun/Docker 的开源 AI 助手工作区 Web 应用模板，连接模型、AG-UI 智能体与 MCP 工具（运行需单独许可的 CopilotKit Intelligence）。",
+      "en": "MIT-licensed Bun/Docker web application template for AI coworker workspaces connecting models, AG-UI agents, MCP tools, routines, and approvals (requires CopilotKit Intelligence)."
     },
     "editorial": {
       "status": "reviewed",
@@ -162,6 +162,46 @@ This review checked official documentation, license text and maintenance changes
       "source_url": "https://github.com/trending/typescript?since=monthly",
       "selection_threshold": 1000,
       "ranking_scope": "Selected GitHub Trending language and overall charts; not a global growth ranking."
+    },
+    "aliases": {
+      "zh-CN": [
+        "OpenBot application template"
+      ],
+      "en": []
+    },
+    "ai_profile": {
+      "subdomain": "ai-chat-workspaces",
+      "interfaces": [
+        "web-ui",
+        "docker-service"
+      ],
+      "capabilities": [
+        "ai-coworker-workspace-template",
+        "ag-ui-external-agent-integration",
+        "mcp-tool-permission-and-approval-gating",
+        "audit-trail-and-human-takeover"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "json-yaml"
+      ],
+      "outputs": [
+        "text",
+        "json-yaml",
+        "html-css"
+      ],
+      "platforms": [
+        "docker",
+        "browser",
+        "linux",
+        "macos"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-docker",
+        "online-service-dependent",
+        "source-available-components"
+      ]
     }
   },
   "snapshot": {

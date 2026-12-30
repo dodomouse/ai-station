@@ -119,8 +119,6 @@ GitHub：[KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop)
 
 来源确认日期均为 2026-11-04。项目后续版本可能变化，使用前复核当前说明。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/033_KKKKhazix-agent-autoloop.md`。
-
 ## English
 
 A local event and scheduling service that dispatches tasks to installed command-line agents and records their results.
@@ -192,8 +190,8 @@ GitHub metadata was fetched at 2026-11-15T10:48:18.663Z. [Shared metadata](#revi
       ]
     },
     "summary": {
-      "zh-CN": "把命令行智能体接入事件调度和后台执行。支持人工卡片、回答后继续、定时复查、日志重放及可选 PR 交付。",
-      "en": "A local event and scheduling service that dispatches tasks to installed command-line agents and records their results."
+      "zh-CN": "本地事件调度与后台执行服务（含 CLI），将定时、GitHub 与 HTTP 事件分派给命令行编码智能体，支持人工问答卡片、会话续接与日志重放。",
+      "en": "Local event-driven daemon and CLI scheduler that dispatches cron, GitHub, and HTTP tasks to CLI coding agents with Feishu/human approval cards and retries."
     },
     "use_cases": {
       "zh-CN": [
@@ -275,6 +273,39 @@ GitHub metadata was fetched at 2026-11-15T10:48:18.663Z. [Shared metadata](#revi
       "pending_reasons": [],
       "english_scope": "editorial_digest",
       "source_card_preserved": true
+    },
+    "ai_profile": {
+      "subdomain": "workflow-scheduling-iot",
+      "interfaces": [
+        "cli",
+        "http-api",
+        "agent-skill"
+      ],
+      "capabilities": [
+        "cron-and-webhook-agent-dispatch",
+        "cli-coding-agent-orchestration",
+        "human-question-card-handoff",
+        "session-continuation-and-retry",
+        "token-usage-and-trace-replay"
+      ],
+      "inputs": [
+        "json-yaml",
+        "natural-language-prompt",
+        "source-code"
+      ],
+      "outputs": [
+        "markdown",
+        "source-code",
+        "json-yaml"
+      ],
+      "platforms": [
+        "linux",
+        "macos"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

@@ -59,8 +59,8 @@ Discovery uses a third-party WeChat article index; the original article body was
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkxMTU0NDYwODE=",
     "category": "productivity",
     "summary": {
-      "zh-CN": "面向研究与长文写作的 Markdown 编辑器，提供文献引用、笔记链接、全文搜索和多格式导出。",
-      "en": "A Markdown editor for research and long-form writing with citations, linked notes, full-text search and multi-format export."
+      "zh-CN": "面向学术研究与长文写作的跨平台本地桌面 Markdown 编辑器，支持文献引用、双向笔记链接、Mermaid 图表、全文搜索与多格式导出。",
+      "en": "Cross-platform desktop Markdown editor for academic research and Zettelkasten notes, featuring bibliography citations, linked notes, Mermaid diagrams, and multi-format export."
     },
     "editorial": {
       "status": "reviewed",
@@ -128,6 +128,39 @@ Discovery uses a third-party WeChat article index; the original article body was
         "https://raw.githubusercontent.com/Zettlr/Zettlr/develop/README.md",
         "https://github.com/Zettlr/Zettlr/releases/tag/v4.10.0",
         "https://github.com/Zettlr/Zettlr/blob/d99f64d5b171b72afa2b84aefff5dc1a4a959234/LICENSE"
+      ]
+    },
+    "ai_profile": {
+      "subdomain": "documents-office-publishing",
+      "interfaces": [
+        "desktop-app"
+      ],
+      "capabilities": [
+        "academic-markdown-authoring",
+        "bibliography-citation-integration",
+        "zettelkasten-linked-notes",
+        "mermaid-diagram-preview",
+        "multi-format-document-export"
+      ],
+      "inputs": [
+        "markdown",
+        "text"
+      ],
+      "outputs": [
+        "markdown",
+        "pdf-document",
+        "office-doc-ppt-xlsx",
+        "html-css"
+      ],
+      "platforms": [
+        "macos",
+        "windows",
+        "linux",
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
       ]
     }
   },

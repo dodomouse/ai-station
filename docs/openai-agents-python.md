@@ -118,8 +118,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOOGidpw",
     "category": "ai",
     "summary": {
-      "zh-CN": "提供多智能体工作流、工具调用、交接、追踪和语音交互组件。",
-      "en": "Provides agents, tools, handoffs, tracing and voice components for multi-agent workflows."
+      "zh-CN": "OpenAI 官方 Python 多智能体编排 SDK，提供工具调用、安全护栏、智能体交接（Handoffs）、会话历史管理、执行轨迹追踪及实时语音组件。",
+      "en": "OpenAI's Python SDK for building multi-agent workflows with function tools, guardrails, inter-agent handoffs, session history, execution tracing, and realtime voice."
     },
     "editorial": {
       "status": "reviewed",
@@ -171,7 +171,40 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "官方示例 / official example",
         "url": "https://github.com/openai/openai-agents-python/tree/main/examples"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "agent-orchestration-framework",
+      "interfaces": [
+        "python-sdk"
+      ],
+      "capabilities": [
+        "multi-agent-handoff-orchestration",
+        "function-tool-and-guardrail-binding",
+        "session-conversation-persistence",
+        "agent-execution-tracing",
+        "realtime-voice-agent-pipelines"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "json-yaml",
+        "audio"
+      ],
+      "outputs": [
+        "text",
+        "json-yaml",
+        "audio"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "openai/openai-agents-python",

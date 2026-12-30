@@ -126,8 +126,8 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
     "repo_node_id": "R_kgDOO3L3cg",
     "category": "ai",
     "summary": {
-      "zh-CN": "面向授权红队测试的自主代理，可通过 MCP 接入编码代理，也可作为 SDK 使用。",
-      "en": "An autonomous red-team agent for authorized testing, usable via MCP or as a Python SDK."
+      "zh-CN": "基于 Docker 双网沙箱的授权红队自主测试代理，提供 CLI（decepticon）、MCP 服务、技能、Web 工作区与 Python SDK 执行安全测试链。",
+      "en": "Docker-backed autonomous red-team CLI (`decepticon`), MCP server, skill, web workspace, and Python SDK executing OPPLAN security test chains in isolated tmux sandboxes."
     },
     "editorial": {
       "status": "reviewed",
@@ -167,7 +167,45 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
         "title": "GitHub Trending daily",
         "url": "https://github.com/trending?since=daily"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "code-review-testing-security",
+      "interfaces": [
+        "cli",
+        "mcp-server",
+        "agent-skill",
+        "python-sdk",
+        "web-ui",
+        "docker-service"
+      ],
+      "capabilities": [
+        "opplan-driven-autonomous-red-teaming",
+        "persistent-tmux-interactive-tool-execution",
+        "dual-network-sandbox-workload-isolation",
+        "neo4j-attack-chain-knowledge-graph"
+      ],
+      "inputs": [
+        "url-webpage",
+        "firmware-binary",
+        "source-code",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "markdown",
+        "json-yaml"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "apple-silicon",
+        "windows",
+        "docker"
+      ],
+      "callable_entrypoint": "decepticon",
+      "constraints": [
+        "requires-docker"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "BitterSecurity/Decepticon",

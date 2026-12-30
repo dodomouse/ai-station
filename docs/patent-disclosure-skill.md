@@ -1,4 +1,4 @@
-# 中国专利 Skill
+# China Patent Disclosure Skill
 
 [English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
@@ -86,13 +86,13 @@ This review covers documentation and implementation evidence. The upstream proje
   "metadata": {
     "schema_version": 1,
     "id": "patent-disclosure-skill",
-    "name": "中国专利 Skill",
+    "name": "China Patent Disclosure Skill",
     "repository": "handsomestWei/patent-disclosure-skill",
     "repo_node_id": "R_kgDOR8OmFg",
     "category": "productivity",
     "summary": {
-      "zh-CN": "从技术资料整理专利交底草稿，并辅助检索、阅读和案卷整理。",
-      "en": "Helps turn technical material into patent-disclosure drafts and assists with search, reading and case organization."
+      "zh-CN": "面向中国专利撰写的智能体技能与 Python 辅助脚本集，支持从技术资料起草专利交底书与申请文件、权利要求对照、附图整理及 Word OMML 公式导出。",
+      "en": "Agent Skill suite and Python helper scripts for drafting Chinese patent disclosures and applications, comparing claims, and exporting LaTeX math to Word OMML."
     },
     "editorial": {
       "status": "reviewed",
@@ -162,6 +162,46 @@ This review covers documentation and implementation evidence. The upstream proje
       "content_review_url": "https://www.woshipm.com/ai/6460165.html",
       "content_review_kind": "author-attributed public article",
       "wechat_direct_body_read": false
+    },
+    "aliases": {
+      "zh-CN": [
+        "中国专利 Skill"
+      ],
+      "en": []
+    },
+    "ai_profile": {
+      "subdomain": "documents-office-publishing",
+      "interfaces": [
+        "agent-skill",
+        "cli"
+      ],
+      "capabilities": [
+        "patent-disclosure-draft-generation",
+        "prior-art-search-claim-comparison",
+        "latex-to-word-omml-export",
+        "patent-figure-and-case-organization"
+      ],
+      "inputs": [
+        "text",
+        "markdown",
+        "source-code",
+        "pdf-document"
+      ],
+      "outputs": [
+        "office-doc-ppt-xlsx",
+        "markdown",
+        "svg-diagram"
+      ],
+      "platforms": [
+        "cross-platform",
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

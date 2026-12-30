@@ -124,8 +124,8 @@ Reviewed against public articles and official GitHub documentation; upstream sof
     "repo_node_id": "R_kgDOVpbzlw",
     "category": "media",
     "summary": {
-      "zh-CN": "收集用 Claude Fable 5.2 制作的可在浏览器体验的游戏、3D 场景与网页作品，并提供提示词和源码链接，供 AI 生成任务参考。",
-      "en": "Collects browser-playable games, 3D scenes and web works built with Claude Fable 5.2, with prompts and source links as references for AI generation tasks."
+      "zh-CN": "汇总 286 个 Claude Fable 5.2 浏览器游戏、3D 场景、动画与网页工具的参考目录及可搜索网页索引，附提示词与源码链接供 AI 生成任务借鉴。",
+      "en": "Curated reference catalog and searchable web index of 286 browser-playable games, 3D scenes, animations, and web tools built with Claude Fable 5.2, paired with prompts and source links."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,7 +165,35 @@ Reviewed against public articles and official GitHub documentation; upstream sof
         "title": "Discovery article",
         "url": "https://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&mid=2247538979&idx=1&sn=72f88a028e4a60c048cd03f51d42e620&chksm=f9a28aeaced503fc2833c4fc7d14f3378c17affd640e85e26b8c2ba8396f220ec5e70bfdcbb5"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "agent-skills-prompts",
+      "interfaces": [
+        "dataset-corpus",
+        "web-ui"
+      ],
+      "capabilities": [
+        "fable-generation-prompt-reference",
+        "browser-game-and-3d-scene-examples",
+        "searchable-prompt-and-source-catalog"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "url-webpage"
+      ],
+      "outputs": [
+        "natural-language-prompt",
+        "source-code"
+      ],
+      "platforms": [
+        "browser",
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "online-service-dependent"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "fengyiqicoder/awesome-fable-5.2",

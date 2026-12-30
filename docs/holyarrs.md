@@ -73,8 +73,8 @@ The project appears in the account's [author-published article dated 2026-11-16]
     "repo_node_id": "R_kgDOVovjIg",
     "category": "media",
     "summary": {
-      "zh-CN": "在自托管网页中管理媒体请求、筛选规则、字幕和文件入库。可连接现有下载器与媒体服务器。",
-      "en": "A self-hosted web application for media requests, selection rules, subtitles and library imports, connecting existing downloaders and media servers."
+      "zh-CN": "通过 Docker 自托管的媒体库请求与入库管理 Web 应用，整合来源配置、请求审批、筛选规则与字幕处理，并连接现有下载器与媒体服务器。",
+      "en": "Self-hosted Docker web app unifying media requests, approvals, quality selection rules, subtitle handling, and automated imports across downloaders and media servers."
     },
     "editorial": {
       "status": "reviewed",
@@ -136,6 +136,38 @@ The project appears in the account's [author-published article dated 2026-11-16]
       "article_url": "https://www.woshipm.com/ai/6494405.html",
       "published_date": "2026-11-16",
       "body_verification": "author_published_article"
+    },
+    "ai_profile": {
+      "subdomain": "personal-productivity-utilities",
+      "interfaces": [
+        "web-ui",
+        "docker-service"
+      ],
+      "capabilities": [
+        "self-hosted-media-request-management",
+        "automated-release-selection-rules",
+        "subtitle-workflow-management",
+        "media-server-library-import"
+      ],
+      "inputs": [
+        "text",
+        "json-yaml",
+        "subtitle-srt"
+      ],
+      "outputs": [
+        "video",
+        "subtitle-srt",
+        "json-yaml"
+      ],
+      "platforms": [
+        "docker",
+        "linux"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-docker",
+        "online-service-dependent"
+      ]
     }
   },
   "snapshot": {

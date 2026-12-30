@@ -124,8 +124,8 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
     "repo_node_id": "R_kgDOI2RmUA",
     "category": "ai",
     "summary": {
-      "zh-CN": "基于 PyTorch 的物理 AI 与科学机器学习框架，提供可复用组件与端到端训练配方，帮助构建和训练物理 AI 模型。",
-      "en": "A PyTorch framework for physics AI and scientific ML with reusable components and end-to-end training recipes."
+      "zh-CN": "NVIDIA 开源的 PyTorch 物理 AI 与科学机器学习框架，提供 FNO、MeshGraphNet 等神经算子、多卡域并行与训练配方。",
+      "en": "NVIDIA's PyTorch physics-AI and scientific-ML library offering neural operators (FNO, MeshGraphNet, GraphCast), ShardTensor multi-GPU parallelism, and recipes."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,7 +165,38 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
         "title": "GitHub Trending daily",
         "url": "https://github.com/trending?since=daily"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "llm-training-quantization",
+      "interfaces": [
+        "python-sdk"
+      ],
+      "capabilities": [
+        "scientific-ml-neural-operators",
+        "mesh-pointcloud-graph-pde-modeling",
+        "shardtensor-multi-gpu-parallelism",
+        "cfd-weather-physics-training-recipes"
+      ],
+      "inputs": [
+        "3d-mesh-scene",
+        "point-cloud",
+        "sensor-telemetry",
+        "model-weights"
+      ],
+      "outputs": [
+        "model-weights",
+        "sensor-telemetry"
+      ],
+      "platforms": [
+        "linux",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-gpu",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "NVIDIA/physicsnemo",

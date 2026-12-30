@@ -80,8 +80,6 @@ GitHub：[reason-machines/reason-network](https://github.com/reason-machines/rea
 - [仓库元数据](https://api.github.com/repos/reason-machines/reason-network)，仓库 ID：`1422344223`。
 - 本次读取的 README Git blob SHA：`f3c7d074cdb8a7a835e3a1dc491d211723880153`。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/041_reason-machines-reason-network.md`。
-
 ## English
 
 A background network for communication between agent sessions across teammates, devices and projects.
@@ -152,8 +150,8 @@ Code offers MIT or Apache-2.0. The snapshot preserves the API’s Apache-2.0 fie
       ]
     },
     "summary": {
-      "zh-CN": "每台电脑运行后台程序，共享团队 Agent 会话的人员、设备、项目、分支与工作概况。",
-      "en": "A background network for communication between agent sessions across teammates, devices and projects."
+      "zh-CN": "跨电脑运行后台守护进程与 MCP 通信工具，在团队成员的 Claude Code、Codex 与 Cursor 会话间共享分支状态并直接传话。",
+      "en": "Background daemon and MCP bridge connecting Claude Code, Codex, Cursor, and Gemini CLI sessions across teammates, devices, and repositories over P2P or encrypted relays."
     },
     "use_cases": {
       "zh-CN": [
@@ -239,6 +237,33 @@ Code offers MIT or Apache-2.0. The snapshot preserves the API’s Apache-2.0 fie
         "zh-CN": "代码提供 MIT 或 Apache-2.0 双许可。快照保留 API 的 Apache-2.0 字段，并用对应许可证文件建立指纹。",
         "en": "Code offers MIT or Apache-2.0. The snapshot preserves the API’s Apache-2.0 field and fingerprints its matching file."
       }
+    },
+    "ai_profile": {
+      "subdomain": "agent-orchestration-framework",
+      "interfaces": [
+        "mcp-server"
+      ],
+      "capabilities": [
+        "cross-device-agent-messaging",
+        "team-session-presence-sharing",
+        "p2p-relay-agent-networking",
+        "mcp-team-coordination"
+      ],
+      "inputs": [
+        "text",
+        "json-yaml"
+      ],
+      "outputs": [
+        "text",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "online-service-dependent"
+      ]
     }
   },
   "snapshot": {

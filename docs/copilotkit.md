@@ -112,8 +112,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOJxJfAQ",
     "category": "development",
     "summary": {
-      "zh-CN": "把智能体接入应用的开发框架，提供对话、动态界面和人工确认组件。",
-      "en": "A framework for connecting agents to applications through chat, generated interfaces, and human approval components."
+      "zh-CN": "将 AG-UI 智能体接入 Web 应用的前端与运行时开发框架（npx copilotkit@latest），提供对话组件、智能体生成式界面、前后端状态同步与人工确认流程。",
+      "en": "React/TypeScript frontend and runtime framework (`npx copilotkit@latest`) connecting AG-UI agents to web apps with chat UI, generative UI, bidirectional state sync, and human approvals."
     },
     "editorial": {
       "status": "reviewed",
@@ -153,7 +153,36 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "GitHub 仓库元数据 / Repository metadata",
         "url": "https://api.github.com/repos/CopilotKit/CopilotKit"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "ui-frontend-design",
+      "interfaces": [
+        "js-ts-sdk",
+        "cli"
+      ],
+      "capabilities": [
+        "in-app-agent-chat-and-generative-ui",
+        "bidirectional-frontend-agent-state-sync",
+        "frontend-action-and-human-approval-hooks",
+        "ag-ui-multi-framework-agent-bridging"
+      ],
+      "inputs": [
+        "json-yaml",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "html-css",
+        "json-yaml"
+      ],
+      "platforms": [
+        "browser",
+        "cross-platform"
+      ],
+      "callable_entrypoint": "npx copilotkit@latest create",
+      "constraints": [
+        "requires-browser-runtime"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "CopilotKit/CopilotKit",

@@ -161,7 +161,42 @@ Reviewed against public articles and official GitHub documentation; upstream sof
         "title": "Discovery article",
         "url": "https://mp.weixin.qq.com/s?__biz=MzIyOTY1ODAzNQ==&mid=2247490211&idx=1&sn=8f511e2c7290817be42478cb8dce35ff&chksm=e8be067fdfc98f696d30bc8b16fcbf051baea5bb6e944ba0ef3280feb2d00d53daaa29504e6e"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "llm-inference-serving",
+      "interfaces": [
+        "cli",
+        "desktop-app",
+        "http-api",
+        "web-ui"
+      ],
+      "capabilities": [
+        "gpu-ram-ssd-tiered-inference",
+        "openai-anthropic-compatible-api",
+        "moe-speculative-decoding",
+        "coding-agent-local-model-bridge"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "image",
+        "model-weights"
+      ],
+      "outputs": [
+        "text",
+        "json-yaml"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows",
+        "cuda-gpu",
+        "apple-silicon"
+      ],
+      "callable_entrypoint": "strata launch",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "Niko1221/Strata",

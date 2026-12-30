@@ -112,8 +112,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOIygeJg",
     "category": "media",
     "summary": {
-      "zh-CN": "用节点图构建和复用图像、视频、音频及其他生成式 AI 工作流。",
-      "en": "Build and reuse generative AI workflows for images, video, audio, and other media through node graphs."
+      "zh-CN": "基于可视化节点图的桌面/网页应用与本地 HTTP API 工作流引擎，用于组合、排队执行和复用图像、视频、音频等生成式 AI 推理管线。",
+      "en": "Visual node-graph desktop/web application and local HTTP API workflow engine for composing, queuing, and executing image, video, and audio generative AI diffusion pipelines."
     },
     "editorial": {
       "status": "reviewed",
@@ -153,7 +153,45 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "GitHub 仓库元数据 / Repository metadata",
         "url": "https://api.github.com/repos/Comfy-Org/ComfyUI"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "image-generation-vision",
+      "interfaces": [
+        "web-ui",
+        "desktop-app",
+        "http-api",
+        "cli"
+      ],
+      "capabilities": [
+        "node-graph-generative-media-workflows",
+        "partial-graph-recomputation-and-queuing",
+        "vram-model-offloading-management",
+        "local-http-workflow-execution-api"
+      ],
+      "inputs": [
+        "model-weights",
+        "natural-language-prompt",
+        "image",
+        "json-yaml"
+      ],
+      "outputs": [
+        "image",
+        "video",
+        "audio",
+        "json-yaml"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "cuda-gpu",
+        "apple-silicon"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "Comfy-Org/ComfyUI",

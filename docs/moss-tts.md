@@ -118,8 +118,8 @@ python -m moss_tts_delay.llama_cpp --config configs/llama_cpp/cpu-only.yaml \
     "repo_node_id": "R_kgDORK0TMg",
     "category": "media",
     "summary": {
-      "zh-CN": "MOSS-TTS 用于多语种长篇配音，可控制发音与时长，并通过 llama.cpp 和 ONNX 在本地合成语音。",
-      "en": "MOSS-TTS supports long-form multilingual narration, pronunciation and duration controls, and local inference with llama.cpp and ONNX."
+      "zh-CN": "覆盖中粤英等 31 种语言的长篇语音合成工具，支持拼音/IPA 发音与时长控制，并可通过 llama.cpp（GGUF）与 ONNX 在本地离线推理。",
+      "en": "Multilingual long-form text-to-speech toolkit (31 languages) with pinyin/IPA pronunciation and duration controls, supporting local GGUF + ONNX inference via llama.cpp."
     },
     "editorial": {
       "status": "reviewed",
@@ -171,7 +171,38 @@ python -m moss_tts_delay.llama_cpp --config configs/llama_cpp/cpu-only.yaml \
         "title": "Python package",
         "url": "https://github.com/OpenMOSS/MOSS-TTS/blob/6d24d68d3cb785c9ce8b627e18e1ae83c162c7f0/pyproject.toml"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "tts-speech-voice",
+      "interfaces": [
+        "cli",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "multilingual-longform-tts",
+        "pinyin-ipa-pronunciation-control",
+        "token-level-duration-control",
+        "llamacpp-gguf-onnx-local-inference"
+      ],
+      "inputs": [
+        "text",
+        "audio",
+        "json-yaml"
+      ],
+      "outputs": [
+        "audio"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": "python -m moss_tts_delay.llama_cpp",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "OpenMOSS/MOSS-TTS",

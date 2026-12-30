@@ -92,8 +92,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDOJ0Z1Pg",
     "category": "ai",
     "summary": {
-      "zh-CN": "下载、管理和运行语言模型，通过命令行及本地 API 为应用和智能体提供模型访问。",
-      "en": "Download, manage and run language models, exposing model access to applications and agents through a CLI and local API."
+      "zh-CN": "跨平台本地大模型运行时，提供 ollama 命令行、本地 REST API、桌面应用与 Docker 镜像，用于拉取、管理和服务化运行开源模型。",
+      "en": "Cross-platform local LLM runtime providing the ollama CLI, local REST API, desktop app, and Docker image to pull, manage, and serve open-weight models for agents."
     },
     "editorial": {
       "status": "reviewed",
@@ -161,6 +161,44 @@ This review checked official documentation, license text and maintenance changes
       "source_url": "https://github.com/trending/go?since=monthly",
       "selection_threshold": 1000,
       "ranking_scope": "Selected GitHub Trending language and overall charts; not a global growth ranking."
+    },
+    "ai_profile": {
+      "subdomain": "llm-inference-serving",
+      "interfaces": [
+        "cli",
+        "http-api",
+        "desktop-app",
+        "docker-service"
+      ],
+      "capabilities": [
+        "local-llm-download-management",
+        "local-rest-inference-server",
+        "interactive-cli-model-chat",
+        "coding-agent-model-integration"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "model-weights",
+        "image"
+      ],
+      "outputs": [
+        "text",
+        "json-yaml",
+        "vector-embedding"
+      ],
+      "platforms": [
+        "cross-platform",
+        "macos",
+        "apple-silicon",
+        "linux",
+        "windows",
+        "cuda-gpu",
+        "docker"
+      ],
+      "callable_entrypoint": "ollama",
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

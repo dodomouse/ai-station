@@ -163,7 +163,41 @@ Reviewed against public articles and official GitHub documentation; upstream sof
         "title": "Discovery article",
         "url": "https://mp.weixin.qq.com/s?__biz=MzIyOTY1ODAzNQ==&mid=2247489303&idx=1&sn=8176e6a08d9243722b78d8d4e710a7a9&chksm=e8be0bcbdfc982dd09ead72e76c1e0901ff56dd5d0ed831db09e4c16232817b862028373c71a"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "code-review-testing-security",
+      "interfaces": [
+        "mcp-server",
+        "cli",
+        "js-ts-sdk"
+      ],
+      "capabilities": [
+        "anti-ai-reverse-engineering-hardening",
+        "binary-and-bundle-metadata-poisoning",
+        "analyzer-budget-exhaustion-traps",
+        "string-encryption-and-scope-binding",
+        "bundler-plugin-release-protection"
+      ],
+      "inputs": [
+        "source-code",
+        "firmware-binary"
+      ],
+      "outputs": [
+        "firmware-binary",
+        "source-code",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "callable_entrypoint": "npx bla-agents harden .",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "qybaihe/bla",

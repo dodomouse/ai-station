@@ -114,8 +114,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkyMjE2NTQ2Nzg=",
     "category": "ai",
     "summary": {
-      "zh-CN": "用组件、流水线和智能体组织语言模型应用的 Python 框架。",
-      "en": "A Python framework for composing language-model applications with components, pipelines, and agents."
+      "zh-CN": "模块化大模型应用 Python 框架（haystack-ai），支持以分支与循环流水线组合文档索引、向量检索、路由记忆、工具调用智能体与评测组件。",
+      "en": "Python framework (haystack-ai) for building modular RAG pipelines and tool-calling agents with branching/looping graphs, async streaming, and evaluation components."
     },
     "editorial": {
       "status": "reviewed",
@@ -163,7 +163,38 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "Telemetry",
         "url": "https://docs.haystack.deepset.ai/docs/telemetry"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "agent-orchestration-framework",
+      "interfaces": [
+        "python-sdk"
+      ],
+      "capabilities": [
+        "modular-rag-pipeline-orchestration",
+        "branching-looping-control-flow",
+        "tool-calling-agent-composition",
+        "multi-provider-llm-routing",
+        "retrieval-and-pipeline-evaluation"
+      ],
+      "inputs": [
+        "text",
+        "pdf-document",
+        "markdown",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "text",
+        "json-yaml",
+        "vector-embedding"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "deepset-ai/haystack",

@@ -59,8 +59,8 @@ Discovery uses a third-party WeChat article index; the original article body was
     "repo_node_id": "R_kgDOOEqgHw",
     "category": "media",
     "summary": {
-      "zh-CN": "通过 MCP 把 Agent 连接到 Blender，用自然语言组织场景、模型、材质和渲染，并接入可选素材服务。",
-      "en": "Connects agents to Blender through MCP for scenes, models, materials and rendering, with optional asset-service integrations."
+      "zh-CN": "包含 Blender 插件与本地 Python MCP 服务的桥接工具，让 AI 智能体用自然语言编排三维场景、网格材质、脚本执行与场景渲染。",
+      "en": "Blender add-on and local Python MCP server enabling AI agents to inspect and build 3D scenes, edit meshes and materials, execute scripts, and trigger renders."
     },
     "editorial": {
       "status": "reviewed",
@@ -133,6 +133,38 @@ Discovery uses a third-party WeChat article index; the original article body was
         "https://raw.githubusercontent.com/ahujasid/mcp-for-blender/main/README.md",
         "https://github.com/ahujasid/mcp-for-blender/commit/b6a2ce30c14636a562b5549684d9db6fc01f29ab",
         "https://github.com/ahujasid/mcp-for-blender/blob/b6a2ce30c14636a562b5549684d9db6fc01f29ab/LICENSE"
+      ]
+    },
+    "ai_profile": {
+      "subdomain": "3d-graphics-spatial",
+      "interfaces": [
+        "mcp-server",
+        "blender-addon"
+      ],
+      "capabilities": [
+        "blender-scene-manipulation",
+        "3d-modeling-and-materials",
+        "blender-python-execution",
+        "automated-scene-rendering"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "source-code",
+        "3d-mesh-scene"
+      ],
+      "outputs": [
+        "3d-mesh-scene",
+        "image"
+      ],
+      "platforms": [
+        "cross-platform",
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
       ]
     }
   },

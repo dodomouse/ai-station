@@ -140,6 +140,32 @@ Discovery uses a third-party WeChat article index; the original article body was
         "https://github.com/pionxzh/wakaru/releases/tag/v1.16.0",
         "https://github.com/pionxzh/wakaru/blob/5c3524fa7860cc21d051c709b8f8576b4bce1006/LICENSE"
       ]
+    },
+    "ai_profile": {
+      "subdomain": "api-sdk-protocols",
+      "interfaces": [
+        "cli",
+        "web-ui"
+      ],
+      "capabilities": [
+        "javascript-bundle-unpacking",
+        "minified-code-deobfuscation",
+        "transpiled-syntax-restoration"
+      ],
+      "inputs": [
+        "source-code"
+      ],
+      "outputs": [
+        "source-code"
+      ],
+      "platforms": [
+        "cross-platform",
+        "browser"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

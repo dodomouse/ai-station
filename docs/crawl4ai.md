@@ -114,8 +114,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOL5OWWw",
     "category": "data",
     "summary": {
-      "zh-CN": "把网页抓取为 Markdown 或结构化数据，支持自行部署和托管 API。",
-      "en": "Crawls web pages into Markdown or structured data through self-hosted and hosted options."
+      "zh-CN": "网页抓取 Python 库、CLI 与 Docker/云端 HTTP 服务，通过无头浏览器将网页转换为供 AI 检索入库的 Markdown 与结构化 JSON 数据。",
+      "en": "Python SDK, CLI (`crawl4ai-setup`), and self-hosted Docker or cloud HTTP API crawling webpages via headless browsers into LLM-ready Markdown and structured JSON extractions."
     },
     "editorial": {
       "status": "reviewed",
@@ -159,7 +159,40 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "Python 环境要求 / Python requirements",
         "url": "https://github.com/unclecode/crawl4ai/blob/main/pyproject.toml"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "data-crawling-ingestion",
+      "interfaces": [
+        "python-sdk",
+        "cli",
+        "docker-service",
+        "http-api"
+      ],
+      "capabilities": [
+        "headless-browser-web-crawling",
+        "webpage-to-clean-markdown-conversion",
+        "llm-and-schema-structured-extraction",
+        "self-hosted-docker-crawl-api"
+      ],
+      "inputs": [
+        "url-webpage",
+        "browser-dom"
+      ],
+      "outputs": [
+        "markdown",
+        "json-yaml"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows",
+        "docker"
+      ],
+      "callable_entrypoint": "crawl4ai-setup",
+      "constraints": [
+        "requires-browser-runtime"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "unclecode/crawl4ai",

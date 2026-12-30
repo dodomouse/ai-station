@@ -128,8 +128,8 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
     "repo_node_id": "R_kgDOU-vzGQ",
     "category": "ai",
     "summary": {
-      "zh-CN": "面向 NVIDIA Blackwell 的本地推理引擎，提供 OpenAI 与 Anthropic 兼容 API。",
-      "en": "A local inference engine optimized for NVIDIA Blackwell with OpenAI- and Anthropic-compatible APIs."
+      "zh-CN": "面向 NVIDIA Blackwell 显卡的本地推理服务端（basalt serve），支持 MoE 系统内存卸载、低比特量化与 OpenAI/Anthropic 兼容 API。",
+      "en": "Local C++/CUDA LLM and VLM inference server (`basalt serve`) for NVIDIA Blackwell GPUs with system-RAM MoE offloading, NVFP4/FP8 quantization, and OpenAI/Anthropic HTTP APIs."
     },
     "editorial": {
       "status": "reviewed",
@@ -169,7 +169,43 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
         "title": "GitHub Trending daily",
         "url": "https://github.com/trending?since=daily"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "llm-inference-serving",
+      "interfaces": [
+        "cli",
+        "http-api",
+        "docker-service"
+      ],
+      "capabilities": [
+        "blackwell-gpu-local-llm-serving",
+        "moe-expert-system-ram-offloading",
+        "nvfp4-fp8-int8-quantized-inference",
+        "speculative-decoding-acceleration",
+        "openai-and-anthropic-compatible-api"
+      ],
+      "inputs": [
+        "model-weights",
+        "text",
+        "pdf-document",
+        "image"
+      ],
+      "outputs": [
+        "text",
+        "json-yaml"
+      ],
+      "platforms": [
+        "linux",
+        "windows",
+        "cuda-gpu",
+        "docker"
+      ],
+      "callable_entrypoint": "bin/basalt serve --config basalt_config.json",
+      "constraints": [
+        "requires-gpu",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "jesdga95/basalt",

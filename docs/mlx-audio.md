@@ -126,8 +126,8 @@ Reviewed against GitHub API metadata and the official README; upstream software 
     "repo_node_id": "R_kgDONVx8zg",
     "category": "media",
     "summary": {
-      "zh-CN": "面向 Apple Silicon 的 MLX 本地语音库，提供 TTS/STT/STS 命令行与 OpenAI 兼容服务，本地运行 Kokoro、Qwen3-TTS 与 KittenTTS 等模型。",
-      "en": "Apple Silicon MLX speech library providing a local TTS/STT/STS CLI and OpenAI-compatible server for Kokoro, Qwen3-TTS, KittenTTS, and more."
+      "zh-CN": "面向 Apple Silicon 的 MLX 本地语音库，提供 TTS/STT/STS 命令行与 OpenAI 兼容服务运行 Kokoro 等模型。",
+      "en": "Apple Silicon MLX speech library providing a local TTS/STT/STS CLI (mlx_audio.tts.generate) and OpenAI-compatible HTTP server for Kokoro, Qwen3-TTS, and KittenTTS."
     },
     "editorial": {
       "status": "reviewed",
@@ -171,7 +171,40 @@ Reviewed against GitHub API metadata and the official README; upstream software 
         "title": "Release v0.6.13",
         "url": "https://github.com/Neywa-Labs/mlx-audio/releases/tag/v0.6.13"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "tts-speech-voice",
+      "interfaces": [
+        "cli",
+        "http-api",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "apple-silicon-mlx-tts",
+        "speech-to-text-and-sts",
+        "openai-compatible-speech-server",
+        "quantized-voice-model-execution"
+      ],
+      "inputs": [
+        "text",
+        "audio",
+        "model-weights"
+      ],
+      "outputs": [
+        "audio",
+        "text"
+      ],
+      "platforms": [
+        "macos",
+        "apple-silicon"
+      ],
+      "callable_entrypoint": "mlx_audio.tts.generate",
+      "constraints": [
+        "apple-silicon-only",
+        "macos-only",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "Neywa-Labs/mlx-audio",

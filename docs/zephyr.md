@@ -13,7 +13,7 @@ GitHub：[zephyrproject-rtos/zephyr](https://github.com/zephyrproject-rtos/zephy
 
 ## 中文
 
-智能体可以用 `west build` 为仿真目标编译应用，再捕获控制台输出，检查嵌入式代码改动。
+Zephyr 是面向资源受限微控制器的可扩展实时操作系统（RTOS），智能体可用 `west build` 为多架构硬件板卡或 QEMU 仿真目标编译固件并捕获控制台输出以验证嵌入式改动。
 
 ### 主要功能
 
@@ -39,7 +39,7 @@ GitHub：[zephyrproject-rtos/zephyr](https://github.com/zephyrproject-rtos/zephy
 
 ## English
 
-An agent can use `west build` to compile an application for an emulated target and capture console output to check embedded changes.
+Zephyr is a scalable real-time operating system (RTOS) for resource-constrained microcontrollers; agents can use `west build` to compile firmware for multi-architecture boards or QEMU targets and capture console output to verify changes.
 
 ### Features
 
@@ -85,8 +85,8 @@ From the Zephyr source root, run `west build -b qemu_x86 samples/hello_world`, t
     "repo_node_id": "MDEwOlJlcG9zaXRvcnk1OTc3MTQyNQ==",
     "category": "development",
     "summary": {
-      "zh-CN": "为资源受限的传感器和控制节点开发实时固件，在 QEMU 中运行示例。",
-      "en": "Provides an RTOS for constrained sensors and controllers with samples that run in QEMU."
+      "zh-CN": "面向微控制器的可扩展嵌入式实时操作系统（RTOS）与 west 构建测试 CLI，支持 Arm、RISC-V、x86 板卡及 QEMU 仿真验证。",
+      "en": "Scalable embedded real-time operating system (RTOS) and west build/run CLI supporting Arm, RISC-V, and x86 microcontrollers plus QEMU firmware emulation."
     },
     "editorial": {
       "status": "reviewed",
@@ -130,7 +130,37 @@ From the Zephyr source root, run `west build -b qemu_x86 samples/hello_world`, t
         "title": "Getting started",
         "url": "https://github.com/zephyrproject-rtos/zephyr/blob/96283452d1fb6c816892f9aef7de88a81f5e5885/doc/develop/getting_started/index.rst"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "embedded-firmware-eda",
+      "interfaces": [
+        "cli",
+        "c-cpp-sdk"
+      ],
+      "capabilities": [
+        "embedded-rtos-kernel",
+        "multi-arch-mcu-board-targeting",
+        "west-firmware-build-system",
+        "qemu-emulated-firmware-testing"
+      ],
+      "inputs": [
+        "source-code"
+      ],
+      "outputs": [
+        "firmware-binary",
+        "text"
+      ],
+      "platforms": [
+        "embedded-mcu",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": "west build",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "zephyrproject-rtos/zephyr",

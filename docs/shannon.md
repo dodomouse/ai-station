@@ -181,7 +181,39 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
         "title": "GitHub Trending daily",
         "url": "https://github.com/trending?since=daily"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "code-review-testing-security",
+      "interfaces": [
+        "cli",
+        "docker-service"
+      ],
+      "capabilities": [
+        "whitebox-security-code-analysis",
+        "autonomous-web-api-exploitation",
+        "poc-verified-vulnerability-reporting",
+        "sarif-cicd-security-gating"
+      ],
+      "inputs": [
+        "source-code",
+        "url-webpage"
+      ],
+      "outputs": [
+        "json-yaml",
+        "markdown",
+        "pdf-document"
+      ],
+      "platforms": [
+        "cross-platform",
+        "docker"
+      ],
+      "callable_entrypoint": "npx @keygraph/shannon@latest",
+      "constraints": [
+        "requires-docker",
+        "requires-api-key",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "KeygraphHQ/shannon",

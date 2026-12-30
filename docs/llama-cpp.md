@@ -92,8 +92,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDOJH_K4A",
     "category": "ai",
     "summary": {
-      "zh-CN": "基于 ggml 的 C/C++ 模型推理引擎，提供本地命令行、服务接口及多模态模型支持。",
-      "en": "A ggml-based C/C++ inference engine with local command-line tools, serving interfaces and multimodal model support."
+      "zh-CN": "基于 ggml 的 C/C++ 本地大模型与多模态推理引擎，提供 llama cli、OpenAI 兼容 llama serve 服务及多硬件后端加速。",
+      "en": "ggml-based C/C++ LLM and multimodal inference engine offering llama cli, an OpenAI-compatible llama serve HTTP API, and quantized execution across CPU and GPU backends."
     },
     "editorial": {
       "status": "reviewed",
@@ -161,6 +161,44 @@ This review checked official documentation, license text and maintenance changes
       "source_url": "https://github.com/trending/c%2B%2B?since=monthly",
       "selection_threshold": 1000,
       "ranking_scope": "Selected GitHub Trending language and overall charts; not a global growth ranking."
+    },
+    "ai_profile": {
+      "subdomain": "llm-inference-serving",
+      "interfaces": [
+        "cli",
+        "http-api",
+        "c-cpp-sdk",
+        "docker-service"
+      ],
+      "capabilities": [
+        "local-gguf-llm-vlm-inference",
+        "openai-compatible-http-serving",
+        "cpu-and-multi-gpu-acceleration",
+        "quantized-ggml-tensor-execution"
+      ],
+      "inputs": [
+        "model-weights",
+        "text",
+        "image",
+        "json-yaml"
+      ],
+      "outputs": [
+        "text",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows",
+        "apple-silicon",
+        "cuda-gpu",
+        "docker"
+      ],
+      "callable_entrypoint": "llama serve",
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

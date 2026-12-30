@@ -152,7 +152,40 @@ Reviewed against official GitHub documentation and API snapshots; upstream softw
         "title": "Release v2.0.1",
         "url": "https://github.com/charmbracelet/vhs/releases/tag/v2.0.1"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "video-animation-engines",
+      "interfaces": [
+        "cli",
+        "docker-service"
+      ],
+      "capabilities": [
+        "declarative-tape-terminal-recording",
+        "headless-cli-demo-rendering",
+        "gif-mp4-webm-frame-export",
+        "ci-reproducible-tui-captures"
+      ],
+      "inputs": [
+        "text",
+        "source-code"
+      ],
+      "outputs": [
+        "video",
+        "image"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows",
+        "docker"
+      ],
+      "callable_entrypoint": "vhs demo.tape",
+      "constraints": [
+        "requires-browser-runtime",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "charmbracelet/vhs",

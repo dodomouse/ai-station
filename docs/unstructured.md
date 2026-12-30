@@ -114,8 +114,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOIEsvCg",
     "category": "productivity",
     "summary": {
-      "zh-CN": "把非结构化文档拆分为内容元素的 Python 库。",
-      "en": "A Python library that partitions unstructured documents into content elements."
+      "zh-CN": "支持自动识别格式并把 PDF、Office 文档、HTML 与图像拆分为结构化内容元素的 Python 库与 Docker 预处理工具。",
+      "en": "Python library and Docker toolkit that automatically detects file types and partitions PDFs, Office documents, HTML, and images into structured elements for RAG pipelines."
     },
     "editorial": {
       "status": "reviewed",
@@ -159,7 +159,39 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "Quickstart",
         "url": "https://docs.unstructured.io/open-source/introduction/quick-start"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "data-crawling-ingestion",
+      "interfaces": [
+        "python-sdk",
+        "docker-service"
+      ],
+      "capabilities": [
+        "multi-format-document-partitioning",
+        "pdf-image-ocr-extraction",
+        "automatic-filetype-parser-routing",
+        "rag-element-preprocessing"
+      ],
+      "inputs": [
+        "pdf-document",
+        "office-doc-ppt-xlsx",
+        "html-css",
+        "image"
+      ],
+      "outputs": [
+        "json-yaml",
+        "text",
+        "markdown"
+      ],
+      "platforms": [
+        "cross-platform",
+        "docker"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "Unstructured-IO/unstructured",

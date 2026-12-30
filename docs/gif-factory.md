@@ -1,4 +1,4 @@
-# GIF 工厂 / GIF Factory
+# GIF Factory
 
 [English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
@@ -96,13 +96,13 @@ Discovery source: [the author-attributed five-project article](https://www.woshi
   "metadata": {
     "schema_version": 1,
     "id": "gif-factory",
-    "name": "GIF 工厂 / GIF Factory",
+    "name": "GIF Factory",
     "repository": "WoYun520/gif-factory",
     "repo_node_id": "R_kgDOVjgRrQ",
     "category": "media",
     "summary": {
-      "zh-CN": "面向编码智能体的图像与动画技能集合。提供表情包、动态海报、签名、绘本和知识短片的制作说明与脚本。",
-      "en": "A collection of agent skills, examples and scripts for stickers, animated posters, signatures, storybooks and explanatory videos."
+      "zh-CN": "面向编码智能体的图像与动画制作技能集，附带 Python/FFmpeg 导出脚本，支持表情包循环 GIF、动态海报、动态签名、绘本与知识短片。",
+      "en": "Agent skill collection and Python/FFmpeg scripts for producing looping GIF sticker packs, animated posters, dynamic signatures, storybooks, and explanatory short videos."
     },
     "editorial": {
       "status": "reviewed",
@@ -172,6 +172,44 @@ Discovery source: [the author-attributed five-project article](https://www.woshi
       "zh-CN": "面向编码智能体的图像与动画技能集合。提供表情包、动态海报、签名、绘本和知识短片的制作说明与脚本。 官方说明、使用入口和实现差异可复核。",
       "en": "A collection of agent skills, examples and scripts for stickers, animated posters, signatures, storybooks and explanatory videos. Official documentation, usage entry points and implementation changes are inspectable.",
       "verification_level": "docs"
+    },
+    "aliases": {
+      "zh-CN": [
+        "GIF 工厂 / GIF Factory"
+      ],
+      "en": []
+    },
+    "ai_profile": {
+      "subdomain": "video-animation-engines",
+      "interfaces": [
+        "agent-skill",
+        "cli"
+      ],
+      "capabilities": [
+        "looping-gif-sticker-packs",
+        "animated-poster-generation",
+        "dynamic-signature-animation",
+        "page-based-storybook-layout",
+        "explanatory-short-video-workflows"
+      ],
+      "inputs": [
+        "image",
+        "text",
+        "natural-language-prompt",
+        "audio"
+      ],
+      "outputs": [
+        "image",
+        "video",
+        "audio"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

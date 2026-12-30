@@ -90,8 +90,8 @@ This review covers documentation and implementation evidence. The upstream proje
     "repo_node_id": "R_kgDOSOQ9xw",
     "category": "development",
     "summary": {
-      "zh-CN": "帮助编码智能体选择视觉风格、制作界面并检查页面设计。",
-      "en": "An agent skill for choosing visual styles, building interfaces and checking page design."
+      "zh-CN": "面向编码智能体的前端视觉设计技能，提供多套风格主题、新建与改版审查流程，以及基于 Node.js 与 Chrome 的静态检查和页面截图脚本。",
+      "en": "Frontend visual-design agent skill providing curated style themes, UI build and redesign workflows, Node.js static checks, and Chrome/Puppeteer page screenshot scripts."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,6 +165,36 @@ This review covers documentation and implementation evidence. The upstream proje
       "content_review_url": "https://www.woshipm.com/ai/6487701.html",
       "content_review_kind": "author-attributed public article",
       "wechat_direct_body_read": false
+    },
+    "ai_profile": {
+      "subdomain": "ui-frontend-design",
+      "interfaces": [
+        "agent-skill",
+        "cli"
+      ],
+      "capabilities": [
+        "frontend-visual-theme-selection",
+        "ui-design-and-redesign-workflows",
+        "static-design-consistency-checks",
+        "browser-screenshot-inspection"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "html-css",
+        "source-code"
+      ],
+      "outputs": [
+        "html-css",
+        "source-code",
+        "image"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-browser-runtime"
+      ]
     }
   },
   "snapshot": {

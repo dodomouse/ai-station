@@ -303,6 +303,42 @@ The earlier verification level was `docs`. Only documentation and selected code 
         "en": "v3.0 combines Apache-2.0 components with a proprietary application layer. API NOASSERTION yields unknown under the current gate; restrictions are established by the license text, not inferred from the API label alone."
       },
       "historical": true
+    },
+    "ai_profile": {
+      "subdomain": "finance-quant-research",
+      "interfaces": [
+        "web-ui",
+        "cli",
+        "http-api"
+      ],
+      "capabilities": [
+        "multi-agent-ashare-equity-research",
+        "natural-language-stock-screening",
+        "bull-bear-role-debate",
+        "paper-trading-simulation"
+      ],
+      "inputs": [
+        "sql-tabular-data",
+        "natural-language-prompt",
+        "text"
+      ],
+      "outputs": [
+        "markdown",
+        "text",
+        "sql-tabular-data"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows",
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key",
+        "source-available-components",
+        "online-service-dependent"
+      ]
     }
   },
   "snapshot": {

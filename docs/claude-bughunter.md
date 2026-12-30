@@ -128,8 +128,8 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
     "repo_node_id": "R_kgDOSUzdDA",
     "category": "development",
     "summary": {
-      "zh-CN": "用于授权范围内漏洞赏金与外部红队工作的 Claude Code 技能包，帮助 AI 完成安全测试与报告。",
-      "en": "A Claude Code skill bundle for authorized bug hunting and external red-team work that helps AI run security tests and reporting."
+      "zh-CN": "含 83 个技能、`/hunt` 命令与 `cbh` CLI 的授权漏洞赏金与外部红队技能包（支持 Claude Code/Codex），覆盖漏洞检测、核验与脱敏报告。",
+      "en": "83-skill bundle, slash-command engine (`/hunt`), and `cbh` CLI for Claude Code/Codex/OpenCode supporting authorized external bug-bounty hunting, CVE chains, triage, and reporting."
     },
     "editorial": {
       "status": "reviewed",
@@ -169,7 +169,37 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
         "title": "GitHub Trending daily",
         "url": "https://github.com/trending?since=daily"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "code-review-testing-security",
+      "interfaces": [
+        "agent-skill",
+        "cli"
+      ],
+      "capabilities": [
+        "authorized-bug-bounty-methodology",
+        "web-vulnerability-pattern-hunting",
+        "enterprise-perimeter-cve-chain-testing",
+        "finding-triage-and-pii-redacted-reporting"
+      ],
+      "inputs": [
+        "url-webpage",
+        "source-code",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "markdown",
+        "json-yaml"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows",
+        "cross-platform"
+      ],
+      "callable_entrypoint": "/hunt",
+      "constraints": []
+    }
   },
   "snapshot": {
     "full_name": "elementalsouls/Claude-BugHunter",

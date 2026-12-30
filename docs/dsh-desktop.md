@@ -129,6 +129,37 @@ Discovery uses a third-party WeChat article index; the original article body was
         "https://github.com/dataelement/dsh-desktop/releases/tag/v0.14.0",
         "https://github.com/dataelement/dsh-desktop/blob/bbc7494aa9ed1cda0b89888264d7ee74a26ec50e/LICENSE"
       ]
+    },
+    "ai_profile": {
+      "subdomain": "ai-chat-workspaces",
+      "interfaces": [
+        "desktop-app",
+        "cli"
+      ],
+      "capabilities": [
+        "office-word-excel-ppt-agent-workflows",
+        "template-and-skill-plugin-workspace",
+        "desktop-shell-harness-execution"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "office-doc-ppt-xlsx",
+        "markdown"
+      ],
+      "outputs": [
+        "office-doc-ppt-xlsx",
+        "markdown",
+        "text"
+      ],
+      "platforms": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key"
+      ]
     }
   },
   "snapshot": {

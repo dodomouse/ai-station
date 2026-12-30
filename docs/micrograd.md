@@ -107,8 +107,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkyNTUyMzEyOTM=",
     "category": "ai",
     "summary": {
-      "zh-CN": "用于学习反向自动微分的微型标量引擎，并附带简单神经网络模块。",
-      "en": "A small scalar reverse-mode autodifferentiation engine with a basic neural-network module for learning."
+      "zh-CN": "紧凑的 Python 教学级标量反向自动微分引擎（Value 与 backward()），附带极简多层感知机模块与 Graphviz 计算图可视化示例。",
+      "en": "Compact educational Python scalar reverse-mode autodiff engine (Value and backward()) with a minimal MLP neural-network module and Graphviz computation-graph demos."
     },
     "editorial": {
       "status": "reviewed",
@@ -171,6 +171,36 @@ This review checked official documentation, license text and maintenance changes
       "source_url": "https://github.com/trending/jupyter-notebook?since=monthly",
       "selection_threshold": 1000,
       "ranking_scope": "Selected GitHub Trending language and overall charts; not a global growth ranking."
+    },
+    "ai_profile": {
+      "subdomain": "ai-books-courses-atlases",
+      "interfaces": [
+        "python-sdk",
+        "documentation-book"
+      ],
+      "capabilities": [
+        "scalar-reverse-mode-autodiff",
+        "dynamic-computation-graph",
+        "educational-mlp-backprop",
+        "graphviz-gradient-visualization"
+      ],
+      "inputs": [
+        "source-code"
+      ],
+      "outputs": [
+        "svg-diagram",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

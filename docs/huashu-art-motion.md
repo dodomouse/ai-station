@@ -1,4 +1,4 @@
-# 花叔艺术动画
+# Huashu Art Motion
 
 [English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
@@ -79,8 +79,6 @@ GitHub：[alchaincyf/huashu-art-motion](https://github.com/alchaincyf/huashu-art
 - [仓库元数据](https://api.github.com/repos/alchaincyf/huashu-art-motion)，仓库 ID：`1406706284`。
 - 本次读取的 README Git blob SHA：`dd4c850be3822567ee5445963bb59ee039dcfa17`。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/043_alchaincyf-huashu-art-motion.md`。
-
 ## English
 
 An agent-oriented toolkit of art-motion styles, explanatory patterns and reusable animation clips.
@@ -129,7 +127,7 @@ The README gives separate conditions for character art, fonts and stroke data; t
   "metadata": {
     "schema_version": 1,
     "id": "huashu-art-motion",
-    "name": "花叔艺术动画",
+    "name": "Huashu Art Motion",
     "repository": "alchaincyf/huashu-art-motion",
     "repo_node_id": "R_kgDOU9iibA",
     "category": "media",
@@ -149,8 +147,8 @@ The README gives separate conditions for character art, fonts and stroke data; t
       ]
     },
     "summary": {
-      "zh-CN": "当前 README 列出 36 种艺术风格、9 种解说语法和 8 种参数化片段。",
-      "en": "An agent-oriented toolkit of art-motion styles, explanatory patterns and reusable animation clips."
+      "zh-CN": "面向编程智能体的艺术解说动画技能（依赖 Playwright 与 FFmpeg 渲染），内置 36 种艺术风格、9 种解说语法与 8 种参数化动画片段。",
+      "en": "Coding-agent art-animation skill and Playwright/FFmpeg toolkit combining 36 visual styles, 9 explanatory grammars (whiteboard, Vox, 3Blue1Brown), and 8 parametric clips."
     },
     "use_cases": {
       "zh-CN": [
@@ -236,6 +234,38 @@ The README gives separate conditions for character art, fonts and stroke data; t
         "zh-CN": "当前 README 为角色形象、字体及笔顺数据列出单独条件。主代码的 MIT 许可不代表全部示例素材可复用。",
         "en": "The README gives separate conditions for character art, fonts and stroke data; the main MIT license does not cover all example assets."
       }
+    },
+    "ai_profile": {
+      "subdomain": "video-animation-engines",
+      "interfaces": [
+        "agent-skill",
+        "cli"
+      ],
+      "capabilities": [
+        "artistic-explainer-animation",
+        "whiteboard-3b1b-vox-grammars",
+        "parametric-motion-clip-reuse",
+        "playwright-ffmpeg-short-film-rendering"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "text",
+        "audio",
+        "image"
+      ],
+      "outputs": [
+        "video",
+        "html-css"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-browser-runtime",
+        "local-offline-capable",
+        "source-available-components"
+      ]
     }
   },
   "snapshot": {

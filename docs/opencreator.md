@@ -104,8 +104,8 @@ Discovered through Frontier Now, which attributes an OpenCreator article to AI�
       ]
     },
     "summary": {
-      "zh-CN": "以对话与可视化工作区组织内容制作，管理生成任务、素材、字幕和版本。",
-      "en": "Organizes content creation through conversation and a visual workspace, managing runs, media, subtitles and revisions."
+      "zh-CN": "以 Codex CLI 为执行引擎的桌面与 Web 多模态创作工作台，结合对话、技能、MCP、独立转录字幕编辑器与版本历史管理图片和视频制作。",
+      "en": "Electron desktop and web creative studio powered by Codex CLI, combining chat, skills, MCP tools, subtitle transcription/editing, and versioned image/video workflows."
     },
     "use_cases": {
       "zh-CN": [
@@ -181,6 +181,40 @@ Discovered through Frontier Now, which attributes an OpenCreator article to AI�
         "en": "Provides an execution backend, visual editing and packaged releases for workflows that retain creative history and revisions."
       },
       "low_star": false
+    },
+    "ai_profile": {
+      "subdomain": "video-animation-engines",
+      "interfaces": [
+        "desktop-app",
+        "web-ui"
+      ],
+      "capabilities": [
+        "conversational-media-production-studio",
+        "codex-driven-skill-mcp-workflows",
+        "transcription-and-subtitle-editing",
+        "media-run-revision-tracking"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "image",
+        "video",
+        "audio"
+      ],
+      "outputs": [
+        "video",
+        "image",
+        "subtitle-srt"
+      ],
+      "platforms": [
+        "macos",
+        "windows",
+        "linux",
+        "browser"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key"
+      ]
     }
   },
   "snapshot": {

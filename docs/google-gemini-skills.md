@@ -124,8 +124,8 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
     "repo_node_id": "R_kgDORJyZjA",
     "category": "development",
     "summary": {
-      "zh-CN": "面向 Gemini API、SDK 与模型交互的 skills 库，帮助智能体按最佳实践生成正确的 API 代码。",
-      "en": "A library of skills for the Gemini API, SDK and model interactions that helps agents generate correct API code."
+      "zh-CN": "面向编程智能体的 Gemini API 技能库（含 gemini-api CLI 指引），辅助编写最新 SDK、向量 RAG 与实时音视频交互代码。",
+      "en": "Agent skill library and gemini-api CLI workflows guiding coding assistants on current Gemini Python/TypeScript SDKs, embeddings RAG, and Live multimodal APIs."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,7 +165,37 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
         "title": "GitHub Trending daily",
         "url": "https://github.com/trending?since=daily"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "agent-skills-prompts",
+      "interfaces": [
+        "agent-skill",
+        "cli"
+      ],
+      "capabilities": [
+        "gemini-sdk-code-generation",
+        "gemini-api-shell-invocation",
+        "embeddings-file-search-rag",
+        "realtime-live-audio-video-api",
+        "interactive-world-generation-guidance"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "source-code"
+      ],
+      "outputs": [
+        "source-code",
+        "json-yaml",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": "npx skills add google-gemini/gemini-skills --skill gemini-api-dev",
+      "constraints": [
+        "requires-api-key"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "google-gemini/gemini-skills",

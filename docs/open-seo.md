@@ -98,8 +98,8 @@ The source is a public republication dated 2026-09-05 with explicit attribution 
       ]
     },
     "summary": {
-      "zh-CN": "自托管关键词、排名、外链和网站审计工作台，并向智能体提供MCP接口。",
-      "en": "A self-hostable workspace for keywords, rankings, backlinks and site audits with MCP access for agents."
+      "zh-CN": "支持 Docker 与 Cloudflare 部署的自托管 SEO 与网站审计工作台，内置 MCP 服务供智能体查询关键词、排名与外链数据。",
+      "en": "Self-hostable SEO research and technical site-audit web workspace (Docker/Cloudflare) with an MCP server exposing keyword research, rankings, backlinks, and Lighthouse."
     },
     "use_cases": {
       "zh-CN": [
@@ -173,6 +173,38 @@ The source is a public republication dated 2026-09-05 with explicit attribution 
         "en": "Implements site audits, data workflows and an MCP service with a self-hosting path."
       },
       "low_star": false
+    },
+    "ai_profile": {
+      "subdomain": "data-crawling-ingestion",
+      "interfaces": [
+        "web-ui",
+        "mcp-server",
+        "docker-service"
+      ],
+      "capabilities": [
+        "technical-seo-site-auditing",
+        "keyword-and-rank-tracking",
+        "competitor-backlink-analysis",
+        "mcp-seo-data-querying"
+      ],
+      "inputs": [
+        "url-webpage",
+        "text"
+      ],
+      "outputs": [
+        "sql-tabular-data",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "docker",
+        "browser"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key",
+        "online-service-dependent"
+      ]
     }
   },
   "snapshot": {

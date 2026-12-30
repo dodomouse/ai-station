@@ -89,8 +89,6 @@ GitHub：[lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar)
 - [仓库元数据](https://api.github.com/repos/lemomo-ai/lemo-opuscar)，仓库 ID：`1389011744`。
 - 本次读取的 README Git blob SHA：`18795ca8fec718e70c154755be136c55be3b457c`。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/042_lemomo-ai-lemo-opuscar.md`。
-
 ## English
 
 ### Current catalog status
@@ -169,8 +167,8 @@ The README now lists 99 styles; the original 66 refers to an earlier version. Co
       ]
     },
     "summary": {
-      "zh-CN": "提供动画风格指南、提示词、示例代码和短片。当前 README 列出 99 种风格。",
-      "en": "A motion-design library of style guides, prompts, code examples and demonstration films; the current README lists 99 styles."
+      "zh-CN": "面向编程智能体的代码动画短片模板库与技能，收录 99 种视觉风格指南、提示词与示例源码，通过浏览器逐帧渲染与 FFmpeg 合成可逐镜头修改的影片。",
+      "en": "Motion-design skill and code-rendered video library offering 99 visual styles (whiteboard, pixel, ink-wash), prompts, and browser/FFmpeg frame-rendered film examples."
     },
     "use_cases": {
       "zh-CN": [
@@ -260,6 +258,38 @@ The README now lists 99 styles; the original 66 refers to an earlier version. Co
         "en": "The README now lists 99 styles; the original 66 refers to an earlier version. Code is MIT, docs/prompts CC BY-NC and demo films CC BY, with additional asset and voice exceptions."
       },
       "historical": true
+    },
+    "ai_profile": {
+      "subdomain": "video-animation-engines",
+      "interfaces": [
+        "agent-skill",
+        "cli"
+      ],
+      "capabilities": [
+        "code-driven-motion-style-templates",
+        "style-prompt-and-film-examples",
+        "browser-frame-by-frame-video-rendering",
+        "custom-animation-style-authoring"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "source-code",
+        "html-css"
+      ],
+      "outputs": [
+        "video",
+        "html-css",
+        "source-code"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-browser-runtime",
+        "non-commercial-license",
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

@@ -94,8 +94,8 @@ sf.write("scene-01.wav", clips[0], sample_rate)
     "repo_node_id": "R_kgDOQ-D4bA",
     "category": "media",
     "summary": {
-      "zh-CN": "本地合成中文等十种语言的旁白，支持预设音色、风格指令和批量生成。",
-      "en": "Generate voiceovers locally in ten languages, including Chinese, with preset speakers, style instructions and batch inference."
+      "zh-CN": "基于 qwen-tts Python 库的本地十语种语音合成模型，支持预设音色、自然语言语气控制、音色设计、参考音频克隆与批量 WAV 生成。",
+      "en": "Local Python speech-synthesis SDK (qwen-tts) generating voiceovers in ten languages with preset speakers, prosody instructions, voice design, cloning, and batch WAV export."
     },
     "editorial": {
       "status": "reviewed",
@@ -131,7 +131,38 @@ sf.write("scene-01.wav", clips[0], sample_rate)
         "title": "Official README",
         "url": "https://github.com/QwenLM/Qwen3-TTS/blob/main/README.md"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "tts-speech-voice",
+      "interfaces": [
+        "python-sdk"
+      ],
+      "capabilities": [
+        "multilingual-tts-synthesis",
+        "instruction-controlled-prosody",
+        "text-prompted-voice-design",
+        "reference-audio-voice-cloning",
+        "batch-wav-narration"
+      ],
+      "inputs": [
+        "text",
+        "natural-language-prompt",
+        "audio",
+        "model-weights"
+      ],
+      "outputs": [
+        "audio"
+      ],
+      "platforms": [
+        "cross-platform",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": "from qwen_tts import Qwen3TTSModel",
+      "constraints": [
+        "requires-gpu",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "QwenLM/Qwen3-TTS",

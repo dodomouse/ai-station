@@ -106,8 +106,6 @@ GitHub：[genspark-ai/genoffice](https://github.com/genspark-ai/genoffice)
 - README 会更新。采用工具前复核平台、接口、额度、收费和许可。
 - 问法匹配属于用途归纳，不证明用户已使用项目，也不证明项目效果。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/011_genspark-ai-genoffice.md`。
-
 ## English
 
 An office workspace with desktop, CLI and MCP interfaces for editing, converting and searching documents.
@@ -184,8 +182,8 @@ Current documentation reserves ee/ for future enterprise modules under separate 
       ]
     },
     "summary": {
-      "zh-CN": "提供 Office、PDF、Markdown 和 HTML 文件编辑。包含桌面编辑器、CLI、MCP 和智能体技能，可创建、转换和检索文件。",
-      "en": "An office workspace with desktop, CLI and MCP interfaces for editing, converting and searching documents."
+      "zh-CN": "集成桌面端、genoffice CLI、技能与 MCP 的办公工作台，支持 Office、PDF、Markdown 与 HTML 的编辑、本地转换与检索。",
+      "en": "Cross-platform office suite with desktop UI, genoffice CLI, agent skill, and MCP server for editing, converting, and searching DOCX, XLSX, PPTX, PDF, Markdown, and HTML."
     },
     "use_cases": {
       "zh-CN": [
@@ -271,6 +269,46 @@ Current documentation reserves ee/ for future enterprise modules under separate 
         "zh-CN": "当前 README 说明 ee/ 为未来企业模块预留，并采用单独许可。Apache-2.0 仅按主代码范围记录，不能扩大到全部企业能力。",
         "en": "Current documentation reserves ee/ for future enterprise modules under separate terms. Apache-2.0 is recorded for the core, not all enterprise functionality."
       }
+    },
+    "ai_profile": {
+      "subdomain": "documents-office-publishing",
+      "interfaces": [
+        "desktop-app",
+        "cli",
+        "mcp-server",
+        "agent-skill"
+      ],
+      "capabilities": [
+        "office-docx-xlsx-pptx-editing",
+        "local-pdf-to-office-conversion",
+        "markdown-html-authoring",
+        "cross-document-cited-qa",
+        "headless-agent-document-engine"
+      ],
+      "inputs": [
+        "office-doc-ppt-xlsx",
+        "pdf-document",
+        "markdown",
+        "html-css"
+      ],
+      "outputs": [
+        "office-doc-ppt-xlsx",
+        "pdf-document",
+        "markdown",
+        "html-css"
+      ],
+      "platforms": [
+        "cross-platform",
+        "macos",
+        "windows",
+        "linux",
+        "apple-silicon"
+      ],
+      "callable_entrypoint": "genoffice",
+      "constraints": [
+        "local-offline-capable",
+        "source-available-components"
+      ]
     }
   },
   "snapshot": {

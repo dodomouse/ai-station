@@ -1,4 +1,4 @@
-# Orca（智能体开发工作台）
+# Orca
 
 [English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
@@ -104,8 +104,6 @@ GitHub：[stablyai/orca](https://github.com/stablyai/orca)
 - README 会更新。采用工具前复核平台、接口、额度、收费和许可。
 - 问法匹配属于用途归纳，不证明用户已使用项目，也不证明项目效果。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/023_stablyai-orca.md`。
-
 ## English
 
 A coding-agent workspace with multiple project views, terminals, change review, remote SSH and mobile companions.
@@ -153,7 +151,7 @@ GitHub metadata was fetched at 2026-11-15T10:48:17.008Z. [Shared metadata](#revi
   "metadata": {
     "schema_version": 1,
     "id": "orca",
-    "name": "Orca（智能体开发工作台）",
+    "name": "Orca",
     "repository": "stablyai/orca",
     "repo_node_id": "R_kgDORpCz1g",
     "category": "development",
@@ -179,8 +177,8 @@ GitHub metadata was fetched at 2026-11-15T10:48:17.008Z. [Shared metadata](#revi
       ]
     },
     "summary": {
-      "zh-CN": "统一管理多个编程智能体的开发工作台。提供并行工作目录、终端、差异审查、手机端及 SSH 远程环境。",
-      "en": "A coding-agent workspace with multiple project views, terminals, change review, remote SSH and mobile companions."
+      "zh-CN": "跨平台桌面编程智能体工作台及移动端伴侣应用，集成并行 Git worktree、分屏终端、行级差异批注回传、网页元素定位与 SSH 远程环境。",
+      "en": "Cross-platform desktop coding-agent workbench and mobile companion app featuring parallel Git worktrees, split terminals, inline diff annotations, and SSH workspaces."
     },
     "use_cases": {
       "zh-CN": [
@@ -263,6 +261,41 @@ GitHub metadata was fetched at 2026-11-15T10:48:17.008Z. [Shared metadata](#revi
       "pending_reasons": [],
       "english_scope": "editorial_digest",
       "source_card_preserved": true
+    },
+    "ai_profile": {
+      "subdomain": "coding-agents-ide",
+      "interfaces": [
+        "desktop-app",
+        "mobile-app"
+      ],
+      "capabilities": [
+        "parallel-git-worktree-orchestration",
+        "inline-ai-diff-review-annotation",
+        "embedded-chromium-design-inspector",
+        "remote-ssh-agent-workspaces",
+        "mobile-companion-task-monitoring"
+      ],
+      "inputs": [
+        "source-code",
+        "git-diff",
+        "natural-language-prompt",
+        "browser-dom"
+      ],
+      "outputs": [
+        "source-code",
+        "git-diff"
+      ],
+      "platforms": [
+        "macos",
+        "windows",
+        "linux",
+        "ios",
+        "android"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

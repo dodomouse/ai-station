@@ -122,8 +122,8 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
     "repo_node_id": "R_kgDORqqs2A",
     "category": "knowledge",
     "summary": {
-      "zh-CN": "AI 工程课程体系与编码代理导师技能，包含可运行实验和带评分器的项目。",
-      "en": "An AI engineering curriculum with a coding-agent tutor skill, runnable labs, and graded projects."
+      "zh-CN": "包含 542 节课与 20 个阶段的开源 AI 工程课程，提供在线阅读站、编码代理导师技能（npx skills add）、交互实验及带本地评分器的实战项目。",
+      "en": "542-lesson open AI engineering curriculum across Python, TS, Rust, Julia, and Go with a web reader, coding-agent tutor skill (`npx skills add`), labs, and local graders."
     },
     "editorial": {
       "status": "reviewed",
@@ -163,7 +163,38 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
         "title": "GitHub Trending daily",
         "url": "https://github.com/trending?since=daily"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "ai-books-courses-atlases",
+      "interfaces": [
+        "documentation-book",
+        "agent-skill",
+        "cli",
+        "web-ui"
+      ],
+      "capabilities": [
+        "staged-ai-engineering-curriculum",
+        "coding-agent-interactive-tutoring",
+        "locally-graded-capstone-projects",
+        "mcp-and-agent-skill-labs"
+      ],
+      "inputs": [
+        "source-code",
+        "markdown"
+      ],
+      "outputs": [
+        "source-code",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "browser"
+      ],
+      "callable_entrypoint": "npx skills add rohitg00/ai-engineering-from-scratch",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "rohitg00/ai-engineering-from-scratch",

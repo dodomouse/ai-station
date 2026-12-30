@@ -73,8 +73,8 @@ The original WeChat article is dated 2026-11-09 in the public index. Its author-
     "repo_node_id": "R_kgDON4t-Ng",
     "category": "media",
     "summary": {
-      "zh-CN": "通过快捷键录音，在本地识别语音，再把文字粘贴到当前输入位置。可选择 Whisper 或 Parakeet 等模型。",
-      "en": "Shortcut-driven local speech recognition that pastes text into the current field, with model choices including Whisper and Parakeet."
+      "zh-CN": "跨平台快捷键本地语音听写桌面应用（含 CLI 控制与后处理钩子），支持 Whisper、Parakeet 等离线模型与 VAD，识别后自动粘贴到当前输入框。",
+      "en": "Cross-platform local dictation app and CLI triggered by a shortcut, running on-device Whisper or Parakeet ASR with VAD and pasting transcripts into the active field."
     },
     "editorial": {
       "status": "reviewed",
@@ -145,6 +145,36 @@ The original WeChat article is dated 2026-11-09 in the public index. Its author-
       },
       "index_url": "https://www.noking.tech/github-radar/",
       "body_verification": "author_published_mirror"
+    },
+    "ai_profile": {
+      "subdomain": "asr-audio-music",
+      "interfaces": [
+        "desktop-app",
+        "cli"
+      ],
+      "capabilities": [
+        "hotkey-local-speech-dictation",
+        "active-field-text-pasting",
+        "whisper-parakeet-model-selection",
+        "voice-activity-detection",
+        "post-transcription-shell-hooks"
+      ],
+      "inputs": [
+        "audio"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "platforms": [
+        "cross-platform",
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

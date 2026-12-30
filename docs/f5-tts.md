@@ -112,8 +112,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOM9RF8g",
     "category": "media",
     "summary": {
-      "zh-CN": "通过参考音频生成语音，提供命令行、Gradio 界面和微调工具。",
-      "en": "Generate speech from reference audio using command-line tools, a Gradio interface, and fine-tuning utilities."
+      "zh-CN": "基于参考音频的零样本语音合成与声音克隆工具，提供分块推理、多说话人/多风格配音、CLI、Gradio 界面及模型微调流程。",
+      "en": "Zero-shot text-to-speech and voice-cloning toolkit offering chunked inference, multi-speaker/multi-style synthesis, CLI commands, a Gradio WebUI, and fine-tuning scripts."
     },
     "editorial": {
       "status": "reviewed",
@@ -153,7 +153,37 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "GitHub 仓库元数据 / Repository metadata",
         "url": "https://api.github.com/repos/SWivid/F5-TTS"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "tts-speech-voice",
+      "interfaces": [
+        "cli",
+        "web-ui",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "zero-shot-voice-cloning",
+        "chunked-tts-synthesis",
+        "multi-speaker-style-generation",
+        "tts-model-fine-tuning"
+      ],
+      "inputs": [
+        "text",
+        "audio"
+      ],
+      "outputs": [
+        "audio",
+        "model-weights"
+      ],
+      "platforms": [
+        "cross-platform",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": "f5-tts_infer-gradio",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "SWivid/F5-TTS",

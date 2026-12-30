@@ -92,8 +92,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDOJg7yeg",
     "category": "media",
     "summary": {
-      "zh-CN": "可自行部署的 AI 图像和视频创作界面，连接 MuAPI 云模型；桌面版还提供本地推理引擎接入。",
-      "en": "A self-hostable interface for AI image and video creation through MuAPI cloud models, with local inference-engine integrations in the desktop app."
+      "zh-CN": "可自托管的 AI 图像与视频创作 Web/桌面工作台，支持文生图、图生视频、口型同步与节点工作流，可接 MuAPI 云端或本地 sd.cpp 推理。",
+      "en": "Self-hostable web and desktop multimodal studio for image/video generation, lip-sync, and node workflows via MuAPI cloud models or local sd.cpp and Wan2GP engines."
     },
     "editorial": {
       "status": "reviewed",
@@ -162,6 +162,41 @@ This review checked official documentation, license text and maintenance changes
       "source_url": "https://github.com/trending/javascript?since=monthly",
       "selection_threshold": 1000,
       "ranking_scope": "Selected GitHub Trending language and overall charts; not a global growth ranking."
+    },
+    "ai_profile": {
+      "subdomain": "image-generation-vision",
+      "interfaces": [
+        "web-ui",
+        "desktop-app"
+      ],
+      "capabilities": [
+        "text-and-image-to-image-generation",
+        "text-and-image-to-video-creation",
+        "audio-driven-lip-sync",
+        "node-based-multimodal-workflows"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "image",
+        "audio",
+        "video"
+      ],
+      "outputs": [
+        "image",
+        "video"
+      ],
+      "platforms": [
+        "cross-platform",
+        "macos",
+        "windows",
+        "linux",
+        "browser"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key",
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

@@ -92,8 +92,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDOO07yiQ",
     "category": "ai",
     "summary": {
-      "zh-CN": "为编码智能体提供任务编排、共享记忆和 MCP 工具集成。",
-      "en": "Provides task orchestration, shared memory and MCP tool integration for coding agents."
+      "zh-CN": "面向编码智能体的任务编排工具，提供 CLI、控制台、Claude Code 插件与 MCP 接口，支持多角色协作与持久向量记忆检索。",
+      "en": "Node.js CLI, web console, Claude Code plugin, and MCP server adding role-based multi-agent task orchestration and persistent vector memory to coding agents."
     },
     "editorial": {
       "status": "reviewed",
@@ -162,6 +162,37 @@ This review checked official documentation, license text and maintenance changes
       "source_url": "https://github.com/trending/typescript?since=monthly",
       "selection_threshold": 1000,
       "ranking_scope": "Selected GitHub Trending language and overall charts; not a global growth ranking."
+    },
+    "ai_profile": {
+      "subdomain": "agent-orchestration-framework",
+      "interfaces": [
+        "cli",
+        "mcp-server",
+        "web-ui"
+      ],
+      "capabilities": [
+        "multi-agent-task-orchestration",
+        "vector-memory-persistence",
+        "claude-code-plugin-hooks",
+        "mcp-agent-coordination"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "source-code",
+        "json-yaml"
+      ],
+      "outputs": [
+        "source-code",
+        "json-yaml",
+        "vector-embedding"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key"
+      ]
     }
   },
   "snapshot": {

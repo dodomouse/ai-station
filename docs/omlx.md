@@ -91,8 +91,8 @@ This review covers documentation and implementation evidence. The upstream proje
     "repo_node_id": "R_kgDORPkI2g",
     "category": "ai",
     "summary": {
-      "zh-CN": "为 Apple 芯片 Mac 提供本地模型推理服务和菜单栏管理界面。",
-      "en": "A local model-serving system with menu-bar management for Apple-silicon Macs."
+      "zh-CN": "面向 Apple Silicon（macOS 15+）的本地大模型推理服务与菜单栏管理工具，支持连续批处理、内存/SSD 分层 KV 缓存与按需加载。",
+      "en": "Local LLM inference server and macOS 15+ menu-bar app for Apple Silicon featuring continuous batching, tiered RAM/SSD KV caching, and on-demand model endpoints."
     },
     "editorial": {
       "status": "reviewed",
@@ -167,6 +167,38 @@ This review covers documentation and implementation evidence. The upstream proje
       "content_review_url": null,
       "content_review_kind": "secondary article index only",
       "wechat_direct_body_read": false
+    },
+    "ai_profile": {
+      "subdomain": "llm-inference-serving",
+      "interfaces": [
+        "desktop-app",
+        "http-api",
+        "cli"
+      ],
+      "capabilities": [
+        "apple-silicon-mlx-model-serving",
+        "continuous-request-batching",
+        "tiered-ram-ssd-kv-cache",
+        "menubar-on-demand-model-loading"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "model-weights"
+      ],
+      "outputs": [
+        "text",
+        "json-yaml"
+      ],
+      "platforms": [
+        "macos",
+        "apple-silicon"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "apple-silicon-only",
+        "macos-only",
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

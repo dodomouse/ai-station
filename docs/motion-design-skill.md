@@ -117,8 +117,8 @@ Reviewed against official GitHub repository documentation, API snapshot, and pub
     "repo_node_id": "R_kgDORlCGJw",
     "category": "media",
     "summary": {
-      "zh-CN": "LottieFiles 开源的编程智能体通用动效设计规则与编排技能，涵盖缓动曲线、错落入场、节奏控制与微交互反馈，适配 CSS、Framer Motion、GSAP 与 Lottie。",
-      "en": "LottieFiles' open-source motion-design rules and choreography skill for AI coding agents covering easing curves, staggered entrances, pacing, and micro-interactions across CSS, Framer Motion, GSAP, and Lottie."
+      "zh-CN": "LottieFiles 开源的编程智能体动效设计技能，提供缓动曲线、错落入场与微交互规范，适配 CSS、GSAP 与 Lottie。",
+      "en": "LottieFiles' open-source Agent Skill guiding coding agents on easing curves, staggered entrances, pacing, and micro-interactions across CSS, GSAP, and Lottie."
     },
     "editorial": {
       "status": "reviewed",
@@ -162,7 +162,37 @@ Reviewed against official GitHub repository documentation, API snapshot, and pub
         "title": "Discovery post (X)",
         "url": "https://x.com/wuyi_ai/status/2134535268153852140"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "ui-frontend-design",
+      "interfaces": [
+        "agent-skill"
+      ],
+      "capabilities": [
+        "ui-motion-choreography-rules",
+        "easing-curve-duration-selection",
+        "staggered-entrance-transitions",
+        "micro-interaction-feedback-patterns"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "html-css",
+        "source-code"
+      ],
+      "outputs": [
+        "source-code",
+        "html-css",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "browser"
+      ],
+      "callable_entrypoint": "npx skills add LottieFiles/motion-design-skill",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "LottieFiles/motion-design-skill",

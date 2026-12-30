@@ -116,8 +116,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOJbjazA",
     "category": "ai",
     "summary": {
-      "zh-CN": "通过对话配置团队智能体，连接应用，并按计划或事件执行任务。",
-      "en": "Builds shared team agents through conversation, with connected apps and scheduled or event-triggered runs."
+      "zh-CN": "支持自托管或云端的团队智能体 Web 平台，可通过对话创建智能体并接入 Slack/Telegram/WhatsApp，支持应用连接、读写权限与人工审批。",
+      "en": "Self-hosted or cloud web workspace and chat-channel platform (Slack, Telegram, WhatsApp) for building shared team agents with app tools, permissions, and approvals."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,7 +165,38 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "自托管指南 / self-hosting guide",
         "url": "https://agenta.ai/docs/self-host/quick-start"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "ai-chat-workspaces",
+      "interfaces": [
+        "web-ui",
+        "docker-service",
+        "http-api"
+      ],
+      "capabilities": [
+        "conversational-team-agent-builder",
+        "multi-channel-chat-deployment",
+        "tool-permission-and-approval-gating",
+        "scheduled-and-event-triggered-runs"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "pdf-document",
+        "url-webpage"
+      ],
+      "outputs": [
+        "text",
+        "markdown",
+        "json-yaml"
+      ],
+      "platforms": [
+        "docker",
+        "browser",
+        "linux"
+      ],
+      "callable_entrypoint": null,
+      "constraints": []
+    }
   },
   "snapshot": {
     "full_name": "Agenta-AI/agenta",

@@ -92,8 +92,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDOQ6n2Jw",
     "category": "productivity",
     "summary": {
-      "zh-CN": "为 AI 智能体提供营销任务技能，围绕产品定位组织文案、SEO、转化分析、外联和增长工作流。",
-      "en": "Provides marketing skills for AI agents, organizing copywriting, SEO, conversion analysis, outreach and growth workflows around product positioning."
+      "zh-CN": "面向 AI 智能体的营销技能集与可选 Node.js CLI，围绕产品定位组织文案撰写、SEO、转化分析、B2B 冷邮件外联与目录提交流程。",
+      "en": "Agent Skills pack and optional Node.js CLIs guiding AI agents through product positioning, copywriting, SEO, conversion audits, cold outreach, and directory listings."
     },
     "editorial": {
       "status": "reviewed",
@@ -186,6 +186,36 @@ This review checked official documentation, license text and maintenance changes
       "source_title": "办公室 Skill 从夯到拉(纯主观)",
       "source_pages": [
         7
+      ]
+    },
+    "ai_profile": {
+      "subdomain": "agent-skills-prompts",
+      "interfaces": [
+        "agent-skill",
+        "cli"
+      ],
+      "capabilities": [
+        "product-positioning-copywriting",
+        "seo-and-conversion-workflows",
+        "b2b-cold-email-drafting",
+        "directory-submission-automation"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "markdown",
+        "url-webpage"
+      ],
+      "outputs": [
+        "markdown",
+        "text",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
       ]
     }
   },

@@ -164,8 +164,8 @@ Reviewed against official GitHub documentation; upstream software was not instal
     "repo_node_id": "MDEwOlJlcG9zaXRvcnk2ODU0NjEx",
     "category": "media",
     "summary": {
-      "zh-CN": "FFmpeg 的 Pythonic 绑定库，支持通过 av.open 与 add_stream 直接从 NumPy/Pillow 帧编码视频、混流音频并导出程序动画。",
-      "en": "Pythonic bindings for FFmpeg libraries supporting frame-level video encoding from NumPy/Pillow frames, audio muxing, and programmatic animation export via av.open and add_stream."
+      "zh-CN": "FFmpeg 底层 C 库的 Python 绑定，支持通过 av.open 与 add_stream 从 NumPy/Pillow 逐帧编码视频并混流音频。",
+      "en": "Pythonic FFmpeg library bindings supporting frame-accurate video encoding from NumPy/Pillow arrays, audio muxing, and animation export via av.open and add_stream."
     },
     "editorial": {
       "status": "reviewed",
@@ -209,7 +209,39 @@ Reviewed against official GitHub documentation; upstream software was not instal
         "title": "PyAV documentation",
         "url": "https://pyav.basswood.io"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "video-animation-engines",
+      "interfaces": [
+        "python-sdk"
+      ],
+      "capabilities": [
+        "ffmpeg-frame-encoding",
+        "numpy-pillow-video-interop",
+        "audio-video-muxing",
+        "container-stream-transcoding"
+      ],
+      "inputs": [
+        "image",
+        "audio",
+        "video"
+      ],
+      "outputs": [
+        "video",
+        "audio",
+        "image"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": "av.open",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "PyAV-Org/PyAV",

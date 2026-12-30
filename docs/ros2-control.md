@@ -85,8 +85,8 @@ Run `ros2 launch ros2_control_demo_example_1 rrbot.launch.py`. In another termin
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkxMDI5NzE3Mjk=",
     "category": "automation",
     "summary": {
-      "zh-CN": "在 ROS 2 中管理机器人控制器，检查关节状态和指令接口。",
-      "en": "Manages ROS 2 robot controllers and exposes joint state and command interfaces."
+      "zh-CN": "ROS 2 实时机器人控制框架，提供 C++ 硬件抽象插件与 ros2 control 命令行，统一加载切换控制器并管理关节状态与指令接口。",
+      "en": "ROS 2 real-time robot control framework, C++ hardware-interface plugins, and ros2 control CLI for loading, switching, and inspecting joint state and command controllers."
     },
     "editorial": {
       "status": "reviewed",
@@ -126,7 +126,35 @@ Run `ros2 launch ros2_control_demo_example_1 rrbot.launch.py`. In another termin
         "title": "RRBot demo for Jazzy",
         "url": "https://github.com/ros-controls/ros2_control_demos/blob/jazzy/example_1/doc/userdoc.rst"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "robotics-simulation-control",
+      "interfaces": [
+        "ros2-node",
+        "cli",
+        "c-cpp-sdk"
+      ],
+      "capabilities": [
+        "robot-controller-lifecycle",
+        "hardware-abstraction-interfaces",
+        "joint-state-broadcaster",
+        "motion-control-switching"
+      ],
+      "inputs": [
+        "sensor-telemetry",
+        "json-yaml"
+      ],
+      "outputs": [
+        "sensor-telemetry"
+      ],
+      "platforms": [
+        "linux"
+      ],
+      "callable_entrypoint": "ros2 control list_controllers",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "ros-controls/ros2_control",

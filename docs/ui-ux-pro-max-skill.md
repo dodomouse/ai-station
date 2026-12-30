@@ -161,7 +161,36 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
         "title": "GitHub Trending daily",
         "url": "https://github.com/trending?since=daily"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "ui-frontend-design",
+      "interfaces": [
+        "agent-skill",
+        "cli"
+      ],
+      "capabilities": [
+        "bm25-ui-style-palette-search",
+        "design-system-spec-generation",
+        "multi-framework-ux-guidelines",
+        "accessibility-responsive-checklists"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "text"
+      ],
+      "outputs": [
+        "markdown",
+        "html-css",
+        "source-code"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": "uipro init",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",

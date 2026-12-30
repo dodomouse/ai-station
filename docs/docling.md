@@ -112,8 +112,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOMT5TYA",
     "category": "productivity",
     "summary": {
-      "zh-CN": "解析文档版面与内容，并导出结构化结果的工具。",
-      "en": "A document parser that extracts layout and content into structured outputs."
+      "zh-CN": "跨平台 Python 库与 CLI 文档解析工具，提取 PDF 版面顺序、表格、公式、Office 文档、扫描件 OCR 与音频转写，导出 Markdown、HTML 与 JSON。",
+      "en": "Cross-platform Python SDK and CLI document parser extracting PDF layout, tables, formulas, code, scanned OCR, Office files, and audio ASR into Markdown, HTML, and JSON."
     },
     "editorial": {
       "status": "reviewed",
@@ -157,7 +157,41 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "Examples",
         "url": "https://docling-project.github.io/docling/examples/"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "documents-office-publishing",
+      "interfaces": [
+        "python-sdk",
+        "cli"
+      ],
+      "capabilities": [
+        "pdf-layout-reading-order-and-table-extraction",
+        "formula-and-code-block-recognition",
+        "scanned-document-ocr-and-audio-asr",
+        "office-to-markdown-html-json-conversion"
+      ],
+      "inputs": [
+        "pdf-document",
+        "office-doc-ppt-xlsx",
+        "image",
+        "audio"
+      ],
+      "outputs": [
+        "markdown",
+        "html-css",
+        "json-yaml"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows",
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "docling-project/docling",

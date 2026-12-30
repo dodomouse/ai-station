@@ -126,8 +126,8 @@ Reviewed against public articles and official GitHub documentation; upstream sof
     "repo_node_id": "R_kgDOV4nO1A",
     "category": "development",
     "summary": {
-      "zh-CN": "面向 Claude Code/Cursor/Codex 的编码技能，把需求转成经形式化验证与二次模型复审的代码。",
-      "en": "A coding skill for Claude Code/Cursor/Codex that turns prompts into formally verified, second-model-reviewed code."
+      "zh-CN": "面向 Claude Code、Cursor 与 Codex 的编码技能及 100x 验证 CLI，通过属性建模检查与二次模型复审交付可上线代码。",
+      "en": "Coding-agent skill and 100x verification CLI for Claude Code, Cursor, and Codex that builds formally checked, second-model-reviewed production code."
     },
     "editorial": {
       "status": "reviewed",
@@ -167,7 +167,37 @@ Reviewed against public articles and official GitHub documentation; upstream sof
         "title": "Discovery article",
         "url": "https://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&mid=2247538941&idx=1&sn=6c04462ac32a533255973dcb78036af3&chksm=f9a28b34ced50222ef78da88436873f703781bbe9850faf73fb86597063f5adfbb903ef2bdf7"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "code-review-testing-security",
+      "interfaces": [
+        "agent-skill",
+        "cli"
+      ],
+      "capabilities": [
+        "bounded-formal-property-verification",
+        "second-model-code-review",
+        "verification-ledger-tracking",
+        "mutation-and-coverage-checking",
+        "ship-readiness-reporting"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "source-code"
+      ],
+      "outputs": [
+        "source-code",
+        "markdown",
+        "image"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": "100x verify run",
+      "constraints": [
+        "requires-api-key"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "DeadInternetStudios/100x-engineer-skill",

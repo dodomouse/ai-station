@@ -92,8 +92,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDOSIk_Sw",
     "category": "development",
     "summary": {
-      "zh-CN": "为 AI 编程智能体提供可复用的技能、脚本和模板。覆盖网页设计、演示内容、图像创作与本地知识检索。",
-      "en": "Reusable skills, scripts and templates for AI coding agents, covering web design, presentations, image creation and local knowledge retrieval."
+      "zh-CN": "面向 AI 编程智能体的可复用技能、脚本与模板集，覆盖网页与文章排版、演示文稿、代码短片、图像生成及带出处的 kb-retriever 本地知识检索。",
+      "en": "Reusable agent skills, scripts, and templates for web and article layout, slide decks, code-rendered videos, image creation, and source-cited local KB retrieval."
     },
     "editorial": {
       "status": "reviewed",
@@ -162,6 +162,36 @@ This review checked official documentation, license text and maintenance changes
       "source_url": "https://github.com/trending/javascript?since=monthly",
       "selection_threshold": 1000,
       "ranking_scope": "Selected GitHub Trending language and overall charts; not a global growth ranking."
+    },
+    "ai_profile": {
+      "subdomain": "agent-skills-prompts",
+      "interfaces": [
+        "agent-skill",
+        "ide-plugin"
+      ],
+      "capabilities": [
+        "web-and-article-design-workflows",
+        "presentation-deck-authoring",
+        "code-rendered-video-templates",
+        "image-generation-workflows",
+        "local-knowledge-base-retrieval"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "markdown",
+        "image"
+      ],
+      "outputs": [
+        "html-css",
+        "markdown",
+        "image",
+        "video"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": []
     }
   },
   "snapshot": {

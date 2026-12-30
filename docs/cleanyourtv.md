@@ -110,8 +110,8 @@ Public articles published or authorized by the author were also checked for attr
       ]
     },
     "summary": {
-      "zh-CN": "为 Android TV/Google TV 提供可恢复的预装软件停用流程和轻量桌面启动器。",
-      "en": "Provides reversible package-disabling workflows and a lightweight launcher for Android TV/Google TV."
+      "zh-CN": "面向 Android TV/Google TV 的 ADB 备份恢复脚本与轻量原生桌面启动器，支持先备份包列表与设置，再可逆停用预装软件并切换主题。",
+      "en": "ADB backup/restore script toolkit and lightweight native Android TV/Google TV home launcher for reversibly disabling preinstalled bloatware packages and customizing TV themes."
     },
     "use_cases": {
       "zh-CN": [
@@ -205,6 +205,33 @@ Public articles published or authorized by the author were also checked for attr
         "en": "Includes backup, restore and launcher implementation beyond an agent prompt."
       },
       "low_star": false
+    },
+    "ai_profile": {
+      "subdomain": "desktop-mobile-automation",
+      "interfaces": [
+        "cli",
+        "mobile-app"
+      ],
+      "capabilities": [
+        "adb-tv-package-backup-and-disabling",
+        "reversible-tv-configuration-restore",
+        "lightweight-android-tv-launcher"
+      ],
+      "inputs": [
+        "json-yaml"
+      ],
+      "outputs": [
+        "json-yaml",
+        "desktop-screen"
+      ],
+      "platforms": [
+        "android"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-hardware-device",
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

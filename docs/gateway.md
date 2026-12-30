@@ -116,8 +116,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOKKe4LA",
     "category": "operations",
     "summary": {
-      "zh-CN": "为多家模型提供统一调用接口、条件路由、重试、回退和护栏。",
-      "en": "Provides a unified model API with conditional routing, retries, fallbacks and guardrails."
+      "zh-CN": "支持 Node.js、Docker 与 Cloudflare 部署的统一模型 API 网关，提供多供应商路由、负载均衡、失败重试、后备切换与请求护栏。",
+      "en": "HTTP AI gateway deployable on Node.js, Docker, or Cloudflare that unifies multi-provider LLM APIs with load balancing, conditional routing, retries, and guardrails."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,7 +165,37 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "README 快速入门 / README quickstart",
         "url": "https://github.com/Portkey-AI/gateway/blob/main/README.md#quickstart-2-mins"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "llm-inference-serving",
+      "interfaces": [
+        "http-api",
+        "docker-service"
+      ],
+      "capabilities": [
+        "unified-multi-provider-llm-api",
+        "conditional-request-routing",
+        "automatic-retries-and-fallbacks",
+        "load-balancing",
+        "request-response-guardrails"
+      ],
+      "inputs": [
+        "json-yaml",
+        "text"
+      ],
+      "outputs": [
+        "json-yaml",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform",
+        "docker"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "Portkey-AI/gateway",

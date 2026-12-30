@@ -112,8 +112,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOKdDCcw",
     "category": "ai",
     "summary": {
-      "zh-CN": "可自行部署的 AI 网页界面，连接本地模型和兼容 API 的模型服务。",
-      "en": "A self-hosted AI web interface for local models and services with compatible APIs."
+      "zh-CN": "支持 pip 与 Docker 自托管的 AI Web 交互界面，统一连接本地 Ollama 与 OpenAI 兼容模型接口并提供文档知识库对话。",
+      "en": "Self-hosted AI web workspace (open-webui serve and Docker) connecting local Ollama runtimes and OpenAI-compatible APIs for multi-model chat, RAG, and tool extensions."
     },
     "editorial": {
       "status": "reviewed",
@@ -153,7 +153,44 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "GitHub 仓库元数据 / Repository metadata",
         "url": "https://api.github.com/repos/open-webui/open-webui"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "ai-chat-workspaces",
+      "interfaces": [
+        "web-ui",
+        "cli",
+        "docker-service",
+        "desktop-app"
+      ],
+      "capabilities": [
+        "self-hosted-llm-chat-portal",
+        "ollama-and-openai-api-connection",
+        "document-knowledge-base-chat",
+        "extensible-tool-integrations"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "pdf-document",
+        "markdown",
+        "image"
+      ],
+      "outputs": [
+        "text",
+        "markdown"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows",
+        "docker",
+        "browser"
+      ],
+      "callable_entrypoint": "open-webui serve",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "open-webui/open-webui",

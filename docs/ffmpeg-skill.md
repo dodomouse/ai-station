@@ -118,8 +118,8 @@ Reviewed against public articles and official GitHub documentation; upstream sof
     "repo_node_id": "R_kgDOUNQZzA",
     "category": "media",
     "summary": {
-      "zh-CN": "给编程智能体使用的本地视频编辑技能，用 FFmpeg 剪辑并自动校验成片。",
-      "en": "A local video editing skill for coding agents that edits footage with FFmpeg and verifies its own output."
+      "zh-CN": "面向编程智能体的本地视频编辑技能、CLI 与 42 工具 MCP 服务，基于 FFmpeg 完成剪辑、去静音、字幕、响度处理与成片自检及 HTML 复核。",
+      "en": "Local Agent Skill, CLI, and 42-tool MCP server that lets coding agents edit, caption, normalize, and verify videos via FFmpeg/ffprobe with interactive HTML review pages."
     },
     "editorial": {
       "status": "reviewed",
@@ -159,7 +159,42 @@ Reviewed against public articles and official GitHub documentation; upstream sof
         "title": "Discovery article",
         "url": "https://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&mid=2247538734&idx=1&sn=663aff51de396b45a5d7825f27439e6c&chksm=f9a28be7ced502f1d2d79aee06cdc63c341d4aef6baba8f94daeef6405661ea49ce76ea67c3c"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "video-animation-engines",
+      "interfaces": [
+        "agent-skill",
+        "mcp-server",
+        "cli"
+      ],
+      "capabilities": [
+        "local-video-editing",
+        "silence-removal-trimming",
+        "subtitle-karaoke-burn-in",
+        "audio-loudness-cleanup",
+        "automated-output-verification",
+        "html-timeline-review"
+      ],
+      "inputs": [
+        "video",
+        "audio",
+        "subtitle-srt",
+        "json-yaml"
+      ],
+      "outputs": [
+        "video",
+        "audio",
+        "html-css",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": "npx ffmpeg-skill setup",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "kajisho5/ffmpeg-skill",

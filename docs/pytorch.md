@@ -114,8 +114,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "MDEwOlJlcG9zaXRvcnk2NTYwMDk3NQ==",
     "category": "development",
     "summary": {
-      "zh-CN": "提供张量计算、自动微分和神经网络组件的深度学习框架。",
-      "en": "A deep-learning framework providing tensor computation, automatic differentiation, and neural-network components."
+      "zh-CN": "提供 CPU/GPU 张量计算、自动微分、torch.nn 神经网络组件及 C++ 算子扩展接口的 Python 深度学习框架。",
+      "en": "Python and C++ deep-learning framework providing CPU/GPU tensor computation, automatic differentiation, torch.nn neural-network modules, and custom operator extensions."
     },
     "editorial": {
       "status": "reviewed",
@@ -159,7 +159,41 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "Basics",
         "url": "https://pytorch.org/tutorials/beginner/basics/intro.html"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "llm-training-quantization",
+      "interfaces": [
+        "python-sdk",
+        "c-cpp-sdk"
+      ],
+      "capabilities": [
+        "gpu-tensor-computation",
+        "automatic-differentiation",
+        "neural-network-training",
+        "custom-cpp-operators"
+      ],
+      "inputs": [
+        "model-weights",
+        "source-code",
+        "image",
+        "text"
+      ],
+      "outputs": [
+        "model-weights"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows",
+        "cuda-gpu",
+        "apple-silicon"
+      ],
+      "callable_entrypoint": "torch.nn",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "pytorch/pytorch",

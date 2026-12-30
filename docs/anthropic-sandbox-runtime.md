@@ -90,8 +90,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDOQFjJqA",
     "category": "operations",
     "summary": {
-      "zh-CN": "为智能体、MCP 服务和命令提供操作系统级文件与网络访问限制的运行时。",
-      "en": "A runtime applying operating-system file and network restrictions to agents, MCP servers and commands."
+      "zh-CN": "通过 CLI（srt）与库接口为智能体、MCP 服务和终端命令施加操作系统级文件读写路径与网络域名限制（sandbox-exec/bubblewrap）的沙箱运行时。",
+      "en": "CLI wrapper (`srt`) and TypeScript library applying OS-level filesystem path and network domain restrictions (`sandbox-exec`/`bubblewrap`) to agents, MCP servers, and commands."
     },
     "editorial": {
       "status": "reviewed",
@@ -160,6 +160,36 @@ This review checked official documentation, license text and maintenance changes
       "source_url": "https://github.com/trending/typescript?since=monthly",
       "selection_threshold": 1000,
       "ranking_scope": "Selected GitHub Trending language and overall charts; not a global growth ranking."
+    },
+    "ai_profile": {
+      "subdomain": "devops-containers-infra",
+      "interfaces": [
+        "cli",
+        "js-ts-sdk"
+      ],
+      "capabilities": [
+        "os-level-command-sandboxing",
+        "filesystem-read-write-path-policy",
+        "network-domain-egress-filtering",
+        "sandbox-violation-monitoring"
+      ],
+      "inputs": [
+        "json-yaml",
+        "text"
+      ],
+      "outputs": [
+        "text",
+        "json-yaml"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "callable_entrypoint": "srt",
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

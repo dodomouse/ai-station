@@ -59,8 +59,8 @@ Discovery uses an author-attributed public repost with corroborated repository l
     "repo_node_id": "R_kgDOO-G1sQ",
     "category": "productivity",
     "summary": {
-      "zh-CN": "跨平台语音输入与会议转写应用，通过快捷键把语音转换为当前光标处的文本，提供笔记、说话人区分和可选 AI 助手。",
-      "en": "A cross-platform dictation and meeting-transcription app that inserts recognized speech at the cursor, with notes, speaker labeling and optional AI assistance."
+      "zh-CN": "跨平台桌面语音输入与会议转写应用，通过全局快捷键用本地 Whisper 将语音转为光标处文字，支持说话人区分、会议笔记与可选 AI 技能。",
+      "en": "Cross-platform desktop dictation and meeting-transcription app inserting local Whisper speech recognition at the cursor, with speaker diarization and AI notes."
     },
     "editorial": {
       "status": "reviewed",
@@ -128,6 +128,35 @@ Discovery uses an author-attributed public repost with corroborated repository l
         "https://raw.githubusercontent.com/OpenWhispr/openwhispr/main/README.md",
         "https://github.com/OpenWhispr/openwhispr/releases/tag/v1.11.0",
         "https://github.com/OpenWhispr/openwhispr/blob/2eb67aa55bc7b5a8e778fe2719cbdf7bef07cd04/LICENSE"
+      ]
+    },
+    "ai_profile": {
+      "subdomain": "asr-audio-music",
+      "interfaces": [
+        "desktop-app"
+      ],
+      "capabilities": [
+        "hotkey-cursor-speech-dictation",
+        "local-whisper-transcription",
+        "meeting-speaker-diarization",
+        "ai-assisted-meeting-notes"
+      ],
+      "inputs": [
+        "audio"
+      ],
+      "outputs": [
+        "text",
+        "markdown"
+      ],
+      "platforms": [
+        "macos",
+        "windows",
+        "linux",
+        "apple-silicon"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
       ]
     }
   },

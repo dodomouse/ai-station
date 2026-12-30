@@ -85,8 +85,8 @@ Install the add-on using the upstream quick start, set the character scale and c
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkzMzY1ODYzNzY=",
     "category": "media",
     "summary": {
-      "zh-CN": "在 Blender 中生成人体基础网格，按场景比例调整角色体型。",
-      "en": "Creates editable human meshes in Blender with adjustable scale and body proportions."
+      "zh-CN": "面向 Blender 4.2+ 的角色建模插件与 Python 算子，可按体型、肌肉量与场景比例生成可编辑的人体基础三维网格模型。",
+      "en": "Blender 4.2+ add-on and Python operator (bpy.ops.mpfb.create_human) generating editable parametric 3D human base meshes with adjustable proportions and scene scale."
     },
     "editorial": {
       "status": "reviewed",
@@ -126,7 +126,35 @@ Install the add-on using the upstream quick start, set the character scale and c
         "title": "Create human operator",
         "url": "https://github.com/makehumancommunity/mpfb2/blob/30c159e4632ce72a6c0c6ec9650987cf432608cc/src/mpfb/ui/new_human/newhuman/operators/createhuman.py"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "3d-graphics-spatial",
+      "interfaces": [
+        "blender-addon",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "parametric-3d-human-mesh-generation",
+        "body-proportion-scale-adjustment",
+        "blender-character-blocking"
+      ],
+      "inputs": [
+        "json-yaml"
+      ],
+      "outputs": [
+        "3d-mesh-scene"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": "bpy.ops.mpfb.create_human()",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "makehumancommunity/mpfb2",

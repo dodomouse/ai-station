@@ -130,8 +130,8 @@ Reviewed against public articles and official GitHub documentation; upstream sof
     "repo_node_id": "R_kgDOVxeWWg",
     "category": "ai",
     "summary": {
-      "zh-CN": "把决策权交还模型的极简 Agent Harness：约 200 词提示、单个 bash 工具与模型自管上下文，用于运行前沿模型的编码与工作智能体任务。",
-      "en": "A minimal agent harness that hands decisions back to the model: a ~200-word prompt, a single bash tool and model-managed context for running coding and work agents on frontier models."
+      "zh-CN": "面向前沿模型的极简智能体运行框架，提供 CLI、Web、桌面端与 ACP 接口，仅用约 200 词提示词、单个 bash 工具及模型自管上下文执行任务。",
+      "en": "Minimal agent harness with CLI, web, desktop, and ACP interfaces built on a ~200-word prompt, a single bash tool, token/cost metering, and self-edited transcript.json."
     },
     "editorial": {
       "status": "reviewed",
@@ -171,7 +171,41 @@ Reviewed against public articles and official GitHub documentation; upstream sof
         "title": "Discovery article",
         "url": "https://mp.weixin.qq.com/s?__biz=MzIyOTY1ODAzNQ==&mid=2247490051&idx=1&sn=0e8f1e30428d95b9809f8e79efa125fa&chksm=e8be06dfdfc98fc92b885c9fc75a523d377aaf050174d6966edc288430e6ab6e47084b02a6f2"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "coding-agents-ide",
+      "interfaces": [
+        "cli",
+        "web-ui",
+        "desktop-app",
+        "ide-plugin"
+      ],
+      "capabilities": [
+        "minimal-bash-agent-harness",
+        "self-edited-transcript-context",
+        "token-cost-turn-metering",
+        "headless-prompt-execution",
+        "acp-editor-integration"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "source-code"
+      ],
+      "outputs": [
+        "source-code",
+        "json-yaml",
+        "html-css"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "callable_entrypoint": "freehand web",
+      "constraints": [
+        "requires-api-key"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "microsoft/FreeHand",

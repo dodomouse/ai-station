@@ -99,8 +99,8 @@ Discovered through a third-party index of 逛逛GitHub articles. The index recor
       ]
     },
     "summary": {
-      "zh-CN": "用可浏览的虚拟文件系统组织智能体知识、记忆和技能。",
-      "en": "Organizes agent knowledge, memory and skills in a browsable virtual filesystem."
+      "zh-CN": "支持自托管的智能体虚拟文件系统上下文库（提供 SDK、API、CLI 与 Studio），支持目录分层摘要、子树检索、会话记忆与快照版本管理。",
+      "en": "Self-hostable virtual-filesystem context engine (SDK, HTTP API, CLI, and Studio) organizing agent memory, knowledge, and skills with subtree search and snapshots."
     },
     "use_cases": {
       "zh-CN": [
@@ -182,6 +182,45 @@ Discovered through a third-party index of 逛逛GitHub articles. The index recor
         "en": "Implements context storage, retrieval and versioning with recent multi-node and storage maintenance."
       },
       "low_star": false
+    },
+    "ai_profile": {
+      "subdomain": "agent-memory-context",
+      "interfaces": [
+        "python-sdk",
+        "http-api",
+        "web-ui",
+        "cli",
+        "docker-service"
+      ],
+      "capabilities": [
+        "virtual-filesystem-agent-context",
+        "hierarchical-directory-summarization",
+        "subtree-scoped-memory-retrieval",
+        "context-version-snapshots"
+      ],
+      "inputs": [
+        "markdown",
+        "text",
+        "pdf-document",
+        "image"
+      ],
+      "outputs": [
+        "text",
+        "markdown",
+        "json-yaml",
+        "vector-embedding"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows",
+        "docker"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key"
+      ]
     }
   },
   "snapshot": {

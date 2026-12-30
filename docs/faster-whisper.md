@@ -112,8 +112,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOI8jj-Q",
     "category": "media",
     "summary": {
-      "zh-CN": "基于 CTranslate2 运行 Whisper 的 Python 语音转写库。",
-      "en": "A Python speech-transcription library that runs Whisper through CTranslate2."
+      "zh-CN": "基于 CTranslate2 的 Python Whisper 语音转写库，支持 CPU/GPU 量化与批量推理、PyAV 解码、VAD 过滤及逐词时间戳。",
+      "en": "Python speech-to-text library running Whisper on CTranslate2 with INT8/GPU quantization, batched transcription, PyAV audio decoding, VAD filtering, and word timestamps."
     },
     "editorial": {
       "status": "reviewed",
@@ -153,7 +153,35 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "GitHub 仓库元数据 / Repository metadata",
         "url": "https://api.github.com/repos/SYSTRAN/faster-whisper"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "asr-audio-music",
+      "interfaces": [
+        "python-sdk"
+      ],
+      "capabilities": [
+        "whisper-speech-transcription",
+        "quantized-ctranslate2-inference",
+        "batched-audio-transcription",
+        "word-level-timestamps",
+        "vad-speech-filtering"
+      ],
+      "inputs": [
+        "audio"
+      ],
+      "outputs": [
+        "text",
+        "subtitle-srt"
+      ],
+      "platforms": [
+        "cross-platform",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": "model.transcribe",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "SYSTRAN/faster-whisper",

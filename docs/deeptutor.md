@@ -92,8 +92,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDOQwI8Aw",
     "category": "ai",
     "summary": {
-      "zh-CN": "将学习资料、辅导对话、练习和学习记录组织到同一 AI 学习工作区。",
-      "en": "Combines learning materials, tutoring conversations, practice and study records in an AI learning workspace."
+      "zh-CN": "支持 PyPI、Docker 与桌面预览部署的 AI 学习工作区，整合基于知识库来源引用的 RAG 辅导对话、测验练习、学习路径与笔记，并提供 CLI、技能与 MCP 扩展。",
+      "en": "Self-hosted web/desktop AI learning workspace (PyPI/Docker) with CLI, skills, and MCP server combining citation-grounded RAG tutoring, quizzes, learning paths, and notebooks."
     },
     "editorial": {
       "status": "reviewed",
@@ -161,6 +161,44 @@ This review checked official documentation, license text and maintenance changes
       "source_url": "https://github.com/trending?since=monthly",
       "selection_threshold": 1000,
       "ranking_scope": "Selected GitHub Trending language and overall charts; not a global growth ranking."
+    },
+    "ai_profile": {
+      "subdomain": "ai-chat-workspaces",
+      "interfaces": [
+        "web-ui",
+        "desktop-app",
+        "cli",
+        "mcp-server",
+        "agent-skill",
+        "docker-service"
+      ],
+      "capabilities": [
+        "citation-grounded-rag-tutoring",
+        "interactive-quiz-and-study-path-generation",
+        "learning-notebook-and-material-indexing",
+        "cli-skill-and-mcp-workspace-extension"
+      ],
+      "inputs": [
+        "pdf-document",
+        "markdown",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "markdown",
+        "text",
+        "json-yaml"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows",
+        "docker",
+        "browser"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key"
+      ]
     }
   },
   "snapshot": {

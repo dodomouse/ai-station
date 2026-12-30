@@ -112,8 +112,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkxNjI0MDU5NjM=",
     "category": "development",
     "summary": {
-      "zh-CN": "用 Python 为模型、API 或函数构建可交互的网页界面。",
-      "en": "Build interactive web interfaces for models, APIs, or functions using Python."
+      "zh-CN": "基于 Python 的交互式模型演示与应用界面库，通过 Interface、Blocks 与 ChatInterface 快速封装模型、API 与对话网页。",
+      "en": "Python library for wrapping ML models, APIs, and functions into interactive browser demos and chat apps using Interface, Blocks, and ChatInterface components."
     },
     "editorial": {
       "status": "reviewed",
@@ -153,7 +153,39 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "GitHub 仓库元数据 / Repository metadata",
         "url": "https://api.github.com/repos/gradio-app/gradio"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "ui-frontend-design",
+      "interfaces": [
+        "python-sdk",
+        "web-ui",
+        "http-api"
+      ],
+      "capabilities": [
+        "python-ml-web-ui-generation",
+        "chat-interface-scaffolding",
+        "custom-blocks-layout-composition",
+        "interactive-model-demo-sharing"
+      ],
+      "inputs": [
+        "source-code",
+        "text",
+        "image",
+        "audio"
+      ],
+      "outputs": [
+        "html-css",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "browser"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "gradio-app/gradio",

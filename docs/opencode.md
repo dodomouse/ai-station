@@ -92,8 +92,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDOOiiGLw",
     "category": "ai",
     "summary": {
-      "zh-CN": "在终端或桌面界面中调用模型，完成代码探索、规划和修改。",
-      "en": "Uses models in terminal or desktop interfaces to explore, plan and modify code."
+      "zh-CN": "开源终端 CLI/TUI 与桌面端 AI 编码智能体，提供只读规划（plan）与代码实施（build）双模式切换、命令权限确认及多步骤检索子代理。",
+      "en": "Open-source terminal CLI/TUI and desktop AI coding agent with switchable read-only plan and active build modes, permission-gated shell commands, and search subagents."
     },
     "editorial": {
       "status": "reviewed",
@@ -162,6 +162,39 @@ This review checked official documentation, license text and maintenance changes
       "source_url": "https://github.com/trending/typescript?since=monthly",
       "selection_threshold": 1000,
       "ranking_scope": "Selected GitHub Trending language and overall charts; not a global growth ranking."
+    },
+    "ai_profile": {
+      "subdomain": "coding-agents-ide",
+      "interfaces": [
+        "cli",
+        "desktop-app"
+      ],
+      "capabilities": [
+        "terminal-and-desktop-coding-agent",
+        "read-only-plan-vs-build-modes",
+        "subagent-codebase-exploration",
+        "permission-gated-shell-execution"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "source-code",
+        "git-diff"
+      ],
+      "outputs": [
+        "source-code",
+        "git-diff",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform",
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key"
+      ]
     }
   },
   "snapshot": {

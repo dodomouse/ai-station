@@ -100,8 +100,8 @@ The source is a public republication dated 2026-09-05 with explicit attribution 
       ]
     },
     "summary": {
-      "zh-CN": "在Apple Silicon Mac上运行用于研究与调试的虚拟iPhone。",
-      "en": "Runs a virtual iPhone on Apple Silicon Macs for research and debugging."
+      "zh-CN": "基于 Apple Virtualization 与 PCC 研究虚拟机的 Apple Silicon 虚拟 iPhone 工具，提供固件准备、快照克隆与自动化接口。",
+      "en": "Apple Silicon macOS virtualization CLI and graphical window running virtual iPhone/iPad research VMs with firmware preparation, snapshots, cloning, and automation APIs."
     },
     "use_cases": {
       "zh-CN": [
@@ -175,6 +175,38 @@ The source is a public republication dated 2026-09-05 with explicit attribution 
         "en": "Implements VM lifecycle, firmware processing and automation APIs with ongoing compatibility fixes."
       },
       "low_star": false
+    },
+    "ai_profile": {
+      "subdomain": "desktop-mobile-automation",
+      "interfaces": [
+        "cli",
+        "desktop-app"
+      ],
+      "capabilities": [
+        "virtual-iphone-vm-lifecycle",
+        "ios-firmware-image-preparation",
+        "vm-snapshot-and-cloning",
+        "virtual-ios-automation-debugging"
+      ],
+      "inputs": [
+        "firmware-binary",
+        "desktop-screen"
+      ],
+      "outputs": [
+        "desktop-screen",
+        "system-metrics"
+      ],
+      "platforms": [
+        "macos",
+        "apple-silicon",
+        "ios"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "macos-only",
+        "apple-silicon-only",
+        "requires-hardware-device"
+      ]
     }
   },
   "snapshot": {

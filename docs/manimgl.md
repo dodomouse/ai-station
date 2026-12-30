@@ -119,8 +119,8 @@ Reviewed against official GitHub documentation and repository metadata; upstream
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkzMjY4OTg2Mw==",
     "category": "media",
     "summary": {
-      "zh-CN": "3Blue1Brown 创建的开源 OpenGL 加速程序化动画引擎，通过 manimgl CLI 本地预览与渲染数学讲解视频。",
-      "en": "OpenGL-accelerated programmatic animation engine created by 3Blue1Brown for local preview and rendering via the manimgl CLI."
+      "zh-CN": "3Blue1Brown 创建的开源 OpenGL 加速 Python 程序化动画引擎，通过 manimgl CLI 支持实时交互预览与本地数学讲解视频渲染。",
+      "en": "OpenGL-accelerated Python programmatic animation engine created by 3Blue1Brown for real-time interactive preview and local video rendering via the manimgl CLI."
     },
     "editorial": {
       "status": "reviewed",
@@ -160,7 +160,38 @@ Reviewed against official GitHub documentation and repository metadata; upstream
         "title": "Official Documentation",
         "url": "https://3b1b.github.io/manim/"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "video-animation-engines",
+      "interfaces": [
+        "cli",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "opengl-accelerated-math-animation",
+        "interactive-scene-preview",
+        "3d-vector-formula-choreography",
+        "local-video-frame-rendering"
+      ],
+      "inputs": [
+        "source-code",
+        "json-yaml"
+      ],
+      "outputs": [
+        "video",
+        "image"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "apple-silicon",
+        "windows"
+      ],
+      "callable_entrypoint": "manimgl example_scenes.py OpeningManimExample -w",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "3b1b/manim",

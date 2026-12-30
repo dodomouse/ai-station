@@ -104,8 +104,6 @@ GitHub：[tirth8205/code-review-graph](https://github.com/tirth8205/code-review-
 - README 会更新。采用工具前复核平台、接口、额度、收费和许可。
 - 问法匹配属于用途归纳，不证明用户已使用项目，也不证明项目效果。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/024_tirth8205-code-review-graph.md`。
-
 ## English
 
 Builds an incremental local code graph for dependency queries, impact exploration and review context.
@@ -176,8 +174,8 @@ GitHub metadata was fetched at 2026-11-15T10:48:17.008Z. [Shared metadata](#revi
       ]
     },
     "summary": {
-      "zh-CN": "用 Tree-sitter 建立并增量更新本地代码结构图。通过 MCP 和 CLI 提供依赖、变更影响及审查上下文。",
-      "en": "Builds an incremental local code graph for dependency queries, impact exploration and review context."
+      "zh-CN": "基于 Tree-sitter 的增量本地代码结构图 CLI、MCP 服务与 GitHub Action，提供依赖查询、变更爆炸半径影响分析、风险评分 PR 审查及多格式图导出。",
+      "en": "Python CLI, MCP server, interactive web viewer, and GitHub Action building incremental local Tree-sitter code graphs for dependency lookup, blast-radius analysis, and PR risk review."
     },
     "use_cases": {
       "zh-CN": [
@@ -260,6 +258,40 @@ GitHub metadata was fetched at 2026-11-15T10:48:17.008Z. [Shared metadata](#revi
       "pending_reasons": [],
       "english_scope": "editorial_digest",
       "source_card_preserved": true
+    },
+    "ai_profile": {
+      "subdomain": "code-search-ast-graph",
+      "interfaces": [
+        "cli",
+        "mcp-server",
+        "web-ui"
+      ],
+      "capabilities": [
+        "incremental-treesitter-dependency-graph",
+        "change-blast-radius-impact-analysis",
+        "targeted-subgraph-review-context",
+        "ci-risk-scored-pr-review",
+        "graphml-cypher-json-svg-export"
+      ],
+      "inputs": [
+        "source-code",
+        "git-diff"
+      ],
+      "outputs": [
+        "json-yaml",
+        "markdown",
+        "svg-diagram"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

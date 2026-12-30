@@ -99,8 +99,8 @@ Discovered through a third-party index of 逛逛GitHub articles. The index recor
       ]
     },
     "summary": {
-      "zh-CN": "为开发与日常使用预配置桌面、终端、快捷键和工具的Linux发行版。",
-      "en": "A Linux distribution preconfiguring desktop, terminal, shortcuts and tools for development and daily use."
+      "zh-CN": "面向开发与日常办公预配置的 Linux 发行版，内置平铺与传统桌面模式、终端环境、快捷键、主题切换 CLI 与默认全盘加密安装流程。",
+      "en": "Preconfigured developer Linux distribution ISO bundling tiling and traditional desktop modes, terminal tooling, shortcuts, themes, disk encryption, and a management CLI."
     },
     "use_cases": {
       "zh-CN": [
@@ -182,6 +182,33 @@ Discovered through a third-party index of 逛逛GitHub articles. The index recor
         "en": "Implements installation, desktop configuration, updating and management with matching releases and manuals."
       },
       "low_star": false
+    },
+    "ai_profile": {
+      "subdomain": "devops-containers-infra",
+      "interfaces": [
+        "desktop-app",
+        "cli"
+      ],
+      "capabilities": [
+        "preconfigured-developer-linux-distro",
+        "tiling-and-traditional-desktop-modes",
+        "encrypted-disk-provisioning",
+        "theme-and-shortcut-management-cli"
+      ],
+      "inputs": [
+        "json-yaml"
+      ],
+      "outputs": [
+        "desktop-screen"
+      ],
+      "platforms": [
+        "linux"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "linux-only",
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

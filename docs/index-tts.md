@@ -126,8 +126,8 @@ PYTHONPATH="$PYTHONPATH:." uv run indextts/infer_v2_5.py \
     "repo_node_id": "R_kgDON1G5Sg",
     "category": "media",
     "summary": {
-      "zh-CN": "IndexTTS 用参考录音合成多语种配音，可分别控制音色和情绪，2.5 版还可调节语速。",
-      "en": "IndexTTS synthesizes multilingual speech from a reference clip with separate voice and emotion controls. Version 2.5 also adjusts speaking speed."
+      "zh-CN": "支持中英日西阿多语种的本地声音克隆套件（IndexTTS-2.5，提供 Python/CLI/WebUI），支持拼音纠音、音色与情绪分离控制及语速调节。",
+      "en": "Local Python SDK, CLI, and WebUI (IndexTTS-2.5) for multilingual voice cloning (ZH/EN/JA/ES/AR) with decoupled voice and emotion controls and speaking-speed adjustment."
     },
     "editorial": {
       "status": "reviewed",
@@ -183,7 +183,38 @@ PYTHONPATH="$PYTHONPATH:." uv run indextts/infer_v2_5.py \
         "title": "IndexTTS-2.5 model card",
         "url": "https://huggingface.co/IndexTeam/IndexTTS-2.5"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "tts-speech-voice",
+      "interfaces": [
+        "python-sdk",
+        "cli",
+        "web-ui"
+      ],
+      "capabilities": [
+        "multilingual-zero-shot-voice-cloning",
+        "decoupled-voice-and-emotion-control",
+        "speaking-duration-speed-control",
+        "chinese-pinyin-pronunciation-override"
+      ],
+      "inputs": [
+        "text",
+        "audio"
+      ],
+      "outputs": [
+        "audio"
+      ],
+      "platforms": [
+        "cross-platform",
+        "cuda-gpu",
+        "apple-silicon"
+      ],
+      "callable_entrypoint": "uv run webui.py",
+      "constraints": [
+        "local-offline-capable",
+        "source-available-components"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "index-tts/index-tts",

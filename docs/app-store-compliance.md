@@ -142,8 +142,8 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
     "repo_node_id": "R_kgDOSyx1Zg",
     "category": "development",
     "summary": {
-      "zh-CN": "将 iOS/Android 应用被 App Store 与 Google Play 拒绝的原因整理为参考手册与提交前 guard，可作为 skill 安装进 AI 编码工具，让代理在提交前审计应用并阻断高风险提交。",
-      "en": "A reference and pre-submission guard for App Store and Google Play rejections, installable as a skill into AI coding tools so agents audit apps and block risky submits."
+      "zh-CN": "面向 AI 编码工具的 iOS/Android 上架合规手册、静态扫描 guard 脚本与 `/app-store-audit` 技能钩子，在提交前审计并阻断高风险拒绝项。",
+      "en": "Pre-submission Bash/Python compliance guard, coding-agent skill (`/app-store-audit`), and pre-submit hook scanning iOS/Android repos for App Store and Google Play rejection risks."
     },
     "editorial": {
       "status": "reviewed",
@@ -183,7 +183,39 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
         "title": "GitHub Trending daily",
         "url": "https://github.com/trending?since=daily"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "code-review-testing-security",
+      "interfaces": [
+        "agent-skill",
+        "cli",
+        "documentation-book"
+      ],
+      "capabilities": [
+        "app-store-rejection-static-audit",
+        "google-play-policy-compliance-scan",
+        "sdk-privacy-manifest-consistency-check",
+        "pre-submit-agent-hook-blocking"
+      ],
+      "inputs": [
+        "source-code",
+        "json-yaml"
+      ],
+      "outputs": [
+        "text",
+        "markdown"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows",
+        "cross-platform"
+      ],
+      "callable_entrypoint": "/app-store-audit",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "mjmirza/app-store-compliance",

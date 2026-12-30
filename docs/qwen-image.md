@@ -122,8 +122,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOPXe32Q",
     "category": "media",
     "summary": {
-      "zh-CN": "提供文生图和图像编辑模型及示例，支持画面中的文字生成和多图编辑。",
-      "en": "Models and examples for text-to-image generation and image editing, including text rendering within images and editing with multiple input images."
+      "zh-CN": "接入 Diffusers 的文生图与图像编辑模型及 Gradio/API 服务示例，支持画面内文字渲染与多参考图指令编辑。",
+      "en": "Diffusers-compatible Python models and multi-GPU Gradio/API examples for text-to-image synthesis, accurate in-image text rendering, and multi-image instruction editing."
     },
     "editorial": {
       "status": "reviewed",
@@ -167,7 +167,39 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "活动记录 PR #295 / Activity record PR #295",
         "url": "https://github.com/QwenLM/Qwen-Image/pull/295"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "image-generation-vision",
+      "interfaces": [
+        "python-sdk",
+        "http-api",
+        "web-ui"
+      ],
+      "capabilities": [
+        "text-to-image-generation",
+        "in-image-text-rendering",
+        "multi-image-instruction-editing",
+        "diffusers-pipeline-inference"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "image",
+        "model-weights"
+      ],
+      "outputs": [
+        "image"
+      ],
+      "platforms": [
+        "linux",
+        "cuda-gpu",
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-gpu",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "QwenLM/Qwen-Image",

@@ -114,8 +114,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOKBQ9ow",
     "category": "ai",
     "summary": {
-      "zh-CN": "基于 Ray、vLLM 和 DeepSpeed 的语言模型强化学习训练框架。",
-      "en": "A language-model reinforcement-learning framework built on Ray, vLLM, and DeepSpeed."
+      "zh-CN": "基于 Ray、vLLM 与 DeepSpeed 的分布式大模型后训练 Python 框架，支持 SFT、奖励建模、PPO/GRPO 强化学习与多轮智能体训练。",
+      "en": "Distributed LLM post-training Python framework on Ray, vLLM, and DeepSpeed supporting SFT, reward modeling, PPO, GRPO, custom rewards, and multi-turn agent RL."
     },
     "editorial": {
       "status": "reviewed",
@@ -159,7 +159,39 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "Training examples",
         "url": "https://github.com/OpenRLHF/OpenRLHF/tree/main/examples/scripts"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "llm-training-quantization",
+      "interfaces": [
+        "python-sdk",
+        "cli",
+        "docker-service"
+      ],
+      "capabilities": [
+        "distributed-rlhf-ppo-grpo-training",
+        "ray-vllm-deepspeed-orchestration",
+        "supervised-fine-tuning-reward-modeling",
+        "multi-turn-agent-rl-rollouts"
+      ],
+      "inputs": [
+        "model-weights",
+        "json-yaml",
+        "text"
+      ],
+      "outputs": [
+        "model-weights"
+      ],
+      "platforms": [
+        "linux",
+        "cuda-gpu",
+        "docker"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-gpu",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "OpenRLHF/OpenRLHF",

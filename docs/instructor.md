@@ -116,8 +116,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOJvT6bg",
     "category": "development",
     "summary": {
-      "zh-CN": "基于 Pydantic 将模型响应解析为有类型的数据，并处理校验失败和重试。",
-      "en": "Parses model responses into typed data with Pydantic, validation and retries."
+      "zh-CN": "基于 Pydantic 的大模型结构化数据抽取 Python 库（含 CLI 与批处理），支持多模型客户端接入、嵌套对象流式解析及校验失败自动重试。",
+      "en": "Python SDK and CLI built on Pydantic for extracting typed, schema-validated structured outputs from LLM providers with automatic validation retries and partial streaming."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,7 +165,35 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "示例 / examples",
         "url": "https://python.useinstructor.com/examples/"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "api-sdk-protocols",
+      "interfaces": [
+        "python-sdk",
+        "cli"
+      ],
+      "capabilities": [
+        "pydantic-structured-llm-extraction",
+        "schema-validation-with-auto-retry",
+        "streaming-partial-nested-objects",
+        "multi-provider-llm-client-wrapping"
+      ],
+      "inputs": [
+        "text",
+        "natural-language-prompt",
+        "source-code"
+      ],
+      "outputs": [
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "567-labs/instructor",

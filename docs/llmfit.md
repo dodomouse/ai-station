@@ -59,8 +59,8 @@ Discovery uses a third-party WeChat article index; the original article body was
     "repo_node_id": "R_kgDORQ6nQA",
     "category": "ai",
     "summary": {
-      "zh-CN": "检测 CPU、内存和 GPU 显存，估算本地模型及量化版本的适配程度，并提供 TUI、网页、CLI/API 与基准测试入口。",
-      "en": "Detects CPU, RAM and GPU memory to estimate local model and quantization fit, exposing TUI, web, CLI/API and benchmarking interfaces."
+      "zh-CN": "检测 CPU、内存与显存以估算本地模型及量化版本在 Ollama、llama.cpp、MLX 下的适配度，提供 TUI、Web、CLI/API 与基准入口。",
+      "en": "Detects CPU, RAM, and GPU memory to estimate local LLM and quantization fit across Ollama, llama.cpp, and MLX via TUI, web, CLI, API, and benchmark interfaces."
     },
     "editorial": {
       "status": "reviewed",
@@ -128,6 +128,39 @@ Discovery uses a third-party WeChat article index; the original article body was
         "https://raw.githubusercontent.com/AlexsJones/llmfit/main/README.md",
         "https://github.com/AlexsJones/llmfit/releases/tag/v1.1.20",
         "https://github.com/AlexsJones/llmfit/blob/700cfc818c63e98f61200b8b00401f4c76d265bc/LICENSE"
+      ]
+    },
+    "ai_profile": {
+      "subdomain": "llm-inference-serving",
+      "interfaces": [
+        "cli",
+        "http-api",
+        "web-ui"
+      ],
+      "capabilities": [
+        "hardware-vram-detection",
+        "local-llm-fit-estimation",
+        "quantization-selection",
+        "runtime-benchmarking"
+      ],
+      "inputs": [
+        "system-metrics",
+        "json-yaml"
+      ],
+      "outputs": [
+        "text",
+        "json-yaml",
+        "system-metrics"
+      ],
+      "platforms": [
+        "cross-platform",
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
       ]
     }
   },

@@ -132,8 +132,8 @@ Reviewed against public articles and official GitHub documentation; upstream sof
     "repo_node_id": "R_kgDOVSLamg",
     "category": "development",
     "summary": {
-      "zh-CN": "用 Rust 重写内核、复刻 IDEA 操作习惯的原生 IDE，内置编辑、调试、Git 与终端，并通过 ACP 接入 CLI Agent、作为 MCP 服务端供 AI 调用 IDE 能力。",
-      "en": "A native IDE with a Rust core reproducing IDEA habits, bundling editing, debugging, Git and terminal, and exposing MCP/ACP integration for CLI agents."
+      "zh-CN": "基于 Rust 内核复刻 IDEA 习惯的原生 IDE，内置 60+ 语言调试、ACP Agent 隔离 worktree 面板与 MCP 符号重构服务。",
+      "en": "Rust-core native IDE reproducing IntelliJ IDEA workflows across 60+ languages, featuring ACP coding-agent panels, isolated Git worktrees, and an MCP symbol server."
     },
     "editorial": {
       "status": "reviewed",
@@ -173,7 +173,38 @@ Reviewed against public articles and official GitHub documentation; upstream sof
         "title": "Discovery article",
         "url": "https://mp.weixin.qq.com/s?__biz=MzIyOTY1ODAzNQ==&mid=2247489689&idx=1&sn=733044167e6336a2440e1b9f41b4d9c7&chksm=e8be0445dfc98d532bbb2edd3bc546609f01a4d8be00bb99efa33dd714995fa109c8fabacb95"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "coding-agents-ide",
+      "interfaces": [
+        "desktop-app",
+        "mcp-server"
+      ],
+      "capabilities": [
+        "intellij-style-native-rust-ide",
+        "acp-cli-agent-worktree-isolation",
+        "mcp-symbol-index-refactoring",
+        "lsp-debugger-git-http-workbench"
+      ],
+      "inputs": [
+        "source-code",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "source-code",
+        "git-diff",
+        "json-yaml"
+      ],
+      "platforms": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "callable_entrypoint": "openidea --mcp-stdio",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "l0ng-ai/openidea",

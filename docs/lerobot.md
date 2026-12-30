@@ -85,8 +85,8 @@ In the source directory, run `pip install -e '.[training]'`, then `lerobot-train
     "repo_node_id": "R_kgDOLKB0uA",
     "category": "ai",
     "summary": {
-      "zh-CN": "整理机器人示范数据，用 PyTorch 训练动作策略并在仿真环境中评估。",
-      "en": "Organizes robot demonstrations, trains policies in PyTorch and evaluates them in simulation."
+      "zh-CN": "Hugging Face 机器人学习库与 CLI（lerobot-train/eval），对齐视频与 Parquet 示范数据并在仿真中训练评估策略。",
+      "en": "Hugging Face PyTorch robotics toolkit and CLI (lerobot-train, lerobot-eval) aligning video and Parquet state/action data in LeRobotDataset to train and test policies."
     },
     "editorial": {
       "status": "reviewed",
@@ -130,7 +130,40 @@ In the source directory, run `pip install -e '.[training]'`, then `lerobot-train
         "title": "Dependencies",
         "url": "https://github.com/huggingface/lerobot/blob/d7645932e3f6d4f21787c1a3ae95d8bf98ac362e/pyproject.toml"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "robotics-simulation-control",
+      "interfaces": [
+        "cli",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "robot-demonstration-dataset-alignment",
+        "pytorch-visuomotor-policy-training",
+        "simulation-policy-evaluation",
+        "huggingface-hub-dataset-streaming"
+      ],
+      "inputs": [
+        "video",
+        "image",
+        "sensor-telemetry",
+        "sql-tabular-data"
+      ],
+      "outputs": [
+        "model-weights",
+        "sensor-telemetry"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": "lerobot-train --policy.type=act --dataset.repo_id=lerobot/aloha_mobile_cabinet --policy.push_to_hub=false",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "huggingface/lerobot",

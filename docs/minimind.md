@@ -101,8 +101,8 @@ The source is a public republication dated 2026-09-05 with explicit attribution 
       ]
     },
     "summary": {
-      "zh-CN": "用较小语言模型学习从预训练、微调到推理服务的完整实现。",
-      "en": "Teaches language-model implementation from pretraining and fine-tuning to inference serving using small models."
+      "zh-CN": "原生 PyTorch 小参数语言模型全流程实现，涵盖数据处理、从零预训练、SFT、LoRA、偏好对齐、工具调用及 OpenAI 兼容流式推理服务。",
+      "en": "Native PyTorch end-to-end small-LLM codebase covering data pipelines, pretraining, SFT, LoRA, preference alignment, tool calling, and OpenAI-compatible serving."
     },
     "use_cases": {
       "zh-CN": [
@@ -178,6 +178,40 @@ The source is a public republication dated 2026-09-05 with explicit attribution 
         "en": "Publishes model and training implementation with runnable inference services and regression tests."
       },
       "low_star": false
+    },
+    "ai_profile": {
+      "subdomain": "llm-training-quantization",
+      "interfaces": [
+        "python-sdk",
+        "cli",
+        "http-api"
+      ],
+      "capabilities": [
+        "from-scratch-pytorch-llm-pretraining",
+        "sft-lora-preference-tuning",
+        "function-calling-post-training",
+        "openai-compatible-streaming-server"
+      ],
+      "inputs": [
+        "text",
+        "json-yaml",
+        "model-weights"
+      ],
+      "outputs": [
+        "model-weights",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

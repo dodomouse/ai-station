@@ -85,8 +85,8 @@ In `Firmware`, copy `tup.config.default` to `tup.config` and set `CONFIG_BOARD_V
     "repo_node_id": "MDEwOlJlcG9zaXRvcnk1NzA2MTYxOQ==",
     "category": "automation",
     "summary": {
-      "zh-CN": "为旧款 ODrive v3.x 无刷电机控制器构建固件并生成主机端接口文件。",
-      "en": "Builds firmware and host interface files for legacy ODrive v3.x brushless motor controllers."
+      "zh-CN": "面向旧款 ODrive v3.x 无刷电机控制器的开源固件与接口生成工程，支持交叉编译 Arm 固件并导出 Python/Arduino 枚举与 CAN 定义。",
+      "en": "Open-source firmware build tree and host interface generator for legacy ODrive v3.x brushless motor controllers, compiling Arm ELF binaries and Python/CAN definitions."
     },
     "editorial": {
       "status": "reviewed",
@@ -130,7 +130,40 @@ In `Firmware`, copy `tup.config.default` to `tup.config` and set `CONFIG_BOARD_V
         "title": "Developer guide",
         "url": "https://github.com/odriverobotics/ODrive/blob/3a2e4dd1bfbda9e4c534d5c7d8428a99c361e783/docs/developer-guide.rst"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "embedded-firmware-eda",
+      "interfaces": [
+        "cli",
+        "c-cpp-sdk",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "bldc-motor-controller-firmware",
+        "arm-cortex-cross-compilation",
+        "can-dbc-interface-generation",
+        "python-arduino-host-bindings"
+      ],
+      "inputs": [
+        "source-code",
+        "json-yaml"
+      ],
+      "outputs": [
+        "firmware-binary",
+        "source-code"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows",
+        "embedded-mcu"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-hardware-device",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "odriverobotics/ODrive",

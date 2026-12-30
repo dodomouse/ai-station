@@ -73,8 +73,8 @@ The project appears in the account's [author-published article dated 2026-11-16]
     "repo_node_id": "R_kgDOVr8_yw",
     "category": "media",
     "summary": {
-      "zh-CN": "以单个 HTML 展示可交互的海底场景。使用 WebGPU 绘制地形和生物，并实时合成声音。",
-      "en": "An interactive underwater scene packaged as one HTML file, using WebGPU graphics and synthesized audio."
+      "zh-CN": "封装为单文件 HTML 的 WebGPU 程序化海底 3D 交互场景（附可读源码构建工程），支持地形生物着色器渲染、画质分档与实时音频合成。",
+      "en": "Single-file HTML procedural 3D underwater scene and Node.js source project using WebGPU shaders, adaptive quality tiers, and real-time synthesized audio."
     },
     "editorial": {
       "status": "reviewed",
@@ -140,6 +140,35 @@ The project appears in the account's [author-published article dated 2026-11-16]
       "article_url": "https://www.woshipm.com/ai/6494405.html",
       "published_date": "2026-11-16",
       "body_verification": "author_published_article"
+    },
+    "ai_profile": {
+      "subdomain": "3d-graphics-spatial",
+      "interfaces": [
+        "web-ui"
+      ],
+      "capabilities": [
+        "webgpu-procedural-terrain-rendering",
+        "shader-based-marine-simulation",
+        "realtime-procedural-audio-synthesis",
+        "single-html-scene-packaging"
+      ],
+      "inputs": [
+        "source-code"
+      ],
+      "outputs": [
+        "html-css",
+        "3d-mesh-scene",
+        "audio"
+      ],
+      "platforms": [
+        "browser"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-browser-runtime",
+        "requires-gpu",
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

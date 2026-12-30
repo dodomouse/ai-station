@@ -116,8 +116,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDONIZfbg",
     "category": "ai",
     "summary": {
-      "zh-CN": "将模型训练、采样和奖励计算组合成强化学习流程的库。",
-      "en": "A library for composing reinforcement-learning workflows from model training, rollout generation, and reward computation."
+      "zh-CN": "组合 FSDP/Megatron-LM 训练后端与 vLLM/SGLang 采样引擎的大模型强化学习后训练库，支持 PPO、GRPO 及多轮工具任务。",
+      "en": "Python reinforcement-learning post-training library pairing FSDP or Megatron-LM with vLLM or SGLang rollouts for PPO, GRPO, and multi-turn tool-calling LLM tasks."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,7 +165,36 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "Quickstart",
         "url": "https://verl.readthedocs.io/en/latest/start/quickstart.html"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "llm-training-quantization",
+      "interfaces": [
+        "python-sdk"
+      ],
+      "capabilities": [
+        "distributed-rlhf-ppo-grpo",
+        "fsdp-megatron-vllm-orchestration",
+        "multi-turn-tool-rl-rollouts",
+        "verifiable-function-model-rewards"
+      ],
+      "inputs": [
+        "model-weights",
+        "json-yaml",
+        "text"
+      ],
+      "outputs": [
+        "model-weights"
+      ],
+      "platforms": [
+        "linux",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-gpu",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "verl-project/verl",

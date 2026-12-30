@@ -116,8 +116,8 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
     "repo_node_id": "R_kgDOKXoMww",
     "category": "media",
     "summary": {
-      "zh-CN": "基于单张源图像进行实时换脸与一键视频 deepfake 的 AI 媒体应用，支持摄像头直播、图像与视频导出。",
-      "en": "An AI media tool for real-time face swap and one-click video deepfake from a single source image, supporting live camera, image, and video output."
+      "zh-CN": "使用本地 ONNX 模型的 Python 桌面图形应用（python run.py），凭单张源人脸图即可进行实时摄像头换脸、多脸映射及图片与视频导出。",
+      "en": "Local Python/ONNX desktop GUI app (`python run.py`) for single-image real-time webcam face swapping and image/video face mapping with forehead and mouth-mask controls."
     },
     "editorial": {
       "status": "reviewed",
@@ -157,7 +157,40 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
         "title": "GitHub Trending daily",
         "url": "https://github.com/trending?since=daily"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "image-generation-vision",
+      "interfaces": [
+        "desktop-app",
+        "cli"
+      ],
+      "capabilities": [
+        "single-image-realtime-webcam-face-swap",
+        "multi-subject-video-face-mapping",
+        "mouth-mask-and-forehead-preservation",
+        "local-onnx-gpu-accelerated-inference"
+      ],
+      "inputs": [
+        "image",
+        "video"
+      ],
+      "outputs": [
+        "image",
+        "video"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "apple-silicon",
+        "linux",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": "python run.py",
+      "constraints": [
+        "non-commercial-license",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "hacksider/Deep-Live-Cam",

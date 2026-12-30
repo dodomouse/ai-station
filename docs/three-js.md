@@ -114,8 +114,8 @@ Reviewed against official GitHub repository documentation and API snapshot; upst
     "repo_node_id": "MDEwOlJlcG9zaXRvcnk1NzYyMDE=",
     "category": "media",
     "summary": {
-      "zh-CN": "开源 JavaScript 3D WebGL/WebGPU 图形库，支持程序化 3D 场景、相机动画与着色器，供编程智能体生成交互演示或配合无头浏览器与 FFmpeg 渲染 3D 视频。",
-      "en": "Open-source JavaScript 3D WebGL/WebGPU library for programmatic 3D scenes, camera animations, and shaders, enabling agent-generated interactive demos or headless MP4 explainer videos."
+      "zh-CN": "基于 WebGL/WebGPU 的 JavaScript 3D 图形库，支持程序化场景、GLTF 模型、相机动画与着色器演示或无头抓帧渲染视频。",
+      "en": "JavaScript WebGL/WebGPU 3D graphics library for programmatic scenes, GLTF assets, camera animations, and shaders in interactive web apps or headless MP4 pipelines."
     },
     "editorial": {
       "status": "reviewed",
@@ -159,7 +159,38 @@ Reviewed against official GitHub repository documentation and API snapshot; upst
         "title": "Release r188",
         "url": "https://github.com/mrdoob/three.js/releases/tag/r188"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "3d-graphics-spatial",
+      "interfaces": [
+        "js-ts-sdk"
+      ],
+      "capabilities": [
+        "webgl-webgpu-3d-rendering",
+        "programmatic-3d-scene-graph",
+        "gltf-asset-and-shader-pipeline",
+        "keyframe-camera-mesh-animation"
+      ],
+      "inputs": [
+        "source-code",
+        "3d-mesh-scene",
+        "image"
+      ],
+      "outputs": [
+        "3d-mesh-scene",
+        "html-css",
+        "image"
+      ],
+      "platforms": [
+        "browser",
+        "cross-platform"
+      ],
+      "callable_entrypoint": "import * as THREE from 'three'",
+      "constraints": [
+        "requires-browser-runtime",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "mrdoob/three.js",

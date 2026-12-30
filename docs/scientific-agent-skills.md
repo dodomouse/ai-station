@@ -90,8 +90,8 @@ This review covers documentation and implementation evidence. The upstream proje
     "repo_node_id": "R_kgDOQFcxuA",
     "category": "knowledge",
     "summary": {
-      "zh-CN": "为科学计算、资料检索和研究流程提供可组合的智能体技能。",
-      "en": "Agent skills for scientific computing, database lookup and research workflows."
+      "zh-CN": "兼容 Agent Skills 规范的科学计算技能集合，附带 Python 工具脚本、科研数据库检索与结构化数据分析流程。",
+      "en": "Composable Agent Skills collection with instructions and helper Python scripts for scientific computing libraries, research database queries, and structured data analysis."
     },
     "editorial": {
       "status": "reviewed",
@@ -172,6 +172,35 @@ This review covers documentation and implementation evidence. The upstream proje
       "content_review_url": "https://www.woshipm.com/ai/6460165.html",
       "content_review_kind": "author-attributed public article",
       "wechat_direct_body_read": false
+    },
+    "ai_profile": {
+      "subdomain": "agent-skills-prompts",
+      "interfaces": [
+        "agent-skill",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "scientific-computing-workflows",
+        "research-database-lookup",
+        "tabular-data-analysis",
+        "composable-research-skills"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "sql-tabular-data",
+        "json-yaml",
+        "text"
+      ],
+      "outputs": [
+        "source-code",
+        "sql-tabular-data",
+        "markdown"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": []
     }
   },
   "snapshot": {

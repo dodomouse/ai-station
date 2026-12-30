@@ -133,8 +133,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOU6YAgA",
     "category": "media",
     "summary": {
-      "zh-CN": "在 Mac 本地索引图片、截图和视频。按画面描述、可见文字或对白查找素材，并跳转到匹配的视频时间位置。",
-      "en": "Index photos, screenshots, and videos locally on a Mac. Search by visual descriptions, visible text, or dialogue, and jump to matching moments in videos."
+      "zh-CN": "面向 Apple Silicon Mac 的本地素材检索桌面应用，支持按画面语义、OCR 文字和 Whisper 对白搜索图片与视频并定位镜头时间。",
+      "en": "Apple Silicon macOS desktop app indexing local photos, screenshots, and videos offline for visual search, OCR text matching, Whisper dialogue lookup, and scene jumps."
     },
     "editorial": {
       "status": "reviewed",
@@ -194,7 +194,40 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "OCR language support",
         "url": "https://github.com/allenv0/SCM/blob/main/indexer/ocr-lang-list.ts"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "image-generation-vision",
+      "interfaces": [
+        "desktop-app"
+      ],
+      "capabilities": [
+        "local-visual-media-search",
+        "video-scene-timestamp-indexing",
+        "frame-ocr-text-search",
+        "whisper-dialogue-retrieval"
+      ],
+      "inputs": [
+        "image",
+        "video",
+        "audio",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "image",
+        "video",
+        "text"
+      ],
+      "platforms": [
+        "macos",
+        "apple-silicon"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "macos-only",
+        "apple-silicon-only",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "allenv0/SCM",

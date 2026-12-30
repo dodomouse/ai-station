@@ -116,8 +116,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOLY4afw",
     "category": "ai",
     "summary": {
-      "zh-CN": "提供记忆与上下文接口、助手插件和 MCP 接入，用于提取事实和检索历史。",
-      "en": "Provides memory and context APIs, assistant plugins and MCP access for extracting facts and retrieving history."
+      "zh-CN": "可自托管的长期记忆与上下文引擎，提供 HTTP API、助手插件与 MCP 接口以提取对话事实、构建画像并跨会话检索历史。",
+      "en": "Self-hostable memory engine exposing HTTP APIs, assistant plugins, and MCP tools to extract conversation facts, build user profiles, and retrieve cross-session history."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,7 +165,40 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "配置指南 / configuration guide",
         "url": "https://supermemory.ai/docs/self-hosting/configuration"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "agent-memory-context",
+      "interfaces": [
+        "http-api",
+        "mcp-server",
+        "docker-service"
+      ],
+      "capabilities": [
+        "cross-session-fact-extraction",
+        "user-profile-memory-graph",
+        "mcp-context-retrieval",
+        "self-hosted-memory-api"
+      ],
+      "inputs": [
+        "text",
+        "json-yaml",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "json-yaml",
+        "text",
+        "vector-embedding"
+      ],
+      "platforms": [
+        "cross-platform",
+        "docker"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable",
+        "requires-docker"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "supermemoryai/supermemory",

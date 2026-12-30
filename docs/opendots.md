@@ -60,8 +60,8 @@ Discovery uses a third-party WeChat article index; the original article body was
     "repo_node_id": "R_kgDOUzcQzw",
     "category": "ai",
     "summary": {
-      "zh-CN": "持久化 AI 同事的社区模板，通过网页、手机和消息渠道与 Agent 交互，并提供各自的电脑工作区。",
-      "en": "A community starter for persistent AI coworkers, with web, mobile and messaging interactions and per-agent computer workspaces."
+      "zh-CN": "持久化 AI 同事应用社区模板，支持通过 Web、移动端与消息渠道交互，并为每个 Agent 配备独立电脑工作区（依赖 CopilotKit 后端）。",
+      "en": "Node.js starter template for persistent AI coworkers offering web, mobile, and messaging interfaces with isolated per-agent computer workspaces on CopilotKit."
     },
     "editorial": {
       "status": "reviewed",
@@ -143,6 +143,37 @@ Discovery uses a third-party WeChat article index; the original article body was
         "https://raw.githubusercontent.com/CopilotKit/OpenDots/main/README.md",
         "https://github.com/CopilotKit/OpenDots/commit/3e10a7b5fb546aa760111fffba492c0fec1628a7",
         "https://github.com/CopilotKit/OpenDots/blob/0e706ab3686fee50e9f26befc6df2aac2c2b1422/LICENSE"
+      ]
+    },
+    "ai_profile": {
+      "subdomain": "ai-chat-workspaces",
+      "interfaces": [
+        "web-ui",
+        "mobile-app"
+      ],
+      "capabilities": [
+        "persistent-ai-coworker-workspaces",
+        "per-agent-virtual-computer-view",
+        "web-mobile-im-interaction"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "desktop-screen"
+      ],
+      "outputs": [
+        "text",
+        "desktop-screen"
+      ],
+      "platforms": [
+        "cross-platform",
+        "browser",
+        "ios",
+        "android"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key",
+        "source-available-components"
       ]
     }
   },

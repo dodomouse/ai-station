@@ -116,8 +116,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkyNTA1MTAwNzU=",
     "category": "ai",
     "summary": {
-      "zh-CN": "提供监督微调、偏好优化和强化学习训练器的后训练库。",
-      "en": "A post-training library with trainers for supervised fine-tuning, preference optimization, and reinforcement learning."
+      "zh-CN": "Hugging Face 大模型后训练 Python 库与 CLI，集成 PEFT/Accelerate，提供 SFT、DPO、KTO 及异步 GRPO 训练器。",
+      "en": "Hugging Face Python library and CLI for LLM post-training, offering SFT, DPO, KTO, and vLLM-backed asynchronous GRPO trainers integrated with PEFT and Accelerate."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,7 +165,38 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "Async GRPO",
         "url": "https://huggingface.co/docs/trl/async_grpo_trainer"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "llm-training-quantization",
+      "interfaces": [
+        "python-sdk",
+        "cli"
+      ],
+      "capabilities": [
+        "supervised-fine-tuning-sft",
+        "preference-optimization-dpo-kto",
+        "async-grpo-reinforcement-learning",
+        "peft-distributed-post-training"
+      ],
+      "inputs": [
+        "model-weights",
+        "text",
+        "json-yaml"
+      ],
+      "outputs": [
+        "model-weights"
+      ],
+      "platforms": [
+        "linux",
+        "cuda-gpu",
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-gpu",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "huggingface/trl",

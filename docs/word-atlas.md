@@ -1,4 +1,4 @@
-# 词光 Word Atlas
+# Word Atlas
 
 [English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
@@ -86,13 +86,13 @@ This review covers documentation and implementation evidence. The upstream proje
   "metadata": {
     "schema_version": 1,
     "id": "word-atlas",
-    "name": "词光 Word Atlas",
+    "name": "Word Atlas",
     "repository": "designfuchen/word-atlas",
     "repo_node_id": "R_kgDOVWmLuw",
     "category": "productivity",
     "summary": {
-      "zh-CN": "用插画、发音和间隔复习学习英语词汇的网页应用。",
-      "en": "A vocabulary web app combining illustrations, pronunciation and spaced review."
+      "zh-CN": "支持本地存储与 WebGL2 视图的英语词汇学习网页应用，提供词条释义、例句、英美发音、插画及 FSRS 间隔复习调度。",
+      "en": "WebGL2 browser vocabulary-learning web app presenting word definitions, examples, British and American audio pronunciations, illustrations, and local FSRS spaced review."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,6 +165,41 @@ This review covers documentation and implementation evidence. The upstream proje
       "content_review_url": "https://www.woshipm.com/share/6487219.html",
       "content_review_kind": "author-attributed public article",
       "wechat_direct_body_read": false
+    },
+    "aliases": {
+      "zh-CN": [
+        "词光 Word Atlas"
+      ],
+      "en": []
+    },
+    "ai_profile": {
+      "subdomain": "personal-productivity-utilities",
+      "interfaces": [
+        "web-ui"
+      ],
+      "capabilities": [
+        "illustrated-vocabulary-lookup",
+        "uk-us-pronunciation-playback",
+        "fsrs-spaced-repetition-scheduling",
+        "webgl-vocabulary-atlas-view"
+      ],
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text",
+        "image",
+        "audio"
+      ],
+      "platforms": [
+        "browser",
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-browser-runtime",
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

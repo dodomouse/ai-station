@@ -114,8 +114,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDONWxneQ",
     "category": "development",
     "summary": {
-      "zh-CN": "用 Python 构建 MCP 服务端、客户端和交互应用。",
-      "en": "Builds MCP servers, clients and interactive applications in Python."
+      "zh-CN": "用于构建 MCP 服务端、客户端与对话交互应用的 Python 框架，可从装饰器函数自动生成工具定义与参数校验，并提供认证与协议生命周期组件。",
+      "en": "Python framework for building MCP servers, clients, and interactive apps from decorated functions with automatic schema validation, transports, and authentication."
     },
     "editorial": {
       "status": "reviewed",
@@ -159,7 +159,36 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "Python 环境要求 / Python requirements",
         "url": "https://github.com/PrefectHQ/fastmcp/blob/main/pyproject.toml"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "mcp-servers-bridges",
+      "interfaces": [
+        "python-sdk",
+        "mcp-server"
+      ],
+      "capabilities": [
+        "mcp-server-authoring",
+        "mcp-client-connectivity",
+        "python-decorator-tool-schemas",
+        "mcp-authentication-lifecycle",
+        "conversational-interactive-apps"
+      ],
+      "inputs": [
+        "source-code",
+        "json-yaml"
+      ],
+      "outputs": [
+        "json-yaml",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": "FastMCP",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "PrefectHQ/fastmcp",

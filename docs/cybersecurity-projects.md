@@ -1,4 +1,4 @@
-# Not Sandboxed（Cybersecurity Projects 子项目）
+# Not Sandboxed (Prompt Injection Firewall)
 
 [English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
@@ -87,13 +87,13 @@ This review checked official documentation, license text and maintenance changes
   "metadata": {
     "schema_version": 1,
     "id": "cybersecurity-projects",
-    "name": "Not Sandboxed（Cybersecurity Projects 子项目）",
+    "name": "Not Sandboxed (Prompt Injection Firewall)",
     "repository": "CarterPerez-dev/Cybersecurity-Projects",
     "repo_node_id": "R_kgDOQRgy4w",
     "category": "ai",
     "summary": {
-      "zh-CN": "Cybersecurity Projects 中的 LLM 提示注入防护子项目，提供来源标记、工具权限策略和输出检查的 Python 库、CLI 及实验代理。",
-      "en": "The LLM prompt-injection defense component of Cybersecurity Projects, offering a Python library, CLI and experimental proxy for provenance, tool policies and output checks."
+      "zh-CN": "Cybersecurity Projects 中的提示注入防火墙子项目（Python 库、CLI 与实验代理），提供不可信数据边界标记、工具调用策略与密钥输出拦截。",
+      "en": "Python library, CLI, and experimental OpenAI-compatible proxy (`prompt-injection-firewall`) for untrusted-data provenance fencing, tool policies, and secret/URL egress checks."
     },
     "editorial": {
       "status": "reviewed",
@@ -168,6 +168,45 @@ This review checked official documentation, license text and maintenance changes
       "submitted_date": "2026-11-17",
       "source_url": "https://github.com/CarterPerez-dev/Cybersecurity-Projects",
       "repository_url": "https://github.com/CarterPerez-dev/Cybersecurity-Projects"
+    },
+    "aliases": {
+      "zh-CN": [
+        "Not Sandboxed（Cybersecurity Projects 子项目）"
+      ],
+      "en": []
+    },
+    "ai_profile": {
+      "subdomain": "rag-evaluation-safety",
+      "interfaces": [
+        "python-sdk",
+        "cli",
+        "http-api",
+        "docker-service"
+      ],
+      "capabilities": [
+        "untrusted-data-provenance-fencing",
+        "prompt-injection-input-inspection",
+        "tool-call-policy-and-argument-enforcement",
+        "secret-and-url-egress-filtering"
+      ],
+      "inputs": [
+        "text",
+        "json-yaml"
+      ],
+      "outputs": [
+        "json-yaml",
+        "text"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows",
+        "docker"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

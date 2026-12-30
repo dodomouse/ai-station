@@ -110,8 +110,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOOG6IBg",
     "category": "ai",
     "summary": {
-      "zh-CN": "基于 MLX 在 Apple 芯片上生成文本和微调语言模型的 Python 包。",
-      "en": "A Python package for text generation and language-model fine-tuning on Apple silicon with MLX."
+      "zh-CN": "基于 Apple MLX 统一内存的 Python CLI 与开发包，支持在 Apple Silicon 上本地加载、量化、流式推理及微调语言模型。",
+      "en": "Python CLI and SDK for running, quantizing, and LoRA/full fine-tuning Hugging Face language models locally on Apple Silicon unified memory with MLX."
     },
     "editorial": {
       "status": "reviewed",
@@ -151,7 +151,39 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "Fine-tuning",
         "url": "https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/LORA.md"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "llm-inference-serving",
+      "interfaces": [
+        "cli",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "apple-silicon-llm-generation",
+        "lora-and-full-fine-tuning",
+        "model-weight-quantization",
+        "prompt-caching-streaming"
+      ],
+      "inputs": [
+        "model-weights",
+        "natural-language-prompt",
+        "json-yaml"
+      ],
+      "outputs": [
+        "text",
+        "model-weights"
+      ],
+      "platforms": [
+        "macos",
+        "apple-silicon"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "apple-silicon-only",
+        "macos-only",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "ml-explore/mlx-lm",

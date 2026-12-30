@@ -92,8 +92,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDORpLePg",
     "category": "development",
     "summary": {
-      "zh-CN": "为编程智能体提供前端、全栈和移动开发技能，并附带文档处理及 MiniMax 多模态素材生成流程。",
-      "en": "Provides frontend, full-stack and mobile-development skills for coding agents, alongside document workflows and MiniMax multimodal asset generation."
+      "zh-CN": "面向编程智能体的前端、全栈与移动开发技能集，配套演示文稿/Word/PDF/表格工作流及 MiniMax API 多模态音视频图像生成脚本。",
+      "en": "Agent Skills collection for frontend, full-stack, and mobile development paired with Office/PDF document workflows and MiniMax API multimodal asset generation scripts."
     },
     "editorial": {
       "status": "reviewed",
@@ -236,6 +236,41 @@ This review checked official documentation, license text and maintenance changes
       "source_title": "办公室 Skill 从夯到拉(纯主观)",
       "source_pages": [
         2
+      ]
+    },
+    "ai_profile": {
+      "subdomain": "agent-skills-prompts",
+      "interfaces": [
+        "agent-skill",
+        "cli"
+      ],
+      "capabilities": [
+        "fullstack-frontend-mobile-skills",
+        "office-pdf-slide-workflows",
+        "multimodal-image-video-generation",
+        "speech-and-music-asset-scripts"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "source-code",
+        "image",
+        "office-doc-ppt-xlsx"
+      ],
+      "outputs": [
+        "source-code",
+        "office-doc-ppt-xlsx",
+        "image",
+        "video"
+      ],
+      "platforms": [
+        "cross-platform",
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key"
       ]
     }
   },

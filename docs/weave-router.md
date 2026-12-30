@@ -128,8 +128,8 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
     "repo_node_id": "R_kgDOSOJLZQ",
     "category": "ai",
     "summary": {
-      "zh-CN": "面向智能体系统的模型路由代理，按请求在 Anthropic、OpenAI、Gemini 模型间选择以降低成本。",
-      "en": "Model router for agentic systems that selects among Anthropic, OpenAI, and Gemini models per request to reduce cost."
+      "zh-CN": "兼容 Anthropic、OpenAI 与 Gemini 接口的模型路由代理与 CLI，通过 HMM 分类器按请求动态选模以降低智能体调用成本。",
+      "en": "OpenAI-, Anthropic-, and Gemini-compatible LLM router proxy and CLI (npx @weave-os/router) using HMM classification to pick cost-optimal models per agent request."
     },
     "editorial": {
       "status": "reviewed",
@@ -169,7 +169,39 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
         "title": "GitHub Trending daily",
         "url": "https://github.com/trending?since=daily"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "llm-inference-serving",
+      "interfaces": [
+        "http-api",
+        "cli",
+        "docker-service",
+        "web-ui"
+      ],
+      "capabilities": [
+        "per-request-llm-cost-routing",
+        "openai-anthropic-gemini-proxy",
+        "hmm-prompt-complexity-classification",
+        "coding-agent-router-configuration"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "image",
+        "json-yaml"
+      ],
+      "outputs": [
+        "text",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "docker"
+      ],
+      "callable_entrypoint": "npx @weave-os/router",
+      "constraints": [
+        "requires-api-key"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "weave-os/router",

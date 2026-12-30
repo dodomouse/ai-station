@@ -161,7 +161,39 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
         "title": "GitHub Trending daily",
         "url": "https://github.com/trending?since=daily"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "agent-skills-prompts",
+      "interfaces": [
+        "agent-skill",
+        "cli",
+        "mcp-server",
+        "web-ui"
+      ],
+      "capabilities": [
+        "coding-agent-skill-catalog",
+        "skill-stack-manifest-validation",
+        "skill-installation-preview",
+        "readonly-mcp-skill-discovery"
+      ],
+      "inputs": [
+        "markdown",
+        "json-yaml",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "markdown",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "browser"
+      ],
+      "callable_entrypoint": "aas stack validate",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "sickn33/agentic-awesome-skills",

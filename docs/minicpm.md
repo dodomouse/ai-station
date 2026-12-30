@@ -122,8 +122,8 @@ Reviewed against public articles and official GitHub documentation; upstream sof
     "repo_node_id": "R_kgDOLK-QqA",
     "category": "ai",
     "summary": {
-      "zh-CN": "面向端侧智能体的开源稀疏 MoE 大模型，可在手机与电脑上本地推理，兼容 Codex、Claude Code 等 Agent Harness，提供工作与编码智能体能力。",
-      "en": "An open-source sparse MoE model for on-device agents, running locally on phones and PCs and compatible with agent harnesses such as Codex and Claude Code for work and coding tasks."
+      "zh-CN": "面向端侧智能体的开源稀疏 MoE 大模型系列（提供 GGUF、MLX、GPTQ 权重与部署技能），可在手机与电脑本地驱动工作与编码智能体。",
+      "en": "Open-source sparse MoE LLM series (MiniCPM5-15B-A2.5B in GGUF, MLX, GPTQ, and LiteRT-LM) with deployment skills for local on-device coding and work agents."
     },
     "editorial": {
       "status": "reviewed",
@@ -163,7 +163,44 @@ Reviewed against public articles and official GitHub documentation; upstream sof
         "title": "Discovery article",
         "url": "https://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&mid=2247539173&idx=1&sn=56774b0616bbc1089ebdeef5b4501f0a&chksm=f9a28a2cced5033a52e751dba8c9b8e255d25887b91271d4a811c74df26e9dabe5eaf5aa1ece"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "llm-inference-serving",
+      "interfaces": [
+        "agent-skill",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "on-device-sparse-moe-llm",
+        "prefetch-routing-inference",
+        "agent-harness-tool-calling",
+        "gguf-mlx-gptq-quantized-weights"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "source-code",
+        "text"
+      ],
+      "outputs": [
+        "text",
+        "source-code",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "macos",
+        "apple-silicon",
+        "linux",
+        "windows",
+        "ios",
+        "android",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "OpenBMB/MiniCPM",

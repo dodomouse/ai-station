@@ -120,8 +120,8 @@ Reviewed against public articles and official GitHub documentation; upstream sof
     "repo_node_id": "R_kgDOWImaRw",
     "category": "knowledge",
     "summary": {
-      "zh-CN": "把知识写成规则、由 AI 编程助手生成浏览器教育游戏，并提供智能体训练与评估环境",
-      "en": "Turns knowledge into game rules that AI coding assistants build into browser games, with agent training and evaluation environments"
+      "zh-CN": "面向编程智能体的教育游戏开发技能与 ga CLI，将领域知识编码为可游玩的浏览器游戏，并提供 Python/JS 智能体训练与竞技评测环境。",
+      "en": "Agent skill, ga CLI, and Python/JS SDK that builds rule-driven educational browser games from prompts and exposes JSONL training and arena evaluation environments."
     },
     "editorial": {
       "status": "reviewed",
@@ -161,7 +161,41 @@ Reviewed against public articles and official GitHub documentation; upstream sof
         "title": "Discovery article",
         "url": "https://mp.weixin.qq.com/s?__biz=MzIyOTY1ODAzNQ==&mid=2247489869&idx=1&sn=e54b7d1153844aa7d417be1b6cd99ce5&chksm=e8be0591dfc98c87762ad77511bc8ee1a668a840cb33974c2fce018bbe7d85c71b5ea51a100b"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "ai-books-courses-atlases",
+      "interfaces": [
+        "cli",
+        "agent-skill",
+        "js-ts-sdk",
+        "python-sdk",
+        "web-ui"
+      ],
+      "capabilities": [
+        "educational-browser-game-generation",
+        "domain-rule-verification",
+        "rl-agent-training-environment",
+        "policy-arena-benchmarking",
+        "offline-game-packaging"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "json-yaml"
+      ],
+      "outputs": [
+        "html-css",
+        "source-code",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "browser"
+      ],
+      "callable_entrypoint": "node harness/cli/ga.mjs --help",
+      "constraints": [
+        "requires-browser-runtime"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "HKUDS/Game-Anything",

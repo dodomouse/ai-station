@@ -13,7 +13,7 @@ GitHub：[ultralytics/ultralytics](https://github.com/ultralytics/ultralytics)
 
 ## 中文
 
-用 `yolo predict` 或 Python 的 `YOLO` 接口处理相机图像，得到目标框、类别和置信度，供后续跟踪或定位使用。
+用 `yolo predict` 命令行或 Python 的 `YOLO` 接口处理图像与视频流，输出目标边界框、类别和置信度，用于通用目标检测、实例分割、姿态估计与目标跟踪。
 
 ### 主要功能
 
@@ -25,7 +25,7 @@ GitHub：[ultralytics/ultralytics](https://github.com/ultralytics/ultralytics)
 
 ### 使用限制
 
-示例检测模型覆盖 COCO 的 80 类物体。识别专用零件通常需要额外标注和训练，二维框本身无法给出抓取深度。
+示例预训练检测模型覆盖 COCO 的 80 类常见物体；特定领域类别通常需要额外标注和自定义训练，且二维边界框本身不包含三维深度信息。
 
 ### 开始使用
 
@@ -39,7 +39,7 @@ GitHub：[ultralytics/ultralytics](https://github.com/ultralytics/ultralytics)
 
 ## English
 
-Run `yolo predict` or the Python `YOLO` interface on camera images to obtain boxes, classes and confidence scores for tracking or localization.
+Run the `yolo predict` CLI or Python `YOLO` SDK on images and video streams to obtain bounding boxes, classes and confidence scores for object detection, instance segmentation, pose estimation and tracking.
 
 ### Features
 
@@ -51,7 +51,7 @@ Upstream specifies Python 3.8+ and PyTorch 1.8+. The example uses pretrained `yo
 
 ### Limitations
 
-The sample detector covers 80 COCO classes. Specialized parts typically need additional labels and training. A 2D box alone cannot supply grasp depth.
+The sample pretrained detector covers 80 COCO classes; domain-specific objects typically require custom labeled training data, and 2D bounding boxes alone do not provide 3D depth.
 
 ### Getting started
 
@@ -85,8 +85,8 @@ Run `pip install ultralytics`, then process a local photo with `yolo predict mod
     "repo_node_id": "R_kgDOH-jzvQ",
     "category": "ai",
     "summary": {
-      "zh-CN": "检测机器人画面中的目标，训练自定义类别并导出部署模型。",
-      "en": "Detects objects in robot camera frames, trains on custom classes and exports models for deployment."
+      "zh-CN": "基于 PyTorch 的计算机视觉框架，提供 yolo CLI 与 Python SDK，支持目标检测、实例分割、姿态估计、跟踪、训练与 ONNX 导出。",
+      "en": "PyTorch computer-vision framework, yolo CLI, and Python YOLO SDK for object detection, instance segmentation, pose estimation, tracking, custom training, and ONNX export."
     },
     "editorial": {
       "status": "reviewed",
@@ -126,7 +126,45 @@ Run `pip install ultralytics`, then process a local photo with `yolo predict mod
         "title": "Prediction guide",
         "url": "https://github.com/ultralytics/ultralytics/blob/26684a6238c14b34284b789ed54d2f9198bbe8e1/docs/en/modes/predict.md"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "image-generation-vision",
+      "interfaces": [
+        "cli",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "real-time-object-detection",
+        "instance-segmentation",
+        "human-pose-estimation",
+        "multi-object-tracking",
+        "custom-vision-model-training",
+        "onnx-model-export"
+      ],
+      "inputs": [
+        "image",
+        "video",
+        "model-weights"
+      ],
+      "outputs": [
+        "image",
+        "video",
+        "json-yaml",
+        "model-weights"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows",
+        "cuda-gpu",
+        "apple-silicon"
+      ],
+      "callable_entrypoint": "yolo predict",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "ultralytics/ultralytics",

@@ -142,6 +142,39 @@ Discovery uses a third-party WeChat article index; the original article body was
         "https://github.com/pingdotgg/t3code/commit/222288b00f9ed392e1e7352ad929c9ae9ac10cef",
         "https://github.com/pingdotgg/t3code/blob/222288b00f9ed392e1e7352ad929c9ae9ac10cef/LICENSE"
       ]
+    },
+    "ai_profile": {
+      "subdomain": "coding-agents-ide",
+      "interfaces": [
+        "desktop-app",
+        "web-ui",
+        "mobile-app"
+      ],
+      "capabilities": [
+        "multi-agent-session-management",
+        "git-diff-inspection",
+        "remote-mobile-web-continuation",
+        "coding-workspace-orchestration"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "source-code",
+        "git-diff"
+      ],
+      "outputs": [
+        "source-code",
+        "git-diff"
+      ],
+      "platforms": [
+        "macos",
+        "windows",
+        "linux",
+        "browser"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key"
+      ]
     }
   },
   "snapshot": {

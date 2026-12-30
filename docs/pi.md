@@ -120,8 +120,8 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
     "repo_node_id": "R_kgDOPbFNkw",
     "category": "ai",
     "summary": {
-      "zh-CN": "极简可扩展的 AI 智能体框架与编码助手 CLI，提供统一多模型 API、工具调用运行时、TUI 与 TypeScript SDK。",
-      "en": "A minimal, extensible AI agent harness and coding-agent CLI with a unified LLM API, agent runtime, TUI, and TypeScript SDK."
+      "zh-CN": "极简可扩展的 AI 智能体框架与编码助手 CLI（pi），提供统一多模型 API、工具调用运行时、终端 TUI 与 TypeScript SDK。",
+      "en": "A minimal, extensible AI agent harness and coding-agent CLI (pi) with a unified multi-provider LLM API, tool-calling runtime, TUI, and TypeScript SDK."
     },
     "editorial": {
       "status": "reviewed",
@@ -161,7 +161,42 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
         "title": "GitHub Trending daily",
         "url": "https://github.com/trending?since=daily"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "coding-agents-ide",
+      "interfaces": [
+        "cli",
+        "js-ts-sdk"
+      ],
+      "capabilities": [
+        "extensible-terminal-coding-agent",
+        "unified-multi-provider-llm-sdk",
+        "headless-json-rpc-agent-automation",
+        "skill-extension-package-system"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "source-code",
+        "git-diff"
+      ],
+      "outputs": [
+        "source-code",
+        "git-diff",
+        "json-yaml",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform",
+        "macos",
+        "linux",
+        "windows",
+        "docker"
+      ],
+      "callable_entrypoint": "pi",
+      "constraints": [
+        "requires-api-key"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "earendil-works/pi",

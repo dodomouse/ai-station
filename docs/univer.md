@@ -60,8 +60,8 @@ Discovery uses a third-party WeChat article index; the original article body was
     "repo_node_id": "R_kgDOIF8T9Q",
     "category": "development",
     "summary": {
-      "zh-CN": "用于嵌入网页的电子表格与文档 SDK，提供公式计算、渲染、编辑和程序接口，也支持无界面处理。",
-      "en": "An embeddable spreadsheet and document SDK with formulas, rendering, editing and programmatic APIs, including headless processing."
+      "zh-CN": "用于浏览器嵌入与 Node.js 无界面处理的 Apache-2.0 电子表格和文档 JS/TS SDK，提供公式计算、渲染与程序化编辑接口。",
+      "en": "Apache-2.0 JavaScript/TypeScript spreadsheet and document SDK for web apps and headless Node.js, offering formula calculation, rendering, and programmatic editing APIs."
     },
     "editorial": {
       "status": "reviewed",
@@ -142,6 +142,38 @@ Discovery uses a third-party WeChat article index; the original article body was
         "https://raw.githubusercontent.com/dream-num/univer/dev/README.md",
         "https://github.com/dream-num/univer/commit/8a301b94fdc1fb7f398181bfd9af33e320c95d42",
         "https://github.com/dream-num/univer/blob/8a301b94fdc1fb7f398181bfd9af33e320c95d42/LICENSE"
+      ]
+    },
+    "ai_profile": {
+      "subdomain": "documents-office-publishing",
+      "interfaces": [
+        "js-ts-sdk",
+        "web-ui"
+      ],
+      "capabilities": [
+        "embeddable-spreadsheet-doc-sdk",
+        "spreadsheet-formula-engine",
+        "headless-nodejs-sheet-processing",
+        "programmatic-cell-document-api"
+      ],
+      "inputs": [
+        "office-doc-ppt-xlsx",
+        "sql-tabular-data",
+        "json-yaml"
+      ],
+      "outputs": [
+        "office-doc-ppt-xlsx",
+        "json-yaml",
+        "html-css"
+      ],
+      "platforms": [
+        "browser",
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable",
+        "source-available-components"
       ]
     }
   },

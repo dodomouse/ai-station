@@ -112,8 +112,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOOMjd8A",
     "category": "automation",
     "summary": {
-      "zh-CN": "通过 MCP 为 AI 提供浏览器导航、页面结构读取和交互工具。",
-      "en": "Provides browser navigation, page-structure reading and interaction tools to AI through MCP."
+      "zh-CN": "微软开源的 Playwright 浏览器自动化 MCP 服务（支持本地、HTTP 与 Docker），为 AI 智能体提供网页导航、结构快照与交互工具。",
+      "en": "Microsoft's Node.js and Docker MCP server (@playwright/mcp) giving AI agents Playwright browser navigation, accessibility-tree snapshots, clicking, and form-input tools."
     },
     "editorial": {
       "status": "reviewed",
@@ -153,7 +153,43 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "GitHub 元数据 / Repository metadata",
         "url": "https://api.github.com/repos/microsoft/playwright-mcp"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "browser-web-automation",
+      "interfaces": [
+        "mcp-server",
+        "docker-service",
+        "http-api"
+      ],
+      "capabilities": [
+        "playwright-browser-mcp-automation",
+        "accessibility-tree-dom-snapshots",
+        "web-click-and-form-interaction",
+        "headless-docker-chromium-mode"
+      ],
+      "inputs": [
+        "url-webpage",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "browser-dom",
+        "json-yaml",
+        "image"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows",
+        "docker",
+        "browser"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-browser-runtime",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "microsoft/playwright-mcp",

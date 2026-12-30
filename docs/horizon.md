@@ -1,4 +1,4 @@
-# Horizon：AI 信息聚合与双语新闻简报
+# Horizon
 
 [English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
@@ -97,8 +97,6 @@ GitHub：[Thysrael/Horizon](https://github.com/Thysrael/Horizon)
 - 后续配置入口：[配置指南](https://github.com/Thysrael/Horizon/blob/main/docs/configuration.md)、[Profile 指南](https://github.com/Thysrael/Horizon/blob/main/docs/profiles.md)、[MCP 工具](https://github.com/Thysrael/Horizon/blob/main/src/mcp/README.md)、[Agent Skill](https://github.com/Thysrael/Horizon/blob/main/docs/agent-skill.md)。这些链接供后续部署时查阅，本次未逐项验证。
 - 按仓库 ID `1162410458` 去重；后续复核来源、投递渠道及环境要求时，同步更新用途索引与最后确认日期。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/058_Thysrael-Horizon.md`。
-
 ## English
 
 Collects information from RSS, communities and other configured sources, filters and scores it, and produces bilingual reading reports.
@@ -145,7 +143,7 @@ GitHub metadata was fetched at 2026-11-15T10:48:23.757Z. [Shared metadata](#revi
   "metadata": {
     "schema_version": 1,
     "id": "horizon",
-    "name": "Horizon：AI 信息聚合与双语新闻简报",
+    "name": "Horizon",
     "repository": "Thysrael/Horizon",
     "repo_node_id": "R_kgDORUj52g",
     "category": "productivity",
@@ -168,8 +166,8 @@ GitHub metadata was fetched at 2026-11-15T10:48:23.757Z. [Shared metadata](#revi
       ]
     },
     "summary": {
-      "zh-CN": "聚合 RSS、社区、GitHub 与新闻等信息源，按 Profile 评分、筛选和去重，生成中英双语 Markdown 日报。",
-      "en": "Collects information from RSS, communities and other configured sources, filters and scores it, and produces bilingual reading reports."
+      "zh-CN": "聚合 RSS、GitHub、HN 等多源信息的简报工具，提供 CLI、MCP 与技能，按配置评分去重并生成和推送中英双语 Markdown 日报。",
+      "en": "Multi-source tech and news aggregator with CLI (uv run horizon), MCP server, and agent skill that scores, deduplicates, and delivers bilingual Markdown daily briefings."
     },
     "use_cases": {
       "zh-CN": [
@@ -251,6 +249,39 @@ GitHub metadata was fetched at 2026-11-15T10:48:23.757Z. [Shared metadata](#revi
       "pending_reasons": [],
       "english_scope": "editorial_digest",
       "source_card_preserved": true
+    },
+    "ai_profile": {
+      "subdomain": "data-crawling-ingestion",
+      "interfaces": [
+        "cli",
+        "mcp-server",
+        "agent-skill",
+        "docker-service"
+      ],
+      "capabilities": [
+        "multi-source-feed-aggregation",
+        "profile-based-scoring-deduplication",
+        "community-discussion-summarization",
+        "bilingual-markdown-daily-briefs",
+        "webhook-pages-email-delivery"
+      ],
+      "inputs": [
+        "url-webpage",
+        "json-yaml",
+        "text"
+      ],
+      "outputs": [
+        "markdown"
+      ],
+      "platforms": [
+        "cross-platform",
+        "docker"
+      ],
+      "callable_entrypoint": "uv run horizon",
+      "constraints": [
+        "requires-api-key",
+        "online-service-dependent"
+      ]
     }
   },
   "snapshot": {

@@ -128,8 +128,8 @@ Reviewed from user-provided GitHub links against GitHub API metadata and officia
     "repo_node_id": "R_kgDOWG-6lw",
     "category": "development",
     "summary": {
-      "zh-CN": "面向 AI 编码智能体的精简代码技能包（含 nano-coding 与 nano-code2video）与仓库重写工具链，支持行为或视频渲染验收。",
-      "en": "Lean-code skills (nano-coding and nano-code2video) and a repository rewrite toolchain for AI coding agents with behavior and video-render verification."
+      "zh-CN": "面向 AI 编码智能体的精简代码技能包（nano-coding / nano-code2video）与 CLI/MCP 仓库重写工具链，支持行为与视频渲染验收。",
+      "en": "Lean-code skills (nano-coding and nano-code2video) and a CLI/MCP repository rewrite toolchain for AI coding agents with behavior and video-render verification."
     },
     "editorial": {
       "status": "reviewed",
@@ -177,7 +177,37 @@ Reviewed from user-provided GitHub links against GitHub API metadata and officia
         "title": "Chinese User Manual",
         "url": "https://github.com/NVlabs/nanolize/blob/main/docs/manual.zh-CN.md"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "coding-agents-ide",
+      "interfaces": [
+        "agent-skill",
+        "cli",
+        "mcp-server"
+      ],
+      "capabilities": [
+        "lean-code-repository-rewriting",
+        "behavior-verified-code-shrinking",
+        "procedural-code2video-generation",
+        "visual-render-equivalence-checking"
+      ],
+      "inputs": [
+        "source-code",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "source-code",
+        "video"
+      ],
+      "platforms": [
+        "linux",
+        "macos"
+      ],
+      "callable_entrypoint": "nanolize serve",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "NVlabs/nanolize",

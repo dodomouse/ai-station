@@ -120,8 +120,8 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
     "repo_node_id": "R_kgDOJhfZ-g",
     "category": "development",
     "summary": {
-      "zh-CN": "LLM 漏洞扫描与红队评估工具，通过 190 余个探针及插件化生成器、检测器检查模型与 LLM 应用的失效风险。",
-      "en": "LLM vulnerability scanner and red-teaming kit with 190+ probes and pluggable generators, detectors, and buffs for assessing models and LLM-backed applications."
+      "zh-CN": "NVIDIA 开源的 LLM 漏洞扫描与红队评估 CLI，内置 190 余个探针与插件化检测器，覆盖提示注入、越狱与幻觉测试并输出 JSONL 报告。",
+      "en": "Python CLI and LLM red-teaming scanner with 190+ probes, buffs, and detectors to test prompt injection, jailbreaks, leakage, and hallucinations with JSONL reports."
     },
     "editorial": {
       "status": "reviewed",
@@ -161,7 +161,41 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
         "title": "GitHub Trending daily",
         "url": "https://github.com/trending?since=daily"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "rag-evaluation-safety",
+      "interfaces": [
+        "cli",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "llm-vulnerability-scanning",
+        "automated-red-teaming",
+        "prompt-injection-probing",
+        "jailbreak-hallucination-detection",
+        "structured-jsonl-audit-reporting"
+      ],
+      "inputs": [
+        "text",
+        "json-yaml",
+        "model-weights"
+      ],
+      "outputs": [
+        "json-yaml",
+        "markdown",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": "garak --list_probes",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "NVIDIA/garak",

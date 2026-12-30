@@ -92,8 +92,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDOTKgHjQ",
     "category": "ai",
     "summary": {
-      "zh-CN": "以 C 推理引擎按需从内存和磁盘加载权重，并可结合 GPU 运行本地模型。",
-      "en": "Runs local models with C inference engines that load weights from RAM and disk on demand, with optional GPU acceleration."
+      "zh-CN": "基于 C 的本地大模型推理引擎与 CLI（coli serve），在显存、内存与磁盘间按需流式加载 MoE 权重，支持 CPU/Vulkan/CUDA 与兼容 API。",
+      "en": "C local LLM inference engine and CLI (`coli chat`/`coli serve`) streaming MoE weights across VRAM, RAM, and disk over CPU/Vulkan/CUDA with OpenAI and Anthropic HTTP APIs."
     },
     "editorial": {
       "status": "reviewed",
@@ -161,6 +161,37 @@ This review checked official documentation, license text and maintenance changes
       "source_url": "https://github.com/trending/c?since=monthly",
       "selection_threshold": 1000,
       "ranking_scope": "Selected GitHub Trending language and overall charts; not a global growth ranking."
+    },
+    "ai_profile": {
+      "subdomain": "llm-inference-serving",
+      "interfaces": [
+        "cli",
+        "http-api"
+      ],
+      "capabilities": [
+        "tiered-vram-ram-disk-moe-streaming",
+        "cpu-vulkan-cuda-local-llm-inference",
+        "openai-and-anthropic-compatible-serving",
+        "hardware-aware-model-setup"
+      ],
+      "inputs": [
+        "model-weights",
+        "text"
+      ],
+      "outputs": [
+        "text",
+        "json-yaml"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": "coli serve",
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

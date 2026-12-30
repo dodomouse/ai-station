@@ -103,8 +103,8 @@ Discovered through a third-party index of 逛逛GitHub articles. The index recor
       ]
     },
     "summary": {
-      "zh-CN": "管理本机 Claude 身份配置、客户端工具和配套浏览器环境。",
-      "en": "Manages local Claude identity configuration, client tooling and a companion browser environment."
+      "zh-CN": "跨平台桌面与命令行工具，提供可备份恢复的本机 Claude 身份档案管理、独立隔离配置 Chromium 浏览器、区域设置与系统环境对照检查。",
+      "en": "Cross-platform desktop app and CLI tool managing restorable local Claude identity profiles, region settings, environment diagnostics, and an isolated companion Chromium browser."
     },
     "use_cases": {
       "zh-CN": [
@@ -188,6 +188,35 @@ Discovered through a third-party index of 逛逛GitHub articles. The index recor
         "en": "Includes native software, browser-profile isolation and restorable import/export implementation."
       },
       "low_star": false
+    },
+    "ai_profile": {
+      "subdomain": "personal-productivity-utilities",
+      "interfaces": [
+        "desktop-app",
+        "cli"
+      ],
+      "capabilities": [
+        "claude-identity-profile-backup-switching",
+        "isolated-companion-chromium-profile",
+        "environment-and-region-consistency-check"
+      ],
+      "inputs": [
+        "json-yaml"
+      ],
+      "outputs": [
+        "json-yaml"
+      ],
+      "platforms": [
+        "macos",
+        "apple-silicon",
+        "linux",
+        "windows"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-browser-runtime",
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

@@ -116,8 +116,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOI7jmAw",
     "category": "ai",
     "summary": {
-      "zh-CN": "以可视化组件构建 Agent 和工作流，并提供 API 与 MCP 服务入口。",
-      "en": "Builds agents and workflows visually and exposes them through API and MCP servers."
+      "zh-CN": "可视化智能体与 RAG 工作流构建平台（含 Python 包、桌面版与 Docker），支持编辑组件、调试流程并发布为 HTTP API 或 MCP 服务。",
+      "en": "Visual drag-and-drop Python builder (web, desktop, and Docker) for composing and testing RAG and agent workflows and publishing them as HTTP APIs or MCP tool servers."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,7 +165,45 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "Docker 指南 / Docker guide",
         "url": "https://docs.langflow.org/deployment-docker"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "agent-orchestration-framework",
+      "interfaces": [
+        "web-ui",
+        "desktop-app",
+        "http-api",
+        "mcp-server",
+        "docker-service",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "visual-drag-and-drop-agent-builder",
+        "editable-python-flow-components",
+        "interactive-flow-playground",
+        "flow-to-http-api-and-mcp-exposure"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "text",
+        "json-yaml",
+        "source-code"
+      ],
+      "outputs": [
+        "json-yaml",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform",
+        "macos",
+        "windows",
+        "linux",
+        "docker"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "langflow-ai/langflow",

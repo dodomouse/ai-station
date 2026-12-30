@@ -161,7 +161,40 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
         "title": "GitHub Trending daily",
         "url": "https://github.com/trending?since=daily"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "observability-storage-systems",
+      "interfaces": [
+        "cli",
+        "python-sdk",
+        "c-cpp-sdk",
+        "web-ui"
+      ],
+      "capabilities": [
+        "rdma-distributed-filesystem",
+        "ai-dataloader-random-reads",
+        "parallel-checkpoint-storage",
+        "inference-kvcache-storage",
+        "fuse-and-usrbio-client-io"
+      ],
+      "inputs": [
+        "model-weights",
+        "json-yaml"
+      ],
+      "outputs": [
+        "model-weights",
+        "system-metrics"
+      ],
+      "platforms": [
+        "linux",
+        "docker"
+      ],
+      "callable_entrypoint": "hf3fs_cli",
+      "constraints": [
+        "linux-only",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "deepseek-ai/3FS",

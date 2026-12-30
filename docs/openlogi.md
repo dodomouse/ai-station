@@ -59,8 +59,8 @@ Discovery uses a third-party WeChat article index; the original article body was
     "repo_node_id": "R_kgDOSmXwow",
     "category": "productivity",
     "summary": {
-      "zh-CN": "Rust 原生 Logitech 设备工具，通过 HID++/UVC 配置鼠标、键盘与摄像头，提供按钮、DPI、滚轮和跨电脑 Flow 等能力。",
-      "en": "A native Rust Logitech-device tool using HID++/UVC for mouse, keyboard and webcam settings, including buttons, DPI, scrolling and cross-computer Flow."
+      "zh-CN": "基于 Rust 的跨平台原生罗技外设配置工具，通过 HID++/UVC 协议设置鼠标、键盘与摄像头的按键映射、DPI、滚轮及跨电脑 Flow。",
+      "en": "Native Rust cross-platform desktop utility configuring Logitech mice, keyboards, and webcams over HID++/UVC, including buttons, DPI, scrolling, and cross-PC Flow."
     },
     "editorial": {
       "status": "reviewed",
@@ -136,6 +136,35 @@ Discovery uses a third-party WeChat article index; the original article body was
         "https://raw.githubusercontent.com/AprilNEA/OpenLogi/master/README.md",
         "https://github.com/AprilNEA/OpenLogi/releases/tag/v0.9.0",
         "https://github.com/AprilNEA/OpenLogi/blob/9ca7ef0cbd1f4577ffdc338f8288f8c3a410f013/LICENSE-APACHE"
+      ]
+    },
+    "ai_profile": {
+      "subdomain": "personal-productivity-utilities",
+      "interfaces": [
+        "desktop-app"
+      ],
+      "capabilities": [
+        "logitech-hidpp-uvc-configuration",
+        "mouse-dpi-button-remapping",
+        "webcam-parameter-control",
+        "cross-computer-cursor-flow"
+      ],
+      "inputs": [
+        "sensor-telemetry",
+        "json-yaml"
+      ],
+      "outputs": [
+        "sensor-telemetry"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-hardware-device",
+        "local-offline-capable"
       ]
     }
   },

@@ -92,8 +92,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDOQ5_BBQ",
     "category": "development",
     "summary": {
-      "zh-CN": "搜索、安装和管理 AI 编程智能体技能的命令行工具，支持按项目或全局配置技能。",
-      "en": "A CLI for discovering, installing and managing AI coding-agent skills at project or global scope."
+      "zh-CN": "通过 npx skills 搜索、安装、升级和创建 AI 编程智能体技能的命令行工具，支持项目/全局配置与哈希锁文件复现。",
+      "en": "Node.js CLI (npx skills) for searching, installing, updating, and scaffolding AI coding-agent skills at project or global scope with content-hash lockfiles."
     },
     "editorial": {
       "status": "reviewed",
@@ -161,6 +161,34 @@ This review checked official documentation, license text and maintenance changes
       "source_url": "https://github.com/trending/typescript?since=monthly",
       "selection_threshold": 1000,
       "ranking_scope": "Selected GitHub Trending language and overall charts; not a global growth ranking."
+    },
+    "ai_profile": {
+      "subdomain": "agent-skills-prompts",
+      "interfaces": [
+        "cli"
+      ],
+      "capabilities": [
+        "agent-skill-discovery-install",
+        "multi-agent-skill-sync",
+        "lockfile-reproducible-skills",
+        "skill-template-scaffolding"
+      ],
+      "inputs": [
+        "text",
+        "markdown",
+        "json-yaml"
+      ],
+      "outputs": [
+        "markdown",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": "npx skills add",
+      "constraints": [
+        "online-service-dependent"
+      ]
     }
   },
   "snapshot": {

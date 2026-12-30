@@ -85,8 +85,8 @@ Choose a small local `.osm` file in Import OSM and select road or building tags.
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkxOTU3NzEzNg==",
     "category": "media",
     "summary": {
-      "zh-CN": "把地图、道路、建筑和高程数据导入 Blender，搭建有地理坐标的三维场景。",
-      "en": "Imports maps, roads, buildings and elevation data into georeferenced Blender scenes."
+      "zh-CN": "Blender 地理空间插件与 bpy 接口（importgis.osm_file），导入 OSM、Shapefile 与 GeoTIFF 高程数据构建三维地形街区场景。",
+      "en": "Blender add-on and `bpy` operator (`bpy.ops.importgis.osm_file`) importing OpenStreetMap XML, Shapefiles, and GeoTIFF elevation data into georeferenced 3D terrain scenes."
     },
     "editorial": {
       "status": "reviewed",
@@ -126,7 +126,38 @@ Choose a small local `.osm` file in Import OSM and select road or building tags.
         "title": "OSM import operators",
         "url": "https://github.com/domlysz/BlenderGIS/blob/2add45ffec547f419cc77563a7fe976fd6c8f0c4/operators/io_import_osm.py"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "3d-graphics-spatial",
+      "interfaces": [
+        "blender-addon",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "openstreetmap-buildings-and-roads-import",
+        "shapefile-and-geotiff-elevation-import",
+        "contour-terrain-mesh-triangulation",
+        "georeferenced-3d-scene-placement"
+      ],
+      "inputs": [
+        "json-yaml",
+        "image",
+        "3d-mesh-scene"
+      ],
+      "outputs": [
+        "3d-mesh-scene"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows",
+        "cross-platform"
+      ],
+      "callable_entrypoint": "bpy.ops.importgis.osm_file",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "domlysz/BlenderGIS",

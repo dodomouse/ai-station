@@ -116,8 +116,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOMhI98g",
     "category": "ai",
     "summary": {
-      "zh-CN": "构建保留时间与来源信息的上下文图谱，支持语义、关键词和图遍历检索。",
-      "en": "Builds context graphs that retain time and provenance, with semantic, keyword and graph-traversal retrieval."
+      "zh-CN": "面向智能体记忆的 Python 时序知识图谱框架，在 Neo4j/FalkorDB 等上保留事实有效期与来源，支持语义、关键词与图遍历混合检索。",
+      "en": "Python framework for temporal agent knowledge graphs on Neo4j, FalkorDB, or Neptune, preserving fact validity periods, provenance, and hybrid semantic/graph retrieval."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,7 +165,34 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "快速入门示例 / quickstart example",
         "url": "https://github.com/getzep/graphiti/blob/main/examples/quickstart/README.md"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "agent-memory-context",
+      "interfaces": [
+        "python-sdk"
+      ],
+      "capabilities": [
+        "temporal-context-knowledge-graph",
+        "fact-validity-and-provenance-tracking",
+        "hybrid-semantic-keyword-graph-retrieval",
+        "concurrent-graph-ingestion"
+      ],
+      "inputs": [
+        "text",
+        "json-yaml"
+      ],
+      "outputs": [
+        "json-yaml",
+        "vector-embedding"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "getzep/graphiti",

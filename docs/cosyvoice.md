@@ -112,8 +112,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOMRSMsg",
     "category": "media",
     "summary": {
-      "zh-CN": "支持声音克隆、跨语言合成和流式输出的语音生成工具。",
-      "en": "A speech-generation toolkit supporting voice cloning, cross-language synthesis, and streaming output."
+      "zh-CN": "提供 Python 接口与 WebUI 的开源语音生成工具库，支持跨语言零样本声音克隆、自然语言指令控制情感语速、发音修正及双向流式语音合成。",
+      "en": "Python text-to-speech toolkit and WebUI supporting zero-shot cross-lingual voice cloning, instruction-controlled emotion/prosody, pronunciation editing, and streaming TTS."
     },
     "editorial": {
       "status": "reviewed",
@@ -153,7 +153,40 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "GitHub 仓库元数据 / Repository metadata",
         "url": "https://api.github.com/repos/QwenAudio/CosyVoice"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "tts-speech-voice",
+      "interfaces": [
+        "python-sdk",
+        "web-ui",
+        "cli"
+      ],
+      "capabilities": [
+        "zero-shot-cross-lingual-voice-cloning",
+        "instruction-controlled-speech-synthesis",
+        "bidirectional-streaming-tts",
+        "pronunciation-fine-grained-control"
+      ],
+      "inputs": [
+        "text",
+        "audio",
+        "model-weights"
+      ],
+      "outputs": [
+        "audio"
+      ],
+      "platforms": [
+        "linux",
+        "cuda-gpu",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": "python example.py",
+      "constraints": [
+        "requires-gpu",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "QwenAudio/CosyVoice",

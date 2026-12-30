@@ -118,7 +118,7 @@ Reviewed against official GitHub documentation and repository source; upstream s
     "category": "media",
     "summary": {
       "zh-CN": "开源 2D 矢量与补间动画引擎，支持以 XML 场景文件（.sif/.sifz）配合 synfig 无头 CLI 批量渲染动画。",
-      "en": "Open-source 2D vector and tweening animation engine supporting XML scenes (.sif/.sifz) and headless CLI rendering via `synfig`."
+      "en": "Open-source 2D vector and tweening animation studio and headless synfig CLI renderer turning XML .sif/.sifz scene files into PNG sequences, GIFs, and video."
     },
     "editorial": {
       "status": "reviewed",
@@ -158,7 +158,39 @@ Reviewed against official GitHub documentation and repository source; upstream s
         "title": "synfig-core Renderer README",
         "url": "https://github.com/synfig/synfig/blob/master/synfig-core/README"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "video-animation-engines",
+      "interfaces": [
+        "desktop-app",
+        "cli"
+      ],
+      "capabilities": [
+        "2d-vector-tweening-animation",
+        "xml-sif-programmatic-scenes",
+        "headless-cli-animation-rendering",
+        "multi-format-frame-video-export"
+      ],
+      "inputs": [
+        "text",
+        "image",
+        "svg-diagram"
+      ],
+      "outputs": [
+        "video",
+        "image"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": "synfig -t gif",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "synfig/synfig",

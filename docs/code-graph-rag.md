@@ -92,8 +92,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDOO8k4_w",
     "category": "development",
     "summary": {
-      "zh-CN": "将多语言代码仓库解析为知识图谱，供智能体检索代码结构、回答问题和辅助修改。",
-      "en": "Parses multilingual repositories into a knowledge graph for agents to retrieve code structure, answer questions and assist with edits."
+      "zh-CN": "基于 Tree-sitter 的多语言代码知识图谱 CLI（cgr）与 MCP 服务，支持增量建图、调用链查询、自然语言转 Cypher、AST 检索与代码修改。",
+      "en": "Python CLI (`cgr`) and MCP server parsing multilingual repositories via Tree-sitter into a SQLite/Memgraph/Neo4j code graph for exact call queries, NL-to-Cypher, AST search, and edits."
     },
     "editorial": {
       "status": "reviewed",
@@ -178,6 +178,37 @@ This review checked official documentation, license text and maintenance changes
       "submitted_date": "2026-11-17",
       "source_url": "https://github.com/vitali87/code-graph-rag",
       "repository_url": "https://github.com/vitali87/code-graph-rag"
+    },
+    "ai_profile": {
+      "subdomain": "code-search-ast-graph",
+      "interfaces": [
+        "cli",
+        "mcp-server"
+      ],
+      "capabilities": [
+        "treesitter-incremental-code-knowledge-graph",
+        "caller-callee-and-definition-lookup",
+        "natural-language-to-cypher-code-query",
+        "ast-structural-and-semantic-code-search",
+        "readonly-or-editable-mcp-code-tools"
+      ],
+      "inputs": [
+        "source-code",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "json-yaml",
+        "source-code"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": "cgr mcp-server --read-only",
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

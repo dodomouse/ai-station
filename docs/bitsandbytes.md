@@ -114,8 +114,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkzNzM2NzQyNTg=",
     "category": "ai",
     "summary": {
-      "zh-CN": "为 PyTorch 提供低位宽量化与优化器的库。",
-      "en": "A library providing low-bit quantization and optimizers for PyTorch."
+      "zh-CN": "面向 PyTorch 的低位宽量化与优化器 Python 库，提供 8 位优化器、LLM.int8() 混合精度推理及用于 QLoRA 微调的 4 位线性层。",
+      "en": "Python/PyTorch low-bit quantization library providing 8-bit optimizers, `LLM.int8()` mixed-precision inference, and 4-bit linear layers for memory-efficient QLoRA fine-tuning."
     },
     "editorial": {
       "status": "reviewed",
@@ -159,7 +159,35 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "Transformers integration",
         "url": "https://huggingface.co/docs/transformers/quantization/bitsandbytes"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "llm-training-quantization",
+      "interfaces": [
+        "python-sdk"
+      ],
+      "capabilities": [
+        "4bit-qlora-linear-quantization",
+        "llm-int8-mixed-precision-inference",
+        "8bit-optimizer-state-compression",
+        "multi-accelerator-quantized-kernels"
+      ],
+      "inputs": [
+        "model-weights"
+      ],
+      "outputs": [
+        "model-weights"
+      ],
+      "platforms": [
+        "linux",
+        "windows",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": "LLM.int8()",
+      "constraints": [
+        "requires-gpu",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "bitsandbytes-foundation/bitsandbytes",

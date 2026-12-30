@@ -116,8 +116,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOIZ8Rag",
     "category": "operations",
     "summary": {
-      "zh-CN": "提供 OpenTelemetry 追踪、数据集、实验和提示管理，并支持 MCP 查询。",
-      "en": "Provides OpenTelemetry tracing, datasets, experiments, prompt management and MCP access."
+      "zh-CN": "支持自托管的 OpenTelemetry AI 可观测与评测平台（提供 Python SDK、Web、Docker 与 MCP），用于追踪调用轨迹与数据集实验。",
+      "en": "Self-hostable OpenTelemetry AI observability and eval platform (Python SDK, Web UI, Docker, and MCP) for tracing LLM/RAG/tool calls, dataset evals, and prompts."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,7 +165,44 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "追踪快速入门 / tracing quickstart",
         "url": "https://arize.com/docs/phoenix/get-started/get-started-tracing"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "observability-storage-systems",
+      "interfaces": [
+        "python-sdk",
+        "web-ui",
+        "mcp-server",
+        "docker-service",
+        "http-api"
+      ],
+      "capabilities": [
+        "opentelemetry-llm-agent-tracing",
+        "dataset-evaluation-experiments",
+        "prompt-version-management",
+        "mcp-trace-experiment-querying"
+      ],
+      "inputs": [
+        "json-yaml",
+        "text",
+        "system-metrics"
+      ],
+      "outputs": [
+        "json-yaml",
+        "sql-tabular-data",
+        "system-metrics"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows",
+        "docker"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "Arize-ai/phoenix",

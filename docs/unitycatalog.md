@@ -124,8 +124,8 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
     "repo_node_id": "R_kgDOMI92_g",
     "category": "data",
     "summary": {
-      "zh-CN": "开放的多模态数据与 AI 治理目录，Unity Ontology 通过 MCP 为智能体提供受治理的上下文检索。",
-      "en": "An open multimodal catalog for data and AI, with an ontology exposing governed context to agents over MCP."
+      "zh-CN": "开放的多模态数据与 AI 治理目录，兼容 Hive/Iceberg 接口并提供 bin/uc CLI 与 MCP 端点，供智能体检索受权限治理的业务上下文。",
+      "en": "Open multimodal catalog for lakehouse tables and AI assets with Hive/Iceberg REST APIs, a bin/uc CLI, and an HTTP MCP ontology endpoint for governed agent context."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,7 +165,40 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
         "title": "GitHub Trending daily",
         "url": "https://github.com/trending?since=daily"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "databases-search-analytics",
+      "interfaces": [
+        "cli",
+        "http-api",
+        "mcp-server",
+        "web-ui"
+      ],
+      "capabilities": [
+        "multimodal-data-ai-governance",
+        "lakehouse-table-catalog-api",
+        "mcp-governed-ontology-search",
+        "permission-filtered-agent-context"
+      ],
+      "inputs": [
+        "sql-tabular-data",
+        "json-yaml",
+        "markdown"
+      ],
+      "outputs": [
+        "json-yaml",
+        "sql-tabular-data",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform",
+        "docker"
+      ],
+      "callable_entrypoint": "bin/uc",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "unitycatalog/unitycatalog",

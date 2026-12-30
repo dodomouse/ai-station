@@ -112,8 +112,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOLEzKcw",
     "category": "media",
     "summary": {
-      "zh-CN": "提供声音克隆、语音合成和少样本微调的 WebUI 与训练工具。",
-      "en": "A WebUI and training toolkit for voice cloning, speech synthesis, and fine-tuning with small datasets."
+      "zh-CN": "支持零样本推理与少样本微调的声音克隆及跨语种语音合成套件（python webui.py），集成人声分离、音频切片、ASR 转写与标注工具。",
+      "en": "Zero-shot and few-shot voice-cloning TTS WebUI and training suite supporting cross-lingual synthesis (ZH/EN/JA/KO/YUE) plus vocal separation, slicing, and ASR labeling."
     },
     "editorial": {
       "status": "reviewed",
@@ -153,7 +153,43 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "GitHub 仓库元数据 / Repository metadata",
         "url": "https://api.github.com/repos/RVC-Boss/GPT-SoVITS"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "tts-speech-voice",
+      "interfaces": [
+        "web-ui",
+        "cli",
+        "docker-service",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "zero-shot-voice-cloning",
+        "few-shot-tts-fine-tuning",
+        "cross-lingual-speech-synthesis",
+        "vocal-accompaniment-separation",
+        "audio-slicing-asr-labeling"
+      ],
+      "inputs": [
+        "text",
+        "audio"
+      ],
+      "outputs": [
+        "audio",
+        "model-weights"
+      ],
+      "platforms": [
+        "cross-platform",
+        "windows",
+        "linux",
+        "macos",
+        "cuda-gpu",
+        "docker"
+      ],
+      "callable_entrypoint": "python webui.py",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "RVC-Boss/GPT-SoVITS",

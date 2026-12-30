@@ -112,8 +112,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOLunVBg",
     "category": "data",
     "summary": {
-      "zh-CN": "提供网页搜索、抓取、交互与文档解析接口，为 AI 整理网页内容。",
-      "en": "Provides web search, scraping, interaction and document-parsing APIs for AI-ready web content."
+      "zh-CN": "支持托管与自部署的网页搜索、整站抓取与解析 API（含多语言 SDK），为 AI 输出干净的 Markdown、结构化 JSON 与网页截图。",
+      "en": "Web search, scraping, crawling, and document-parsing API with Python, Node.js, and Go SDKs that turns webpages into clean Markdown, structured JSON, and screenshots."
     },
     "editorial": {
       "status": "reviewed",
@@ -153,7 +153,41 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "GitHub 元数据 / Repository metadata",
         "url": "https://api.github.com/repos/firecrawl/firecrawl"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "data-crawling-ingestion",
+      "interfaces": [
+        "http-api",
+        "python-sdk",
+        "js-ts-sdk",
+        "go-sdk",
+        "docker-service"
+      ],
+      "capabilities": [
+        "web-scraping-to-markdown",
+        "whole-site-crawling",
+        "structured-json-extraction",
+        "web-search-ingestion",
+        "page-screenshot-capture"
+      ],
+      "inputs": [
+        "url-webpage",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "markdown",
+        "json-yaml",
+        "image"
+      ],
+      "platforms": [
+        "cross-platform",
+        "docker"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "firecrawl/firecrawl",

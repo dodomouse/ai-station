@@ -116,8 +116,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOORD1Vg",
     "category": "development",
     "summary": {
-      "zh-CN": "将 MCP 服务代理为 OpenAPI HTTP 接口，供 AI 应用调用。",
-      "en": "Proxies MCP servers as OpenAPI HTTP endpoints for AI applications."
+      "zh-CN": "将 stdio、SSE 与 Streamable HTTP MCP 服务代理为标准 OpenAPI HTTP 接口的 Python CLI 与容器工具。",
+      "en": "Python CLI and Docker proxy exposing stdio, SSE, and Streamable HTTP MCP servers as standard OpenAPI HTTP endpoints with auto-generated interactive /docs."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,7 +165,38 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "包运行环境 / Package runtime requirements",
         "url": "https://github.com/open-webui/mcpo/blob/main/pyproject.toml"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "mcp-servers-bridges",
+      "interfaces": [
+        "cli",
+        "http-api",
+        "docker-service"
+      ],
+      "capabilities": [
+        "mcp-to-openapi-proxy",
+        "stdio-sse-http-bridging",
+        "openapi-schema-generation",
+        "streamable-http-oauth"
+      ],
+      "inputs": [
+        "json-yaml"
+      ],
+      "outputs": [
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows",
+        "docker"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "open-webui/mcpo",

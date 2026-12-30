@@ -132,8 +132,8 @@ Reviewed against public articles and official GitHub documentation; upstream sof
     "repo_node_id": "R_kgDOQ4pdCg",
     "category": "operations",
     "summary": {
-      "zh-CN": "开源 AI SRE 智能体，自动调查 CI/CD 失败与生产告警，跨系统收集证据、区分根因并推送修复供审查，可自托管并使用自带模型。",
-      "en": "Open-source AI SRE agent that investigates CI/CD failures and production alerts, gathers evidence across systems, distinguishes root causes, and pushes fixes for review; self-hosted with your own models."
+      "zh-CN": "可自托管的开源 AI SRE 智能体 CLI（opensre ask），跨 60+ 系统自动调查 CI/CD 失败与生产告警、定位根因并推送修复建议。",
+      "en": "Self-hostable AI SRE agent CLI (opensre ask) and Python API investigating CI/CD failures and alerts across 60+ integrations to isolate root causes and propose PR fixes."
     },
     "editorial": {
       "status": "reviewed",
@@ -173,7 +173,42 @@ Reviewed against public articles and official GitHub documentation; upstream sof
         "title": "Discovery article",
         "url": "https://mp.weixin.qq.com/s?__biz=MzIyOTY1ODAzNQ==&mid=2247489348&idx=1&sn=70bb0148d03addd73d5921e85be355ee&chksm=e8be0b98dfc9828e1421e970309231fb2ddaa79cc6aa6d105a3e955d94969fa5c703def712bc"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "observability-storage-systems",
+      "interfaces": [
+        "cli",
+        "python-sdk",
+        "docker-service"
+      ],
+      "capabilities": [
+        "automated-cicd-failure-investigation",
+        "cross-system-alert-root-cause-analysis",
+        "evidence-linked-pr-remediation",
+        "telemetry-secret-redaction"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "system-metrics",
+        "source-code",
+        "git-diff"
+      ],
+      "outputs": [
+        "markdown",
+        "git-diff",
+        "text"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows",
+        "docker"
+      ],
+      "callable_entrypoint": "opensre ask",
+      "constraints": [
+        "requires-api-key"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "Tracer-Cloud/opensre",

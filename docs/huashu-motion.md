@@ -121,8 +121,8 @@ Reviewed against official GitHub repository documentation, API snapshot, and pub
     "repo_node_id": "R_kgDOVOW1Yw",
     "category": "media",
     "summary": {
-      "zh-CN": "面向产品发布宣传片与场景节奏编排的编程智能体动效技能及 om CLI 工具链，结合 Node、Chrome 与 FFmpeg 支持配乐对齐、点帧修改与并行渲染（独立于 huashu-art-motion）。",
-      "en": "Agent skill and om CLI toolchain for product launch films and beat-locked scene rhythm pacing with Node, Chrome, and FFmpeg, featuring point-at-frame studio editing (distinct from huashu-art-motion)."
+      "zh-CN": "面向产品发布片与节奏编排的动效技能及 om CLI 工具链，支持配乐卡点、om studio 点帧批注、自动质检与多 Chrome 并行渲染 MP4/MOV。",
+      "en": "Agent skill and om CLI/studio for beat-locked HTML/GSAP/Three.js product launch films with point-at-frame annotations, visual QA, and parallel Chrome/FFmpeg rendering."
     },
     "editorial": {
       "status": "reviewed",
@@ -166,7 +166,42 @@ Reviewed against official GitHub repository documentation, API snapshot, and pub
         "title": "Discovery post (X)",
         "url": "https://x.com/wuyi_ai/status/2134535268153852140"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "video-animation-engines",
+      "interfaces": [
+        "agent-skill",
+        "cli",
+        "web-ui"
+      ],
+      "capabilities": [
+        "product-launch-film-generation",
+        "beat-locked-scene-pacing",
+        "point-at-frame-studio-annotation",
+        "parallel-chrome-ffmpeg-rendering",
+        "automated-visual-flicker-text-qa"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "url-webpage",
+        "sql-tabular-data",
+        "audio"
+      ],
+      "outputs": [
+        "video",
+        "html-css",
+        "image"
+      ],
+      "platforms": [
+        "macos"
+      ],
+      "callable_entrypoint": "npx skills add alchaincyf/huashu-motion",
+      "constraints": [
+        "requires-browser-runtime",
+        "local-offline-capable",
+        "source-available-components"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "alchaincyf/huashu-motion",

@@ -114,8 +114,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDONsNzVQ",
     "category": "ai",
     "summary": {
-      "zh-CN": "提供终端智能体、技能、MCP 连接、Shell 工具和多模型工作流。",
-      "en": "Provides terminal agents, skills, MCP connections, shell tools and workflows across model providers."
+      "zh-CN": "支持多模型提供商的 Python 终端智能体与声明式工作流框架，集成 MCP 工具连接、技能管理、Shell 执行及回放模型评测。",
+      "en": "Python CLI and declarative workflow framework for running multi-provider terminal agents with MCP tool connections, skills, shell execution, and playback-model testing."
     },
     "editorial": {
       "status": "reviewed",
@@ -159,7 +159,41 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "官方文档 / official docs",
         "url": "https://fast-agent.ai"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "agent-orchestration-framework",
+      "interfaces": [
+        "cli",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "multi-provider-terminal-agents",
+        "mcp-tool-orchestration",
+        "declarative-agent-workflows",
+        "playback-model-evaluation",
+        "agent-skill-management"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "json-yaml",
+        "text"
+      ],
+      "outputs": [
+        "text",
+        "json-yaml",
+        "source-code"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "evalstate/fast-agent",

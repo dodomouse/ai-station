@@ -101,8 +101,8 @@ Discovered through a third-party index of 逛逛GitHub articles. The index recor
       ]
     },
     "summary": {
-      "zh-CN": "在本地管理笔记，并编辑Markdown、Typst、文本和思维导图。",
-      "en": "Manages local notes and edits Markdown, Typst, text and mind maps."
+      "zh-CN": "基于 Qt 的跨平台本地桌面笔记管理工具，支持 Markdown 编辑预览、Typst 实时 PDF 渲染、原生思维导图与内置 PDF 阅读。",
+      "en": "Cross-platform Qt desktop note manager for local notebook directories, providing Markdown editing and preview, live Typst PDF rendering, native mind maps, and PDF reading."
     },
     "use_cases": {
       "zh-CN": [
@@ -184,6 +184,38 @@ Discovered through a third-party index of 逛逛GitHub articles. The index recor
         "en": "Provides native editing and note management with ongoing interaction and format fixes."
       },
       "low_star": false
+    },
+    "ai_profile": {
+      "subdomain": "documents-office-publishing",
+      "interfaces": [
+        "desktop-app"
+      ],
+      "capabilities": [
+        "local-markdown-note-management",
+        "live-typst-pdf-preview",
+        "native-mindmap-editing",
+        "built-in-pdf-reading"
+      ],
+      "inputs": [
+        "markdown",
+        "text",
+        "pdf-document"
+      ],
+      "outputs": [
+        "markdown",
+        "pdf-document",
+        "text"
+      ],
+      "platforms": [
+        "linux",
+        "windows",
+        "macos",
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

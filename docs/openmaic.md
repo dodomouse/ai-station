@@ -90,8 +90,8 @@ This review covers documentation and implementation evidence. The upstream proje
     "repo_node_id": "R_kgDORkIb9w",
     "category": "ai",
     "summary": {
-      "zh-CN": "把主题或文档转成包含 AI 教师与同学的交互式课堂。",
-      "en": "Turns topics or documents into interactive classrooms with AI teachers and classmates."
+      "zh-CN": "支持 Docker 自托管的多智能体交互式课堂 Web 平台，可将主题或文档转化为含 AI 教师与同学互动的课件、白板、测验、语音讲解与项目活动。",
+      "en": "Self-hostable multi-agent interactive classroom web platform (Node.js/Docker) turning topics or OCR-parsed documents into slides, quizzes, whiteboards, and AI lessons."
     },
     "editorial": {
       "status": "reviewed",
@@ -166,6 +166,42 @@ This review covers documentation and implementation evidence. The upstream proje
       "content_review_url": "https://www.woshipm.com/share/6473850.html",
       "content_review_kind": "author-attributed public article",
       "wechat_direct_body_read": false
+    },
+    "ai_profile": {
+      "subdomain": "ai-chat-workspaces",
+      "interfaces": [
+        "web-ui",
+        "docker-service"
+      ],
+      "capabilities": [
+        "multi-agent-interactive-classroom",
+        "document-to-courseware-generation",
+        "ai-quiz-whiteboard-narration",
+        "ocr-document-course-ingestion"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "pdf-document",
+        "image",
+        "text"
+      ],
+      "outputs": [
+        "html-css",
+        "audio",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform",
+        "docker",
+        "linux",
+        "macos",
+        "windows",
+        "browser"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key"
+      ]
     }
   },
   "snapshot": {

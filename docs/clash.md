@@ -1,4 +1,4 @@
-# Clash 客户端导航（clashbk）
+# Clash Client Directory (clashbk)
 
 [English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
@@ -12,9 +12,6 @@ GitHub：[clashbk/clash](https://github.com/clashbk/clash)
 | 许可证 / License | 待复核 / Review needed |
 | 评估时间 / Evaluated at | 2026-11-15T11:54:08.129868Z |
 | 快照时间 / Snapshot fetched at | 2026-11-15T10:48:13.798Z |
-
-
-
 
 历史资格见[收录依据](#review-evidence)中的 `eligibility_history`。 / Earlier decisions are retained in `eligibility_history` in the [review evidence](#review-evidence).
 
@@ -106,8 +103,6 @@ GitHub：[clashbk/clash](https://github.com/clashbk/clash)
 - README 会更新。采用工具前复核平台、接口、额度、收费和许可。
 - 问法匹配属于用途归纳，不证明用户已使用项目，也不证明项目效果。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/007_clashbk-clash.md`。
-
 ## English
 
 ### Current catalog status
@@ -163,7 +158,7 @@ GitHub metadata was fetched at 2026-11-15T10:48:13.798Z. [Shared metadata](#revi
   "metadata": {
     "schema_version": 1,
     "id": "clash",
-    "name": "Clash 客户端导航（clashbk）",
+    "name": "Clash Client Directory (clashbk)",
     "repository": "clashbk/clash",
     "repo_node_id": "R_kgDOPt2pCg",
     "category": "productivity",
@@ -182,8 +177,8 @@ GitHub metadata was fetched at 2026-11-15T10:48:13.798Z. [Shared metadata](#revi
       ]
     },
     "summary": {
-      "zh-CN": "汇总 Clash 相关客户端的项目入口、下载地址和教程。另列已停更版本的备份入口，属于导航资料库。",
-      "en": "A directory of proxy clients, download links, tutorials and historical backups."
+      "zh-CN": "汇总多平台 Clash 相关代理客户端的 Markdown 导航目录，提供桌面与移动端系统支持对照、下载入口、教程 Wiki 与停更版本备份线索。",
+      "en": "Curated Markdown reference directory indexing Clash-compatible proxy clients across desktop and mobile OSes with download links, tutorials, and historical repository backups."
     },
     "use_cases": {
       "zh-CN": [
@@ -248,6 +243,30 @@ GitHub metadata was fetched at 2026-11-15T10:48:13.798Z. [Shared metadata](#revi
       "english_scope": "editorial_digest",
       "source_card_preserved": true,
       "historical": true
+    },
+    "ai_profile": {
+      "subdomain": "devops-containers-infra",
+      "interfaces": [
+        "documentation-book"
+      ],
+      "capabilities": [
+        "proxy-client-cross-platform-directory",
+        "client-tutorial-and-download-indexing",
+        "archived-client-backup-reference"
+      ],
+      "inputs": [
+        "markdown"
+      ],
+      "outputs": [
+        "markdown"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

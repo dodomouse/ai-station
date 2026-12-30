@@ -1,4 +1,4 @@
-# 程序员做饭指南
+# HowToCook
 
 [English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
@@ -90,8 +90,6 @@ GitHub：[Anduin2017/HowToCook](https://github.com/Anduin2017/HowToCook)
 - [仓库元数据](https://api.github.com/repos/Anduin2017/HowToCook)，仓库 ID：`243950408`。
 - 本次读取的 README Git blob SHA：`eda720413c7abb05e9178f1ac80c35af9302bf0d`。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/036_Anduin2017-HowToCook.md`。
-
 ## English
 
 ### Current catalog status
@@ -146,7 +144,7 @@ GitHub metadata was fetched at 2026-11-15T10:48:19.783Z. [Shared metadata](#revi
   "metadata": {
     "schema_version": 1,
     "id": "howtocook",
-    "name": "程序员做饭指南",
+    "name": "HowToCook",
     "repository": "Anduin2017/HowToCook",
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkyNDM5NTA0MDg=",
     "category": "productivity",
@@ -165,8 +163,8 @@ GitHub metadata was fetched at 2026-11-15T10:48:19.783Z. [Shared metadata](#revi
       ]
     },
     "summary": {
-      "zh-CN": "按菜品组织食材、用量和制作步骤，适合按明确流程学做饭。",
-      "en": "A structured collection of recipes with ingredients, quantities and preparation steps."
+      "zh-CN": "面向程序员的结构化中文 Markdown 菜谱库与厨房准备指南，按菜品分类明确列出量化食材配比、厨具准备与确定性制作步骤。",
+      "en": "Structured Chinese Markdown recipe corpus and kitchen handbook providing quantified ingredients, cookware prep notes, and deterministic step-by-step cooking procedures."
     },
     "use_cases": {
       "zh-CN": [
@@ -238,6 +236,32 @@ GitHub metadata was fetched at 2026-11-15T10:48:19.783Z. [Shared metadata](#revi
       "english_scope": "editorial_digest",
       "source_card_preserved": true,
       "historical": true
+    },
+    "ai_profile": {
+      "subdomain": "personal-productivity-utilities",
+      "interfaces": [
+        "documentation-book",
+        "dataset-corpus"
+      ],
+      "capabilities": [
+        "quantified-ingredient-recipes",
+        "deterministic-cooking-workflows",
+        "kitchen-equipment-prep-reference",
+        "serving-size-scaling-reference"
+      ],
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "markdown"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

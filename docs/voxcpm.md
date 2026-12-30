@@ -119,8 +119,8 @@ The [GitHub API](https://api.github.com/repos/OpenBMB/VoxCPM) recorded 44623 sta
     "repo_node_id": "R_kgDOPwqvLQ",
     "category": "media",
     "summary": {
-      "zh-CN": "用 VoxCPM2 设计声音，为中英文等 30 种语言的台词批量生成 48 kHz 旁白和时间戳。",
-      "en": "Design voices with VoxCPM2 and batch-generate 48 kHz narration with timestamps in 30 languages, including Chinese and English."
+      "zh-CN": "提供 voxcpm CLI 与 Python 接口的 30 语种 48 kHz 语音合成模型，支持文字设计音色、声音克隆及带时间戳的批量旁白生成。",
+      "en": "Open-source voxcpm CLI and Python SDK for 30-language 48 kHz voice design, reference voice cloning, batch narration with JSON word timestamps, and vLLM-Omni serving."
     },
     "editorial": {
       "status": "reviewed",
@@ -172,7 +172,41 @@ The [GitHub API](https://api.github.com/repos/OpenBMB/VoxCPM) recorded 44623 sta
         "title": "PyPI 2.0.3 metadata",
         "url": "https://pypi.org/pypi/voxcpm/2.0.3/json"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "tts-speech-voice",
+      "interfaces": [
+        "cli",
+        "python-sdk",
+        "http-api"
+      ],
+      "capabilities": [
+        "prompt-controlled-voice-design",
+        "multilingual-48khz-tts",
+        "reference-audio-voice-cloning",
+        "batch-narration-with-timestamps",
+        "openai-compatible-speech-serving"
+      ],
+      "inputs": [
+        "text",
+        "natural-language-prompt",
+        "audio",
+        "model-weights"
+      ],
+      "outputs": [
+        "audio",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "cuda-gpu",
+        "apple-silicon"
+      ],
+      "callable_entrypoint": "voxcpm design",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "OpenBMB/VoxCPM",

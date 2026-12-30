@@ -124,8 +124,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOGyI-8A",
     "category": "media",
     "summary": {
-      "zh-CN": "Immich 是自托管的照片与视频库，提供手机自动上传、相册管理、人脸识别和 CLIP 检索。",
-      "en": "Immich is a self-hosted photo and video library with automatic mobile uploads, albums, face recognition, and CLIP search."
+      "zh-CN": "基于 Docker Compose 自托管的照片与视频图库（含 Web 与手机自动备份端），支持 RAW/实况照片、人脸识别聚类与本地 CLIP 语义检索。",
+      "en": "Self-hosted Docker photo and video library with web and mobile backup apps, supporting RAW/LivePhoto media, EXIF maps, face clustering, and local CLIP visual search."
     },
     "editorial": {
       "status": "reviewed",
@@ -177,7 +177,45 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "备份与恢复 / Backup and restore",
         "url": "https://docs.immich.app/administration/backup-and-restore/"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "image-generation-vision",
+      "interfaces": [
+        "web-ui",
+        "mobile-app",
+        "docker-service"
+      ],
+      "capabilities": [
+        "self-hosted-photo-video-backup",
+        "clip-semantic-media-search",
+        "face-recognition-and-clustering",
+        "exif-geolocation-album-management",
+        "raw-livephoto-transcoding"
+      ],
+      "inputs": [
+        "image",
+        "video",
+        "text"
+      ],
+      "outputs": [
+        "image",
+        "video",
+        "json-yaml"
+      ],
+      "platforms": [
+        "linux",
+        "docker",
+        "ios",
+        "android",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-docker",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "immich-app/immich",

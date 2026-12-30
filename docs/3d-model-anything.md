@@ -91,8 +91,8 @@ This review covers documentation and implementation evidence. The upstream proje
     "repo_node_id": "R_kgDOVSqAyw",
     "category": "media",
     "summary": {
-      "zh-CN": "把房间扫描资料转成可编辑 Three.js 场景的工具与智能体工作流程。",
-      "en": "Tools and agent workflows for turning room scans into editable Three.js scenes."
+      "zh-CN": "结合 Node.js 网页场景编辑器与智能体技能的工作流工具，将 iPhone LiDAR 房间扫描与照片转为可交互编辑的 Three.js 三维场景。",
+      "en": "Node.js web scene viewer, interactive editor, and coding-agent skills for converting iPhone LiDAR room scans and photos into editable Three.js 3D scenes."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,6 +165,38 @@ This review covers documentation and implementation evidence. The upstream proje
       "content_review_url": "https://www.woshipm.com/ai/6486928.html",
       "content_review_kind": "author-attributed public article",
       "wechat_direct_body_read": false
+    },
+    "ai_profile": {
+      "subdomain": "3d-graphics-spatial",
+      "interfaces": [
+        "web-ui",
+        "agent-skill"
+      ],
+      "capabilities": [
+        "lidar-room-scan-reconstruction",
+        "threejs-scene-generation",
+        "interactive-3d-walkthrough",
+        "material-and-geometry-editing"
+      ],
+      "inputs": [
+        "point-cloud",
+        "image",
+        "3d-mesh-scene"
+      ],
+      "outputs": [
+        "3d-mesh-scene",
+        "html-css",
+        "source-code"
+      ],
+      "platforms": [
+        "browser",
+        "ios",
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-browser-runtime"
+      ]
     }
   },
   "snapshot": {

@@ -100,8 +100,6 @@ GitHub：[xbtlin/ai-berkshire](https://github.com/xbtlin/ai-berkshire)
 - README 会更新。采用工具前复核平台、接口、额度、收费和许可。
 - 问法匹配属于用途归纳，不证明用户已使用项目，也不证明项目效果。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/028_xbtlin-ai-berkshire.md`。
-
 ## English
 
 Agent skills for company research, financial statements, valuation and tracking investment theses from multiple perspectives.
@@ -168,8 +166,8 @@ GitHub metadata was fetched at 2026-11-15T10:48:17.763Z. [Shared metadata](#revi
       ]
     },
     "summary": {
-      "zh-CN": "基于 Claude Code 与 Codex 的价值投资研究技能。通过多个分析视角组织公司研究、财报、估值、组合复盘和论点跟踪。",
-      "en": "Agent skills for company research, financial statements, valuation and tracking investment theses from multiple perspectives."
+      "zh-CN": "面向 Claude Code 与 Codex 的多视角价值投资研究技能集，覆盖上市公司深研、原始财报精读、现金流/SOTP 估值、数据交叉核对与持仓论点跟踪。",
+      "en": "Claude Code slash commands and Codex skill suite for multi-perspective equity research, primary financial-statement analysis, intrinsic/DCF/SOTP valuation, and thesis tracking."
     },
     "use_cases": {
       "zh-CN": [
@@ -251,6 +249,39 @@ GitHub metadata was fetched at 2026-11-15T10:48:17.763Z. [Shared metadata](#revi
       "pending_reasons": [],
       "english_scope": "editorial_digest",
       "source_card_preserved": true
+    },
+    "ai_profile": {
+      "subdomain": "finance-quant-research",
+      "interfaces": [
+        "agent-skill",
+        "cli"
+      ],
+      "capabilities": [
+        "multi-perspective-equity-research",
+        "financial-statement-deep-reading",
+        "intrinsic-and-sotp-valuation",
+        "portfolio-thesis-drift-tracking",
+        "financial-data-cross-verification"
+      ],
+      "inputs": [
+        "sql-tabular-data",
+        "pdf-document",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "markdown",
+        "sql-tabular-data"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows",
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key"
+      ]
     }
   },
   "snapshot": {

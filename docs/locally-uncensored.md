@@ -132,8 +132,8 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
     "repo_node_id": "R_kgDORv4DoQ",
     "category": "ai",
     "summary": {
-      "zh-CN": "桌面端本地 AI 工作台，集成对话、图像与视频生成、编码智能体和工具型 Agent。",
-      "en": "A desktop local-AI studio combining chat, image and video generation, a coding agent, and a tool-using agent."
+      "zh-CN": "本地优先的跨平台桌面 AI 工作台，集成模型对话、本地文档问答、ComfyUI 图像视频生成、仓库级编码智能体与 MCP 工具调用。",
+      "en": "Local-first desktop AI studio uniting Ollama/local chat, document Q&A, ComfyUI image/video generation, a repo-aware coding agent, and permission-gated MCP tool workflows."
     },
     "editorial": {
       "status": "reviewed",
@@ -173,7 +173,43 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
         "title": "GitHub Trending daily",
         "url": "https://github.com/trending?since=daily"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "ai-chat-workspaces",
+      "interfaces": [
+        "desktop-app",
+        "web-ui"
+      ],
+      "capabilities": [
+        "local-multimodal-chat-rag",
+        "comfyui-image-video-generation",
+        "repo-map-coding-agent",
+        "mcp-tool-agent",
+        "local-model-benchmarking"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "image",
+        "pdf-document",
+        "source-code"
+      ],
+      "outputs": [
+        "text",
+        "image",
+        "video",
+        "git-diff"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "apple-silicon",
+        "linux"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "PurpleDoubleD/locally-uncensored",

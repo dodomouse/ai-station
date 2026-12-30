@@ -89,8 +89,8 @@ This review covers documentation and implementation evidence. The upstream proje
     "repo_node_id": "R_kgDOR1BXBQ",
     "category": "automation",
     "summary": {
-      "zh-CN": "用声明式配置调度沙箱中的智能体任务和工作区。",
-      "en": "A declarative orchestrator for sandboxed agent tasks and workspaces."
+      "zh-CN": "基于 Kubernetes 的声明式智能体沙箱调度器与 CLI，支持定义任务、模型配置与隔离代码工作区，并提供任务状态查询和运行环境调试。",
+      "en": "Kubernetes-based declarative CLI and orchestrator for provisioning code workspaces, configuring model profiles, and running or debugging sandboxed AI agent tasks."
     },
     "editorial": {
       "status": "reviewed",
@@ -175,6 +175,38 @@ This review covers documentation and implementation evidence. The upstream proje
       "content_review_url": "https://www.woshipm.com/share/6470709.html",
       "content_review_kind": "author-attributed public article",
       "wechat_direct_body_read": false
+    },
+    "ai_profile": {
+      "subdomain": "agent-orchestration-framework",
+      "interfaces": [
+        "cli",
+        "docker-service"
+      ],
+      "capabilities": [
+        "declarative-sandboxed-agent-orchestration",
+        "kubernetes-workspace-provisioning",
+        "model-profile-configuration",
+        "execution-environment-debugging"
+      ],
+      "inputs": [
+        "json-yaml",
+        "source-code",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "source-code",
+        "json-yaml",
+        "text"
+      ],
+      "platforms": [
+        "linux",
+        "docker",
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-docker"
+      ]
     }
   },
   "snapshot": {

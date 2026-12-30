@@ -69,8 +69,8 @@ The GitHub snapshot on 2026-12-25 recorded 5,244 stars, meeting the total-star t
     "repo_node_id": "R_kgDOV2HsVw",
     "category": "media",
     "summary": {
-      "zh-CN": "让智能体用 Three.js 或 Canvas 制作立体纸艺场景，模拟纸片沿折痕立起的动画。",
-      "en": "Build pop-up paper scenes with an agent using Three.js or Canvas and animate pieces folding up along creases."
+      "zh-CN": "面向编程智能体的立体纸艺动画技能与截帧导出脚本，用 Three.js 或 Canvas 模拟纸片沿折痕立起并导出静帧或 MP4 视频。",
+      "en": "Agent Skill and Playwright/FFmpeg capture pipeline (xikhar/papercraft) for building and rendering animated 3D pop-up paper-folding scenes in Three.js or Canvas."
     },
     "editorial": {
       "status": "reviewed",
@@ -110,7 +110,42 @@ The GitHub snapshot on 2026-12-25 recorded 5,244 stars, meeting the total-star t
         "title": "仓库数据 / Repository metadata",
         "url": "https://api.github.com/repos/xikhar/papercraft"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "3d-graphics-spatial",
+      "interfaces": [
+        "agent-skill",
+        "cli"
+      ],
+      "capabilities": [
+        "threejs-popup-papercraft-animation",
+        "crease-folding-choreography",
+        "playwright-ffmpeg-video-capture",
+        "sketch-to-3d-paper-scene"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "image",
+        "source-code"
+      ],
+      "outputs": [
+        "html-css",
+        "image",
+        "video"
+      ],
+      "platforms": [
+        "cross-platform",
+        "browser",
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "callable_entrypoint": "npx skills add xikhar/papercraft",
+      "constraints": [
+        "requires-browser-runtime",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "xikhar/papercraft",

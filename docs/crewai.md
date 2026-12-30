@@ -116,8 +116,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOKlrpgA",
     "category": "ai",
     "summary": {
-      "zh-CN": "以角色化 Agent 协作和事件驱动流程组织多步骤工作。",
-      "en": "Organizes multistep work through role-based agents and event-driven workflows."
+      "zh-CN": "Python 多智能体协作与编排框架，结合角色化自治协作团队（Crews）与事件驱动状态流（Flows），在应用中组合大模型调用与外部工具执行多步任务。",
+      "en": "Python multi-agent orchestration framework combining autonomous role-based agent `Crews` with deterministic event-driven `Flows` and tool integrations for multi-step AI automation."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,7 +165,40 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "README 入门步骤 / README getting-started steps",
         "url": "https://github.com/crewAIInc/crewAI/blob/main/README.md#getting-started"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "agent-orchestration-framework",
+      "interfaces": [
+        "python-sdk",
+        "cli"
+      ],
+      "capabilities": [
+        "role-based-multi-agent-crews",
+        "event-driven-workflow-flows",
+        "agent-tool-and-delegation-routing",
+        "structured-task-output-orchestration"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "json-yaml",
+        "text"
+      ],
+      "outputs": [
+        "text",
+        "json-yaml",
+        "markdown"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows",
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "crewAIInc/crewAI",

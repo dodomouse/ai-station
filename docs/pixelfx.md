@@ -130,8 +130,8 @@ Reviewed against public articles and official GitHub documentation; upstream sof
     "repo_node_id": "R_kgDOVcsWsA",
     "category": "media",
     "summary": {
-      "zh-CN": "244 种代码化像素特效库，附带 Claude Code skill，让 Agent 查找、导出并新建像素特效。",
-      "en": "A library of 244 code-based pixel effects with a Claude Code skill that lets agents find, export and create pixel effects."
+      "zh-CN": "内置 244 种代码化像素风动画特效的 JS 库，提供 Node 透明 PNG 精灵表导出脚本（兼容主流游戏引擎）与 Claude Code 特效技能。",
+      "en": "JavaScript library of 244 procedural pixel-art animations with a Node sprite-sheet exporter (Aseprite JSON + PNG) and Claude Code skill for game and canvas VFX."
     },
     "editorial": {
       "status": "reviewed",
@@ -171,7 +171,41 @@ Reviewed against public articles and official GitHub documentation; upstream sof
         "title": "Discovery article",
         "url": "https://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&mid=2247538738&idx=1&sn=b16e91824ec21c44e2fa753ab02f2557&chksm=f9a28bfbced502ed9f5a0b669b3f85cd5477c172b92703b2b0d97da2d16c7b533519a5e62446"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "video-animation-engines",
+      "interfaces": [
+        "js-ts-sdk",
+        "cli",
+        "agent-skill"
+      ],
+      "capabilities": [
+        "procedural-pixel-art-vfx",
+        "png-spritesheet-aseprite-export",
+        "palette-swapping-mirroring",
+        "agent-pixel-effect-authoring"
+      ],
+      "inputs": [
+        "source-code",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "image",
+        "json-yaml",
+        "source-code"
+      ],
+      "platforms": [
+        "cross-platform",
+        "browser",
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "callable_entrypoint": "node tools/render.mjs ice/frost-nova --sheet",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "patch-gg/pixelfx",

@@ -116,8 +116,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkyNTAyMTMyODY=",
     "category": "data",
     "summary": {
-      "zh-CN": "加载、转换和流式读取机器学习数据集的 Python 库。",
-      "en": "A Python library for loading, transforming, and streaming machine-learning datasets."
+      "zh-CN": "基于 Apache Arrow 的 Hugging Face Python 数据集库（datasets），支持本地/远程加载、多进程缓存映射及流式读取多模态与轨迹数据。",
+      "en": "Hugging Face Python library (`datasets`) backed by Apache Arrow for loading, mapping, caching, and streaming (`IterableDataset`) text, audio, image, and agent-trace datasets."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,7 +165,40 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "Streaming",
         "url": "https://huggingface.co/docs/datasets/stream"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "data-crawling-ingestion",
+      "interfaces": [
+        "python-sdk",
+        "cli"
+      ],
+      "capabilities": [
+        "apache-arrow-ml-dataset-loading",
+        "streaming-iterable-dataset-ingestion",
+        "multiprocess-batch-mapping-and-caching",
+        "multimodal-text-audio-video-formatting"
+      ],
+      "inputs": [
+        "sql-tabular-data",
+        "json-yaml",
+        "text",
+        "audio"
+      ],
+      "outputs": [
+        "sql-tabular-data",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "huggingface/datasets",

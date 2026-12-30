@@ -141,8 +141,8 @@ Reviewed against official GitHub documentation; upstream software was not instal
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkxNjE0NDEw",
     "category": "media",
     "summary": {
-      "zh-CN": "开源多媒体命令行引擎与核心音视频库，供智能体通过 ffmpeg/ffprobe/ffplay 完成转码、滤镜合成、序列帧渲染、字幕烧录与配音混流。",
-      "en": "Foundational open-source CLI multimedia engine and libraries for transcoding, filtergraphs, frame-sequence rendering, subtitle burn-in, and voiceover/video muxing via ffmpeg, ffprobe, and ffplay."
+      "zh-CN": "开源多媒体命令行引擎（ffmpeg/ffprobe/ffplay）与底层 C 音视频库，支持转码、滤镜图合成、序列帧编码、字幕烧录与配音混流。",
+      "en": "Open-source multimedia CLI (ffmpeg, ffprobe, ffplay) and C libraries for transcoding, filtergraphs, frame-sequence video encoding, subtitle burn-in, and A/V muxing."
     },
     "editorial": {
       "status": "reviewed",
@@ -186,7 +186,44 @@ Reviewed against official GitHub documentation; upstream software was not instal
         "title": "FFmpeg CLI documentation",
         "url": "https://ffmpeg.org/ffmpeg.html"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "video-animation-engines",
+      "interfaces": [
+        "cli",
+        "c-cpp-sdk"
+      ],
+      "capabilities": [
+        "audio-video-transcoding",
+        "filtergraph-compositing",
+        "frame-sequence-video-encoding",
+        "subtitle-burn-in",
+        "media-stream-probing",
+        "audio-resampling-muxing"
+      ],
+      "inputs": [
+        "video",
+        "audio",
+        "image",
+        "subtitle-srt"
+      ],
+      "outputs": [
+        "video",
+        "audio",
+        "image",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": "ffprobe -hide_banner input.mp4",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "FFmpeg/FFmpeg",

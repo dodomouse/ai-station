@@ -303,6 +303,33 @@ Verification level: `docs`. Source inspection supports implementation descriptio
         "en": "Below the Star threshold. MIT and recent functional activity were checked; documentation and source review only, with no device operations."
       },
       "historical": true
+    },
+    "ai_profile": {
+      "subdomain": "desktop-mobile-automation",
+      "interfaces": [
+        "mobile-app"
+      ],
+      "capabilities": [
+        "android-carrier-package-detection",
+        "shizuku-multi-user-uninstall",
+        "fallback-package-disabling",
+        "package-permission-inspection"
+      ],
+      "inputs": [
+        "system-metrics"
+      ],
+      "outputs": [
+        "system-metrics",
+        "text"
+      ],
+      "platforms": [
+        "android"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-hardware-device",
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

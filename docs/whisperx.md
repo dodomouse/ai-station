@@ -112,8 +112,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOIlaj4w",
     "category": "media",
     "summary": {
-      "zh-CN": "在 Whisper 转写基础上增加逐词时间戳、对齐和说话人区分。",
-      "en": "Add word-level timestamps, alignment, and speaker diarization to Whisper transcription."
+      "zh-CN": "提供 whisperx CLI 与 Python 接口的增强语音转写工具，在 Whisper 基础上增加 VAD 批量切分、逐词强制对齐、说话人分离与字幕导出。",
+      "en": "Python library and whisperx CLI extending Whisper with VAD batch transcription, phoneme forced alignment for word-level timestamps, speaker diarization, and subtitles."
     },
     "editorial": {
       "status": "reviewed",
@@ -153,7 +153,37 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "GitHub 仓库元数据 / Repository metadata",
         "url": "https://api.github.com/repos/m-bain/whisperX"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "asr-audio-music",
+      "interfaces": [
+        "cli",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "word-level-timestamp-alignment",
+        "vad-batched-speech-transcription",
+        "multi-speaker-diarization",
+        "timed-subtitle-export"
+      ],
+      "inputs": [
+        "audio",
+        "model-weights"
+      ],
+      "outputs": [
+        "subtitle-srt",
+        "text",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": "whisperx",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "m-bain/whisperX",

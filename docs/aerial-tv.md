@@ -60,8 +60,8 @@ Discovery uses a third-party WeChat article index; the original article body was
     "repo_node_id": "R_kgDOVQrvmA",
     "category": "productivity",
     "summary": {
-      "zh-CN": "Android TV 桌面启动器，提供应用网格、文件夹、HDMI 入口、壁纸屏保和手机遥控管理。",
-      "en": "An Android TV launcher with app grids, folders, HDMI shortcuts, wallpaper screensavers and phone-based remote management."
+      "zh-CN": "Android TV 桌面启动器应用（APK），提供应用网格、文件夹、HDMI 快捷入口、动态壁纸屏保及手机端远程配置管理。",
+      "en": "Android TV home-screen launcher APK providing customizable app grids, folders, HDMI input shortcuts, aerial video screensavers, and phone remote config."
     },
     "editorial": {
       "status": "reviewed",
@@ -139,6 +139,33 @@ Discovery uses a third-party WeChat article index; the original article body was
         "https://raw.githubusercontent.com/pengchujin/aerial-tv/main/README.md",
         "https://github.com/pengchujin/aerial-tv/releases/tag/v1.99",
         "https://github.com/pengchujin/aerial-tv/blob/d5a347302e3499771045f85a6e0a8317881525cf/LICENSE"
+      ]
+    },
+    "ai_profile": {
+      "subdomain": "personal-productivity-utilities",
+      "interfaces": [
+        "mobile-app",
+        "web-ui"
+      ],
+      "capabilities": [
+        "android-tv-home-launcher",
+        "hdmi-input-shortcut-routing",
+        "video-wallpaper-screensaver",
+        "phone-remote-launcher-management"
+      ],
+      "inputs": [
+        "json-yaml",
+        "video"
+      ],
+      "outputs": [
+        "desktop-screen"
+      ],
+      "platforms": [
+        "android"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
       ]
     }
   },

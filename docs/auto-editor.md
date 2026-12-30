@@ -158,7 +158,38 @@ Reviewed against official GitHub documentation and API snapshots; upstream softw
         "title": "Release 31.13.0",
         "url": "https://github.com/WyattBlue/auto-editor/releases/tag/31.13.0"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "video-animation-engines",
+      "interfaces": [
+        "cli",
+        "agent-skill"
+      ],
+      "capabilities": [
+        "audio-silence-and-motion-video-cutting",
+        "boolean-expression-speed-ramping",
+        "direct-mp4-mov-mkv-rendering",
+        "premiere-resolve-fcp-xml-timeline-export"
+      ],
+      "inputs": [
+        "video",
+        "audio"
+      ],
+      "outputs": [
+        "video",
+        "json-yaml"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows",
+        "cross-platform"
+      ],
+      "callable_entrypoint": "auto-editor path/to/video.mp4",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "WyattBlue/auto-editor",

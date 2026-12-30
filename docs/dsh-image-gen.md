@@ -183,7 +183,35 @@ Reviewed against public articles and official GitHub documentation; upstream sof
         "title": "Discovery article",
         "url": "https://mp.weixin.qq.com/s?__biz=MzIyOTY1ODAzNQ==&mid=2247490110&idx=1&sn=ca3071887a340ddb0a432c70072922f8&chksm=e8be06e2dfc98ff45f195836f90a482d5510029bc515e03a0086c6ce7c4b779ba4c780b0d79e"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "image-generation-vision",
+      "interfaces": [
+        "ide-plugin",
+        "web-ui"
+      ],
+      "capabilities": [
+        "in-chat-batch-image-generation",
+        "tldraw-canvas-sketch-and-region-inpainting",
+        "multi-provider-side-by-side-model-comparison",
+        "animated-gif-and-svg-vector-generation",
+        "offline-500-prompt-style-template-library"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "image"
+      ],
+      "outputs": [
+        "image",
+        "svg-diagram"
+      ],
+      "platforms": [
+        "cross-platform",
+        "browser"
+      ],
+      "callable_entrypoint": "pnpm dsh plugin --profile web add dsh-image-gen@latest",
+      "constraints": []
+    }
   },
   "snapshot": {
     "full_name": "shanliuling/dsh-image-gen",

@@ -136,6 +136,35 @@ The project appears in the account's [author-published article dated 2026-11-16]
       "article_url": "https://www.woshipm.com/ai/6494405.html",
       "published_date": "2026-11-16",
       "body_verification": "author_published_article"
+    },
+    "ai_profile": {
+      "subdomain": "api-sdk-protocols",
+      "interfaces": [
+        "desktop-app",
+        "cli"
+      ],
+      "capabilities": [
+        "arm64-binary-translation",
+        "apple-device-app-packaging",
+        "graphics-audio-compatibility-translation",
+        "game-library-diagnostics"
+      ],
+      "inputs": [
+        "firmware-binary"
+      ],
+      "outputs": [
+        "firmware-binary"
+      ],
+      "platforms": [
+        "macos",
+        "windows",
+        "apple-silicon",
+        "ios"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

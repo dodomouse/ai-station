@@ -112,8 +112,8 @@ Public articles published or authorized by the author were also checked for attr
       ]
     },
     "summary": {
-      "zh-CN": "为编码智能体提供网页设计流程、素材工具和浏览器检查脚本。",
-      "en": "Provides website design workflows, asset tools and browser checks for coding agents."
+      "zh-CN": "面向编码智能体的前端网页设计技能（design-taste-frontend）与 Node.js 真实浏览器校验脚本，涵盖配色版式、素材工具与交付检查。",
+      "en": "Coding-agent frontend skill (design-taste-frontend) and Node.js browser-audit scripts offering palette/layout templates, asset tools, and responsive/accessibility checks."
     },
     "use_cases": {
       "zh-CN": [
@@ -207,6 +207,40 @@ Public articles published or authorized by the author were also checked for attr
         "en": "Goes beyond design instructions with executable asset processing and browser checks and a documented workflow."
       },
       "low_star": false
+    },
+    "ai_profile": {
+      "subdomain": "ui-frontend-design",
+      "interfaces": [
+        "agent-skill",
+        "cli"
+      ],
+      "capabilities": [
+        "frontend-palette-layout-design",
+        "photo-icon-asset-tooling",
+        "browser-layout-accessibility-audit",
+        "ui-completion-gate-verification"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "html-css",
+        "source-code",
+        "image"
+      ],
+      "outputs": [
+        "html-css",
+        "source-code",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": "design-taste-frontend",
+      "constraints": [
+        "requires-browser-runtime"
+      ]
     }
   },
   "snapshot": {

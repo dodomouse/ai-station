@@ -101,8 +101,8 @@ Discovery source: [the author-attributed five-project article](https://www.woshi
     "repo_node_id": "R_kgDOViuR6A",
     "category": "media",
     "summary": {
-      "zh-CN": "原生桌面音乐播放器，支持本地音乐、歌词、播放列表和插件。插件可接入音乐目录、播客和电台。",
-      "en": "A native desktop music player for local files, lyrics and playlists, with plugins for catalogs, podcasts and radio."
+      "zh-CN": "面向 macOS、Windows 与 Linux 的原生桌面音乐播放器，支持本地无损音频、歌词、播客插件扩展，并可调用本地 Qwen3-ASR 生成字幕。",
+      "en": "Native Go desktop music player for macOS, Windows, and Linux supporting local audio playback, lyrics, catalog/podcast plugins, and on-device Qwen3-ASR podcast captioning."
     },
     "editorial": {
       "status": "reviewed",
@@ -174,6 +174,36 @@ Discovery source: [the author-attributed five-project article](https://www.woshi
       "zh-CN": "原生桌面音乐播放器，支持本地音乐、歌词、播放列表和插件。插件可接入音乐目录、播客和电台。 官方说明、使用入口和实现差异可复核。",
       "en": "A native desktop music player for local files, lyrics and playlists, with plugins for catalogs, podcasts and radio. Official documentation, usage entry points and implementation changes are inspectable.",
       "verification_level": "docs"
+    },
+    "ai_profile": {
+      "subdomain": "asr-audio-music",
+      "interfaces": [
+        "desktop-app"
+      ],
+      "capabilities": [
+        "local-audio-library-playback",
+        "on-device-podcast-asr-captions",
+        "lyrics-and-playlist-management",
+        "extensible-catalog-radio-plugins"
+      ],
+      "inputs": [
+        "audio"
+      ],
+      "outputs": [
+        "audio",
+        "subtitle-srt",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform",
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

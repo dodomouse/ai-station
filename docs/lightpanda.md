@@ -73,8 +73,8 @@ The original WeChat article is dated 2026-11-09 in the public index. Its author-
     "repo_node_id": "R_kgDOI67vwg",
     "category": "development",
     "summary": {
-      "zh-CN": "面向自动化和智能体的无头浏览器。执行网页脚本、操作页面并提取 HTML、Markdown 或结构化内容。",
-      "en": "A headless browser for automation and agents, with JavaScript execution, page interaction and HTML, Markdown or structured extraction."
+      "zh-CN": "面向智能体的轻量无头浏览器，支持执行网页 JS 并通过 CDP、WebDriver BiDi、CLI 与 MCP 提取 HTML 或 Markdown。",
+      "en": "Lightweight headless browser for AI agents (Linux, macOS, Docker) with JS execution and HTML/Markdown extraction over CDP, WebDriver BiDi, CLI, and MCP interfaces."
     },
     "editorial": {
       "status": "reviewed",
@@ -145,6 +145,39 @@ The original WeChat article is dated 2026-11-09 in the public index. Its author-
       },
       "index_url": "https://www.noking.tech/github-radar/",
       "body_verification": "author_published_mirror"
+    },
+    "ai_profile": {
+      "subdomain": "browser-web-automation",
+      "interfaces": [
+        "cli",
+        "mcp-server",
+        "docker-service"
+      ],
+      "capabilities": [
+        "lightweight-headless-js-execution",
+        "cdp-and-webdriver-bidi-automation",
+        "webpage-to-markdown-html-extraction",
+        "mcp-agent-browser-control"
+      ],
+      "inputs": [
+        "url-webpage",
+        "browser-dom"
+      ],
+      "outputs": [
+        "browser-dom",
+        "html-css",
+        "markdown",
+        "json-yaml"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "docker"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

@@ -209,7 +209,41 @@ Reviewed against official GitHub documentation; upstream software was not instal
         "title": "Online documentation",
         "url": "https://zulko.github.io/moviepy/"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "video-animation-engines",
+      "interfaces": [
+        "python-sdk"
+      ],
+      "capabilities": [
+        "programmatic-video-cutting-splicing",
+        "multi-layer-video-compositing",
+        "title-and-subtitle-overlay",
+        "audio-voiceover-track-mixing",
+        "numpy-frame-level-effects"
+      ],
+      "inputs": [
+        "video",
+        "audio",
+        "image",
+        "text"
+      ],
+      "outputs": [
+        "video",
+        "image",
+        "audio"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": "from moviepy import VideoFileClip, TextClip, CompositeVideoClip",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "Zulko/moviepy",

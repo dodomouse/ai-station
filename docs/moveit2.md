@@ -85,8 +85,8 @@ Source the tutorial workspace and run `ros2 launch moveit2_tutorials demo.launch
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkxNzA4OTMzOTM=",
     "category": "automation",
     "summary": {
-      "zh-CN": "为 ROS 2 机械臂规划运动轨迹，在三维场景中检查碰撞。",
-      "en": "Plans ROS 2 robot arm trajectories and checks for collisions in a 3D scene."
+      "zh-CN": "面向 ROS 2 机械臂的运动规划框架（move_group），结合运动学求解、关节约束与三维场景碰撞检测生成抓取及避障轨迹并支持 RViz 预览。",
+      "en": "ROS 2 robotic manipulation framework (move_group) combining kinematics solvers, joint constraints, and 3D collision checking to plan and preview arm trajectories in RViz."
     },
     "editorial": {
       "status": "reviewed",
@@ -126,7 +126,37 @@ Source the tutorial workspace and run `ros2 launch moveit2_tutorials demo.launch
         "title": "RViz quick start",
         "url": "https://moveit.picknik.ai/main/doc/tutorials/quickstart_in_rviz/quickstart_in_rviz_tutorial.html"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "robotics-simulation-control",
+      "interfaces": [
+        "ros2-node",
+        "c-cpp-sdk",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "ros2-arm-motion-planning",
+        "inverse-kinematics-solving",
+        "3d-scene-collision-checking",
+        "rviz-trajectory-preview"
+      ],
+      "inputs": [
+        "3d-mesh-scene",
+        "sensor-telemetry",
+        "json-yaml"
+      ],
+      "outputs": [
+        "sensor-telemetry"
+      ],
+      "platforms": [
+        "linux",
+        "docker"
+      ],
+      "callable_entrypoint": "ros2 launch moveit2_tutorials demo.launch.py",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "moveit/moveit2",

@@ -1,4 +1,4 @@
-# 拾景纸刊：照片与撕纸拼贴
+# Gathered Scenes Zine Skill
 
 [English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
@@ -76,8 +76,6 @@ scenes-gathered-zine-v1-3 保留照片片段，延展插画、结构色和撕纸
 
 来源入口：[Zeejay0/gathered-scenes-zine-skill](https://github.com/Zeejay0/gathered-scenes-zine-skill)；知识库文章索引记载，文章未提供仓库链接，此处是按技能名与用途匹配的公开实现。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/056_Zeejay0-gathered-scenes-zine-skill.md`。
-
 ## English
 
 ### Current catalog status
@@ -129,7 +127,7 @@ The current custom license permits personal non-commercial use; commercial and o
   "metadata": {
     "schema_version": 1,
     "id": "gathered-scenes-zine-skill",
-    "name": "拾景纸刊：照片与撕纸拼贴",
+    "name": "Gathered Scenes Zine Skill",
     "repository": "Zeejay0/gathered-scenes-zine-skill",
     "repo_node_id": "R_kgDOTqS-ZA",
     "category": "media",
@@ -149,8 +147,8 @@ The current custom license permits personal non-commercial use; commercial and o
       ]
     },
     "summary": {
-      "zh-CN": "scenes-gathered-zine-v1-3 保留照片片段，延展插画、结构色和撕纸边界，默认 3:5。",
-      "en": "A photo-collage skill that arranges fragments, illustration, structural colors and torn-paper elements, with an additional Live Photo workflow."
+      "zh-CN": "面向智能体的撕纸拼贴纸刊技能（scenes-gathered-zine-v1-3），保留照片片段并延展插画、色块与双语短文案，默认输出 3:5 竖版画面。",
+      "en": "Agent skill (scenes-gathered-zine-v1-3) composing photo fragments and short bilingual copy into 3:5 torn-paper zine collages with extended illustration and color blocks."
     },
     "use_cases": {
       "zh-CN": [
@@ -237,6 +235,33 @@ The current custom license permits personal non-commercial use; commercial and o
         "en": "The current custom license permits personal non-commercial use; commercial and organizational uses need separate permission."
       },
       "historical": true
+    },
+    "ai_profile": {
+      "subdomain": "image-generation-vision",
+      "interfaces": [
+        "agent-skill"
+      ],
+      "capabilities": [
+        "torn-paper-zine-collage",
+        "photo-to-illustration-extension",
+        "bilingual-editorial-poster-layout",
+        "live-photo-collage-workflow"
+      ],
+      "inputs": [
+        "image",
+        "text",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "image"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "non-commercial-license"
+      ]
     }
   },
   "snapshot": {

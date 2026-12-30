@@ -1,0 +1,83 @@
+# ai-station
+
+> AI-native open-source engineering dictionary and capability knowledge graph covering 523 verified GitHub repositories across 33 functional subdomains.
+
+## How AI Agents Should Query This Repository
+
+1. **Fast CLI Graph Query (recommended when shell execution is available, <50ms, zero dependencies):**
+   - Search by task/capability & callable interface: `python3 scripts/query_catalog.py --q "browser automation" --interface cli,mcp-server,agent-skill --json`
+   - Filter by subdomain / input / output modality: `python3 scripts/query_catalog.py --subdomain tts-speech-voice --output audio --exclude-archived --json`
+   - Inspect one tool + 1-hop alternatives & workflow neighbors: `python3 scripts/query_catalog.py --tool ffmpeg --json`
+   - List all subdomains, interfaces, or workflow chains: `python3 scripts/query_catalog.py --list-subdomains`
+2. **Direct Knowledge-Graph File Access (when shell execution is unavailable):**
+   - Controlled ontology & valid facets: [knowledge-graph/ontology.json](knowledge-graph/ontology.json)
+   - Compiled entity-relation graph & O(1) inverted indexes (`by_subdomain`, `by_interface`, `by_capability`, `by_input`, `by_output`): [knowledge-graph/catalog-graph.json](knowledge-graph/catalog-graph.json)
+   - Detailed setup, version floors, limitations & verifiable sources per tool: `docs/<tool_id>.md`
+
+## Callable Interface Distribution
+
+- `cli`: 299 tools
+- `mcp-server`: 74 tools
+- `agent-skill`: 134 tools
+- `python-sdk`: 158 tools
+- `js-ts-sdk`: 41 tools
+- `c-cpp-sdk`: 27 tools
+- `rust-crate`: 6 tools
+- `go-sdk`: 5 tools
+- `http-api`: 100 tools
+- `grpc-api`: 3 tools
+- `web-ui`: 137 tools
+- `desktop-app`: 97 tools
+- `mobile-app`: 18 tools
+- `ide-plugin`: 23 tools
+- `browser-extension`: 7 tools
+- `blender-addon`: 5 tools
+- `ros2-node`: 5 tools
+- `docker-service`: 91 tools
+- `dataset-corpus`: 13 tools
+- `documentation-book`: 16 tools
+
+## Multi-Stage AI Workflow Chains
+
+- **script-to-narrated-video** (Script & brief -> Voiceover synthesis -> Programmatic animation & video render): `agent-skills-prompts` -> `tts-speech-voice` -> `video-animation-engines`
+- **codebase-map-edit-verify** (AST & call-graph indexing -> Autonomous coding agent -> Review, testing & sandbox verification): `code-search-ast-graph` -> `coding-agents-ide` -> `code-review-testing-security`
+- **crawl-parse-index-rag-eval** (Web crawling & feed ingestion -> Document/PDF parsing -> Vector/SQL indexing -> RAG & agent evaluation): `data-crawling-ingestion` -> `documents-office-publishing` -> `databases-search-analytics` -> `rag-evaluation-safety`
+- **mcp-browser-desktop-control** (MCP bridge -> Browser DOM automation -> Desktop & mobile GUI execution): `mcp-servers-bridges` -> `browser-web-automation` -> `desktop-mobile-automation`
+- **robotics-design-perception-sim-control** (CAD/PCB & embedded firmware -> Vision & 3D point-cloud perception -> Physics simulation & ROS 2 control): `embedded-firmware-eda` -> `image-generation-vision` -> `3d-graphics-spatial` -> `robotics-simulation-control`
+- **llm-finetune-quantize-serve** (Post-training & quantization -> Local/distributed inference serving -> Agent workspace integration): `llm-training-quantization` -> `llm-inference-serving` -> `ai-chat-workspaces`
+
+## Functional Subdomains & Top Indexed Tools
+
+- **`agent-orchestration-framework`** (24 tools) — Multi-agent frameworks, agent runtimes, harnesses, and workflow engines. Top: [Hermes Agent](docs/hermes-agent.md) (`hermes-agent`), [Dify](docs/dify.md) (`dify`), [Langflow](docs/langflow.md) (`langflow`), [LangChain](docs/langchain.md) (`langchain`), [Paperclip](docs/paperclip.md) (`paperclip`)
+- **`agent-memory-context`** (12 tools) — Cross-session agent memory, context compression, trace recall, and knowledge bases. Top: [Claude-Mem](docs/claude-mem.md) (`claude-mem`), [Hindsight](docs/hindsight.md) (`hindsight`), [Mem0](docs/mem0.md) (`mem0`), [OpenViking](docs/openviking.md) (`openviking`), [Context Mode](docs/context-mode.md) (`context-mode`)
+- **`agent-skills-prompts`** (30 tools) — Reusable coding-agent skills, role instructions, prompt packs, and domain playbooks. Top: [Skills For Real Engineers](docs/skills.md) (`skills`), [Superpowers](docs/superpowers.md) (`superpowers`), [ECC](docs/ecc.md) (`ecc`), [Agency Agents](docs/agency-agents.md) (`agency-agents`), [Spec Kit](docs/spec-kit.md) (`spec-kit`)
+- **`mcp-servers-bridges`** (7 tools) — Model Context Protocol servers, gateways, and tool bridges for AI agents. Top: [MCP Reference Servers](docs/servers.md) (`servers`), [GitHub MCP Server](docs/github-mcp-server.md) (`github-mcp-server`), [FastMCP (Python)](docs/fastmcp.md) (`fastmcp`), [Codex ChatGPT Web Bridge](docs/codex-chatgpt-web.md) (`codex-chatgpt-web`), [FastAPI-MCP](docs/fastapi-mcp.md) (`fastapi-mcp`)
+- **`llm-inference-serving`** (28 tools) — Local and distributed LLM/VLM inference engines, gateways, and API routers. Top: [Ollama](docs/ollama.md) (`ollama`), [llama.cpp](docs/llama-cpp.md) (`llama-cpp`), [vLLM](docs/vllm.md) (`vllm`), [Strata](docs/strata.md) (`strata`), [FreeLLM API](docs/freellmapi.md) (`freellmapi`)
+- **`llm-training-quantization`** (15 tools) — Fine-tuning, post-training, RLHF, quantization, and GPU optimization libraries. Top: [Transformers](docs/transformers.md) (`transformers`), [PyTorch](docs/pytorch.md) (`pytorch`), [Unsloth](docs/unsloth.md) (`unsloth`), [LlamaFactory](docs/llamafactory.md) (`llamafactory`), [MiniMind](docs/minimind.md) (`minimind`)
+- **`rag-evaluation-safety`** (12 tools) — RAG pipelines, retrieval evaluation, guardrails, benchmarks, and model inspection. Top: [RAGFlow](docs/ragflow.md) (`ragflow`), [LlamaIndex Framework](docs/llama-index.md) (`llama-index`), [LightRAG](docs/lightrag.md) (`lightrag`), [WeKnora](docs/weknora.md) (`weknora`), [Promptfoo](docs/promptfoo.md) (`promptfoo`)
+- **`ai-chat-workspaces`** (29 tools) — Desktop, web, and IM bot workspaces connecting models, tools, and channels. Top: [Open WebUI](docs/open-webui.md) (`open-webui`), [LobeHub](docs/lobehub.md) (`lobehub`), [DeepTutor](docs/deeptutor.md) (`deeptutor`), [Cherry Studio](docs/cherry-studio.md) (`cherry-studio`), [LibreChat](docs/librechat.md) (`librechat`)
+- **`coding-agents-ide`** (21 tools) — Autonomous coding agents, terminal coding harnesses, and AI IDE/worktree orchestrators. Top: [OpenCode](docs/opencode.md) (`opencode`), [Ponytail](docs/ponytail.md) (`ponytail`), [Codex CLI](docs/codex.md) (`codex`), [Pi](docs/pi.md) (`pi`), [Orca](docs/orca.md) (`orca`)
+- **`code-search-ast-graph`** (4 tools) — Codebase indexing, AST/call-graph analysis, repo mapping, and semantic code search. Top: [Graphify](docs/graphify.md) (`graphify`), [code-review-graph](docs/code-review-graph.md) (`code-review-graph`), [Serena](docs/serena.md) (`serena`), [Code-Graph-RAG](docs/code-graph-rag.md) (`code-graph-rag`)
+- **`code-review-testing-security`** (17 tools) — Automated code review, bug hunting, fuzzing, pentesting, and QA verification. Top: [Ghidra](docs/ghidra.md) (`ghidra`), [Security Audit Skill](docs/security-audit-skill.md) (`security-audit-skill`), [Shannon](docs/shannon.md) (`shannon`), [Open Code Review](docs/open-code-review.md) (`open-code-review`), [JADX](docs/jadx.md) (`jadx`)
+- **`ui-frontend-design`** (21 tools) — UI/UX design systems, component libraries, website cloning, and frontend generation. Top: [Flutter](docs/flutter.md) (`flutter`), [UI UX Pro Max](docs/ui-ux-pro-max-skill.md) (`ui-ux-pro-max-skill`), [Awesome DESIGN.md](docs/awesome-design-md.md) (`awesome-design-md`), [Taste Skill](docs/taste-skill.md) (`taste-skill`), [OpenDesign](docs/open-design.md) (`open-design`)
+- **`api-sdk-protocols`** (16 tools) — API reverse engineering, protocol tooling, compilers, and general software SDKs. Top: [Public APIs](docs/public-apis.md) (`public-apis`), [REA](docs/rea.md) (`rea`), [AnyPS5](docs/anyps5.md) (`anyps5`), [Craft Anything](docs/craft-anything.md) (`craft-anything`), [Guidance](docs/guidance.md) (`guidance`)
+- **`embedded-firmware-eda`** (6 tools) — Embedded RTOS, microcontroller toolchains, schematic capture, and PCB EDA. Top: [XiaoZhi ESP32](docs/xiaozhi-esp32.md) (`xiaozhi-esp32`), [ESP-IDF](docs/esp-idf.md) (`esp-idf`), [Zephyr](docs/zephyr.md) (`zephyr`), [PlatformIO Core](docs/platformio-core.md) (`platformio-core`), [ODrive](docs/odrive.md) (`odrive`)
+- **`robotics-simulation-control`** (10 tools) — Robotics middleware (ROS 2), physics simulators, motion planning, and embodied AI. Top: [Genesis World](docs/genesis.md) (`genesis`), [LeRobot](docs/lerobot.md) (`lerobot`), [MuJoCo](docs/mujoco.md) (`mujoco`), [PX4 Autopilot](docs/px4-autopilot.md) (`px4-autopilot`), [Isaac Lab](docs/isaac-lab.md) (`isaac-lab`)
+- **`tts-speech-voice`** (19 tools) — Text-to-speech synthesis, voice cloning, forced alignment, and speech-to-speech. Top: [VoiceStudio](docs/voicestudio.md) (`voicestudio`), [GPT-SoVITS](docs/gpt-sovits.md) (`gpt-sovits`), [VoxCPM](docs/voxcpm.md) (`voxcpm`), [Fish Speech](docs/fish-speech.md) (`fish-speech`), [IndexTTS](docs/index-tts.md) (`index-tts`)
+- **`asr-audio-music`** (13 tools) — Speech recognition, speaker diarization, sound effects, and music generation. Top: [Whisper](docs/whisper.md) (`whisper`), [Handy](docs/handy.md) (`handy`), [faster-whisper](docs/faster-whisper.md) (`faster-whisper`), [WhisperX](docs/whisperx.md) (`whisperx`), [FunASR](docs/funasr.md) (`funasr`)
+- **`video-animation-engines`** (45 tools) — Programmatic video rendering, motion graphics, timeline editing, and Manim/HTML5 engines. Top: [MoneyPrinterTurbo](docs/moneyprinterturbo.md) (`moneyprinterturbo`), [ManimGL (3b1b/manim)](docs/manimgl.md) (`manimgl`), [Hyperframes](docs/hyperframes.md) (`hyperframes`), [Anime.js](docs/anime.md) (`anime`), [Remotion](docs/remotion.md) (`remotion`)
+- **`image-generation-vision`** (23 tools) — Image generation, upscaling, OCR, computer vision, and visual editing. Top: [ComfyUI](docs/comfyui.md) (`comfyui`), [Immich](docs/immich.md) (`immich`), [Deep-Live-Cam](docs/deep-live-cam.md) (`deep-live-cam`), [PaddleOCR](docs/paddleocr.md) (`paddleocr`), [OpenCV](docs/opencv.md) (`opencv`)
+- **`3d-graphics-spatial`** (32 tools) — 3D reconstruction, meshes, point clouds, Blender addons, shaders, and game worlds. Top: [Three.js](docs/three-js.md) (`three-js`), [God's Eye View](docs/gods-eye-view.md) (`gods-eye-view`), [FreeCAD](docs/freecad.md) (`freecad`), [React Three Fiber](docs/react-three-fiber.md) (`react-three-fiber`), [MCP for Blender](docs/mcp-for-blender.md) (`mcp-for-blender`)
+- **`documents-office-publishing`** (24 tools) — Markdown/PDF/Office conversion, slides/decks, note-taking, and academic writing. Top: [Anthropic Skills](docs/anthropic-skills.md) (`anthropic-skills`), [MarkItDown](docs/markitdown.md) (`markitdown`), [MinerU](docs/mineru.md) (`mineru`), [PPT Master](docs/ppt-master.md) (`ppt-master`), [Docling](docs/docling.md) (`docling`)
+- **`diagrams-visualization`** (5 tools) — Architecture diagrams, charts, mindmaps, and technical visualization. Top: [Excalidraw](docs/excalidraw.md) (`excalidraw`), [Archify](docs/archify.md) (`archify`), [Diagram Design](docs/diagram-design.md) (`diagram-design`), [Anatomy](docs/anatomy.md) (`anatomy`), [Stack Diagram](docs/stack-diagram.md) (`stack-diagram`)
+- **`personal-productivity-utilities`** (21 tools) — Everyday desktop utilities, knowledge organization, and personal planning tools. Top: [HowToCook](docs/howtocook.md) (`howtocook`), [HowToLiveBetter](docs/howtolivebetter.md) (`howtolivebetter`), [Chinese Independent Developer Directory](docs/chinese-independent-developer.md) (`chinese-independent-developer`), [HowToLiveLonger](docs/howtolivelonger.md) (`howtolivelonger`), [Anki Desktop](docs/anki.md) (`anki`)
+- **`browser-web-automation`** (11 tools) — Headless browsers, logged-in browser control, and web scraping for AI agents. Top: [Browser Use](docs/browser-use.md) (`browser-use`), [Chrome DevTools MCP](docs/chrome-devtools-mcp.md) (`chrome-devtools-mcp`), [agent-browser](docs/agent-browser.md) (`agent-browser`), [Lightpanda Browser](docs/lightpanda.md) (`lightpanda`), [Playwright MCP](docs/playwright-mcp.md) (`playwright-mcp`)
+- **`desktop-mobile-automation`** (12 tools) — OS computer-use, desktop/mobile GUI automation, and sandboxed device control. Top: [CleanYourTV](docs/cleanyourtv.md) (`cleanyourtv`), [Cua (MIT Desktop Automation Components)](docs/cua-mit-components.md) (`cua-mit-components`), [agent-desktop](docs/agent-desktop.md) (`agent-desktop`), [Freefall](docs/freefall.md) (`freefall`), [vphone-cli](docs/vphone-cli.md) (`vphone-cli`)
+- **`workflow-scheduling-iot`** (3 tools) — Task scheduling, webhook automation, smart-home/hardware control. Top: [n8n](docs/n8n.md) (`n8n`), [Activepieces](docs/activepieces.md) (`activepieces`), [Agent Autoloop](docs/agent-autoloop.md) (`agent-autoloop`)
+- **`devops-containers-infra`** (11 tools) — Server panels, container orchestration, deployment, networking, and proxies. Top: [Clash Verge Rev](docs/clash-verge-rev.md) (`clash-verge-rev`), [Omarchy](docs/omarchy.md) (`omarchy`), [1Panel](docs/1panel.md) (`1panel`), [JumpServer](docs/jumpserver.md) (`jumpserver`), [OpenShell](docs/openshell.md) (`openshell`)
+- **`observability-storage-systems`** (8 tools) — System/agent monitoring, distributed filesystems, and reliability operations. Top: [Netdata Agent](docs/netdata.md) (`netdata`), [Langfuse](docs/langfuse.md) (`langfuse`), [OpenSRE](docs/opensre.md) (`opensre`), [Arize Phoenix](docs/phoenix.md) (`phoenix`), [3FS (Fire-Flyer File System)](docs/3fs.md) (`3fs`)
+- **`data-crawling-ingestion`** (14 tools) — Web crawling, feed aggregation, dataset pipelines, and document extraction. Top: [Firecrawl](docs/firecrawl.md) (`firecrawl`), [Agent Reach](docs/agent-reach.md) (`agent-reach`), [World Monitor](docs/worldmonitor.md) (`worldmonitor`), [Crawl4AI](docs/crawl4ai.md) (`crawl4ai`), [Last30Days Skill](docs/last30days-skill.md) (`last30days-skill`)
+- **`databases-search-analytics`** (10 tools) — Analytical SQL/vector/search engines, data catalogs, and BI querying. Top: [Elasticsearch](docs/elasticsearch.md) (`elasticsearch`), [Milvus](docs/milvus.md) (`milvus`), [Faiss](docs/faiss.md) (`faiss`), [Qdrant](docs/qdrant.md) (`qdrant`), [TimesFM](docs/timesfm.md) (`timesfm`)
+- **`finance-quant-research`** (8 tools) — Financial market data, backtesting, multi-agent equity/crypto research. Top: [TradingAgents](docs/tradingagents.md) (`tradingagents`), [Kronos](docs/kronos.md) (`kronos`), [Vibe-Trading](docs/vibe-trading.md) (`vibe-trading`), [Claude for Financial Services](docs/financial-services.md) (`financial-services`), [TradingAgents-CN](docs/tradingagents-cn.md) (`tradingagents-cn`)
+- **`terminal-shell-cli`** (3 tools) — Terminal emulators, shell environments, and general command-line utilities. Top: [Ghostty](docs/ghostty.md) (`ghostty`), [CLI-Anything](docs/cli-anything.md) (`cli-anything`), [ipatool](docs/ipatool.md) (`ipatool`)
+- **`ai-books-courses-atlases`** (9 tools) — Interactive textbooks, engineering courses, benchmarks, and technical atlases. Top: [AI Engineering from Scratch](docs/ai-engineering-from-scratch.md) (`ai-engineering-from-scratch`), [Up](docs/up.md) (`up`), [AI Agent Engineering Book](docs/ai-agent-book.md) (`ai-agent-book`), [micrograd](docs/micrograd.md) (`micrograd`), [cn-math-taxonomy](docs/cn-math-taxonomy.md) (`cn-math-taxonomy`)

@@ -73,8 +73,8 @@ The project appears in the account's [author-published article dated 2026-11-16]
     "repo_node_id": "R_kgDOVp0Log",
     "category": "productivity",
     "summary": {
-      "zh-CN": "在本机记录会议语音、生成转写和纪要，并从历史会议中回答问题、附上出处。",
-      "en": "Records meetings locally, creates transcripts and notes, and answers questions across meetings with source references."
+      "zh-CN": "在本机录制麦克风与系统音频的桌面会议纪要工具，离线生成转写与 Markdown 笔记，支持带出处的跨会议问答及可选本地 MCP 读取。",
+      "en": "Local desktop meeting recorder capturing mic and system audio offline to produce transcripts, Markdown notes, source-cited cross-meeting Q&A, and optional MCP read access."
     },
     "editorial": {
       "status": "reviewed",
@@ -136,6 +136,37 @@ The project appears in the account's [author-published article dated 2026-11-16]
       "article_url": "https://www.woshipm.com/ai/6494405.html",
       "published_date": "2026-11-16",
       "body_verification": "author_published_article"
+    },
+    "ai_profile": {
+      "subdomain": "personal-productivity-utilities",
+      "interfaces": [
+        "desktop-app",
+        "mcp-server"
+      ],
+      "capabilities": [
+        "local-meeting-audio-transcription",
+        "structured-meeting-note-generation",
+        "citation-grounded-meeting-qa",
+        "local-mcp-notes-access"
+      ],
+      "inputs": [
+        "audio",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "markdown",
+        "text"
+      ],
+      "platforms": [
+        "macos",
+        "apple-silicon",
+        "windows",
+        "linux"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

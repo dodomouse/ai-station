@@ -116,8 +116,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkyOTA5MDkxOTI=",
     "category": "development",
     "summary": {
-      "zh-CN": "通过可配置任务、指标和模型后端运行语言模型基准评测。",
-      "en": "Runs language-model benchmarks through configurable tasks, metrics and model backends."
+      "zh-CN": "面向本地（Hugging Face、vLLM）与 API 语言模型的 Python 基准评测框架与 CLI，支持统一任务配置、插件化指标与可复现评分。",
+      "en": "Python CLI and extensible evaluation framework for benchmarking local (Hugging Face, vLLM) and API-hosted language models across standardized tasks, filters, and metrics."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,7 +165,41 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "CLI 参考 / CLI reference",
         "url": "https://github.com/EleutherAI/lm-evaluation-harness/blob/main/docs/interface.md"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "rag-evaluation-safety",
+      "interfaces": [
+        "cli",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "llm-benchmark-evaluation",
+        "multi-backend-model-scoring",
+        "custom-task-metric-plugins",
+        "reproducible-eval-configs"
+      ],
+      "inputs": [
+        "json-yaml",
+        "model-weights",
+        "text"
+      ],
+      "outputs": [
+        "json-yaml",
+        "sql-tabular-data",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "EleutherAI/lm-evaluation-harness",

@@ -116,8 +116,8 @@ Reviewed against official GitHub repository documentation and API snapshot; upst
     "repo_node_id": "R_kgDOTByR6w",
     "category": "media",
     "summary": {
-      "zh-CN": "包含 10 项核心技能并索引 19 个专项包共 56+ 项开源动效技能的编程智能体工具集，附带 npx iart-motion 本地预览点选反馈工作台，覆盖动态图形、动态排版、数据可视化与讲解短片。",
-      "en": "Collection of 56+ open-source skills across 19 packs (10 core skills bundled) with a local npx iart-motion preview studio, teaching AI coding agents to produce motion graphics, kinetic typography, data visualizations, and animated explainers."
+      "zh-CN": "开源编程智能体动态图形技能集，内置 10 项带抽帧自检脚本的核心技能与 npx iart-motion 本地预览工作台，覆盖讲解短片、动态排版与数据图表动画。",
+      "en": "Open-source motion-graphics skill suite and npx iart-motion preview studio enabling coding agents to produce explainers, animated charts, and Remotion videos."
     },
     "editorial": {
       "status": "reviewed",
@@ -157,7 +157,43 @@ Reviewed against official GitHub repository documentation and API snapshot; upst
         "title": "Skill pack directory",
         "url": "https://www.iart.ai/skills"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "video-animation-engines",
+      "interfaces": [
+        "agent-skill",
+        "cli",
+        "web-ui"
+      ],
+      "capabilities": [
+        "explainer-and-launch-video-skills",
+        "kinetic-typography-chart-animation",
+        "local-video-preview-studio",
+        "contact-sheet-frame-verification"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "source-code",
+        "markdown"
+      ],
+      "outputs": [
+        "video",
+        "source-code",
+        "image"
+      ],
+      "platforms": [
+        "cross-platform",
+        "macos",
+        "linux",
+        "windows",
+        "browser"
+      ],
+      "callable_entrypoint": "npx skills add iart-ai/motion-skills",
+      "constraints": [
+        "requires-browser-runtime",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "iart-ai/motion-skills",

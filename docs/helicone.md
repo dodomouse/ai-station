@@ -116,8 +116,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOI4Othg",
     "category": "operations",
     "summary": {
-      "zh-CN": "结合模型网关、请求日志、会话分析和提示版本管理的 LLM 平台。",
-      "en": "Combines an AI gateway, request logs, session analysis and prompt versioning."
+      "zh-CN": "支持云端与 Docker 自托管的 LLM 网关与可观测平台，集成多模型路由回退、请求日志、智能体会话轨迹分析、提示词版本管理及成本延迟统计。",
+      "en": "Cloud or Docker-hosted LLM gateway and observability platform offering provider routing, fallbacks, agent session traces, prompt versioning, and cost/latency metrics."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,7 +165,35 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "自托管指南 / self-hosting guide",
         "url": "https://docs.helicone.ai/getting-started/self-deploy-docker"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "observability-storage-systems",
+      "interfaces": [
+        "http-api",
+        "web-ui",
+        "docker-service"
+      ],
+      "capabilities": [
+        "llm-gateway-routing-fallbacks",
+        "agent-session-trace-inspection",
+        "request-cost-latency-analytics",
+        "prompt-version-comparison"
+      ],
+      "inputs": [
+        "json-yaml",
+        "text"
+      ],
+      "outputs": [
+        "json-yaml",
+        "system-metrics"
+      ],
+      "platforms": [
+        "cross-platform",
+        "docker"
+      ],
+      "callable_entrypoint": null,
+      "constraints": []
+    }
   },
   "snapshot": {
     "full_name": "Helicone/helicone",

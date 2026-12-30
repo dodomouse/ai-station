@@ -116,8 +116,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOPT-eoA",
     "category": "media",
     "summary": {
-      "zh-CN": "用于文生视频、图生视频和角色动画的模型与推理代码。",
-      "en": "Models and inference code for text-to-video, image-to-video, and character animation."
+      "zh-CN": "支持单卡/多卡 PyTorch 推理及 Diffusers/ComfyUI 集成的开源视频生成模型套件，涵盖文生视频、图生视频、音频驱动与角色动作动画。",
+      "en": "PyTorch, Diffusers, and ComfyUI video-generation model suite supporting text-to-video, image-to-video (TI2V-5B), audio-driven speech-to-video, and character animation."
     },
     "editorial": {
       "status": "reviewed",
@@ -161,7 +161,39 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "GitHub 仓库元数据 / Repository metadata",
         "url": "https://api.github.com/repos/Wan-Video/Wan2.2"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "video-animation-engines",
+      "interfaces": [
+        "python-sdk",
+        "cli"
+      ],
+      "capabilities": [
+        "text-and-image-to-video",
+        "audio-driven-speech-to-video",
+        "character-motion-animation-replacement",
+        "multi-gpu-offloaded-video-inference"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "image",
+        "audio",
+        "video"
+      ],
+      "outputs": [
+        "video"
+      ],
+      "platforms": [
+        "linux",
+        "cuda-gpu",
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-gpu",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "Wan-Video/Wan2.2",

@@ -85,8 +85,8 @@ Run `ros2 launch nav2_bringup tb3_simulation_launch.py headless:=False`. Set the
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkxMzUzNjM0MDA=",
     "category": "automation",
     "summary": {
-      "zh-CN": "为 ROS 2 移动机器人规划路径，绕开障碍物并导航至目标位姿。",
-      "en": "Plans routes and guides ROS 2 mobile robots around obstacles to a target pose."
+      "zh-CN": "面向 ROS 2 移动机器人的导航框架（Navigation2），通过行为树与代价地图协同全局路径规划、局部避障控制与恢复行为。",
+      "en": "ROS 2 mobile robot navigation framework (Navigation2 / NavigateToPose) coordinating costmaps, global/local path planners, obstacle avoidance, and behavior-tree recovery."
     },
     "editorial": {
       "status": "reviewed",
@@ -130,7 +130,36 @@ Run `ros2 launch nav2_bringup tb3_simulation_launch.py headless:=False`. Set the
         "title": "NavigateToPose action",
         "url": "https://github.com/ros-navigation/navigation2/blob/jazzy/nav2_msgs/action/NavigateToPose.action"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "robotics-simulation-control",
+      "interfaces": [
+        "ros2-node",
+        "c-cpp-sdk"
+      ],
+      "capabilities": [
+        "ros2-mobile-robot-navigation",
+        "behavior-tree-task-coordination",
+        "costmap-obstacle-avoidance",
+        "global-and-local-path-planning"
+      ],
+      "inputs": [
+        "sensor-telemetry",
+        "point-cloud",
+        "json-yaml"
+      ],
+      "outputs": [
+        "sensor-telemetry"
+      ],
+      "platforms": [
+        "linux",
+        "docker"
+      ],
+      "callable_entrypoint": "ros2 launch nav2_bringup tb3_simulation_launch.py headless:=False",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "ros-navigation/navigation2",

@@ -101,8 +101,8 @@ Discovered through a third-party index of 逛逛GitHub articles. The index recor
       ]
     },
     "summary": {
-      "zh-CN": "用记忆卡片与间隔重复安排复习。",
-      "en": "Schedules flashcard reviews with spaced repetition."
+      "zh-CN": "跨平台桌面端间隔重复记忆卡片应用，支持牌组管理、多媒体卡片模板、复习评分调度、插件扩展与可选的 AnkiWeb 云同步。",
+      "en": "Cross-platform desktop flashcard application implementing spaced-repetition review scheduling, multimedia card templates, extensible add-ons, and optional AnkiWeb sync."
     },
     "use_cases": {
       "zh-CN": [
@@ -184,6 +184,36 @@ Discovered through a third-party index of 逛逛GitHub articles. The index recor
         "en": "Provides card editing, review scheduling and extension implementation with ongoing security maintenance."
       },
       "low_star": false
+    },
+    "ai_profile": {
+      "subdomain": "personal-productivity-utilities",
+      "interfaces": [
+        "desktop-app"
+      ],
+      "capabilities": [
+        "spaced-repetition-review-scheduling",
+        "multimedia-flashcard-templating",
+        "deck-import-export-management",
+        "desktop-addon-extensibility"
+      ],
+      "inputs": [
+        "text",
+        "image",
+        "audio"
+      ],
+      "outputs": [
+        "sql-tabular-data",
+        "html-css"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

@@ -114,8 +114,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOH1Ppow",
     "category": "media",
     "summary": {
-      "zh-CN": "面向图像创作的本地 AI 应用，结合画布编辑、节点工作流和模型管理。",
-      "en": "A local AI application for image creation, combining canvas editing, node workflows, and model management."
+      "zh-CN": "支持 Windows、macOS 与 Linux 的本地 AI 图像创作工作台，融合局部重绘/扩图统一画布、可视化节点工作流、图像放大与模型管理。",
+      "en": "Local AI image studio for Windows, macOS, and Linux combining an inpainting/outpainting canvas, composable node workflows, upscaling, and diffusion model management."
     },
     "editorial": {
       "status": "reviewed",
@@ -159,7 +159,42 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "官方安装指南 / Official installation guide",
         "url": "https://invoke.ai/start-here/installation/"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "image-generation-vision",
+      "interfaces": [
+        "desktop-app",
+        "web-ui"
+      ],
+      "capabilities": [
+        "unified-canvas-inpainting-outpainting",
+        "node-based-image-workflows",
+        "local-diffusion-model-management",
+        "image-upscaling-and-object-selection",
+        "generation-parameter-gallery"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "image",
+        "model-weights"
+      ],
+      "outputs": [
+        "image",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "windows",
+        "macos",
+        "linux",
+        "cuda-gpu",
+        "apple-silicon"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "invoke-ai/InvokeAI",

@@ -60,8 +60,8 @@ Discovery uses a third-party WeChat article index; the original article body was
     "repo_node_id": "R_kgDORXS4VA",
     "category": "ai",
     "summary": {
-      "zh-CN": "为 Agent 提供网页与社交平台的搜索、阅读和内容获取能力，整合视频、论坛及多个中文平台渠道。",
-      "en": "Gives agents search and reading tools across websites, video platforms, forums and several Chinese services."
+      "zh-CN": "通过 uv 安装的命令行搜索与阅读工具集，支持导入本地浏览器会话，为命令行 Agent 提供网页、视频、论坛及多个中文平台的内容获取能力。",
+      "en": "CLI search and content-extraction toolset installed via uv that equips command-line agents to read webpages, video platforms, forums, and Chinese social media."
     },
     "editorial": {
       "status": "reviewed",
@@ -139,6 +139,37 @@ Discovery uses a third-party WeChat article index; the original article body was
         "https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/README.md",
         "https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.1",
         "https://github.com/Panniantong/Agent-Reach/blob/c70ae6da5d39bc90e09ad2ae0575ccc89f31e284/LICENSE"
+      ]
+    },
+    "ai_profile": {
+      "subdomain": "data-crawling-ingestion",
+      "interfaces": [
+        "cli",
+        "agent-skill"
+      ],
+      "capabilities": [
+        "multi-platform-web-search",
+        "social-and-forum-content-extraction",
+        "browser-session-cookie-import",
+        "video-platform-metadata-reading"
+      ],
+      "inputs": [
+        "url-webpage",
+        "text"
+      ],
+      "outputs": [
+        "markdown",
+        "text",
+        "json-yaml"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "online-service-dependent"
       ]
     }
   },

@@ -90,8 +90,8 @@ This review covers documentation and implementation evidence. The upstream proje
     "repo_node_id": "R_kgDOHWhUTA",
     "category": "development",
     "summary": {
-      "zh-CN": "用于 TypeScript 应用的组件、服务依赖和生命周期管理框架。",
-      "en": "A TypeScript framework for components, service dependencies and lifecycle management."
+      "zh-CN": "面向 TypeScript 应用的模块化插件架构与服务依赖注入框架，按上下文组合组件并管理生命周期，配套提供计时器、动态加载器与热重载模块。",
+      "en": "Modular TypeScript plugin-architecture and dependency-injection framework managing context-scoped service composition, lifecycle hooks, timers, module loaders, and hot reload."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,6 +165,31 @@ This review covers documentation and implementation evidence. The upstream proje
       "content_review_url": null,
       "content_review_kind": "secondary article index only",
       "wechat_direct_body_read": false
+    },
+    "ai_profile": {
+      "subdomain": "api-sdk-protocols",
+      "interfaces": [
+        "js-ts-sdk"
+      ],
+      "capabilities": [
+        "context-scoped-dependency-injection",
+        "plugin-lifecycle-and-event-dispatch",
+        "dynamic-module-loader-and-hot-reload"
+      ],
+      "inputs": [
+        "source-code"
+      ],
+      "outputs": [
+        "source-code"
+      ],
+      "platforms": [
+        "cross-platform",
+        "browser"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

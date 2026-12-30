@@ -114,8 +114,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOJv0ecQ",
     "category": "ai",
     "summary": {
-      "zh-CN": "用于语言模型和视觉语言模型压缩、推理及服务部署的工具集。",
-      "en": "A toolkit for compressing, running, and serving language and vision-language models."
+      "zh-CN": "面向语言模型与视觉语言模型的 Python 压缩与推理部署工具集，提供 TurboMind/PyTorch 双引擎、权重与 KV 量化及连续批处理服务。",
+      "en": "Python LLM/VLM inference and serving toolkit featuring TurboMind and PyTorch engines, weight/KV-cache quantization, continuous batching, and multi-GPU deployment."
     },
     "editorial": {
       "status": "reviewed",
@@ -159,7 +159,39 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "Supported models",
         "url": "https://github.com/InternLM/lmdeploy/blob/main/docs/en/supported_models/supported_models.md"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "llm-inference-serving",
+      "interfaces": [
+        "cli",
+        "python-sdk",
+        "http-api"
+      ],
+      "capabilities": [
+        "llm-vlm-inference-serving",
+        "turbomind-continuous-batching",
+        "weight-kv-cache-quantization",
+        "multi-gpu-model-deployment"
+      ],
+      "inputs": [
+        "model-weights",
+        "natural-language-prompt",
+        "image"
+      ],
+      "outputs": [
+        "text",
+        "json-yaml"
+      ],
+      "platforms": [
+        "linux",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-gpu",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "InternLM/lmdeploy",

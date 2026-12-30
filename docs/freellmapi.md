@@ -60,8 +60,8 @@ Discovery uses a third-party WeChat article index; the original article body was
     "repo_node_id": "R_kgDOSIqPOQ",
     "category": "ai",
     "summary": {
-      "zh-CN": "把用户自己的多个模型提供商账号接到本地网关，提供兼容 OpenAI 的接口、路由、失败切换和额度跟踪。",
-      "en": "Combines the user's own model-provider accounts behind a local gateway with OpenAI-compatible endpoints, routing, failover and quota tracking."
+      "zh-CN": "基于 Node.js 与 Docker 的本地大模型网关，聚合个人多平台模型账号并提供 OpenAI 兼容接口、自动路由、故障切换与额度跟踪。",
+      "en": "Local Node.js and Docker LLM gateway that pools personal model-provider accounts behind OpenAI-compatible HTTP endpoints with routing, failover, and quota tracking."
     },
     "editorial": {
       "status": "reviewed",
@@ -159,6 +159,38 @@ Discovery uses a third-party WeChat article index; the original article body was
         "https://raw.githubusercontent.com/tashfeenahmed/freellmapi/main/README.md",
         "https://github.com/tashfeenahmed/freellmapi/releases/tag/v0.16.31",
         "https://github.com/tashfeenahmed/freellmapi/blob/fd327a57bc4157b22d483007b522c2152c54ae9a/LICENSE"
+      ]
+    },
+    "ai_profile": {
+      "subdomain": "llm-inference-serving",
+      "interfaces": [
+        "http-api",
+        "docker-service",
+        "cli"
+      ],
+      "capabilities": [
+        "openai-compatible-api-gateway",
+        "multi-account-model-routing",
+        "automatic-provider-failover",
+        "quota-usage-tracking"
+      ],
+      "inputs": [
+        "text",
+        "json-yaml",
+        "image"
+      ],
+      "outputs": [
+        "text",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "docker"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key",
+        "online-service-dependent"
       ]
     }
   },

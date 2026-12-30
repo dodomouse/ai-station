@@ -1,4 +1,4 @@
-# 15 种动态设计风格
+# MG Styles 15
 
 [English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
@@ -77,8 +77,6 @@ GitHub：[Vincentwei1021/mg-styles-15](https://github.com/Vincentwei1021/mg-styl
 - [仓库元数据](https://api.github.com/repos/Vincentwei1021/mg-styles-15)，仓库 ID：`1401461555`。
 - 本次读取的 README Git blob SHA：`93806b4ecab984fa6e46a272d82313d96ce5a5af`。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/044_Vincentwei1021-mg-styles-15.md`。
-
 ## English
 
 Fifteen short motion-design examples with style prompts, source code and audio tooling.
@@ -125,7 +123,7 @@ GitHub metadata was fetched at 2026-11-15T10:48:21.042Z. [Shared metadata](#revi
   "metadata": {
     "schema_version": 1,
     "id": "mg-styles-15",
-    "name": "15 种动态设计风格",
+    "name": "MG Styles 15",
     "repository": "Vincentwei1021/mg-styles-15",
     "repo_node_id": "R_kgDOU4ibMw",
     "category": "media",
@@ -147,8 +145,8 @@ GitHub metadata was fetched at 2026-11-15T10:48:21.042Z. [Shared metadata](#revi
       ]
     },
     "summary": {
-      "zh-CN": "15 支 10 秒动态设计示例，逐项公开风格说明、完整提示词与源码。",
-      "en": "Fifteen short motion-design examples with style prompts, source code and audio tooling."
+      "zh-CN": "15 支 10 秒程序化动态设计样片集，公开提示词、SVG/Three.js/Blender 源码、Python 声音脚本与 FFmpeg 流程。",
+      "en": "Reference suite of 15 ten-second motion-graphics films with prompts, SVG/Canvas/WebGL/Three.js/Blender visual code, Python audio scripts, and FFmpeg pipelines."
     },
     "use_cases": {
       "zh-CN": [
@@ -230,6 +228,41 @@ GitHub metadata was fetched at 2026-11-15T10:48:21.042Z. [Shared metadata](#revi
       "pending_reasons": [],
       "english_scope": "editorial_digest",
       "source_card_preserved": true
+    },
+    "ai_profile": {
+      "subdomain": "video-animation-engines",
+      "interfaces": [
+        "cli",
+        "dataset-corpus"
+      ],
+      "capabilities": [
+        "motion-graphics-style-prompts",
+        "svg-webgl-threejs-animation",
+        "procedural-python-audio",
+        "headless-browser-ffmpeg-rendering"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "source-code",
+        "html-css"
+      ],
+      "outputs": [
+        "video",
+        "audio",
+        "html-css"
+      ],
+      "platforms": [
+        "cross-platform",
+        "browser",
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-browser-runtime",
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

@@ -59,8 +59,8 @@ Discovery uses a third-party WeChat article index; the original article body was
     "repo_node_id": "R_kgDOU_IMGw",
     "category": "media",
     "summary": {
-      "zh-CN": "可嵌入网页的 TypeScript ASCII 动画组件，支持 React、Next.js、Astro、Web Components 和普通 HTML，也可生成 SVG。",
-      "en": "A TypeScript ASCII-animation library for React, Next.js, Astro, Web Components and plain HTML, with SVG output."
+      "zh-CN": "可嵌入网页的 TypeScript ASCII 动画组件库，支持 React、Next.js、Astro、Web Components 与 HTML，并可导出 SVG 动画。",
+      "en": "Embeddable TypeScript ASCII animation library supporting React, Next.js, Astro, Web Components, and plain HTML with loop controls and standalone SVG animation export."
     },
     "editorial": {
       "status": "reviewed",
@@ -132,6 +132,34 @@ Discovery uses a third-party WeChat article index; the original article body was
         "https://raw.githubusercontent.com/bas3line/ascii/main/README.md",
         "https://github.com/bas3line/ascii/commit/8c6eefbb55b0944f999358e2adf81178f763da87",
         "https://github.com/bas3line/ascii/blob/9ba5ab14a1946dc1ab875d5c456203079854bdcf/LICENSE"
+      ]
+    },
+    "ai_profile": {
+      "subdomain": "video-animation-engines",
+      "interfaces": [
+        "js-ts-sdk"
+      ],
+      "capabilities": [
+        "ascii-art-web-animation",
+        "react-astro-web-component-embedding",
+        "animated-svg-export"
+      ],
+      "inputs": [
+        "text",
+        "source-code"
+      ],
+      "outputs": [
+        "html-css",
+        "svg-diagram"
+      ],
+      "platforms": [
+        "browser",
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-browser-runtime",
+        "local-offline-capable"
       ]
     }
   },

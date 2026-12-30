@@ -134,8 +134,8 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
     "repo_node_id": "MDEwOlJlcG9zaXRvcnk1MDc3NzU=",
     "category": "data",
     "summary": {
-      "zh-CN": "分布式搜索与分析引擎及向量数据库，为 RAG 和向量检索等 AI 任务提供检索后端。",
-      "en": "A distributed search and analytics engine and vector database that serves as a retrieval backend for RAG and vector search."
+      "zh-CN": "分布式搜索分析引擎与向量数据库，提供 REST API 与 Docker 本地部署，支持全文检索、向量相似度查询、日志指标分析及 RAG 检索后端。",
+      "en": "Distributed search, analytics, and vector database engine with REST APIs and Docker deployment for full-text search, vector similarity, observability, and RAG."
     },
     "editorial": {
       "status": "reviewed",
@@ -175,7 +175,43 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
         "title": "GitHub Trending daily",
         "url": "https://github.com/trending?since=daily"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "databases-search-analytics",
+      "interfaces": [
+        "http-api",
+        "docker-service",
+        "cli"
+      ],
+      "capabilities": [
+        "vector-similarity-search",
+        "full-text-search",
+        "rag-retrieval-backend",
+        "bulk-ndjson-ingestion",
+        "log-metrics-analytics"
+      ],
+      "inputs": [
+        "json-yaml",
+        "text",
+        "vector-embedding"
+      ],
+      "outputs": [
+        "json-yaml",
+        "sql-tabular-data"
+      ],
+      "platforms": [
+        "cross-platform",
+        "docker",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": "curl -fsSL https://elastic.co/start-local | sh",
+      "constraints": [
+        "source-available-components",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "elastic/elasticsearch",

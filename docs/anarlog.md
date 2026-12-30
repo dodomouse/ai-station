@@ -165,7 +165,41 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
         "title": "GitHub Trending daily",
         "url": "https://github.com/trending?since=daily"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "documents-office-publishing",
+      "interfaces": [
+        "desktop-app",
+        "cli",
+        "mcp-server"
+      ],
+      "capabilities": [
+        "bot-free-device-audio-capture",
+        "on-device-speech-transcription",
+        "local-sqlite-meeting-notebook",
+        "mcp-meeting-search-and-retrieval",
+        "markdown-meeting-note-export"
+      ],
+      "inputs": [
+        "audio",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "markdown",
+        "text",
+        "sql-tabular-data"
+      ],
+      "platforms": [
+        "macos",
+        "apple-silicon",
+        "linux",
+        "windows"
+      ],
+      "callable_entrypoint": "anarlog mcp",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "fastrepl/anarlog",

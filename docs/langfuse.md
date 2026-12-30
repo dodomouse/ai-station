@@ -118,8 +118,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOJku7Qg",
     "category": "operations",
     "summary": {
-      "zh-CN": "汇集模型调用、智能体轨迹、提示版本和评测结果的 AI 工程平台。",
-      "en": "Collects model calls, agent traces, prompt versions and evaluation results in an AI engineering platform."
+      "zh-CN": "支持 Docker 与 Helm 自托管的 AI 可观测平台，基于 OpenTelemetry 追踪智能体调用，并集成提示版本管理、数据集评测与成本监测。",
+      "en": "Open-source AI observability platform (Docker Compose or Helm) for OpenTelemetry LLM and agent tracing, prompt versioning, dataset evaluation scorers, and cost tracking."
     },
     "editorial": {
       "status": "reviewed",
@@ -171,7 +171,38 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "评测指南 / evaluation guide",
         "url": "https://langfuse.com/docs/evaluation/overview"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "observability-storage-systems",
+      "interfaces": [
+        "web-ui",
+        "http-api",
+        "docker-service"
+      ],
+      "capabilities": [
+        "opentelemetry-llm-agent-tracing",
+        "prompt-and-skill-versioning",
+        "dataset-experiment-evaluation",
+        "cost-and-latency-monitoring"
+      ],
+      "inputs": [
+        "json-yaml",
+        "text"
+      ],
+      "outputs": [
+        "json-yaml",
+        "system-metrics"
+      ],
+      "platforms": [
+        "cross-platform",
+        "docker",
+        "linux"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "langfuse/langfuse",

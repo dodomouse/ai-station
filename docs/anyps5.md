@@ -91,8 +91,8 @@ This review covers documentation and implementation evidence. The upstream proje
     "repo_node_id": "R_kgDOTs_xqg",
     "category": "development",
     "summary": {
-      "zh-CN": "研究把控制台可执行文件重链接到桌面平台的兼容性工具。",
-      "en": "A compatibility project for relinking console executables to desktop platforms."
+      "zh-CN": "实验性主机可执行文件桌面兼容重链接工具，提供二进制重链接器、系统库替代实现、着色器转换及按游戏/接口统计的兼容性清单。",
+      "en": "Experimental console-to-desktop binary compatibility toolkit providing executable relinking, system-library reimplementations, shader translation, and game compatibility tables."
     },
     "editorial": {
       "status": "reviewed",
@@ -177,6 +177,34 @@ This review covers documentation and implementation evidence. The upstream proje
       "content_review_url": "https://www.woshipm.com/ai/6482138.html",
       "content_review_kind": "author-attributed public article",
       "wechat_direct_body_read": false
+    },
+    "ai_profile": {
+      "subdomain": "api-sdk-protocols",
+      "interfaces": [
+        "cli"
+      ],
+      "capabilities": [
+        "console-executable-relinking",
+        "system-library-compatibility-shims",
+        "shader-binary-translation",
+        "interface-compatibility-tracking"
+      ],
+      "inputs": [
+        "firmware-binary"
+      ],
+      "outputs": [
+        "firmware-binary",
+        "json-yaml"
+      ],
+      "platforms": [
+        "linux",
+        "windows",
+        "macos"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

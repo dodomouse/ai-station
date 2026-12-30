@@ -1,4 +1,4 @@
-# 知了 Cicada
+# Cicada
 
 [English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
@@ -98,13 +98,13 @@ Discovery source: [the author-attributed five-project article](https://www.woshi
   "metadata": {
     "schema_version": 1,
     "id": "cicada",
-    "name": "知了 Cicada",
+    "name": "Cicada",
     "repository": "wquguru/cicada",
     "repo_node_id": "R_kgDOVeveRQ",
     "category": "productivity",
     "summary": {
-      "zh-CN": "为会议和直播提供双语字幕、同声传译与会议纪要。直接读取系统声音，支持转写搜索和记录导出。",
-      "en": "Live bilingual captions, interpreting and meeting notes for calls and streams, with transcript search and exports."
+      "zh-CN": "支持 macOS/Windows/Linux/Android 的会议与直播辅助应用（知了 Cicada），直接采集系统声音生成实时双语字幕、通话同声传译、可检索转写与纪要导出。",
+      "en": "Cross-platform desktop and Android app capturing system audio for live bilingual captions, in-call speech-to-speech interpreting, searchable transcripts, and meeting-note exports."
     },
     "editorial": {
       "status": "reviewed",
@@ -174,6 +174,45 @@ Discovery source: [the author-attributed five-project article](https://www.woshi
       "zh-CN": "为会议和直播提供双语字幕、同声传译与会议纪要。直接读取系统声音，支持转写搜索和记录导出。 官方说明、使用入口和实现差异可复核。",
       "en": "Live bilingual captions, interpreting and meeting notes for calls and streams, with transcript search and exports. Official documentation, usage entry points and implementation changes are inspectable.",
       "verification_level": "docs"
+    },
+    "aliases": {
+      "zh-CN": [
+        "知了 Cicada"
+      ],
+      "en": []
+    },
+    "ai_profile": {
+      "subdomain": "asr-audio-music",
+      "interfaces": [
+        "desktop-app",
+        "mobile-app"
+      ],
+      "capabilities": [
+        "system-audio-live-bilingual-captioning",
+        "in-call-speech-to-speech-interpreting",
+        "meeting-summary-and-action-item-extraction",
+        "transcript-search-and-subtitle-export"
+      ],
+      "inputs": [
+        "audio"
+      ],
+      "outputs": [
+        "subtitle-srt",
+        "markdown",
+        "audio",
+        "text"
+      ],
+      "platforms": [
+        "macos",
+        "apple-silicon",
+        "windows",
+        "linux",
+        "android"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

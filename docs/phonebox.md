@@ -96,8 +96,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDOVmZZOQ",
     "category": "automation",
     "summary": {
-      "zh-CN": "把 Android 手机用作电脑的桌面面板和触控控制台，提供系统指标、AI 编程会话、配额及可选权限响应模块。",
-      "en": "Turns an Android phone into a desktop panel and touch console for a computer, with system metrics, AI coding sessions, quotas and optional permission responses."
+      "zh-CN": "搭配电脑端与 Android 手机的桌面触控副屏工具，支持实时查看系统指标、Claude Code/Codex 会话状态与配额、自定义宏面板及手机端权限审批。",
+      "en": "Desktop host and Android touch-console app displaying PC metrics, local Claude Code/Codex session status and quotas, shortcut decks, and mobile permission approvals."
     },
     "editorial": {
       "status": "reviewed",
@@ -188,6 +188,39 @@ This review checked official documentation, license text and maintenance changes
       "submitted_date": "2026-11-17",
       "source_url": "https://github.com/ersinkoc/phonebox",
       "repository_url": "https://github.com/ersinkoc/phonebox"
+    },
+    "ai_profile": {
+      "subdomain": "desktop-mobile-automation",
+      "interfaces": [
+        "desktop-app",
+        "mobile-app",
+        "web-ui"
+      ],
+      "capabilities": [
+        "android-touch-console-deck",
+        "coding-agent-session-quota-monitor",
+        "remote-claude-code-permission-approval",
+        "pc-system-metrics-shortcut-panel"
+      ],
+      "inputs": [
+        "system-metrics",
+        "json-yaml"
+      ],
+      "outputs": [
+        "system-metrics",
+        "json-yaml"
+      ],
+      "platforms": [
+        "windows",
+        "linux",
+        "macos",
+        "android"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-hardware-device",
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

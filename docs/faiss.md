@@ -112,8 +112,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "MDEwOlJlcG9zaXRvcnk4MTIyNzAwNQ==",
     "category": "data",
     "summary": {
-      "zh-CN": "用于稠密向量相似度搜索和聚类的库。",
-      "en": "A library for similarity search and clustering of dense vectors."
+      "zh-CN": "面向稠密向量相似度检索与聚类的 C++ 库与 Python SDK，支持精确检索、近似索引、向量量化压缩及 CPU/GPU 加速。",
+      "en": "C++ library and Python SDK for dense-vector similarity search and clustering with exact and ANN indexes, vector compression, L2/cosine metrics, and CPU/GPU execution."
     },
     "editorial": {
       "status": "reviewed",
@@ -157,7 +157,39 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "Getting started",
         "url": "https://github.com/facebookresearch/faiss/wiki/Getting-started"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "databases-search-analytics",
+      "interfaces": [
+        "c-cpp-sdk",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "dense-vector-similarity-search",
+        "approximate-nearest-neighbor-indexing",
+        "vector-quantization-compression",
+        "vector-clustering",
+        "gpu-accelerated-vector-search"
+      ],
+      "inputs": [
+        "vector-embedding"
+      ],
+      "outputs": [
+        "vector-embedding",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "facebookresearch/faiss",

@@ -111,8 +111,8 @@ The [GitHub API](https://api.github.com/repos/OHF-Voice/piper1-gpl) recorded 674
     "repo_node_id": "R_kgDOOQd_FA",
     "category": "media",
     "summary": {
-      "zh-CN": "通过命令行或 Python 在本地合成旁白，按解说稿逐行导出 WAV。",
-      "en": "Synthesize narration locally with the CLI or Python and export one WAV file per line of a script."
+      "zh-CN": "基于 ONNX 的高速本地离线语音合成 CLI 与 Python 库（PiperVoice），支持中英文等多语种及按解说稿逐行批量导出 WAV。",
+      "en": "Fast local ONNX neural text-to-speech CLI (python3 -m piper_tts) and Python API (PiperVoice) for offline multilingual WAV synthesis and line-by-line script export."
     },
     "editorial": {
       "status": "reviewed",
@@ -164,7 +164,37 @@ The [GitHub API](https://api.github.com/repos/OHF-Voice/piper1-gpl) recorded 674
         "title": "Python dependencies",
         "url": "https://github.com/OHF-Voice/piper1-gpl/blob/b51e7d8a1db5771ee42c7b35cca8ab7d775e3e14/setup.py"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "tts-speech-voice",
+      "interfaces": [
+        "cli",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "local-onnx-neural-tts",
+        "line-by-line-batch-wav-export",
+        "persistent-python-voice-synthesis",
+        "multilingual-offline-narration"
+      ],
+      "inputs": [
+        "text",
+        "model-weights"
+      ],
+      "outputs": [
+        "audio"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": "python3 -m piper_tts",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "OHF-Voice/piper1-gpl",

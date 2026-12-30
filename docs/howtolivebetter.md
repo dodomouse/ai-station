@@ -1,4 +1,4 @@
-# 高性价比人生指南
+# HowToLiveBetter
 
 [English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
@@ -91,8 +91,6 @@ GitHub：[eternity4719/HowToLiveBetter](https://github.com/eternity4719/HowToLiv
 - [仓库元数据](https://api.github.com/repos/eternity4719/HowToLiveBetter)，仓库 ID：`1359648985`。
 - 本次读取的 README Git blob SHA：`65d5da8d3ae509b53170ec9b8f635d68f2402e96`。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/034_eternity4719-HowToLiveBetter.md`。
-
 ## English
 
 ### Current catalog status
@@ -148,7 +146,7 @@ GitHub metadata was fetched at 2026-11-15T10:48:19.553Z. [Shared metadata](#revi
   "metadata": {
     "schema_version": 1,
     "id": "howtolivebetter",
-    "name": "高性价比人生指南",
+    "name": "HowToLiveBetter",
     "repository": "eternity4719/HowToLiveBetter",
     "repo_node_id": "R_kgDOUQqY2Q",
     "category": "productivity",
@@ -167,8 +165,8 @@ GitHub metadata was fetched at 2026-11-15T10:48:19.553Z. [Shared metadata](#revi
       ]
     },
     "summary": {
-      "zh-CN": "覆盖生活开支、应急、健康、社保、就业、法律边界和家庭事务。条目说明成本、收益、证据和出处。",
-      "en": "A Chinese reference collection on everyday systems, emergency preparation and practical life topics."
+      "zh-CN": "结构化中文生活事务知识库与 life-decision-guide 智能体技能，覆盖开支、应急、健康、社保与法律边界，附证据出处及多格式离线包。",
+      "en": "Chinese practical-life reference corpus (Markdown, PDF, EPUB, HTML, Anki) and life-decision-guide skill covering expenses, emergencies, health, social benefits, and law."
     },
     "use_cases": {
       "zh-CN": [
@@ -242,6 +240,36 @@ GitHub metadata was fetched at 2026-11-15T10:48:19.553Z. [Shared metadata](#revi
       "english_scope": "editorial_digest",
       "source_card_preserved": true,
       "historical": true
+    },
+    "ai_profile": {
+      "subdomain": "personal-productivity-utilities",
+      "interfaces": [
+        "documentation-book",
+        "agent-skill",
+        "dataset-corpus"
+      ],
+      "capabilities": [
+        "practical-life-decision-reference",
+        "emergency-and-household-checklists",
+        "cost-benefit-evidence-lookup",
+        "section-cited-agent-skill"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "text"
+      ],
+      "outputs": [
+        "markdown",
+        "pdf-document",
+        "html-css"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

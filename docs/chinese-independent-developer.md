@@ -1,4 +1,4 @@
-# 中国独立开发者项目列表
+# Chinese Independent Developer Directory
 
 [English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
@@ -12,9 +12,6 @@ GitHub：[1c7/chinese-independent-developer](https://github.com/1c7/chinese-inde
 | 许可证 / License | 待复核 / Review needed |
 | 评估时间 / Evaluated at | 2026-11-15T11:54:08.129868Z |
 | 快照时间 / Snapshot fetched at | 2026-11-15T10:48:13.242Z |
-
-
-
 
 历史资格见[收录依据](#review-evidence)中的 `eligibility_history`。 / Earlier decisions are retained in `eligibility_history` in the [review evidence](#review-evidence).
 
@@ -105,8 +102,6 @@ GitHub：[1c7/chinese-independent-developer](https://github.com/1c7/chinese-inde
 - README 会更新。采用工具前复核平台、接口、额度、收费和许可。
 - 问法匹配属于用途归纳，不证明用户已使用项目，也不证明项目效果。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/001_1c7-chinese-independent-developer.md`。
-
 ## English
 
 ### Current catalog status
@@ -162,7 +157,7 @@ GitHub metadata was fetched at 2026-11-15T10:48:13.242Z. [Shared metadata](#revi
   "metadata": {
     "schema_version": 1,
     "id": "chinese-independent-developer",
-    "name": "中国独立开发者项目列表",
+    "name": "Chinese Independent Developer Directory",
     "repository": "1c7/chinese-independent-developer",
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkxMDQzMzc3NzM=",
     "category": "productivity",
@@ -181,8 +176,8 @@ GitHub metadata was fetched at 2026-11-15T10:48:13.242Z. [Shared metadata](#revi
       ]
     },
     "summary": {
-      "zh-CN": "汇集中国独立开发者的网站、App 和产品。按日期、作者、项目简介与上线状态组织条目。",
-      "en": "A directory of websites, apps and products made by Chinese independent developers, organized by date, author and project status."
+      "zh-CN": "按收录日期、开发者与上线维护状态持续整理的中国独立开发者作品 Markdown 目录，涵盖网站、App、程序员工具与独立游戏子版面。",
+      "en": "Curated Markdown directory cataloging websites, apps, programmer CLI tools, and indie games built by Chinese independent developers by date, author, and live maintenance status."
     },
     "use_cases": {
       "zh-CN": [
@@ -247,6 +242,32 @@ GitHub metadata was fetched at 2026-11-15T10:48:13.242Z. [Shared metadata](#revi
       "english_scope": "editorial_digest",
       "source_card_preserved": true,
       "historical": true
+    },
+    "ai_profile": {
+      "subdomain": "personal-productivity-utilities",
+      "interfaces": [
+        "dataset-corpus",
+        "documentation-book"
+      ],
+      "capabilities": [
+        "indie-product-and-developer-directory",
+        "project-lifecycle-status-cataloging",
+        "chronological-app-discovery"
+      ],
+      "inputs": [
+        "markdown"
+      ],
+      "outputs": [
+        "markdown"
+      ],
+      "platforms": [
+        "cross-platform",
+        "browser"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

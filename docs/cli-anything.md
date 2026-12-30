@@ -101,8 +101,6 @@ GitHub：[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)
 - README 会更新。采用工具前复核平台、接口、额度、收费和许可。
 - 问法匹配属于用途归纳，不证明用户已使用项目，也不证明项目效果。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/016_HKUDS-CLI-Anything.md`。
-
 ## English
 
 A framework for building command-line interfaces that drive real application backends, including JSON output and interactive workflows.
@@ -171,8 +169,8 @@ GitHub metadata was fetched at 2026-11-15T10:48:15.531Z. [Shared metadata](#revi
       ]
     },
     "summary": {
-      "zh-CN": "分析软件源码，为真实应用后端生成 CLI harness。提供结构化命令、JSON 输出、交互式 REPL 及测试流程。",
-      "en": "A framework for building command-line interfaces that drive real application backends, including JSON output and interactive workflows."
+      "zh-CN": "分析软件源码或 API 为真实应用后端生成 Python CLI 控制层的框架（含 CLI-Hub），提供结构化命令、JSON 输出、REPL 与 SKILL.md 生成。",
+      "en": "Agent-driven Python CLI-harness generator and CLI-Hub manager that analyzes GUI app source code or APIs to build structured CLIs with JSON output, stateful REPLs, and `SKILL.md` specs."
     },
     "use_cases": {
       "zh-CN": [
@@ -254,6 +252,37 @@ GitHub metadata was fetched at 2026-11-15T10:48:15.531Z. [Shared metadata](#revi
       "pending_reasons": [],
       "english_scope": "editorial_digest",
       "source_card_preserved": true
+    },
+    "ai_profile": {
+      "subdomain": "terminal-shell-cli",
+      "interfaces": [
+        "cli",
+        "agent-skill",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "source-to-cli-harness-generation",
+        "real-application-backend-wrapping",
+        "structured-json-and-stateful-repl-output",
+        "skill-md-auto-generation",
+        "cli-hub-tool-discovery"
+      ],
+      "inputs": [
+        "source-code",
+        "markdown"
+      ],
+      "outputs": [
+        "source-code",
+        "json-yaml",
+        "markdown"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key"
+      ]
     }
   },
   "snapshot": {

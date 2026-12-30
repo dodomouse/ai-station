@@ -98,8 +98,8 @@ Discovered through a third-party index of 逛逛GitHub articles. The index recor
       ]
     },
     "summary": {
-      "zh-CN": "以持久Python环境、子智能体和后台会话执行编码与研究任务。",
-      "en": "Executes coding and research tasks through a persistent Python environment, subagents and background sessions."
+      "zh-CN": "带后台守护进程与持久 Python 环境的智能体运行时，支持子智能体编排、会话记忆与长期编码和研究任务执行。",
+      "en": "CLI and daemon-backed agent harness executing long-running coding and research tasks with a persistent Python environment, subagents, session memory, and status controls."
     },
     "use_cases": {
       "zh-CN": [
@@ -181,6 +181,36 @@ Discovered through a third-party index of 逛逛GitHub articles. The index recor
         "en": "Implements persistent execution, background lifecycle and subagents for programmatic orchestration."
       },
       "low_star": false
+    },
+    "ai_profile": {
+      "subdomain": "agent-orchestration-framework",
+      "interfaces": [
+        "cli",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "persistent-agent-sessions",
+        "subagent-orchestration",
+        "background-daemon-execution",
+        "coding-and-research-automation"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "source-code",
+        "text"
+      ],
+      "outputs": [
+        "source-code",
+        "text",
+        "markdown"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key"
+      ]
     }
   },
   "snapshot": {

@@ -148,8 +148,8 @@ Reviewed against official GitHub documentation; upstream software was not instal
     "repo_node_id": "MDEwOlJlcG9zaXRvcnk0MDE5MDUy",
     "category": "media",
     "summary": {
-      "zh-CN": "开源多媒体时间轴框架与 melt 命令行工具，支持脚本化多轨音视频拼接、转场、滤镜及 XML/CLI 渲染导出。",
-      "en": "Open-source multimedia timeline framework and melt CLI for scripted multi-track video/audio assembly, transitions, filters, and XML/CLI rendering."
+      "zh-CN": "开源多媒体时间轴框架与 melt 命令行工具，支持脚本化多轨音视频拼接、转场、滤镜及可复现的 XML/CLI 渲染导出。",
+      "en": "Open-source C/C++ multimedia timeline framework and melt CLI for scripted multi-track video/audio assembly, transitions, filters, and reproducible XML/CLI rendering."
     },
     "editorial": {
       "status": "reviewed",
@@ -193,7 +193,40 @@ Reviewed against official GitHub documentation; upstream software was not instal
         "title": "MLT documentation",
         "url": "https://www.mltframework.org/docs/"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "video-animation-engines",
+      "interfaces": [
+        "cli",
+        "c-cpp-sdk"
+      ],
+      "capabilities": [
+        "multi-track-video-timeline-editing",
+        "melt-cli-avformat-rendering",
+        "mlt-xml-project-assembly",
+        "audio-video-filters-transitions"
+      ],
+      "inputs": [
+        "video",
+        "audio",
+        "image",
+        "text"
+      ],
+      "outputs": [
+        "video",
+        "audio"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": "melt a.mp4 b.mp4 -consumer avformat:out.mp4",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "mltframework/mlt",

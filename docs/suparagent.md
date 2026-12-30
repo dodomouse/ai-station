@@ -90,8 +90,8 @@ This review covers documentation and implementation evidence. The upstream proje
     "repo_node_id": "R_kgDOJne9Sg",
     "category": "ai",
     "summary": {
-      "zh-CN": "为多个具名智能体提供会话、工作区、记忆、例行任务与审批界面。",
-      "en": "A workspace for named agents with conversations, workspaces, memory, routines and approval controls."
+      "zh-CN": "连接本地 CLI 或 API 模型引擎与可选 Docker 隔离电脑的多智能体桌面工作台，提供工作区、记忆、例行任务与人工审批控制。",
+      "en": "Multi-agent desktop workspace connecting local CLI or API model engines and Docker-isolated computers with persistent memory, recurring routines, and approval gates."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,6 +165,36 @@ This review covers documentation and implementation evidence. The upstream proje
       "content_review_url": "https://www.woshipm.com/ai/6475152.html",
       "content_review_kind": "author-attributed public article",
       "wechat_direct_body_read": false
+    },
+    "ai_profile": {
+      "subdomain": "ai-chat-workspaces",
+      "interfaces": [
+        "desktop-app"
+      ],
+      "capabilities": [
+        "named-multi-agent-workspaces",
+        "recurring-agent-routines",
+        "human-approval-controls",
+        "docker-isolated-agent-computers"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "source-code",
+        "text"
+      ],
+      "outputs": [
+        "text",
+        "source-code",
+        "markdown"
+      ],
+      "platforms": [
+        "cross-platform",
+        "docker"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key"
+      ]
     }
   },
   "snapshot": {

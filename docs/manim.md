@@ -123,8 +123,8 @@ Reviewed against official GitHub documentation and repository metadata; upstream
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkyNjUxMjI0Nzg=",
     "category": "media",
     "summary": {
-      "zh-CN": "社区维护的开源 Python 程序化数学与讲解动画引擎，可通过 manim CLI 免费本地渲染视频。",
-      "en": "Community-maintained open-source Python programmatic math and explainer animation engine with free local rendering via the manim CLI."
+      "zh-CN": "社区维护的开源 Python 程序化数学与讲解动画引擎，可通过 manim CLI 与 Scene 脚本在本地免费渲染视频或静帧。",
+      "en": "Community-maintained open-source Python programmatic math and explainer animation engine with free local video and still-frame rendering via the manim CLI."
     },
     "editorial": {
       "status": "reviewed",
@@ -164,7 +164,41 @@ Reviewed against official GitHub documentation and repository metadata; upstream
         "title": "Official Documentation",
         "url": "https://docs.manim.community/"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "video-animation-engines",
+      "interfaces": [
+        "cli",
+        "python-sdk",
+        "docker-service"
+      ],
+      "capabilities": [
+        "programmatic-math-animation",
+        "latex-formula-rendering",
+        "python-scene-choreography",
+        "local-mp4-still-export",
+        "jupyter-magic-preview"
+      ],
+      "inputs": [
+        "source-code",
+        "text"
+      ],
+      "outputs": [
+        "video",
+        "image"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows",
+        "docker"
+      ],
+      "callable_entrypoint": "manim -ql example.py SquareToCircle",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "ManimCommunity/manim",

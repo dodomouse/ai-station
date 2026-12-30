@@ -1,4 +1,4 @@
-# 投资入门指南
+# Investing for Beginners
 
 [English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
@@ -90,8 +90,6 @@ GitHub：[xuchonglang/investing-for-beginners](https://github.com/xuchonglang/in
 - [仓库元数据](https://api.github.com/repos/xuchonglang/investing-for-beginners)，仓库 ID：`1287845516`。
 - 本次读取的 README Git blob SHA：`af24ab61c3655210281da8e9d578efafe174e18c`。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/037_xuchonglang-investing-for-beginners.md`。
-
 ## English
 
 ### Current catalog status
@@ -147,7 +145,7 @@ GitHub metadata was fetched at 2026-11-15T10:48:19.388Z. [Shared metadata](#revi
   "metadata": {
     "schema_version": 1,
     "id": "investing-for-beginners",
-    "name": "投资入门指南",
+    "name": "Investing for Beginners",
     "repository": "xuchonglang/investing-for-beginners",
     "repo_node_id": "R_kgDOTML2jA",
     "category": "productivity",
@@ -167,8 +165,8 @@ GitHub metadata was fetched at 2026-11-15T10:48:19.388Z. [Shared metadata](#revi
       ]
     },
     "summary": {
-      "zh-CN": "官方定位是中文投资入门资料，主题包含美股、期权和加密资产。",
-      "en": "Chinese introductory material on financial concepts, US markets, options and cryptocurrencies."
+      "zh-CN": "按短词条与主题链接组织的中文金融投资入门参考库，覆盖财报估值、订单机制、交易风险、美股、期权、加密资产与链上钱包安全。",
+      "en": "Structured Chinese financial glossary and beginner's guide covering valuation, order types, trading risks, US equities, options, crypto assets, and on-chain security."
     },
     "use_cases": {
       "zh-CN": [
@@ -242,6 +240,32 @@ GitHub metadata was fetched at 2026-11-15T10:48:19.388Z. [Shared metadata](#revi
       "english_scope": "editorial_digest",
       "source_card_preserved": true,
       "historical": true
+    },
+    "ai_profile": {
+      "subdomain": "finance-quant-research",
+      "interfaces": [
+        "documentation-book"
+      ],
+      "capabilities": [
+        "financial-terminology-glossary",
+        "us-equities-and-options-primer",
+        "crypto-wallet-onchain-security-guide",
+        "order-types-and-risk-reference"
+      ],
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "markdown"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "source-available-components",
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

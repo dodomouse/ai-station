@@ -90,8 +90,8 @@ This review covers documentation and implementation evidence. The upstream proje
     "repo_node_id": "R_kgDOPBmB5g",
     "category": "development",
     "summary": {
-      "zh-CN": "把多来源资料组织为知识图谱与上下文图，并记录数据来源和推理过程。",
-      "en": "A library for organizing data into knowledge and context graphs with provenance and reasoning records."
+      "zh-CN": "把多来源数据构建为知识图谱与上下文图的 Python 库，提供实体关系提取、本体规则分析、图查询及数据来源与推理过程记录。",
+      "en": "Python library for multi-source data ingestion, entity/relation extraction, ontology rule analysis, and building knowledge and context graphs with provenance records."
     },
     "editorial": {
       "status": "reviewed",
@@ -177,6 +177,34 @@ This review covers documentation and implementation evidence. The upstream proje
       "content_review_url": null,
       "content_review_kind": "secondary article index only",
       "wechat_direct_body_read": false
+    },
+    "ai_profile": {
+      "subdomain": "agent-memory-context",
+      "interfaces": [
+        "python-sdk"
+      ],
+      "capabilities": [
+        "knowledge-graph-construction",
+        "entity-relation-extraction",
+        "provenance-and-reasoning-tracking",
+        "ontology-rule-graph-querying"
+      ],
+      "inputs": [
+        "text",
+        "json-yaml",
+        "markdown",
+        "sql-tabular-data"
+      ],
+      "outputs": [
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

@@ -90,8 +90,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDORUIU8w",
     "category": "automation",
     "summary": {
-      "zh-CN": "通过操作系统无障碍接口，为 AI 智能体提供桌面快照和界面操作。",
-      "en": "Provides desktop snapshots and UI actions for AI agents through operating-system accessibility APIs."
+      "zh-CN": "基于操作系统无障碍 API 的跨平台 CLI 与 MCP 服务，将桌面窗口与控件树导出为带引用的 JSON 快照，供智能体执行点击、输入与截图。",
+      "en": "Cross-platform CLI and MCP server exposing OS accessibility window/control trees as referenced JSON snapshots so AI agents can click, type, and capture screens."
     },
     "editorial": {
       "status": "reviewed",
@@ -159,6 +159,36 @@ This review checked official documentation, license text and maintenance changes
       "source_url": "https://github.com/trending/rust?since=monthly",
       "selection_threshold": 1000,
       "ranking_scope": "Selected GitHub Trending language and overall charts; not a global growth ranking."
+    },
+    "ai_profile": {
+      "subdomain": "desktop-mobile-automation",
+      "interfaces": [
+        "cli",
+        "mcp-server"
+      ],
+      "capabilities": [
+        "os-accessibility-tree-snapshot",
+        "referenced-gui-control-automation",
+        "desktop-window-screenshot-capture",
+        "cross-platform-computer-use"
+      ],
+      "inputs": [
+        "desktop-screen",
+        "json-yaml"
+      ],
+      "outputs": [
+        "json-yaml",
+        "image"
+      ],
+      "platforms": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

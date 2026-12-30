@@ -73,8 +73,8 @@ The activity date records when the PR opened. Merge status was not checked.
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkzODczMjY4OTA=",
     "category": "media",
     "summary": {
-      "zh-CN": "用预训练超分辨率模型修复和放大低清图像，提供通用照片和动漫素材模型。",
-      "en": "Restore and enlarge low-resolution images with pretrained super-resolution models for photos and anime."
+      "zh-CN": "提供 Python 推理脚本与跨平台 NCNN Vulkan 便携 CLI 的图像超分辨率工具，用预训练模型批量修复放大照片与动漫素材。",
+      "en": "PyTorch inference script and portable NCNN Vulkan CLI for batch restoring and upscaling low-resolution photos and anime assets with pretrained super-resolution models."
     },
     "editorial": {
       "status": "reviewed",
@@ -114,7 +114,38 @@ The activity date records when the PR opened. Merge status was not checked.
         "title": "仓库数据 / Repository metadata",
         "url": "https://api.github.com/repos/xinntao/Real-ESRGAN"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "image-generation-vision",
+      "interfaces": [
+        "cli",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "image-super-resolution",
+        "anime-asset-upscaling",
+        "batch-image-restoration",
+        "face-enhancement-integration"
+      ],
+      "inputs": [
+        "image",
+        "model-weights"
+      ],
+      "outputs": [
+        "image"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": "python inference_realesrgan.py",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "xinntao/Real-ESRGAN",

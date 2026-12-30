@@ -85,8 +85,8 @@ Run `uv venv --python 3.11` and `uv pip install infinigen`. Render a living room
     "repo_node_id": "R_kgDOJwkQKA",
     "category": "media",
     "summary": {
-      "zh-CN": "按随机种子生成三维场景，为视觉训练渲染图像、深度和法线。",
-      "en": "Generates seeded 3D scenes and renders images, depth and normals for computer vision."
+      "zh-CN": "基于 Blender/Cycles 的程序化三维场景生成器（infinigen CLI），按随机种子生成室内材质布局并渲染 RGB、深度与表面法线样本。",
+      "en": "Blender-backed procedural 3D generator and infinigen CLI creating seeded materials, furniture, and indoor rooms with matched RGB, depth, and normal passes for CV."
     },
     "editorial": {
       "status": "reviewed",
@@ -126,7 +126,38 @@ Run `uv venv --python 3.11` and `uv pip install infinigen`. Render a living room
         "title": "Infinigen 2.0 examples",
         "url": "https://github.com/princeton-vl/infinigen/blob/3a33ea7191a9cece395eb572ee6136643b3c2a80/docs/source/Infinigen2.md"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "3d-graphics-spatial",
+      "interfaces": [
+        "cli",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "procedural-3d-indoor-scene-generation",
+        "seeded-reproducible-materials-furniture",
+        "cycles-rgb-rendering",
+        "depth-and-surface-normal-ground-truth"
+      ],
+      "inputs": [
+        "json-yaml",
+        "source-code"
+      ],
+      "outputs": [
+        "3d-mesh-scene",
+        "image"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": "uv run infinigen room_livingroom_rand render_cycles --seed 0",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "princeton-vl/infinigen",

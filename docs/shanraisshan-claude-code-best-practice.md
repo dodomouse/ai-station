@@ -122,7 +122,7 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
     "repo_node_id": "R_kgDOQM0_hQ",
     "category": "development",
     "summary": {
-      "zh-CN": "汇集 Claude Code 最佳实践与可直接使用的 agents、commands、skills、hooks 和 MCP 配置，帮助编码智能体按工程流程完成任务。",
+      "zh-CN": "汇集 Claude Code 最佳实践与可直接复用的子智能体、斜杠命令、技能、钩子及 MCP 工程工作流配置。",
       "en": "A collection of Claude Code best practices and ready-to-use agents, commands, skills, hooks, and MCP configurations for coding agents."
     },
     "editorial": {
@@ -163,7 +163,34 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
         "title": "GitHub Trending daily",
         "url": "https://github.com/trending?since=daily"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "agent-skills-prompts",
+      "interfaces": [
+        "agent-skill",
+        "documentation-book"
+      ],
+      "capabilities": [
+        "claude-code-workflow-templates",
+        "subagent-command-skill-orchestration",
+        "hook-and-mcp-configuration",
+        "tdd-code-review-playbooks"
+      ],
+      "inputs": [
+        "markdown",
+        "json-yaml",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "markdown",
+        "source-code"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": "/weather-orchestrator",
+      "constraints": []
+    }
   },
   "snapshot": {
     "full_name": "shanraisshan/claude-code-best-practice",

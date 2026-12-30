@@ -92,8 +92,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDOQl_Gyg",
     "category": "productivity",
     "summary": {
-      "zh-CN": "在智能体中组织资料分析、页面设计和本地导出，将主题或文档制作成可继续编辑的 PowerPoint 演示文稿。",
-      "en": "An agent workflow for source analysis, slide design and local export, turning topics or documents into editable PowerPoint presentations."
+      "zh-CN": "面向 AI 智能体的演示文稿技能与 Python 导出流水线，将文档或网页经 SVG 版式设计导出为原生 DrawingML 可编辑 PPTX。",
+      "en": "Agent Skill (skills/ppt-master) and Python pipeline converting documents or web pages into SVG slide designs and exporting editable native PowerPoint (.pptx) decks."
     },
     "editorial": {
       "status": "reviewed",
@@ -186,6 +186,40 @@ This review checked official documentation, license text and maintenance changes
       "source_title": "办公室 Skill 从夯到拉(纯主观)",
       "source_pages": [
         1
+      ]
+    },
+    "ai_profile": {
+      "subdomain": "documents-office-publishing",
+      "interfaces": [
+        "agent-skill",
+        "cli"
+      ],
+      "capabilities": [
+        "svg-to-drawingml-pptx-export",
+        "editable-native-powerpoint-generation",
+        "document-webpage-to-slide-deck",
+        "data-backed-chart-table-export",
+        "existing-pptx-template-editing"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "markdown",
+        "pdf-document",
+        "url-webpage"
+      ],
+      "outputs": [
+        "office-doc-ppt-xlsx",
+        "svg-diagram"
+      ],
+      "platforms": [
+        "cross-platform",
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
       ]
     }
   },

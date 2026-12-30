@@ -114,8 +114,8 @@ sf.write("scene-01.wav", audio, model.sample_rate)
     "repo_node_id": "R_kgDOPYbcgQ",
     "category": "media",
     "summary": {
-      "zh-CN": "KittenTTS 用 Python 合成多语种旁白，轻量模型可在 CPU 上调节语速并输出 WAV。",
-      "en": "KittenTTS generates multilingual narration in Python with adjustable speech speed and lightweight CPU models."
+      "zh-CN": "轻量多语种 Python 语音合成库（KittenTTS），支持在本地 CPU 上通过 ONNX Runtime 流式合成、调节语速并导出 WAV 旁白。",
+      "en": "Lightweight Python TTS library (from kittenml import KittenTTS) running CPU ONNX models for multilingual voiceovers, streaming generation, and speed-adjusted WAV export."
     },
     "editorial": {
       "status": "reviewed",
@@ -159,7 +159,32 @@ sf.write("scene-01.wav", audio, model.sample_rate)
         "title": "Python package",
         "url": "https://github.com/KittenML/KittenTTS/blob/7dbd28f8d5183a2c1657675977813c91fb6d2c0c/pyproject.toml"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "tts-speech-voice",
+      "interfaces": [
+        "python-sdk"
+      ],
+      "capabilities": [
+        "lightweight-cpu-onnx-tts",
+        "multilingual-preset-voice-narration",
+        "streaming-long-text-synthesis",
+        "speaking-speed-adjustment"
+      ],
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "audio"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": "from kittenml import KittenTTS",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "KittenML/KittenTTS",

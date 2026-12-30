@@ -112,8 +112,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOK-Kftw",
     "category": "development",
     "summary": {
-      "zh-CN": "用 Python 编排实时语音与多模态智能体的处理流水线。",
-      "en": "A Python framework for composing processing pipelines for real-time voice and multimodal agents."
+      "zh-CN": "用于构建实时语音与多模态交互智能体的 Python 流水线框架与 CLI（pipecat init），可串联多家语音识别、大模型、语音合成及网页/电话传输通道。",
+      "en": "Python real-time voice and multimodal agent framework and CLI (pipecat init) chaining streaming audio transport, STT, LLMs, and TTS across web, mobile, and telephony."
     },
     "editorial": {
       "status": "reviewed",
@@ -153,7 +153,39 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "GitHub 仓库元数据 / Repository metadata",
         "url": "https://api.github.com/repos/pipecat-ai/pipecat"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "agent-orchestration-framework",
+      "interfaces": [
+        "python-sdk",
+        "cli"
+      ],
+      "capabilities": [
+        "realtime-voice-agent-pipelines",
+        "stt-llm-tts-provider-chaining",
+        "web-mobile-telephony-transport",
+        "structured-conversation-flows"
+      ],
+      "inputs": [
+        "audio",
+        "text",
+        "video"
+      ],
+      "outputs": [
+        "audio",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": "pipecat init",
+      "constraints": [
+        "requires-api-key"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "pipecat-ai/pipecat",

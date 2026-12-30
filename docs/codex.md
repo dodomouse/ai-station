@@ -112,8 +112,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOOYsS4Q",
     "category": "development",
     "summary": {
-      "zh-CN": "在本机工程中运行的编码智能体，支持终端与编辑器入口。",
-      "en": "A coding agent that works in local projects through terminal and editor interfaces."
+      "zh-CN": "OpenAI 在本机工程中运行的终端编码智能体 CLI（codex）及编辑器/桌面入口，支持代码阅读修改、工程命令执行以及 ChatGPT 登录或 API 认证。",
+      "en": "OpenAI's local coding agent CLI (`codex`), TUI, and IDE/desktop integration for reading and editing repositories, executing shell commands, and verifying code changes."
     },
     "editorial": {
       "status": "reviewed",
@@ -153,7 +153,42 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "GitHub 元数据 / Repository metadata",
         "url": "https://api.github.com/repos/openai/codex"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "coding-agents-ide",
+      "interfaces": [
+        "cli",
+        "ide-plugin",
+        "desktop-app"
+      ],
+      "capabilities": [
+        "autonomous-local-repository-editing",
+        "terminal-tui-coding-agent",
+        "project-command-and-test-execution",
+        "diff-review-and-workspace-automation"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "source-code",
+        "git-diff",
+        "image"
+      ],
+      "outputs": [
+        "source-code",
+        "git-diff",
+        "text"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows",
+        "apple-silicon"
+      ],
+      "callable_entrypoint": "codex",
+      "constraints": [
+        "online-service-dependent"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "openai/codex",

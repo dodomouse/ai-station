@@ -130,8 +130,8 @@ Reviewed against public articles and official GitHub documentation; upstream sof
     "repo_node_id": "R_kgDOVKgi0A",
     "category": "media",
     "summary": {
-      "zh-CN": "为编码 Agent 用自然语言生成音效的开源工具，提供 MCP 服务、Claude Code 插件与 Agent skill。",
-      "en": "Open-source tool that renders sound effects for coding agents from plain-language requests, with an MCP server, Claude Code plugin and agent skills."
+      "zh-CN": "面向编码智能体的纯 CPU 音效合成与音频描述工具，提供 earshot CLI、Python 包、MCP 服务、Claude Code 插件与技能。",
+      "en": "CPU-only sound-effect synthesizer and audio listener for coding agents, providing the earshot CLI, Python package, 20-tool MCP server, Claude Code plugin, and agent skills."
     },
     "editorial": {
       "status": "reviewed",
@@ -171,7 +171,41 @@ Reviewed against public articles and official GitHub documentation; upstream sof
         "title": "Discovery article",
         "url": "https://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&mid=2247538738&idx=1&sn=b16e91824ec21c44e2fa753ab02f2557&chksm=f9a28bfbced502ed9f5a0b669b3f85cd5477c172b92703b2b0d97da2d16c7b533519a5e62446"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "asr-audio-music",
+      "interfaces": [
+        "cli",
+        "python-sdk",
+        "mcp-server",
+        "agent-skill",
+        "ide-plugin"
+      ],
+      "capabilities": [
+        "sound-effect-synthesis",
+        "procedural-audio-rendering",
+        "audio-description",
+        "audio-prompt-matching",
+        "recipe-based-foley-assembly"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "audio",
+        "json-yaml"
+      ],
+      "outputs": [
+        "audio",
+        "json-yaml",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": "earshot make \"a soft success sound\" -o success.wav",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "Leonxlnx/earshot",

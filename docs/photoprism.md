@@ -126,8 +126,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkxMTkxNjA1NTM=",
     "category": "media",
     "summary": {
-      "zh-CN": "PhotoPrism 是自托管的照片与视频管理工具，可自动生成标签、识别人脸，并按内容及元数据筛选素材。",
-      "en": "PhotoPrism is a self-hosted photo and video manager that generates labels, recognizes faces, and filters media by content and metadata."
+      "zh-CN": "基于 Docker 自托管的照片与视频管理服务，提供 Web、WebDAV 与只读 MCP 图库检索，支持自动打标、人脸识别及 RAW/EXIF 筛选。",
+      "en": "Self-hosted Docker photo and video manager with Web UI, WebDAV, and a read-only MCP server for visual tagging, face recognition, EXIF/RAW indexing, and AI search."
     },
     "editorial": {
       "status": "reviewed",
@@ -183,7 +183,42 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "连接 AI 助手 / Connecting AI assistants",
         "url": "https://docs.photoprism.app/getting-started/advanced/mcp/"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "image-generation-vision",
+      "interfaces": [
+        "web-ui",
+        "docker-service",
+        "mcp-server",
+        "http-api"
+      ],
+      "capabilities": [
+        "self-hosted-photo-video-indexing",
+        "automatic-image-tagging-face-recognition",
+        "exif-xmp-raw-media-search",
+        "readonly-mcp-gallery-querying"
+      ],
+      "inputs": [
+        "image",
+        "video"
+      ],
+      "outputs": [
+        "image",
+        "json-yaml"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows",
+        "docker",
+        "browser"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-docker",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "photoprism/photoprism",

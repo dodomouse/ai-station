@@ -60,8 +60,8 @@ Discovery uses a third-party WeChat article index; the original article body was
     "repo_node_id": "R_kgDOUvC1gg",
     "category": "development",
     "summary": {
-      "zh-CN": "以 Rust 实现的游戏混搭实验，把 MW2 风格场景、滑板和体素地图组合起来，可用于学习游戏重实现与资源兼容。",
-      "en": "A Rust game-mashup experiment combining MW2-style environments, skating and voxel maps for studying game reimplementation and asset compatibility."
+      "zh-CN": "基于 Rust 的桌面游戏重实现与混搭实验项目，读取用户自有 MW2/Skate 3 资源与体素地图，用于研究引擎物理与资源兼容。",
+      "en": "Experimental Rust desktop game-engine mashup loading user-owned MW2 and Skate 3 assets with voxel maps to study game reimplementation and physics."
     },
     "editorial": {
       "status": "reviewed",
@@ -143,6 +143,34 @@ Discovery uses a third-party WeChat article index; the original article body was
         "https://raw.githubusercontent.com/chasmlol/2010-rust-rewrite-mashup/main/README.md",
         "https://github.com/chasmlol/2010-rust-rewrite-mashup/releases/tag/v0.4.0",
         "https://github.com/chasmlol/2010-rust-rewrite-mashup/blob/f608f85e407ff1b7689d54a9aafdd16e95711ac4/LICENSE"
+      ]
+    },
+    "ai_profile": {
+      "subdomain": "3d-graphics-spatial",
+      "interfaces": [
+        "desktop-app"
+      ],
+      "capabilities": [
+        "game-engine-reimplementation",
+        "legacy-game-asset-loading",
+        "voxel-map-rendering",
+        "character-physics-simulation"
+      ],
+      "inputs": [
+        "3d-mesh-scene",
+        "firmware-binary"
+      ],
+      "outputs": [
+        "3d-mesh-scene"
+      ],
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
       ]
     }
   },

@@ -116,8 +116,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOJcj3uQ",
     "category": "development",
     "summary": {
-      "zh-CN": "用配置和命令行比较提示与模型，执行评测、红队测试和 CI 检查。",
-      "en": "Compares prompts and models through configuration-driven evaluations, red-team tests and CI checks."
+      "zh-CN": "基于声明式配置与命令行的 LLM 评测工具，支持批量对比提示词与模型、红队漏洞扫描以及 CI/CD 回归检查。",
+      "en": "CLI and config-driven LLM evaluation toolkit for batch comparing prompts and models, running automated red-team vulnerability scans, and gating CI/CD pipelines."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,7 +165,37 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "红队指南 / red-team guide",
         "url": "https://www.promptfoo.dev/docs/red-team/"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "rag-evaluation-safety",
+      "interfaces": [
+        "cli"
+      ],
+      "capabilities": [
+        "prompt-model-evaluation",
+        "llm-red-teaming",
+        "vulnerability-scanning",
+        "ci-regression-testing"
+      ],
+      "inputs": [
+        "json-yaml",
+        "natural-language-prompt",
+        "text"
+      ],
+      "outputs": [
+        "json-yaml",
+        "text",
+        "markdown"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "promptfoo/promptfoo",

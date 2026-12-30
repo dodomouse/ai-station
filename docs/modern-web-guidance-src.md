@@ -134,8 +134,8 @@ Reviewed against public articles and official GitHub documentation; upstream sof
     "repo_node_id": "R_kgDORCp1Rw",
     "category": "development",
     "summary": {
-      "zh-CN": "把现代 Web 平台知识与浏览器兼容最佳实践以 Skill/CLI 形式注入 Codex、Claude Code 等编码智能体，引导其避免过时写法。",
-      "en": "Embeds modern web platform expertise and browser compatibility best practices as a skill/CLI into coding agents such as Codex and Claude Code, steering them away from legacy patterns."
+      "zh-CN": "将 262 项现代 Web 平台特性与浏览器兼容指南以 Skill 和 npx CLI（支持检索与遗留写法扫描）注入 AI 编码智能体。",
+      "en": "Agent Skills and Node.js CLI (npx modern-web-guidance) embedding 262 modern Web API, CSS, and browser-compatibility patterns plus legacy scanning into coding agents."
     },
     "editorial": {
       "status": "reviewed",
@@ -175,7 +175,40 @@ Reviewed against public articles and official GitHub documentation; upstream sof
         "title": "Discovery article",
         "url": "https://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&mid=2247538609&idx=1&sn=4f14737e2c3c5e739567c1406c764fa0&chksm=f9a28478ced50d6e93eb66cea14d1af7b1e61e5c0562dddfa2667f9782312be32cd7a073dcff"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "ui-frontend-design",
+      "interfaces": [
+        "agent-skill",
+        "cli"
+      ],
+      "capabilities": [
+        "modern-web-api-skill-injection",
+        "legacy-web-pattern-scanning",
+        "css-layout-accessibility-guidance",
+        "browser-compatibility-fallbacks"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "source-code",
+        "html-css"
+      ],
+      "outputs": [
+        "markdown",
+        "text",
+        "source-code"
+      ],
+      "platforms": [
+        "cross-platform",
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "callable_entrypoint": "npx modern-web-guidance@latest legacy-scan .",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "GoogleChrome/modern-web-guidance-src",

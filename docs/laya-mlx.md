@@ -100,8 +100,8 @@ Discovered through a third-party index of 逛逛GitHub articles. The index recor
       ]
     },
     "summary": {
-      "zh-CN": "在Apple Silicon上用MLX运行结构化选择、评分和真假判断模型。",
-      "en": "Runs structured selection, scoring and boolean decisions through MLX on Apple Silicon."
+      "zh-CN": "面向 Apple Silicon 的原生 MLX 决策推理库与 CLI，通过单次双向前向计算在本地完成受约束文本分类、选项选择、真假判断、路由与校准评分。",
+      "en": "Native Apple Silicon MLX Python library and CLI for single-pass constrained classification, choice selection, boolean decisions, routing, and calibrated scoring."
     },
     "use_cases": {
       "zh-CN": [
@@ -183,6 +183,36 @@ Discovered through a third-party index of 逛逛GitHub articles. The index recor
         "en": "Implements a native MLX encoder, decision heads and upstream API compatibility for local inference."
       },
       "low_star": false
+    },
+    "ai_profile": {
+      "subdomain": "llm-inference-serving",
+      "interfaces": [
+        "python-sdk",
+        "cli"
+      ],
+      "capabilities": [
+        "apple-silicon-mlx-decision-inference",
+        "non-autoregressive-constrained-classification",
+        "calibrated-probability-scoring",
+        "low-latency-intent-routing"
+      ],
+      "inputs": [
+        "text",
+        "model-weights"
+      ],
+      "outputs": [
+        "json-yaml"
+      ],
+      "platforms": [
+        "macos",
+        "apple-silicon"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "apple-silicon-only",
+        "macos-only",
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

@@ -59,8 +59,8 @@ Discovery uses an author-attributed public repost with corroborated repository l
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkzNjk3NTU4NTY=",
     "category": "terminal",
     "summary": {
-      "zh-CN": "通过命令行搜索 App Store 应用、查看已购项目和版本，并下载账号有权取得的 IPA 或 macOS PKG 文件；提供 MCP 接口。",
-      "en": "A CLI for App Store search, purchases and versions, downloading IPA or macOS PKG packages the account is entitled to obtain; it also exposes an MCP interface."
+      "zh-CN": "跨平台命令行工具与 MCP 服务，支持搜索 App Store、查询已购应用与历史版本，并下载账号有权获取的 iOS IPA 或 macOS PKG 包。",
+      "en": "Cross-platform CLI and MCP server for searching the Apple App Store, listing account purchases and app versions, and downloading entitled iOS IPA or macOS PKG files."
     },
     "editorial": {
       "status": "reviewed",
@@ -128,6 +128,37 @@ Discovery uses an author-attributed public repost with corroborated repository l
         "https://raw.githubusercontent.com/majd/ipatool/main/README.md",
         "https://github.com/majd/ipatool/releases/tag/v2.8.1",
         "https://github.com/majd/ipatool/blob/b352566155a667d8aaeabaa7ecec4966080f92ab/LICENSE"
+      ]
+    },
+    "ai_profile": {
+      "subdomain": "terminal-shell-cli",
+      "interfaces": [
+        "cli",
+        "mcp-server"
+      ],
+      "capabilities": [
+        "app-store-package-search",
+        "entitled-ipa-pkg-downloading",
+        "app-version-history-lookup",
+        "storefront-account-authentication"
+      ],
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "firmware-binary",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "macos",
+        "linux",
+        "windows",
+        "ios"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "online-service-dependent"
       ]
     }
   },

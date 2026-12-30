@@ -92,8 +92,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDOJ4EDkg",
     "category": "development",
     "summary": {
-      "zh-CN": "用大模型分析拉取请求，生成变更说明、代码审查意见和针对差异的问答。",
-      "en": "Use LLMs to analyze pull requests, generate change descriptions and reviews, and answer questions about diffs."
+      "zh-CN": "支持 CLI、GitHub Actions、Docker 与 Webhook 的大模型 PR 审查工具，提供变更摘要、代码审查与差异问答命令。",
+      "en": "LLM pull-request review tool runnable via CLI, GitHub Actions, Docker, or webhooks to generate PR descriptions, automated code reviews, and diff Q&A."
     },
     "editorial": {
       "status": "reviewed",
@@ -161,6 +161,38 @@ This review checked official documentation, license text and maintenance changes
       "source_url": "https://github.com/trending/python?since=monthly",
       "selection_threshold": 1000,
       "ranking_scope": "Selected GitHub Trending language and overall charts; not a global growth ranking."
+    },
+    "ai_profile": {
+      "subdomain": "code-review-testing-security",
+      "interfaces": [
+        "cli",
+        "docker-service",
+        "http-api"
+      ],
+      "capabilities": [
+        "pull-request-review",
+        "pr-description-generation",
+        "diff-question-answering",
+        "ci-webhook-integration"
+      ],
+      "inputs": [
+        "git-diff",
+        "source-code",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "markdown",
+        "json-yaml",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform",
+        "docker"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key"
+      ]
     }
   },
   "snapshot": {

@@ -101,8 +101,6 @@ GitHub：[akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory)
 - README 会更新。采用工具前复核平台、接口、额度、收费和许可。
 - 问法匹配属于用途归纳，不证明用户已使用项目，也不证明项目效果。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/003_akitaonrails-ai-memory.md`。
-
 ## English
 
 Shared project memory for coding assistants, with searchable notes, session handoffs and optional document import and summaries.
@@ -176,8 +174,8 @@ GitHub metadata was fetched at 2026-11-15T10:48:12.958Z. [Shared metadata](#revi
       ]
     },
     "summary": {
-      "zh-CN": "为 AI 编码工具提供跨会话记忆和跨工具交接。使用 Git 管理的 Markdown 保存知识，并提供检索和摘要注入。",
-      "en": "Shared project memory for coding assistants, with searchable notes, session handoffs and optional document import and summaries."
+      "zh-CN": "面向 AI 编码助手的跨会话记忆 CLI、MCP 服务与生命周期钩子，以 Git 管理的 Markdown 存储项目知识、跨工具任务交接与 Office/PDF 导入索引。",
+      "en": "Cross-session memory CLI, MCP server, lifecycle hooks, and HTTP/web viewer storing Git-backed Markdown knowledge, session handoffs, and document imports for coding agents."
     },
     "use_cases": {
       "zh-CN": [
@@ -259,6 +257,41 @@ GitHub metadata was fetched at 2026-11-15T10:48:12.958Z. [Shared metadata](#revi
       "pending_reasons": [],
       "english_scope": "editorial_digest",
       "source_card_preserved": true
+    },
+    "ai_profile": {
+      "subdomain": "agent-memory-context",
+      "interfaces": [
+        "cli",
+        "mcp-server",
+        "http-api",
+        "web-ui"
+      ],
+      "capabilities": [
+        "cross-session-coding-memory",
+        "cross-agent-task-handoff",
+        "git-backed-markdown-knowledge-store",
+        "cjk-and-entity-knowledge-search",
+        "office-pdf-subtitle-ingestion"
+      ],
+      "inputs": [
+        "markdown",
+        "pdf-document",
+        "office-doc-ppt-xlsx",
+        "subtitle-srt"
+      ],
+      "outputs": [
+        "markdown",
+        "json-yaml"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

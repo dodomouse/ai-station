@@ -92,8 +92,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDOUz1Obg",
     "category": "productivity",
     "summary": {
-      "zh-CN": "本地文件转换器，提供可选的 Ollama 文档翻译、Whisper 音视频转写和 AI 图像放大模块。",
-      "en": "A local file converter with optional Ollama document translation, Whisper audio/video transcription and AI image upscaling."
+      "zh-CN": "支持桌面端与 CLI 的本地文件批量转换工具，集成 Ollama 文档与电子书翻译、Whisper 音视频转字幕及 Vulkan 本地图像放大模块。",
+      "en": "Desktop and CLI file converter combining batch format conversion with local Ollama document translation, Whisper SRT transcription, and Vulkan AI image upscaling."
     },
     "editorial": {
       "status": "reviewed",
@@ -191,6 +191,41 @@ This review checked official documentation, license text and maintenance changes
       "submitted_date": "2026-11-17",
       "source_url": "https://github.com/KnifeLemon/Filee",
       "repository_url": "https://github.com/KnifeLemon/Filee"
+    },
+    "ai_profile": {
+      "subdomain": "documents-office-publishing",
+      "interfaces": [
+        "desktop-app",
+        "cli"
+      ],
+      "capabilities": [
+        "local-format-conversion",
+        "ollama-document-translation",
+        "whisper-media-transcription",
+        "ai-image-upscaling",
+        "watched-folder-batch-processing"
+      ],
+      "inputs": [
+        "office-doc-ppt-xlsx",
+        "markdown",
+        "image",
+        "audio"
+      ],
+      "outputs": [
+        "office-doc-ppt-xlsx",
+        "markdown",
+        "image",
+        "subtitle-srt"
+      ],
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "callable_entrypoint": "filee convert photo.heic --to jpg",
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

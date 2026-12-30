@@ -110,8 +110,8 @@ Public articles published or authorized by the author were also checked for attr
       ]
     },
     "summary": {
-      "zh-CN": "在Mac桌面运行可交互的本地3D场景，也可在浏览器中体验。",
-      "en": "Runs interactive local 3D scenes on the Mac desktop and in a browser."
+      "zh-CN": "本地运行的 macOS 菜单栏动态壁纸桌面应用（亦支持 WebGL2 浏览器模式），渲染可投喂互动的程序化水景与自然 3D 场景，并按桌面可见性与电源状态自动降载。",
+      "en": "Local macOS menu-bar live-wallpaper desktop app and WebGL2 browser viewer rendering interactive procedural 3D aquatic and nature scenes with visibility- and power-aware throttling."
     },
     "use_cases": {
       "zh-CN": [
@@ -205,6 +205,36 @@ Public articles published or authorized by the author were also checked for attr
         "en": "This low-star project has a desktop host, scene management, installation/removal and power-aware behavior, forming a usable application."
       },
       "low_star": true
+    },
+    "ai_profile": {
+      "subdomain": "3d-graphics-spatial",
+      "interfaces": [
+        "desktop-app",
+        "web-ui"
+      ],
+      "capabilities": [
+        "procedural-3d-aquatic-and-nature-scenes",
+        "interactive-macos-desktop-live-wallpaper",
+        "power-and-visibility-aware-gpu-throttling",
+        "webgl2-browser-scene-preview"
+      ],
+      "inputs": [
+        "source-code"
+      ],
+      "outputs": [
+        "3d-mesh-scene",
+        "desktop-screen"
+      ],
+      "platforms": [
+        "macos",
+        "apple-silicon",
+        "browser"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-gpu",
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

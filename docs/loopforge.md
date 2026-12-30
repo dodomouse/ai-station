@@ -162,8 +162,8 @@ Reviewed against public articles and official GitHub documentation; upstream sof
     "repo_node_id": "R_kgDOTlnVHA",
     "category": "automation",
     "summary": {
-      "zh-CN": "自托管的编码 Agent 交付编排平台，用 SOP、Docker 沙箱与人工审批组织 CodeBuddy、Codex、Claude Code 等执行器完成需求交付。",
-      "en": "Self-hosted orchestration platform that runs coding agents through SOPs, Docker sandboxes and human approval gates to deliver requirements."
+      "zh-CN": "自托管编码智能体交付编排平台（提供 Web、Docker 与 HTTP/MCP 接口），通过可视化 SOP、沙箱与人工审批组织多执行器完成需求交付。",
+      "en": "Self-hosted web, Docker, and HTTP/MCP platform orchestrating coding agents (Codex, Claude Code, CodeBuddy) through visual SOPs, sandboxes, and human approval gates."
     },
     "editorial": {
       "status": "reviewed",
@@ -203,7 +203,46 @@ Reviewed against public articles and official GitHub documentation; upstream sof
         "title": "Discovery article",
         "url": "https://mp.weixin.qq.com/s?__biz=MzIyOTY1ODAzNQ==&mid=2247489266&idx=1&sn=6d76b348d95bc1ea60b57d6b1d0c612f&chksm=e8be0a2edfc983383f2cc7604e7e2917761350fba4bc95d762e0209e6bce8e6a2ba6a94976a4"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "agent-orchestration-framework",
+      "interfaces": [
+        "web-ui",
+        "docker-service",
+        "http-api",
+        "mcp-server",
+        "cli"
+      ],
+      "capabilities": [
+        "coding-agent-sop-orchestration",
+        "docker-sandbox-workspaces",
+        "human-approval-gates",
+        "automated-pr-delivery",
+        "scheduled-agent-tasks"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "source-code",
+        "json-yaml"
+      ],
+      "outputs": [
+        "source-code",
+        "git-diff",
+        "html-css",
+        "svg-diagram"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "docker",
+        "browser"
+      ],
+      "callable_entrypoint": "./start.sh",
+      "constraints": [
+        "requires-docker",
+        "requires-api-key"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "Tencent/LoopForge",

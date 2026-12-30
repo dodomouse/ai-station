@@ -97,8 +97,8 @@ This review covers documentation and implementation evidence. The upstream proje
     "repo_node_id": "R_kgDOVStUSQ",
     "category": "development",
     "summary": {
-      "zh-CN": "通过静态重编译研究让用户自备的特定 Switch 游戏在桌面平台运行。",
-      "en": "A static-recompilation project for running a specific, user-supplied Switch game on desktop platforms."
+      "zh-CN": "合并 WindowSmash 与 ssbu-recomp 的静态重编译转换器、原生运行时与图形启动器，支持在桌面端转换并运行用户自备的特定 Switch 游戏。",
+      "en": "Static-recompilation converter, native runtime, and desktop launcher (merging WindowSmash and ssbu-recomp) for running a user-supplied Switch title on desktop OSes."
     },
     "editorial": {
       "status": "reviewed",
@@ -180,6 +180,35 @@ This review covers documentation and implementation evidence. The upstream proje
       "content_review_kind": "secondary article index only",
       "wechat_direct_body_read": false,
       "migration_note": "The article names OpenSmash-Ultimate/ssbu-recomp. Its README explicitly redirects ongoing work to this merged successor, whose README and NOTICE confirm both predecessor projects and their licensing."
+    },
+    "ai_profile": {
+      "subdomain": "api-sdk-protocols",
+      "interfaces": [
+        "desktop-app",
+        "cli"
+      ],
+      "capabilities": [
+        "switch-title-static-recompilation",
+        "native-desktop-game-runtime",
+        "graphical-launcher-rebuild-diagnostics",
+        "controller-input-networking"
+      ],
+      "inputs": [
+        "firmware-binary"
+      ],
+      "outputs": [
+        "firmware-binary"
+      ],
+      "platforms": [
+        "windows",
+        "linux",
+        "macos",
+        "apple-silicon"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

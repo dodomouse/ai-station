@@ -13,9 +13,6 @@ GitHub：[chenhg5/cc-connect](https://github.com/chenhg5/cc-connect)
 | 评估时间 / Evaluated at | 2026-11-15T11:54:08.129868Z |
 | 快照时间 / Snapshot fetched at | 2026-11-15T10:48:13.241Z |
 
-
-
-
 历史资格见[收录依据](#review-evidence)中的 `eligibility_history`。 / Earlier decisions are retained in `eligibility_history` in the [review evidence](#review-evidence).
 
 ## 中文
@@ -114,8 +111,6 @@ GitHub：[chenhg5/cc-connect](https://github.com/chenhg5/cc-connect)
 - README 会更新。采用工具前复核平台、接口、额度、收费和许可。
 - 问法匹配属于用途归纳，不证明用户已使用项目，也不证明项目效果。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/005_chenhg5-cc-connect.md`。
-
 ## English
 
 ### Current catalog status
@@ -196,8 +191,8 @@ The README claims MIT, but no root license file was found and the API license is
       ]
     },
     "summary": {
-      "zh-CN": "把本机编程智能体接入聊天平台，包括飞书和钉钉。从聊天端管理会话、切换模型、安排任务及传递文件。",
-      "en": "A bridge between locally installed coding agents and chat platforms, with session controls, files and scheduled tasks."
+      "zh-CN": "基于 Go 的本地桥接 CLI（cc-connect）与 Web 配置服务，将本机编码智能体接入飞书、钉钉、Slack、Telegram，支持会话管理、定时任务与文件收发。",
+      "en": "Go CLI daemon (`cc-connect`) and web config UI bridging local coding agents (Claude Code, Codex, Cursor, ACP) to Feishu, DingTalk, Slack, Telegram, and Discord with cron and files."
     },
     "use_cases": {
       "zh-CN": [
@@ -277,6 +272,37 @@ The README claims MIT, but no root license file was found and the API license is
         "en": "The README claims MIT, but no root license file was found and the API license is empty. The original MIT claim is historical."
       },
       "historical": true
+    },
+    "ai_profile": {
+      "subdomain": "ai-chat-workspaces",
+      "interfaces": [
+        "cli",
+        "web-ui"
+      ],
+      "capabilities": [
+        "local-coding-agent-to-im-bridge",
+        "remote-session-and-model-switching",
+        "cron-scheduled-agent-triggers",
+        "multimodal-voice-image-file-relay",
+        "multi-project-bot-orchestration"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "image",
+        "audio"
+      ],
+      "outputs": [
+        "text",
+        "markdown",
+        "source-code"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "callable_entrypoint": "cc-connect",
+      "constraints": []
     }
   },
   "snapshot": {

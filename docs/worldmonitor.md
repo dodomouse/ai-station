@@ -175,7 +175,48 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
         "title": "GitHub Trending daily",
         "url": "https://github.com/trending?since=daily"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "data-crawling-ingestion",
+      "interfaces": [
+        "web-ui",
+        "cli",
+        "mcp-server",
+        "http-api",
+        "desktop-app",
+        "agent-skill",
+        "python-sdk",
+        "js-ts-sdk",
+        "go-sdk",
+        "rust-crate"
+      ],
+      "capabilities": [
+        "realtime-multi-feed-aggregation",
+        "geospatial-globe-deckgl-dashboard",
+        "mcp-and-rest-live-feed-queries",
+        "terminal-live-monitor-tui",
+        "ai-synthesized-news-briefings"
+      ],
+      "inputs": [
+        "url-webpage",
+        "json-yaml",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "json-yaml",
+        "markdown",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform",
+        "browser",
+        "docker"
+      ],
+      "callable_entrypoint": "npx worldmonitor",
+      "constraints": [
+        "online-service-dependent"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "koala73/worldmonitor",

@@ -118,8 +118,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOMMa-Pg",
     "category": "ai",
     "summary": {
-      "zh-CN": "提供有类型的智能体循环、工具调用、持久执行、评测和多模型接口。",
-      "en": "Provides typed agent loops, tool calls, durable execution, evaluations and model-provider interfaces."
+      "zh-CN": "基于类型校验的 Python 智能体框架，支持结构化输出、工具编排、子智能体、持久执行、多模型适配与 Pydantic Evals 评测。",
+      "en": "Python agent framework providing type-validated tool calls and structured outputs, subagents, durable execution, multi-provider model adapters, and Pydantic Evals."
     },
     "editorial": {
       "status": "reviewed",
@@ -171,7 +171,37 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "评测模块 / evaluation module",
         "url": "https://pydantic.dev/docs/ai/evals/evals/"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "agent-orchestration-framework",
+      "interfaces": [
+        "python-sdk",
+        "cli"
+      ],
+      "capabilities": [
+        "typed-agent-workflows",
+        "structured-output-validation",
+        "tool-calling-orchestration",
+        "durable-agent-execution",
+        "agent-trajectory-evaluation"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "json-yaml",
+        "text"
+      ],
+      "outputs": [
+        "json-yaml",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "pydantic/pydantic-ai",

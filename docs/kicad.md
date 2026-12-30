@@ -13,7 +13,7 @@ GitHub：[KiCad/kicad-source-mirror](https://github.com/KiCad/kicad-source-mirro
 
 ## 中文
 
-智能体可调用 `kicad-cli pcb drc` 检查改版后的控制板，从 JSON 报告中提取违规项交给设计人员复核。
+KiCad 是通用的跨平台开源电子设计自动化（EDA）套件，涵盖原理图绘制与 PCB 布局；智能体可调用 `kicad-cli pcb drc` 对各类电路板或控制板执行无头设计规则检查，并从 JSON 报告中提取违规项供设计人员复核。
 
 ### 主要功能
 
@@ -39,7 +39,7 @@ GitHub：[KiCad/kicad-source-mirror](https://github.com/KiCad/kicad-source-mirro
 
 ## English
 
-An agent can run `kicad-cli pcb drc` after a controller board revision and extract violations from the JSON report for review.
+KiCad is a general-purpose cross-platform Electronics Design Automation (EDA) suite for schematic capture and PCB layout; an agent can run `kicad-cli pcb drc` on any board revision and extract violations from the JSON report for review.
 
 ### Features
 
@@ -85,8 +85,8 @@ From the project directory, substitute your board filename in `kicad-cli pcb drc
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkxNDg0OTk5Mg==",
     "category": "development",
     "summary": {
-      "zh-CN": "设计机器人控制板的原理图和 PCB，用命令行检查布线规则并导出制造文件。",
-      "en": "Designs robot controller schematics and PCBs, checks layout rules and exports fabrication files."
+      "zh-CN": "通用跨平台开源 EDA 套件与 kicad-cli 命令行工具，支持原理图绘制、PCB 布局、DRC JSON 规则检查与 Gerber 制造文件导出。",
+      "en": "Cross-platform open-source EDA suite and kicad-cli tool for electronic schematic capture, ERC, PCB layout, automated JSON DRC rule checks, and Gerber fabrication export."
     },
     "editorial": {
       "status": "reviewed",
@@ -126,7 +126,37 @@ From the project directory, substitute your board filename in `kicad-cli pcb drc
         "title": "PCB DRC command",
         "url": "https://github.com/KiCad/kicad-source-mirror/blob/4cf7cf41f4a032feb8cf0d02b69f708a0ce62b25/kicad/cli/command_pcb_drc.cpp"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "embedded-firmware-eda",
+      "interfaces": [
+        "desktop-app",
+        "cli"
+      ],
+      "capabilities": [
+        "schematic-capture-and-erc",
+        "pcb-layout-design",
+        "headless-cli-drc-json-checks",
+        "gerber-fabrication-export"
+      ],
+      "inputs": [
+        "cad-step-pcb"
+      ],
+      "outputs": [
+        "cad-step-pcb",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": "kicad-cli pcb drc",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "KiCad/kicad-source-mirror",

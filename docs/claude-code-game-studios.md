@@ -145,6 +145,36 @@ The original WeChat article is dated 2026-11-09 in the public index. Its author-
       },
       "index_url": "https://www.noking.tech/github-radar/",
       "body_verification": "author_published_mirror"
+    },
+    "ai_profile": {
+      "subdomain": "agent-skills-prompts",
+      "interfaces": [
+        "agent-skill",
+        "cli"
+      ],
+      "capabilities": [
+        "game-design-brief-generation",
+        "browser-playable-game-prototyping",
+        "godot-unity-unreal-workflow-templates",
+        "automated-browser-prototype-verification"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "source-code"
+      ],
+      "outputs": [
+        "html-css",
+        "source-code",
+        "markdown"
+      ],
+      "platforms": [
+        "cross-platform",
+        "browser"
+      ],
+      "callable_entrypoint": "/prototype",
+      "constraints": [
+        "requires-browser-runtime"
+      ]
     }
   },
   "snapshot": {

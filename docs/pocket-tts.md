@@ -79,12 +79,15 @@ The default output is `tts_output.wav` in the working directory. Rename it for e
     "repo_node_id": "R_kgDOQ1hYwA",
     "category": "media",
     "summary": {
-      "zh-CN": "通过 CLI 或 Python 在本地 CPU 上生成 WAV 旁白，官方模型支持七种语言，中文需另配社区模型。",
-      "en": "Generate WAV narration on a local CPU via CLI or Python. Official models cover seven languages. Chinese requires a separate community model."
+      "zh-CN": "Kyutai 开源的本地 CPU 语音合成 CLI 与 Python 库，官方模型支持 7 种语言离线生成 WAV 旁白、HTTP 复用与授权音色克隆。",
+      "en": "Kyutai's local CPU text-to-speech CLI (pocket-tts generate / serve) and Python SDK synthesizing offline WAV narration in 7 languages with authorized voice cloning."
     },
     "editorial": {
       "status": "reviewed",
-      "reviewed_at": {"zh-CN": "2026-12-25T07:31:00Z", "en": "2026-12-25T07:31:00Z"},
+      "reviewed_at": {
+        "zh-CN": "2026-12-25T07:31:00Z",
+        "en": "2026-12-25T07:31:00Z"
+      },
       "verification_level": "docs"
     },
     "ai_task_relevance": {
@@ -109,11 +112,54 @@ The default output is `tts_output.wav` in the working directory. Rename it for e
       }
     ],
     "sources": [
-      {"title": "Official README", "url": "https://github.com/kyutai-labs/pocket-tts/blob/796abfa0037a4172e9334566b3cfbf6df8eec240/README.md"},
-      {"title": "Package requirements", "url": "https://github.com/kyutai-labs/pocket-tts/blob/796abfa0037a4172e9334566b3cfbf6df8eec240/pyproject.toml"},
-      {"title": "Voice loading", "url": "https://github.com/kyutai-labs/pocket-tts/blob/796abfa0037a4172e9334566b3cfbf6df8eec240/pocket_tts/models/tts_model.py"},
-      {"title": "Model card", "url": "https://huggingface.co/kyutai/pocket-tts"}
-    ]
+      {
+        "title": "Official README",
+        "url": "https://github.com/kyutai-labs/pocket-tts/blob/796abfa0037a4172e9334566b3cfbf6df8eec240/README.md"
+      },
+      {
+        "title": "Package requirements",
+        "url": "https://github.com/kyutai-labs/pocket-tts/blob/796abfa0037a4172e9334566b3cfbf6df8eec240/pyproject.toml"
+      },
+      {
+        "title": "Voice loading",
+        "url": "https://github.com/kyutai-labs/pocket-tts/blob/796abfa0037a4172e9334566b3cfbf6df8eec240/pocket_tts/models/tts_model.py"
+      },
+      {
+        "title": "Model card",
+        "url": "https://huggingface.co/kyutai/pocket-tts"
+      }
+    ],
+    "ai_profile": {
+      "subdomain": "tts-speech-voice",
+      "interfaces": [
+        "cli",
+        "python-sdk",
+        "http-api"
+      ],
+      "capabilities": [
+        "local-cpu-wav-narration",
+        "persistent-http-tts-server",
+        "preset-and-authorized-voice-cloning",
+        "batch-python-scene-voiceover"
+      ],
+      "inputs": [
+        "text",
+        "audio"
+      ],
+      "outputs": [
+        "audio"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": "pocket-tts generate",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "kyutai-labs/pocket-tts",

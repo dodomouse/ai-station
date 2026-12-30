@@ -13,9 +13,6 @@ GitHub：[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-desi
 | 评估时间 / Evaluated at | 2026-11-15T11:54:08.129868Z |
 | 快照时间 / Snapshot fetched at | 2026-11-15T10:48:17.738Z |
 
-
-
-
 历史资格见[收录依据](#review-evidence)中的 `eligibility_history`。 / Earlier decisions are retained in `eligibility_history` in the [review evidence](#review-evidence).
 
 ## 中文
@@ -110,8 +107,6 @@ GitHub：[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-desi
 - README 会更新。采用工具前复核平台、接口、额度、收费和许可。
 - 问法匹配属于用途归纳，不证明用户已使用项目，也不证明项目效果。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/026_VoltAgent-awesome-design-md.md`。
-
 ## English
 
 ### Current catalog status
@@ -187,8 +182,8 @@ GitHub metadata was fetched at 2026-11-15T10:48:17.738Z. [Shared metadata](#revi
       ]
     },
     "summary": {
-      "zh-CN": "收集知名网站设计语言的 DESIGN.md 文档。向编码智能体提供配色、字体、设计变量和界面规则。",
-      "en": "A collection of DESIGN.md analyses describing website colors, typography, layout and interface rules."
+      "zh-CN": "面向编程与设计智能体的知名网站 DESIGN.md 规范文集，以纯文本 Markdown 提炼配色、字体排版、设计变量、布局与组件规则供生成界面时复用。",
+      "en": "Curated Markdown corpus of brand `DESIGN.md` specifications documenting real websites' color palettes, typography, design tokens, layout grids, and UI rules for coding agents."
     },
     "use_cases": {
       "zh-CN": [
@@ -261,6 +256,31 @@ GitHub metadata was fetched at 2026-11-15T10:48:17.738Z. [Shared metadata](#revi
       "english_scope": "editorial_digest",
       "source_card_preserved": true,
       "historical": true
+    },
+    "ai_profile": {
+      "subdomain": "ui-frontend-design",
+      "interfaces": [
+        "dataset-corpus",
+        "documentation-book"
+      ],
+      "capabilities": [
+        "brand-design-system-markdown-specs",
+        "color-and-typography-token-reference",
+        "agent-consumable-ui-layout-constraints"
+      ],
+      "inputs": [
+        "markdown"
+      ],
+      "outputs": [
+        "markdown"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

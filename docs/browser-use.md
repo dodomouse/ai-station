@@ -112,8 +112,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDONIn9tw",
     "category": "automation",
     "summary": {
-      "zh-CN": "让模型通过 Python 与浏览器工具执行真实网页任务。",
-      "en": "Lets models carry out real web tasks using Python and browser tools."
+      "zh-CN": "通过持久 Python REPL 与 CDP 驱动本地或云端浏览器的网页自动化智能体工具，提供 Python SDK、CLI 与托管 Agent API。",
+      "en": "Python SDK, CLI, and hosted Agent API enabling LLMs to automate real web workflows across local or cloud browsers via a persistent Python REPL and Chrome DevTools Protocol."
     },
     "editorial": {
       "status": "reviewed",
@@ -153,7 +153,42 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "GitHub 元数据 / Repository metadata",
         "url": "https://api.github.com/repos/browser-use/browser-use"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "browser-web-automation",
+      "interfaces": [
+        "python-sdk",
+        "cli",
+        "http-api"
+      ],
+      "capabilities": [
+        "llm-driven-browser-task-automation",
+        "cdp-and-persistent-repl-web-control",
+        "local-and-cloud-browser-session-management",
+        "web-form-interaction-and-extraction"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "url-webpage",
+        "browser-dom"
+      ],
+      "outputs": [
+        "json-yaml",
+        "text",
+        "image"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows",
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-browser-runtime",
+        "requires-api-key"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "browser-use/browser-use",

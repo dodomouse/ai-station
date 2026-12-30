@@ -92,8 +92,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDOIlMBmA",
     "category": "ai",
     "summary": {
-      "zh-CN": "将大模型对话和智能体接入多种即时通讯平台，提供插件、知识库及网页管理界面。",
-      "en": "Connect LLM conversations and agents to messaging platforms, with plugins, knowledge bases and a web administration interface."
+      "zh-CN": "支持 uv 或 Docker 部署的多平台即时通讯大模型机器人与 Web 管理面板，连接 Telegram、飞书、企业微信，集成知识库、插件、MCP、Skills 与沙箱。",
+      "en": "Self-hosted Python/Docker messaging bot platform and WebUI connecting multi-provider LLMs, RAG knowledge bases, MCP tools, skills, and sandboxes to Telegram, Lark, and WeCom."
     },
     "editorial": {
       "status": "reviewed",
@@ -162,6 +162,38 @@ This review checked official documentation, license text and maintenance changes
       "source_url": "https://github.com/trending/python?since=monthly",
       "selection_threshold": 1000,
       "ranking_scope": "Selected GitHub Trending language and overall charts; not a global growth ranking."
+    },
+    "ai_profile": {
+      "subdomain": "ai-chat-workspaces",
+      "interfaces": [
+        "web-ui",
+        "docker-service",
+        "cli"
+      ],
+      "capabilities": [
+        "multi-im-channel-llm-bot-gateway",
+        "rag-knowledge-base-qa",
+        "plugin-mcp-and-skill-extensibility",
+        "persona-and-context-compression"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "image",
+        "pdf-document"
+      ],
+      "outputs": [
+        "text",
+        "markdown",
+        "image"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows",
+        "docker"
+      ],
+      "callable_entrypoint": null,
+      "constraints": []
     }
   },
   "snapshot": {

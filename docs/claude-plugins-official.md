@@ -98,8 +98,8 @@ Public articles published or authorized by the author were also checked for attr
     "repo_node_id": "R_kgDOQZyFQA",
     "category": "development",
     "summary": {
-      "zh-CN": "Anthropic 维护的 Claude 插件目录，提供开发与工作流程扩展。",
-      "en": "Anthropic's plugin directory for extending Claude development and work workflows."
+      "zh-CN": "Anthropic 官方维护的 Claude 插件市场目录仓库，按插件分发可安装的技能、斜杠命令、生命周期钩子与外部工具连接。",
+      "en": "Anthropic's official Claude Code plugin marketplace repository bundling installable skills, slash commands, lifecycle hooks, and external tool integrations."
     },
     "editorial": {
       "status": "reviewed",
@@ -184,6 +184,31 @@ Public articles published or authorized by the author were also checked for attr
       "content_review_url": "https://www.woshipm.com/ai/6487701.html",
       "content_review_kind": "author-attributed public article",
       "wechat_direct_body_read": false
+    },
+    "ai_profile": {
+      "subdomain": "agent-skills-prompts",
+      "interfaces": [
+        "agent-skill",
+        "ide-plugin"
+      ],
+      "capabilities": [
+        "official-claude-plugin-distribution",
+        "slash-command-and-hook-packaging",
+        "external-tool-connector-catalog"
+      ],
+      "inputs": [
+        "json-yaml",
+        "markdown"
+      ],
+      "outputs": [
+        "json-yaml",
+        "markdown"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": []
     }
   },
   "snapshot": {

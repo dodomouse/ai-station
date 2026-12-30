@@ -118,8 +118,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOJv0mSQ",
     "category": "development",
     "summary": {
-      "zh-CN": "通过统一流程配置模型推理、基准评测和结果汇总。",
-      "en": "Configures model inference, benchmark evaluation and result summaries in a common workflow."
+      "zh-CN": "Python 大模型基准评测框架与 CLI，通过统一流程管理评测数据集、本地或 API 并行推理、自定义评分器以及多模型能力对比汇总。",
+      "en": "Python LLM evaluation framework and CLI unifying dataset configuration, distributed local or API inference, custom evaluators, and comparative benchmark summaries."
     },
     "editorial": {
       "status": "reviewed",
@@ -167,7 +167,40 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "快速入门 / quickstart",
         "url": "https://opencompass.readthedocs.io/en/latest/get_started/quick_start.html"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "rag-evaluation-safety",
+      "interfaces": [
+        "cli",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "unified-llm-benchmark-pipeline",
+        "local-and-api-model-evaluation",
+        "parallel-eval-task-scheduling",
+        "comparative-score-aggregation"
+      ],
+      "inputs": [
+        "json-yaml",
+        "model-weights",
+        "text"
+      ],
+      "outputs": [
+        "sql-tabular-data",
+        "json-yaml",
+        "markdown"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "open-compass/opencompass",

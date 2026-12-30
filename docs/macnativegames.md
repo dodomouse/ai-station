@@ -100,8 +100,8 @@ Discovered through a third-party index of 逛逛GitHub articles. The index recor
       ]
     },
     "summary": {
-      "zh-CN": "研究将指定游戏的图形与系统调用适配到 Apple 芯片和 Metal。",
-      "en": "Explores adapting selected games' graphics and system calls to Apple silicon and Metal."
+      "zh-CN": "提供构建脚本、补丁与宿主/Metal 图形转换层的技术探索工具链，用于研究将自备 ARM64 游戏移植至 Apple Silicon 与 iOS。",
+      "en": "Build scripts, binary patches, and host/Metal translation layers for researching native ARM64 syscall and graphics-API porting of user-owned games to Apple Silicon."
     },
     "use_cases": {
       "zh-CN": [
@@ -183,6 +183,35 @@ Discovered through a third-party index of 逛逛GitHub articles. The index recor
         "en": "Contains porting, graphics and build implementation with explicit research scope and input requirements."
       },
       "low_star": false
+    },
+    "ai_profile": {
+      "subdomain": "api-sdk-protocols",
+      "interfaces": [
+        "cli"
+      ],
+      "capabilities": [
+        "arm64-syscall-translation",
+        "metal-graphics-api-porting",
+        "game-binary-patching",
+        "apple-silicon-native-builds"
+      ],
+      "inputs": [
+        "firmware-binary",
+        "source-code"
+      ],
+      "outputs": [
+        "firmware-binary"
+      ],
+      "platforms": [
+        "macos",
+        "apple-silicon",
+        "ios"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "apple-silicon-only",
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

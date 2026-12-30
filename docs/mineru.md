@@ -116,8 +116,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOLZpAvQ",
     "category": "productivity",
     "summary": {
-      "zh-CN": "将复杂文档解析为结构化内容，并提供文档库和读取接口的工具。",
-      "en": "A tool for parsing complex documents into structured content, with a document library and reading interfaces."
+      "zh-CN": "提供 CLI、Python SDK、API 与 Web 界面的复杂文档解析工具，支持多档位将 PDF、扫描件与 Office 文档转为带页码引用的结构化内容。",
+      "en": "Multi-tier document parsing CLI (mineru parse), Python SDK, API, and Web UI converting complex PDFs, scans, Office files, and ebooks into page-referenced Markdown/JSON."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,7 +165,43 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "SDK and API",
         "url": "https://opendatalab.github.io/MinerU/usage/sdk_api/"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "documents-office-publishing",
+      "interfaces": [
+        "cli",
+        "python-sdk",
+        "http-api",
+        "web-ui"
+      ],
+      "capabilities": [
+        "complex-pdf-layout-parsing",
+        "ocr-scan-structure-extraction",
+        "tiered-office-ebook-ingestion",
+        "page-block-citation-chunking"
+      ],
+      "inputs": [
+        "pdf-document",
+        "image",
+        "office-doc-ppt-xlsx",
+        "url-webpage"
+      ],
+      "outputs": [
+        "markdown",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": "mineru parse",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "opendatalab/MinerU",

@@ -90,8 +90,8 @@ This review covers documentation and implementation evidence. The upstream proje
     "repo_node_id": "R_kgDOVFJing",
     "category": "automation",
     "summary": {
-      "zh-CN": "让智能体通过 ESP32-S3 与真实 iPhone 交互的软硬件项目。",
-      "en": "A hardware and software project that lets an agent interact with a real iPhone through an ESP32-S3."
+      "zh-CN": "结合 ESP32-S3 固件、iOS 应用与屏幕视觉的真机自动化方案，使 AI 智能体可通过 USB 硬件输入操控真实 iPhone。",
+      "en": "Hardware-assisted iOS automation stack combining ESP32-S3 USB firmware, an iPhone app, and screen vision so AI agents can inspect and operate a physical iPhone."
     },
     "editorial": {
       "status": "reviewed",
@@ -176,6 +176,35 @@ This review covers documentation and implementation evidence. The upstream proje
       "content_review_url": null,
       "content_review_kind": "secondary article index only",
       "wechat_direct_body_read": false
+    },
+    "ai_profile": {
+      "subdomain": "desktop-mobile-automation",
+      "interfaces": [
+        "mobile-app"
+      ],
+      "capabilities": [
+        "iphone-gui-automation",
+        "hardware-hid-input-injection",
+        "screen-image-observation",
+        "physical-device-agent-control"
+      ],
+      "inputs": [
+        "image",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "desktop-screen",
+        "json-yaml"
+      ],
+      "platforms": [
+        "ios",
+        "embedded-mcu"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-hardware-device",
+        "requires-api-key"
+      ]
     }
   },
   "snapshot": {

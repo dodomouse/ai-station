@@ -101,8 +101,6 @@ GitHub：[clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/cl
 - README 会更新。采用工具前复核平台、接口、额度、收费和许可。
 - 问法匹配属于用途归纳，不证明用户已使用项目，也不证明项目效果。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/006_clash-verge-rev-clash-verge-rev.md`。
-
 ## English
 
 A graphical proxy client built around Mihomo, with profile management, routing rules, system proxy and TUN controls.
@@ -175,8 +173,8 @@ GitHub metadata was fetched at 2026-11-15T10:48:13.339Z. [Shared metadata](#revi
       ]
     },
     "summary": {
-      "zh-CN": "基于 Tauri 的 mihomo 图形代理客户端。提供配置管理、规则编辑、系统代理、TUN 模式和 WebDAV 同步。",
-      "en": "A graphical proxy client built around Mihomo, with profile management, routing rules, system proxy and TUN controls."
+      "zh-CN": "基于 Tauri 与 Mihomo 内核的跨平台桌面图形代理客户端，支持配置 Merge/Script 编辑、分流规则、系统代理、TUN 模式与 WebDAV 同步。",
+      "en": "Cross-platform Tauri desktop GUI proxy client built around Mihomo (Clash.Meta) with profile merge/script editing, visual routing rules, system proxy, TUN mode, and WebDAV sync."
     },
     "use_cases": {
       "zh-CN": [
@@ -258,6 +256,34 @@ GitHub metadata was fetched at 2026-11-15T10:48:13.339Z. [Shared metadata](#revi
       "pending_reasons": [],
       "english_scope": "editorial_digest",
       "source_card_preserved": true
+    },
+    "ai_profile": {
+      "subdomain": "devops-containers-infra",
+      "interfaces": [
+        "desktop-app"
+      ],
+      "capabilities": [
+        "mihomo-proxy-profile-management",
+        "system-proxy-and-tun-virtual-nic",
+        "visual-routing-rule-and-group-editing",
+        "webdav-config-backup-and-sync"
+      ],
+      "inputs": [
+        "json-yaml"
+      ],
+      "outputs": [
+        "json-yaml"
+      ],
+      "platforms": [
+        "windows",
+        "linux",
+        "macos",
+        "apple-silicon"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

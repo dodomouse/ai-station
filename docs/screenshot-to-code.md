@@ -89,8 +89,8 @@ This review covers documentation and implementation evidence. The upstream proje
     "repo_node_id": "R_kgDOKtchNQ",
     "category": "development",
     "summary": {
-      "zh-CN": "根据截图、设计图或录屏生成网页界面代码，并迭代调整。",
-      "en": "Generates and iterates on web-interface code from screenshots, designs or screen recordings."
+      "zh-CN": "基于 React 与 FastAPI 的网页界面生成应用，根据截图、设计稿或录屏生成 HTML、React、Vue 代码并支持浏览器实时预览迭代。",
+      "en": "React and FastAPI web application that converts UI screenshots, design mockups, or screen recordings into HTML, React, or Vue frontend code with live preview iteration."
     },
     "editorial": {
       "status": "reviewed",
@@ -160,6 +160,37 @@ This review covers documentation and implementation evidence. The upstream proje
       "content_review_url": "https://www.woshipm.com/ai/6460165.html",
       "content_review_kind": "author-attributed public article",
       "wechat_direct_body_read": false
+    },
+    "ai_profile": {
+      "subdomain": "ui-frontend-design",
+      "interfaces": [
+        "web-ui",
+        "http-api"
+      ],
+      "capabilities": [
+        "screenshot-to-ui-code",
+        "video-recording-to-frontend",
+        "iterative-ui-code-refinement",
+        "live-browser-preview"
+      ],
+      "inputs": [
+        "image",
+        "video",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "html-css",
+        "source-code"
+      ],
+      "platforms": [
+        "cross-platform",
+        "docker",
+        "browser"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key"
+      ]
     }
   },
   "snapshot": {

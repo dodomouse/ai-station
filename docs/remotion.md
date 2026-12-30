@@ -124,8 +124,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkyNzQ0OTU0MjU=",
     "category": "media",
     "summary": {
-      "zh-CN": "用 React 和网页技术制作视频，支持编码智能体生成工程、交互预览和批量渲染。",
-      "en": "Creates videos with React and web technology, with coding-agent workflows, interactive previews and batch rendering."
+      "zh-CN": "基于 React 与 TypeScript 的程序化视频引擎，提供 Studio 交互预览、CLI/服务端批量渲染及编码智能体 Agent Skills。",
+      "en": "React and TypeScript programmatic video engine with Remotion Studio preview, CLI/server batch rendering, and official Agent Skills for coding-agent video production."
     },
     "editorial": {
       "status": "reviewed",
@@ -177,7 +177,45 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "上游使用条款 / Upstream usage terms",
         "url": "https://github.com/remotion-dev/remotion/blob/main/LICENSE.md"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "video-animation-engines",
+      "interfaces": [
+        "js-ts-sdk",
+        "cli",
+        "web-ui",
+        "agent-skill"
+      ],
+      "capabilities": [
+        "react-programmatic-video-rendering",
+        "interactive-timeline-preview",
+        "parametric-batch-video-export",
+        "coding-agent-video-skills"
+      ],
+      "inputs": [
+        "source-code",
+        "html-css",
+        "audio",
+        "image"
+      ],
+      "outputs": [
+        "video",
+        "audio",
+        "image"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows",
+        "browser"
+      ],
+      "callable_entrypoint": "npx create-video@latest",
+      "constraints": [
+        "requires-browser-runtime",
+        "source-available-components",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "remotion-dev/remotion",

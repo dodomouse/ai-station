@@ -92,8 +92,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDONjF_4A",
     "category": "data",
     "summary": {
-      "zh-CN": "通过多种大模型角色组织金融研究，包括分析师、研究员和风险管理角色。",
-      "en": "Organizes financial research through model-based analyst, researcher and risk-management roles."
+      "zh-CN": "提供 CLI 与 Python 接口的多智能体金融投研框架，组合基本面、情绪与技术分析师、多空辩论、风控评估及按日期回测。",
+      "en": "Python framework and CLI organizing multi-agent financial research across fundamental, sentiment, and technical analysts, bull/bear debates, risk reviews, and backtesting."
     },
     "editorial": {
       "status": "reviewed",
@@ -161,6 +161,39 @@ This review checked official documentation, license text and maintenance changes
       "source_url": "https://github.com/trending/python?since=monthly",
       "selection_threshold": 1000,
       "ranking_scope": "Selected GitHub Trending language and overall charts; not a global growth ranking."
+    },
+    "ai_profile": {
+      "subdomain": "finance-quant-research",
+      "interfaces": [
+        "cli",
+        "python-sdk",
+        "docker-service"
+      ],
+      "capabilities": [
+        "multi-agent-financial-research",
+        "fundamental-sentiment-technical-analysis",
+        "bull-bear-debate-synthesis",
+        "date-based-research-backtesting"
+      ],
+      "inputs": [
+        "sql-tabular-data",
+        "text",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "markdown",
+        "json-yaml",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform",
+        "docker"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key",
+        "online-service-dependent"
+      ]
     }
   },
   "snapshot": {

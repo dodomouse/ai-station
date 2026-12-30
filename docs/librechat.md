@@ -114,8 +114,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOI8xhwA",
     "category": "ai",
     "summary": {
-      "zh-CN": "可自行部署的多模型聊天与智能体工作台，支持文件和工具调用。",
-      "en": "A self-hosted workspace for conversations with multiple models, agents, files, and tools."
+      "zh-CN": "基于 Docker 自托管的多模型对话与智能体 Web 工作台，统一支持附件检索、代码执行工具、角色权限控制、上下文统计与调用轨迹追踪。",
+      "en": "Self-hosted Docker chat and agent workspace connecting multiple LLM providers with file-attachment RAG, code execution tools, RBAC permissions, and execution traces."
     },
     "editorial": {
       "status": "reviewed",
@@ -159,7 +159,45 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "官方本地部署指南 / Official local setup",
         "url": "https://www.librechat.ai/docs/quick_start/local_setup"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "ai-chat-workspaces",
+      "interfaces": [
+        "web-ui",
+        "docker-service",
+        "http-api"
+      ],
+      "capabilities": [
+        "multi-provider-chat-workspace",
+        "custom-agent-and-tool-management",
+        "document-attachment-rag-search",
+        "code-interpreter-tool-execution",
+        "rbac-permissions-and-trace-views"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "pdf-document",
+        "image",
+        "source-code"
+      ],
+      "outputs": [
+        "text",
+        "markdown",
+        "source-code"
+      ],
+      "platforms": [
+        "cross-platform",
+        "docker",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": "docker compose up -d",
+      "constraints": [
+        "requires-docker",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "LibreChat-AI/LibreChat",

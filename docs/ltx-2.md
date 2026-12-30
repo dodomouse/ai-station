@@ -124,8 +124,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOQzA71Q",
     "category": "media",
     "summary": {
-      "zh-CN": "用于同步音视频生成、视频转换和局部片段重生成的 Python 工具库。",
-      "en": "A Python toolkit for synchronized audio-video generation, video transformations, and regenerating selected segments."
+      "zh-CN": "面向同步音视频生成的 Python 流水线与 LoRA 训练工具库，支持文/图/音生视频、IC-LoRA 视频转换、关键帧插值与局部片段重生成。",
+      "en": "Python pipelines and LoRA training toolkit (LTX-2) for synchronized text/image/audio-to-video generation, IC-LoRA video transformations, and Retake segment regeneration."
     },
     "editorial": {
       "status": "reviewed",
@@ -177,7 +177,43 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "GitHub 仓库元数据 / Repository metadata",
         "url": "https://api.github.com/repos/Lightricks/LTX-2"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "video-animation-engines",
+      "interfaces": [
+        "python-sdk",
+        "cli"
+      ],
+      "capabilities": [
+        "synchronized-audio-video-generation",
+        "text-and-image-to-video",
+        "retake-segment-regeneration",
+        "ic-lora-video-transformation",
+        "lora-model-fine-tuning"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "image",
+        "audio",
+        "video"
+      ],
+      "outputs": [
+        "video",
+        "audio",
+        "model-weights"
+      ],
+      "platforms": [
+        "linux",
+        "windows",
+        "macos",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": "ltx_pipelines.distilled",
+      "constraints": [
+        "requires-gpu",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "Lightricks/LTX-2",

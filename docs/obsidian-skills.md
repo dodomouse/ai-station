@@ -140,8 +140,8 @@ Reviewed against public articles and official GitHub documentation; upstream sof
     "repo_node_id": "R_kgDOQyvZCA",
     "category": "ai",
     "summary": {
-      "zh-CN": "教 AI 智能体按 Obsidian 专属语法读写本地知识库文件的 Agent Skills 集合",
-      "en": "A set of Agent Skills that teach AI agents to read and write local Obsidian vaults using Obsidian-specific syntax"
+      "zh-CN": "Obsidian 官方 Agent Skills 技能集，教 AI 智能体按专属语法读写双向链接笔记、Bases 视图、JSON Canvas 画布与知识库。",
+      "en": "Official Agent Skills suite teaching AI coding agents to author Obsidian Flavored Markdown, Bases (.base) views, JSON Canvas (.canvas) diagrams, and CLI vault workflows."
     },
     "editorial": {
       "status": "reviewed",
@@ -181,7 +181,39 @@ Reviewed against public articles and official GitHub documentation; upstream sof
         "title": "Discovery article",
         "url": "https://mp.weixin.qq.com/s?__biz=MzIyOTY1ODAzNQ==&mid=2247489739&idx=1&sn=273ba3eaa43f7f502e83a0a09a835bd7&chksm=e8be0417dfc98d019957130d9f2489c62f5b5ec9952fd171ed539329c8b736cc6c28fdfa1a4e"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "documents-office-publishing",
+      "interfaces": [
+        "agent-skill"
+      ],
+      "capabilities": [
+        "obsidian-flavored-markdown-authoring",
+        "obsidian-bases-database-views",
+        "json-canvas-diagram-generation",
+        "vault-cli-and-template-automation"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "markdown",
+        "json-yaml",
+        "url-webpage"
+      ],
+      "outputs": [
+        "markdown",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "callable_entrypoint": "npx skills add https://github.com/obsidianmd/obsidian-skills",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "obsidianmd/obsidian-skills",

@@ -98,8 +98,8 @@ Public articles published or authorized by the author were also checked for attr
     "repo_node_id": "R_kgDOSJHpkw",
     "category": "development",
     "summary": {
-      "zh-CN": "把自然语言设计需求转成参数化 CAD 脚本和制造文件的智能体工具。",
-      "en": "Agent tools for turning design requests into parametric CAD scripts and manufacturing files."
+      "zh-CN": "基于 build123d 与 OpenCASCADE 的编码智能体 CAD 技能与工具链，把自然语言设计需求转为参数化脚本、STEP/STL、图纸及制造检查。",
+      "en": "Coding-agent skill and build123d/OpenCASCADE Python toolkit turning natural-language mechanical specs into parametric CAD scripts, STEP/STL parts, drawings, and PCB checks."
     },
     "editorial": {
       "status": "reviewed",
@@ -194,6 +194,36 @@ Public articles published or authorized by the author were also checked for attr
       "content_review_url": "https://www.woshipm.com/ai/6487701.html",
       "content_review_kind": "author-attributed public article",
       "wechat_direct_body_read": false
+    },
+    "ai_profile": {
+      "subdomain": "3d-graphics-spatial",
+      "interfaces": [
+        "agent-skill",
+        "python-sdk",
+        "cli"
+      ],
+      "capabilities": [
+        "parametric-cad-script-generation",
+        "step-stl-solid-export",
+        "engineering-drawing-assembly-checks",
+        "pcb-and-manufacturing-validation"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "source-code"
+      ],
+      "outputs": [
+        "cad-step-pcb",
+        "3d-mesh-scene",
+        "source-code"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

@@ -114,8 +114,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkyNjgxNjM2MDk=",
     "category": "data",
     "summary": {
-      "zh-CN": "存储向量及附加数据，并提供相似度搜索的数据库。",
-      "en": "A database that stores vectors and associated payloads for similarity search."
+      "zh-CN": "提供 REST/gRPC 接口与 Docker 部署的向量搜索引擎，支持稠密、稀疏与多向量混合检索及 JSON 条件过滤。",
+      "en": "Vector similarity search database with Docker deployment and REST/gRPC APIs, supporting dense, sparse, and multi-vector hybrid retrieval with JSON payload filtering."
     },
     "editorial": {
       "status": "reviewed",
@@ -159,7 +159,41 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "Security",
         "url": "https://qdrant.tech/documentation/security/"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "databases-search-analytics",
+      "interfaces": [
+        "http-api",
+        "grpc-api",
+        "docker-service"
+      ],
+      "capabilities": [
+        "vector-similarity-search",
+        "sparse-dense-hybrid-search",
+        "json-payload-filtering",
+        "multi-vector-retrieval"
+      ],
+      "inputs": [
+        "vector-embedding",
+        "json-yaml",
+        "text"
+      ],
+      "outputs": [
+        "json-yaml",
+        "vector-embedding"
+      ],
+      "platforms": [
+        "cross-platform",
+        "docker",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "qdrant/qdrant",

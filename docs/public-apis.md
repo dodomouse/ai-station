@@ -107,8 +107,6 @@ GitHub：[public-apis/public-apis](https://github.com/public-apis/public-apis)
 - README 会更新。采用工具前复核平台、接口、额度、收费和许可。
 - 问法匹配属于用途归纳，不证明用户已使用项目，也不证明项目效果。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/021_public-apis-public-apis.md`。
-
 ## English
 
 ### Current catalog status
@@ -184,8 +182,8 @@ GitHub metadata was fetched at 2026-11-15T10:48:16.339Z. [Shared metadata](#revi
       ]
     },
     "summary": {
-      "zh-CN": "按领域收集公开 API，列出认证、HTTPS 和 CORS 信息。当前也包含供智能体使用的 MCP 服务目录。",
-      "en": "A categorized directory of APIs and MCP-related services, with indicators such as authentication, HTTPS and CORS."
+      "zh-CN": "按领域分类整理的公开 HTTP API 与智能体 MCP 服务参考目录，标注认证方式、HTTPS 与 CORS 支持情况。",
+      "en": "Curated Markdown reference catalog of public HTTP APIs and agent-callable MCP servers, annotated with domain categories, authentication, HTTPS, and CORS indicators."
     },
     "use_cases": {
       "zh-CN": [
@@ -258,6 +256,31 @@ GitHub metadata was fetched at 2026-11-15T10:48:16.339Z. [Shared metadata](#revi
       "english_scope": "editorial_digest",
       "source_card_preserved": true,
       "historical": true
+    },
+    "ai_profile": {
+      "subdomain": "api-sdk-protocols",
+      "interfaces": [
+        "documentation-book",
+        "dataset-corpus"
+      ],
+      "capabilities": [
+        "public-api-discovery",
+        "mcp-server-directory",
+        "auth-cors-https-filtering"
+      ],
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "markdown",
+        "url-webpage"
+      ],
+      "platforms": [
+        "cross-platform",
+        "browser"
+      ],
+      "callable_entrypoint": null,
+      "constraints": []
     }
   },
   "snapshot": {

@@ -146,8 +146,8 @@ Reviewed against public articles and official GitHub documentation; upstream sof
     "repo_node_id": "R_kgDOWTsu2g",
     "category": "automation",
     "summary": {
-      "zh-CN": "macOS 上的语音与屏幕 AI Agent，可通过 MCP Server 供编码 Agent 观察屏幕、发起任务并发送命令。",
-      "en": "Voice-and-screen AI agent for macOS that can expose an MCP Server so coding agents can watch the screen, start tasks, and send commands."
+      "zh-CN": "面向 Apple Silicon macOS 的语音与屏幕操控智能体，提供菜单栏应用、CLI 与 freefall mcp 服务供编码智能体观察并验证界面。",
+      "en": "Voice-and-screen agent for Apple Silicon macOS exposing a freefall mcp server and CLI so coding agents can stream screen changes, click UIs, and verify app behavior."
     },
     "editorial": {
       "status": "reviewed",
@@ -187,7 +187,42 @@ Reviewed against public articles and official GitHub documentation; upstream sof
         "title": "Discovery article",
         "url": "https://mp.weixin.qq.com/s?__biz=MzIyOTY1ODAzNQ==&mid=2247490141&idx=1&sn=036096f0f28f05a95f6c29508c4be96e&chksm=e8be0681dfc98f978463faf5dd22003a57adb6bf1e92c4aace6a03464f707bc5d448449dbb56"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "desktop-mobile-automation",
+      "interfaces": [
+        "desktop-app",
+        "cli",
+        "mcp-server"
+      ],
+      "capabilities": [
+        "macos-gui-computer-use",
+        "voice-controlled-screen-actions",
+        "mcp-screen-verification",
+        "continuous-screen-delta-streaming",
+        "local-whisper-voice-input"
+      ],
+      "inputs": [
+        "desktop-screen",
+        "audio",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "desktop-screen",
+        "text",
+        "json-yaml"
+      ],
+      "platforms": [
+        "macos",
+        "apple-silicon",
+        "windows",
+        "linux"
+      ],
+      "callable_entrypoint": "freefall mcp",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "walidboulanouar/freefall",

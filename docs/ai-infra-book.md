@@ -145,6 +145,37 @@ Discovery uses a third-party WeChat article index; the original article body was
         "https://github.com/bojieli/ai-infra-book/commit/bee1aad9690ee6aa2923b797c680cc3aebb4ce0e",
         "https://github.com/bojieli/ai-infra-book/blob/3bdcb4fcab73010eeaccf31cc10a8242a895d82e/LICENSE"
       ]
+    },
+    "ai_profile": {
+      "subdomain": "ai-books-courses-atlases",
+      "interfaces": [
+        "documentation-book",
+        "cli",
+        "web-ui"
+      ],
+      "capabilities": [
+        "ai-infrastructure-textbook",
+        "vram-and-throughput-capacity-estimation",
+        "training-and-inference-cost-modeling",
+        "pdf-and-epub-book-building"
+      ],
+      "inputs": [
+        "json-yaml",
+        "markdown"
+      ],
+      "outputs": [
+        "pdf-document",
+        "markdown",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "browser"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

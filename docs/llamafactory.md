@@ -114,8 +114,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOJodxvg",
     "category": "ai",
     "summary": {
-      "zh-CN": "通过命令行与 Web 界面配置语言模型微调的工具。",
-      "en": "A tool for configuring language-model fine-tuning through a CLI and web interface."
+      "zh-CN": "统一的大模型微调套件（含 CLI、Docker 与 LlamaBoard 界面），支持 SFT、偏好训练、全参/LoRA/QLoRA 微调与适配器合并。",
+      "en": "Unified LLM fine-tuning CLI, Docker suite, and LlamaBoard WebUI supporting SFT, reward modeling, and preference alignment across full, freeze, LoRA, and QLoRA training."
     },
     "editorial": {
       "status": "reviewed",
@@ -159,7 +159,43 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "Examples",
         "url": "https://github.com/hiyouga/LlamaFactory/blob/main/examples/README.md"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "llm-training-quantization",
+      "interfaces": [
+        "cli",
+        "web-ui",
+        "docker-service",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "supervised-llm-fine-tuning",
+        "rlhf-and-preference-alignment",
+        "lora-and-qlora-quantized-training",
+        "llamaboard-webui-configuration",
+        "lora-adapter-weight-merging"
+      ],
+      "inputs": [
+        "json-yaml",
+        "text",
+        "model-weights"
+      ],
+      "outputs": [
+        "model-weights",
+        "text"
+      ],
+      "platforms": [
+        "linux",
+        "windows",
+        "cuda-gpu",
+        "docker"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-gpu",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "hiyouga/LlamaFactory",

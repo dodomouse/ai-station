@@ -167,6 +167,33 @@ This review checked official documentation, license text and maintenance changes
         4,
         6
       ]
+    },
+    "ai_profile": {
+      "subdomain": "agent-skills-prompts",
+      "interfaces": [
+        "agent-skill"
+      ],
+      "capabilities": [
+        "chinese-meeting-minutes-reports",
+        "prd-and-business-writing",
+        "html-presentation-generation",
+        "wechat-article-formatting-publishing"
+      ],
+      "inputs": [
+        "text",
+        "markdown",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "markdown",
+        "html-css",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": []
     }
   },
   "snapshot": {

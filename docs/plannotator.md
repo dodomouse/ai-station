@@ -92,8 +92,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDOQv43sg",
     "category": "development",
     "summary": {
-      "zh-CN": "为 AI 智能体提供本地浏览器审阅界面。支持批注计划、文档、网页产物和代码差异，并把反馈送回会话。",
-      "en": "Provide a local browser review interface for AI agents, annotating plans, documents, web artifacts and code diffs and returning feedback to the session."
+      "zh-CN": "面向 AI 编码智能体的本地浏览器审阅 CLI 与界面，支持批注计划、文档、HTML 产物与代码差异并将行级反馈送回会话。",
+      "en": "Local browser review CLI and UI (plannotator review / inbox) for annotating AI agent plans, Markdown docs, HTML artifacts, and Git diffs with line-level feedback."
     },
     "editorial": {
       "status": "reviewed",
@@ -161,6 +161,41 @@ This review checked official documentation, license text and maintenance changes
       "source_url": "https://github.com/trending?since=monthly",
       "selection_threshold": 1000,
       "ranking_scope": "Selected GitHub Trending language and overall charts; not a global growth ranking."
+    },
+    "ai_profile": {
+      "subdomain": "coding-agents-ide",
+      "interfaces": [
+        "cli",
+        "web-ui"
+      ],
+      "capabilities": [
+        "agent-plan-markdown-annotation",
+        "line-level-git-diff-feedback",
+        "html-artifact-visual-review",
+        "multi-agent-review-inbox"
+      ],
+      "inputs": [
+        "markdown",
+        "git-diff",
+        "html-css"
+      ],
+      "outputs": [
+        "text",
+        "markdown",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "macos",
+        "linux",
+        "windows",
+        "browser"
+      ],
+      "callable_entrypoint": "plannotator review",
+      "constraints": [
+        "requires-browser-runtime",
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

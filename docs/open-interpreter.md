@@ -59,8 +59,8 @@ Discovery uses a third-party WeChat article index; the original article body was
     "repo_node_id": "R_kgDOJ7brVg",
     "category": "ai",
     "summary": {
-      "zh-CN": "当前主线是基于 Rust 的终端编码 Agent，连接模型提供商，提供工具调用、MCP/ACP、技能和原生沙箱。",
-      "en": "The current mainline is a Rust terminal coding agent with model-provider integration, tool use, MCP/ACP, skills and native sandboxing."
+      "zh-CN": "基于 Rust 重写的跨平台终端编码智能体（现行主线），支持多模型提供商接入、文件与命令工具调用、MCP/ACP 协议、技能扩展及原生系统沙箱。",
+      "en": "Cross-platform Rust terminal coding agent featuring multi-provider LLM connections, multi-edit file tools, MCP/ACP protocol support, agent skills, and OS sandboxing."
     },
     "editorial": {
       "status": "reviewed",
@@ -129,6 +129,37 @@ Discovery uses a third-party WeChat article index; the original article body was
         "https://raw.githubusercontent.com/openinterpreter/openinterpreter/main/README.md",
         "https://github.com/openinterpreter/openinterpreter/commit/382f615b907279be1b6518156ac2754d3c235ff4",
         "https://github.com/openinterpreter/openinterpreter/blob/382f615b907279be1b6518156ac2754d3c235ff4/LICENSE"
+      ]
+    },
+    "ai_profile": {
+      "subdomain": "coding-agents-ide",
+      "interfaces": [
+        "cli"
+      ],
+      "capabilities": [
+        "rust-terminal-coding-agent",
+        "sandboxed-tool-execution",
+        "mcp-and-acp-integration",
+        "reusable-agent-skills"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "source-code"
+      ],
+      "outputs": [
+        "source-code",
+        "git-diff",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform",
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key"
       ]
     }
   },

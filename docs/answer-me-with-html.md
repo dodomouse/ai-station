@@ -171,6 +171,36 @@ This review checked official documentation, license text and maintenance changes
       "submitted_date": "2026-11-17",
       "source_url": "https://github.com/QingYunA/answer-me-with-html",
       "repository_url": "https://github.com/QingYunA/answer-me-with-html"
+    },
+    "ai_profile": {
+      "subdomain": "documents-office-publishing",
+      "interfaces": [
+        "agent-skill",
+        "cli"
+      ],
+      "capabilities": [
+        "markdown-to-interactive-single-html",
+        "embedded-flow-and-sequence-diagrams",
+        "reader-feedback-prompt-collection",
+        "narrated-explainer-and-video-export"
+      ],
+      "inputs": [
+        "markdown",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "html-css",
+        "image",
+        "video"
+      ],
+      "platforms": [
+        "cross-platform",
+        "browser"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

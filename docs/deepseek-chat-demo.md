@@ -73,8 +73,8 @@ The project appears in the account's [author-published article dated 2026-11-16]
     "repo_node_id": "R_kgDOVrmjdg",
     "category": "ai",
     "summary": {
-      "zh-CN": "通过 DeepSeek API 提供聊天界面的静态网页示例。支持流式回答、会话分支、附件和历史导入导出。",
-      "en": "A static chat interface for the DeepSeek API, with streaming replies, conversation branches, attachments and history import/export."
+      "zh-CN": "直连 DeepSeek API 的纯前端静态网页聊天应用，支持流式输出、对话分支树、文件附件、语音输入、中英双语界面以及 IndexedDB 本地历史导入导出。",
+      "en": "Static browser web chat UI for the DeepSeek API featuring streaming replies, conversation tree branching, file attachments, speech input, and IndexedDB history import/export."
     },
     "editorial": {
       "status": "reviewed",
@@ -136,6 +136,38 @@ The project appears in the account's [author-published article dated 2026-11-16]
       "article_url": "https://www.woshipm.com/ai/6494405.html",
       "published_date": "2026-11-16",
       "body_verification": "author_published_article"
+    },
+    "ai_profile": {
+      "subdomain": "ai-chat-workspaces",
+      "interfaces": [
+        "web-ui"
+      ],
+      "capabilities": [
+        "static-browser-deepseek-api-client",
+        "conversation-branch-tree-management",
+        "indexeddb-chat-history-import-export",
+        "multimodal-attachment-and-voice-input"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "image",
+        "pdf-document",
+        "json-yaml"
+      ],
+      "outputs": [
+        "text",
+        "markdown",
+        "json-yaml"
+      ],
+      "platforms": [
+        "browser",
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key",
+        "requires-browser-runtime"
+      ]
     }
   },
   "snapshot": {

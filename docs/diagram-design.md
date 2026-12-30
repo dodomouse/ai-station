@@ -90,8 +90,8 @@ This review covers documentation and implementation evidence. The upstream proje
     "repo_node_id": "R_kgDOSEljpA",
     "category": "media",
     "summary": {
-      "zh-CN": "把结构、流程和比较关系制作成独立 HTML 与 SVG 图表的智能体技能。",
-      "en": "An agent skill for producing standalone HTML and SVG diagrams of structures, processes and comparisons."
+      "zh-CN": "面向智能体的独立图表设计技能与布局几何校验器，支持导入常见图表格式并按主题与品牌配色输出无外部依赖的 HTML 与 SVG 结构、流程和对比图。",
+      "en": "Coding-agent skill and Python/browser layout validator generating standalone themed HTML and SVG diagrams for system structures, process flows, and comparisons with format imports."
     },
     "editorial": {
       "status": "reviewed",
@@ -166,6 +166,36 @@ This review covers documentation and implementation evidence. The upstream proje
       "content_review_url": "https://www.woshipm.com/ai/6482138.html",
       "content_review_kind": "author-attributed public article",
       "wechat_direct_body_read": false
+    },
+    "ai_profile": {
+      "subdomain": "diagrams-visualization",
+      "interfaces": [
+        "agent-skill",
+        "cli"
+      ],
+      "capabilities": [
+        "standalone-html-and-svg-diagram-generation",
+        "automated-layout-and-geometry-validation",
+        "custom-theme-and-brand-token-styling",
+        "common-diagram-format-import"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "markdown",
+        "svg-diagram"
+      ],
+      "outputs": [
+        "html-css",
+        "svg-diagram"
+      ],
+      "platforms": [
+        "cross-platform",
+        "browser"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

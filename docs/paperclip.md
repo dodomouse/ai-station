@@ -60,8 +60,8 @@ Discovery uses a third-party WeChat article index; the original article body was
     "repo_node_id": "R_kgDORclPyA",
     "category": "ai",
     "summary": {
-      "zh-CN": "管理 AI 团队的组织、目标、任务、权限和预算，连接已有 Agent，并跟踪执行与模型成本。",
-      "en": "Coordinates AI teams through organizations, goals, tasks, permissions and budgets, connecting existing agents and tracking execution and model costs."
+      "zh-CN": "自托管的 AI 团队协作控制平面，通过组织架构、目标拆解、权限边界、原生 Runner 与成本预算统一调度已有智能体并跟踪执行开销。",
+      "en": "Self-hostable Node.js/PostgreSQL control plane coordinating AI agent teams via org charts, goals, task hierarchies, permission boundaries, runners, and budget tracking."
     },
     "editorial": {
       "status": "reviewed",
@@ -159,6 +159,40 @@ Discovery uses a third-party WeChat article index; the original article body was
         "https://raw.githubusercontent.com/paperclipai/paperclip/master/README.md",
         "https://github.com/paperclipai/paperclip/releases/tag/v2026.1106.0",
         "https://github.com/paperclipai/paperclip/blob/b4fa1c7fb1c9adafc6407bc46381a0ab89f4b4fd/LICENSE"
+      ]
+    },
+    "ai_profile": {
+      "subdomain": "agent-orchestration-framework",
+      "interfaces": [
+        "web-ui",
+        "http-api",
+        "cli"
+      ],
+      "capabilities": [
+        "multi-agent-organization-governance",
+        "goal-and-task-delegation",
+        "agent-permission-budget-control",
+        "model-token-cost-accounting"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "json-yaml"
+      ],
+      "outputs": [
+        "json-yaml",
+        "text",
+        "system-metrics"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows",
+        "browser"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key"
       ]
     }
   },

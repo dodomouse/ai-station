@@ -126,8 +126,8 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
     "repo_node_id": "R_kgDOPIwfLw",
     "category": "media",
     "summary": {
-      "zh-CN": "AutoClip 把播客、访谈、直播等长视频自动剪成带字幕、封面与标题的短视频，导出到抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "en": "AutoClip turns podcasts, interviews, and stream replays into ready-to-post short videos with captions, covers, and titles for Douyin, Xiaohongshu, TikTok, Reels, and YouTube Shorts."
+      "zh-CN": "本地优先的桌面应用、Web 服务、CLI 与 MCP 工具（autoclip-mcp），将播客、访谈和直播回放自动剪成带说话人跟踪、烧录字幕与封面的多平台短视频。",
+      "en": "Local-first desktop app, Docker web UI, CLI, and MCP server (`autoclip-mcp`) turning long videos and stream replays into captioned short clips with covers for TikTok/Douyin/Shorts."
     },
     "editorial": {
       "status": "reviewed",
@@ -167,7 +167,47 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
         "title": "GitHub Trending daily",
         "url": "https://github.com/trending?since=daily"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "video-animation-engines",
+      "interfaces": [
+        "desktop-app",
+        "cli",
+        "mcp-server",
+        "agent-skill",
+        "web-ui",
+        "docker-service"
+      ],
+      "capabilities": [
+        "long-to-short-video-highlight-clipping",
+        "speaker-tracking-portrait-reframing",
+        "automated-caption-burn-in-and-covers",
+        "obs-and-livestream-replay-ingestion",
+        "multi-platform-aspect-ratio-export"
+      ],
+      "inputs": [
+        "video",
+        "subtitle-srt",
+        "url-webpage"
+      ],
+      "outputs": [
+        "video",
+        "image",
+        "subtitle-srt",
+        "json-yaml"
+      ],
+      "platforms": [
+        "macos",
+        "apple-silicon",
+        "windows",
+        "linux",
+        "docker"
+      ],
+      "callable_entrypoint": "uvx autoclip-mcp",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "zhouxiaoka/autoclip",

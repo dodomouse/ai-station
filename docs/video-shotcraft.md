@@ -1,4 +1,4 @@
-# 产品宣传片制作
+# Video Shotcraft
 
 [English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
@@ -79,8 +79,6 @@ GitHub：[Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/vide
 - [仓库元数据](https://api.github.com/repos/Vincentwei1021/video-shotcraft)，仓库 ID：`1305663861`。
 - 本次读取的 README Git blob SHA：`22a32d07eae8b1f4c27c3e7f6307275f9a4a47f2`。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/045_Vincentwei1021-video-shotcraft.md`。
-
 ## English
 
 A product-video workflow that captures real webpages and builds editable Remotion-based timelines and export drafts.
@@ -129,7 +127,7 @@ The README separately identifies Remotion terms and audio attribution requiremen
   "metadata": {
     "schema_version": 1,
     "id": "video-shotcraft",
-    "name": "产品宣传片制作",
+    "name": "Video Shotcraft",
     "repository": "Vincentwei1021/video-shotcraft",
     "repo_node_id": "R_kgDOTdLZdQ",
     "category": "media",
@@ -149,8 +147,8 @@ The README separately identifies Remotion terms and audio attribution requiremen
       ]
     },
     "summary": {
-      "zh-CN": "面向产品发布和功能演示，采集真实页面素材后用 Remotion 编排影片。",
-      "en": "A product-video workflow that captures real webpages and builds editable Remotion-based timelines and export drafts."
+      "zh-CN": "面向产品宣传片与功能演示的智能体技能与 Remotion 制作管线，采集真实网页素材编排镜头，导出 MP4 与剪映可编辑草稿。",
+      "en": "Product-video agent skill and Remotion pipeline capturing real webpage assets into 124 shot-recipe timelines with Motion Workbench editing, MP4 export, and CapCut drafts."
     },
     "use_cases": {
       "zh-CN": [
@@ -236,6 +234,38 @@ The README separately identifies Remotion terms and audio attribution requiremen
         "zh-CN": "当前 README 另列 Remotion 的许可条件及音频素材署名要求；项目 Apache-2.0 不代表全部依赖和服务免费。",
         "en": "The README separately identifies Remotion terms and audio attribution requirements; Apache-2.0 does not make all dependencies or services free."
       }
+    },
+    "ai_profile": {
+      "subdomain": "video-animation-engines",
+      "interfaces": [
+        "agent-skill",
+        "web-ui",
+        "cli"
+      ],
+      "capabilities": [
+        "webpage-asset-video-capture",
+        "remotion-product-demo-composition",
+        "shot-recipe-timeline-editing",
+        "mp4-and-capcut-draft-export"
+      ],
+      "inputs": [
+        "url-webpage",
+        "image",
+        "audio",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "video",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-browser-runtime",
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

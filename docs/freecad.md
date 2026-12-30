@@ -13,7 +13,7 @@ GitHub：[FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD)
 
 ## 中文
 
-智能体可用 FreeCAD 的 Python 接口 `Part.makeBox` 创建支架毛坯，快速比较不同尺寸的实体。
+FreeCAD 是通用的开源参数化三维 CAD 建模软件，内置完整的 Python 脚本接口；智能体可调用 `import Part` 与 `Part.makeBox` 等 API 生成机械零件、外壳或支架实体，联动参数重算并导出二维工程图。
 
 ### 主要功能
 
@@ -39,7 +39,7 @@ Windows、macOS 和 Linux 均提供安装包。示例在 FreeCAD 内置 Python �
 
 ## English
 
-An agent can use FreeCAD’s Python function `Part.makeBox` to create bracket blanks and compare alternative dimensions.
+FreeCAD is a general-purpose open-source parametric 3D CAD modeler with full Python scripting; an agent can call `import Part` and `Part.makeBox` to generate mechanical parts, enclosures, or hardware brackets, recompute dimensions, and derive 2D technical drawings.
 
 ### Features
 
@@ -85,8 +85,8 @@ Enter `import Part` followed by `Part.show(Part.makeBox(60, 40, 3))`. Fit the vi
     "repo_node_id": "MDEwOlJlcG9zaXRvcnk1NzM2MDgw",
     "category": "development",
     "summary": {
-      "zh-CN": "以参数化模型设计机器人支架、底盘和外壳，并生成工程图。",
-      "en": "Models brackets, chassis and enclosures parametrically and produces technical drawings."
+      "zh-CN": "通用开源参数化三维 CAD 建模工具，提供桌面端与 Python 脚本接口（Part API），支持草图约束建模、机械零件与外壳设计及二维工程图生成。",
+      "en": "General-purpose open-source parametric 3D CAD modeler with Python scripting (Part API) for constrained sketches, mechanical parts, assemblies, and 2D technical drawings."
     },
     "editorial": {
       "status": "reviewed",
@@ -126,7 +126,41 @@ Enter `import Part` followed by `Part.show(Part.makeBox(60, 40, 3))`. Fit the vi
         "title": "Part Python API",
         "url": "https://github.com/FreeCAD/FreeCAD/blob/24a8b598b0ec3fc348c7e2e300f39983e85a00d7/src/Mod/Part/App/AppPartPy.cpp"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "3d-graphics-spatial",
+      "interfaces": [
+        "desktop-app",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "parametric-3d-cad-modeling",
+        "python-scripted-solid-geometry",
+        "constrained-2d-sketching",
+        "technical-drawing-generation",
+        "svg-geometry-import"
+      ],
+      "inputs": [
+        "source-code",
+        "cad-step-pcb",
+        "svg-diagram"
+      ],
+      "outputs": [
+        "cad-step-pcb",
+        "3d-mesh-scene",
+        "svg-diagram"
+      ],
+      "platforms": [
+        "cross-platform",
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "callable_entrypoint": "Part.show(Part.makeBox(60, 40, 3))",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "FreeCAD/FreeCAD",

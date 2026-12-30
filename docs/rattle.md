@@ -181,7 +181,35 @@ Reviewed against public articles and official GitHub documentation; upstream sof
         "title": "Discovery article",
         "url": "https://mp.weixin.qq.com/s?__biz=MzIyOTY1ODAzNQ==&mid=2247490228&idx=1&sn=4bea87b9582a64a69ca39394a7cb4300&chksm=e8be0668dfc98f7e368d30356df170bb5a51b6724b57ab130de4ca9c4a9245aafee203f3e637"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "code-review-testing-security",
+      "interfaces": [
+        "cli",
+        "agent-skill"
+      ],
+      "capabilities": [
+        "formal-program-verification",
+        "dependent-type-proof-checking",
+        "contract-verified-compilation",
+        "x86-machine-code-proofs"
+      ],
+      "inputs": [
+        "source-code"
+      ],
+      "outputs": [
+        "firmware-binary",
+        "text"
+      ],
+      "platforms": [
+        "linux"
+      ],
+      "callable_entrypoint": "rattle",
+      "constraints": [
+        "linux-only",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "anthropics/rattle",

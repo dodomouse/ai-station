@@ -114,8 +114,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOJDTTIg",
     "category": "data",
     "summary": {
-      "zh-CN": "基于 Lance 列式格式管理向量和多模态数据的数据库。",
-      "en": "A database built on the Lance columnar format for vectors and multimodal data."
+      "zh-CN": "基于 Lance 列式格式的嵌入式向量与多模态数据库（含 Python/TS/Rust SDK），支持向量检索、全文搜索、SQL 查询与数据版本管理。",
+      "en": "Embedded vector and multimodal database on the Lance columnar format with Python, TypeScript, and Rust SDKs for vector search, full-text search, SQL, and versioning."
     },
     "editorial": {
       "status": "reviewed",
@@ -159,7 +159,40 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "Documentation",
         "url": "https://docs.lancedb.com"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "databases-search-analytics",
+      "interfaces": [
+        "python-sdk",
+        "js-ts-sdk",
+        "rust-crate"
+      ],
+      "capabilities": [
+        "embedded-vector-similarity-search",
+        "multimodal-columnar-storage",
+        "hybrid-full-text-and-sql-queries",
+        "dataset-versioning",
+        "arrow-pandas-interoperability"
+      ],
+      "inputs": [
+        "vector-embedding",
+        "sql-tabular-data",
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "sql-tabular-data",
+        "json-yaml",
+        "vector-embedding"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "lancedb/lancedb",

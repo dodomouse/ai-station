@@ -110,8 +110,8 @@ Public articles published or authorized by the author were also checked for attr
       ]
     },
     "summary": {
-      "zh-CN": "把真实地理与高程数据转换成方块游戏世界。",
-      "en": "Converts geographic and elevation data into block-game worlds."
+      "zh-CN": "跨平台桌面应用与 CLI 地图生成工具，读取 OpenStreetMap 地理与高程数据生成 Minecraft、Luanti 与 Hytale 方块世界。",
+      "en": "Cross-platform desktop app and CLI world generator converting real-world OpenStreetMap vectors and elevation terrain into Minecraft Java/Bedrock, Luanti, and Hytale worlds."
     },
     "use_cases": {
       "zh-CN": [
@@ -203,6 +203,32 @@ Public articles published or authorized by the author were also checked for attr
         "en": "Implements geographic-data processing and multiple world exporters with installable releases."
       },
       "low_star": false
+    },
+    "ai_profile": {
+      "subdomain": "3d-graphics-spatial",
+      "interfaces": [
+        "desktop-app",
+        "cli"
+      ],
+      "capabilities": [
+        "openstreetmap-to-voxel-world-generation",
+        "elevation-terrain-and-building-synthesis",
+        "minecraft-java-bedrock-world-export",
+        "luanti-and-hytale-map-export"
+      ],
+      "inputs": [
+        "json-yaml"
+      ],
+      "outputs": [
+        "3d-mesh-scene"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "callable_entrypoint": null,
+      "constraints": []
     }
   },
   "snapshot": {

@@ -114,8 +114,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOMMOABQ",
     "category": "media",
     "summary": {
-      "zh-CN": "为图像、视频及部分音频生成模型提供可扩展的网页界面。",
-      "en": "An extensible web interface for image, video, and selected audio generation models."
+      "zh-CN": "集成生成面板与 ComfyUI 节点工作流的本地可扩展网页界面，支持运行图像、视频与音频生成模型、图像编辑及参数网格对比。",
+      "en": "Extensible local web UI and ComfyUI node-graph frontend for running image, video, and audio generative models, interactive image editing, and parameter-grid comparisons."
     },
     "editorial": {
       "status": "reviewed",
@@ -155,7 +155,43 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "GitHub 仓库元数据 / Repository metadata",
         "url": "https://api.github.com/repos/mcmonkeyprojects/SwarmUI"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "image-generation-vision",
+      "interfaces": [
+        "web-ui",
+        "http-api"
+      ],
+      "capabilities": [
+        "comfyui-node-workflow-gui",
+        "local-image-video-generation",
+        "parameter-grid-batch-comparison",
+        "interactive-image-editing"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "image",
+        "model-weights",
+        "json-yaml"
+      ],
+      "outputs": [
+        "image",
+        "video",
+        "audio"
+      ],
+      "platforms": [
+        "windows",
+        "linux",
+        "macos",
+        "apple-silicon",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable",
+        "requires-gpu"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "mcmonkeyprojects/SwarmUI",

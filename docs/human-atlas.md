@@ -90,8 +90,8 @@ This review covers documentation and implementation evidence. The upstream proje
     "repo_node_id": "R_kgDOUOzYpA",
     "category": "knowledge",
     "summary": {
-      "zh-CN": "可在浏览器中旋转、拆分、搜索和选择人体结构的三维解剖图谱。",
-      "en": "A browser-based 3D anatomy atlas for rotating, separating, searching and selecting structures."
+      "zh-CN": "基于 BodyParts3D 数据的浏览器交互式三维人体解剖图谱（支持 Node.js 本地运行），可按解剖系统检索、旋转、单项隔离与展开查看人体结构。",
+      "en": "Interactive browser 3D human anatomy atlas built on BodyParts3D meshes for searching, toggling, rotating, isolating, and exploding anatomical systems and structures."
     },
     "editorial": {
       "status": "reviewed",
@@ -166,6 +166,33 @@ This review covers documentation and implementation evidence. The upstream proje
       "content_review_url": null,
       "content_review_kind": "secondary article index only",
       "wechat_direct_body_read": false
+    },
+    "ai_profile": {
+      "subdomain": "ai-books-courses-atlases",
+      "interfaces": [
+        "web-ui"
+      ],
+      "capabilities": [
+        "interactive-3d-anatomy-inspection",
+        "anatomical-system-layer-toggling",
+        "structure-isolation-and-exploded-view",
+        "anatomical-part-search"
+      ],
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "3d-mesh-scene",
+        "desktop-screen"
+      ],
+      "platforms": [
+        "browser",
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

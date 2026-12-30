@@ -92,8 +92,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDOSBUdsQ",
     "category": "development",
     "summary": {
-      "zh-CN": "面向 AI 智能体和网页采集的 Rust 无头浏览器，通过 V8 执行 JavaScript，并提供 CDP 与 MCP 接口。",
-      "en": "A Rust headless browser for AI agents and web extraction, with V8 JavaScript execution and CDP and MCP interfaces."
+      "zh-CN": "内置 V8 引擎的 Rust 无头浏览器，提供 CLI、MCP 与 CDP 服务接口，支持动态网页提取、表单交互与可选截图及 PDF 渲染。",
+      "en": "Rust headless browser with V8 JavaScript execution exposing CLI, stdio MCP (obscura mcp), and CDP server interfaces for web extraction, form actions, and screenshots."
     },
     "editorial": {
       "status": "reviewed",
@@ -190,6 +190,40 @@ This review checked official documentation, license text and maintenance changes
       "submitted_date": "2026-11-17",
       "source_url": "git@github.com:h4ckf0r0day/obscura.git",
       "repository_url": "https://github.com/h4ckf0r0day/obscura"
+    },
+    "ai_profile": {
+      "subdomain": "browser-web-automation",
+      "interfaces": [
+        "cli",
+        "mcp-server",
+        "http-api"
+      ],
+      "capabilities": [
+        "rust-v8-headless-browser",
+        "mcp-page-snapshot-interaction",
+        "cdp-playwright-puppeteer-server",
+        "cli-markdown-html-extraction",
+        "optional-screenshot-pdf-rendering"
+      ],
+      "inputs": [
+        "url-webpage",
+        "html-css"
+      ],
+      "outputs": [
+        "markdown",
+        "html-css",
+        "browser-dom",
+        "image"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": "obscura mcp",
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

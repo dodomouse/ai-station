@@ -124,8 +124,8 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
     "repo_node_id": "R_kgDOTDcPlA",
     "category": "development",
     "summary": {
-      "zh-CN": "多层框架，用于评估 AI 智能体技能与插件的质量、安全、重叠、兼容性及真实效果。",
-      "en": "A multi-tier framework for evaluating AI agent skills and plugins on quality, security, overlap, compatibility, and real impact."
+      "zh-CN": "NVIDIA 推出的三层智能体技能评估 CLI 与 CI 框架，覆盖静态质量规则、安全扫描、语义重叠去重、宿主兼容性及沙箱实测效果。",
+      "en": "NVIDIA three-tier skillevaluator CLI, CI templates, and agent skill assessing agent skills on static quality, security, overlap, host compatibility, and sandboxed impact."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,7 +165,38 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
         "title": "GitHub Trending daily",
         "url": "https://github.com/trending?since=daily"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "code-review-testing-security",
+      "interfaces": [
+        "cli",
+        "agent-skill"
+      ],
+      "capabilities": [
+        "agent-skill-quality-validation",
+        "skill-security-vulnerability-scanning",
+        "semantic-skill-deduplication",
+        "sandboxed-skill-impact-benchmarking"
+      ],
+      "inputs": [
+        "markdown",
+        "source-code",
+        "json-yaml"
+      ],
+      "outputs": [
+        "json-yaml",
+        "markdown",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform",
+        "docker"
+      ],
+      "callable_entrypoint": "skillevaluator quality-check",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "NVIDIA/SkillEvaluator",

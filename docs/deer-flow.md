@@ -116,8 +116,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOOlwd1Q",
     "category": "ai",
     "summary": {
-      "zh-CN": "组合子智能体、记忆、技能和沙箱执行较长的任务。",
-      "en": "Combines subagents, memory, skills and sandboxes to carry out extended tasks."
+      "zh-CN": "支持 Docker 或本地部署的多智能体工作台与 Gateway 服务（DeerFlow 2.0），组合子智能体分工、记忆、技能与沙箱命令/文件处理以执行长流程任务。",
+      "en": "Self-hosted Docker/local multi-agent workspace and Gateway runtime coordinating delegated subagents, persistent memory, extensible skills, and sandboxed file/command execution."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,7 +165,43 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "安全说明 / security notice",
         "url": "https://github.com/bytedance/deer-flow/blob/main/docs/guide/security.md"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "agent-orchestration-framework",
+      "interfaces": [
+        "web-ui",
+        "http-api",
+        "docker-service",
+        "agent-skill"
+      ],
+      "capabilities": [
+        "hierarchical-subagent-task-delegation",
+        "sandboxed-command-and-file-execution",
+        "skill-extensible-research-and-coding",
+        "persistent-cross-step-agent-memory"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "source-code",
+        "markdown",
+        "url-webpage"
+      ],
+      "outputs": [
+        "markdown",
+        "source-code",
+        "json-yaml"
+      ],
+      "platforms": [
+        "docker",
+        "linux",
+        "macos",
+        "browser"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "bytedance/deer-flow",

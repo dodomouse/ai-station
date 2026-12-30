@@ -114,8 +114,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOHSAURg",
     "category": "ai",
     "summary": {
-      "zh-CN": "将智能体、团队和工作流部署为带 API、MCP、存储及调度能力的服务。",
-      "en": "Deploys agents, teams and workflows as services with APIs, MCP, storage and scheduling."
+      "zh-CN": "Python 多智能体框架与 AgentOS 运行时，将具备记忆、知识库与工具编排的智能体团队和工作流部署为带 HTTP API、MCP、审批与追踪界面的服务。",
+      "en": "Python multi-agent framework and AgentOS runtime deploying stateful agents, teams, and workflows as HTTP APIs and MCP services with Postgres memory and UI tracing."
     },
     "editorial": {
       "status": "reviewed",
@@ -163,7 +163,42 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "API 教程 / API tutorial",
         "url": "https://docs.agno.com/tutorials/agents-as-api"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "agent-orchestration-framework",
+      "interfaces": [
+        "python-sdk",
+        "http-api",
+        "mcp-server",
+        "web-ui",
+        "docker-service"
+      ],
+      "capabilities": [
+        "multi-agent-team-orchestration",
+        "agent-as-api-and-mcp-serving",
+        "persistent-session-and-memory-storage",
+        "human-approval-and-run-recovery",
+        "execution-trace-inspection"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "json-yaml",
+        "text"
+      ],
+      "outputs": [
+        "json-yaml",
+        "text",
+        "markdown"
+      ],
+      "platforms": [
+        "cross-platform",
+        "docker",
+        "linux",
+        "macos"
+      ],
+      "callable_entrypoint": null,
+      "constraints": []
+    }
   },
   "snapshot": {
     "full_name": "agno-agi/agno",

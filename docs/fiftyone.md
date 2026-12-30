@@ -124,8 +124,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkyNTc5MTM1OTU=",
     "category": "data",
     "summary": {
-      "zh-CN": "FiftyOne 将本地图片和视频整理为可筛选的数据集。它提供 Python 接口与可视化应用，用于检索、标注和模型评估。",
-      "en": "FiftyOne organizes local images and videos into datasets that you can filter and explore. Its Python API and visual application support search, annotation, and model evaluation."
+      "zh-CN": "面向视觉数据集管理的 Python SDK 与可视化应用（fo.launch_app()），支持本地图片视频筛选、抽帧片段视图、CLIP 相似度检索与模型评估。",
+      "en": "Python SDK and visual app (fo.launch_app()) for curating image and video datasets, running CLIP similarity search, inspecting frame views, and evaluating CV models."
     },
     "editorial": {
       "status": "reviewed",
@@ -173,7 +173,42 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "Exporting video clips",
         "url": "https://docs.voxel51.com/user_guide/export_datasets.html#video-clips"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "image-generation-vision",
+      "interfaces": [
+        "python-sdk",
+        "web-ui"
+      ],
+      "capabilities": [
+        "vision-dataset-curation",
+        "clip-visual-similarity-search",
+        "video-frame-clip-indexing",
+        "embedding-visualization",
+        "vision-model-evaluation"
+      ],
+      "inputs": [
+        "image",
+        "video",
+        "vector-embedding",
+        "text"
+      ],
+      "outputs": [
+        "image",
+        "video",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "callable_entrypoint": "fo.launch_app()",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "voxel51/fiftyone",

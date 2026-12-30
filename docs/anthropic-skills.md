@@ -288,6 +288,36 @@ This review checked official documentation, license text and maintenance changes
         9,
         10
       ]
+    },
+    "ai_profile": {
+      "subdomain": "documents-office-publishing",
+      "interfaces": [
+        "agent-skill",
+        "cli"
+      ],
+      "capabilities": [
+        "word-ooxml-unpacking-and-editing",
+        "powerpoint-generation-and-render-check",
+        "excel-formula-recalculation-validation",
+        "pdf-table-form-and-ocr-processing"
+      ],
+      "inputs": [
+        "office-doc-ppt-xlsx",
+        "pdf-document",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "office-doc-ppt-xlsx",
+        "pdf-document",
+        "image"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

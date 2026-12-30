@@ -73,8 +73,8 @@ The original WeChat article is dated 2026-11-09 in the public index. Its author-
     "repo_node_id": "R_kgDOTedDYg",
     "category": "ai",
     "summary": {
-      "zh-CN": "在本地运行混合专家模型的推理引擎。组合 GPU、CPU 和系统内存，提供专家缓存和模型服务接口。",
-      "en": "A local mixture-of-experts inference engine that combines GPU, CPU and system memory with expert caching and serving APIs."
+      "zh-CN": "支持 GPU、CPU 与系统内存混合专家卸载及专家缓存的本地 MoE 推理引擎，提供 CLI、桌面端以及兼容 OpenAI 与 Anthropic 的服务接口。",
+      "en": "Local Mixture-of-Experts LLM inference engine with CLI, desktop app, and OpenAI/Anthropic-compatible APIs that tiers experts across NVIDIA GPU, CPU, and system memory."
     },
     "editorial": {
       "status": "reviewed",
@@ -145,6 +145,39 @@ The original WeChat article is dated 2026-11-09 in the public index. Its author-
       },
       "index_url": "https://www.noking.tech/github-radar/",
       "body_verification": "author_published_mirror"
+    },
+    "ai_profile": {
+      "subdomain": "llm-inference-serving",
+      "interfaces": [
+        "cli",
+        "desktop-app",
+        "http-api"
+      ],
+      "capabilities": [
+        "local-moe-llm-inference",
+        "gpu-cpu-ram-expert-offloading",
+        "speculative-decoding",
+        "openai-anthropic-compatible-api"
+      ],
+      "inputs": [
+        "model-weights",
+        "text",
+        "json-yaml"
+      ],
+      "outputs": [
+        "text",
+        "json-yaml"
+      ],
+      "platforms": [
+        "linux",
+        "windows",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-gpu",
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

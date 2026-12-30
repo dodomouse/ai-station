@@ -114,8 +114,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOOFMy0Q",
     "category": "development",
     "summary": {
-      "zh-CN": "将 FastAPI 路由转换为 MCP 工具，并复用应用的模型和依赖认证。",
-      "en": "Exposes FastAPI routes as MCP tools while reusing application schemas and dependency-based authentication."
+      "zh-CN": "通过 FastApiMCP(app) 将现有 FastAPI 路由直接暴露为 MCP 工具的 Python 库，自动复用请求响应模型、接口文档与认证依赖。",
+      "en": "Python library wrapping FastAPI apps via FastApiMCP(app) to expose routes as MCP tools while reusing request/response schemas, docs, and authentication dependencies."
     },
     "editorial": {
       "status": "reviewed",
@@ -159,7 +159,35 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "路径参数问题报告 / Path-parameter issue",
         "url": "https://github.com/tadata-org/fastapi_mcp/issues/354"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "mcp-servers-bridges",
+      "interfaces": [
+        "python-sdk",
+        "mcp-server",
+        "http-api"
+      ],
+      "capabilities": [
+        "fastapi-to-mcp-exposure",
+        "pydantic-schema-preservation",
+        "fastapi-auth-dependency-reuse",
+        "in-process-asgi-routing"
+      ],
+      "inputs": [
+        "source-code",
+        "json-yaml"
+      ],
+      "outputs": [
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": "FastApiMCP(app)",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "tadata-org/fastapi_mcp",

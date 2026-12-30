@@ -90,8 +90,8 @@ This review covers documentation and implementation evidence. The upstream proje
     "repo_node_id": "R_kgDOS6yb-Q",
     "category": "ai",
     "summary": {
-      "zh-CN": "以像素空间站界面管理多个在本机工作的智能体。",
-      "en": "A desktop workspace that represents working agents as a pixel-art space station."
+      "zh-CN": "支持 macOS 与 Windows 的多智能体桌面工作台，以像素空间站房间与通道管理本机智能体的工作区、模型、记忆与任务交接。",
+      "en": "macOS and Windows desktop workspace representing local multi-agent teams as a pixel-art space station to organize workspaces, models, memory, and room-based handoffs."
     },
     "editorial": {
       "status": "reviewed",
@@ -175,6 +175,35 @@ This review covers documentation and implementation evidence. The upstream proje
       "content_review_url": "https://www.woshipm.com/share/6470709.html",
       "content_review_kind": "author-attributed public article",
       "wechat_direct_body_read": false
+    },
+    "ai_profile": {
+      "subdomain": "ai-chat-workspaces",
+      "interfaces": [
+        "desktop-app"
+      ],
+      "capabilities": [
+        "visual-multi-agent-workspace",
+        "agent-memory-and-model-assignment",
+        "room-based-task-handoffs",
+        "local-agent-team-management"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "text"
+      ],
+      "outputs": [
+        "text",
+        "markdown",
+        "source-code"
+      ],
+      "platforms": [
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key"
+      ]
     }
   },
   "snapshot": {

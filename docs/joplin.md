@@ -1,4 +1,4 @@
-# Joplin 客户端 / Joplin clients
+# Joplin
 
 [English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
@@ -81,7 +81,7 @@ Discovered through a third-party index of 逛逛GitHub articles. The index recor
   "metadata": {
     "schema_version": 1,
     "id": "joplin",
-    "name": "Joplin 客户端 / Joplin clients",
+    "name": "Joplin",
     "repository": "laurent22/joplin",
     "repo_node_id": "MDEwOlJlcG9zaXRvcnk3OTE2MjY4Mg==",
     "category": "productivity",
@@ -107,8 +107,8 @@ Discovered through a third-party index of 逛逛GitHub articles. The index recor
       ]
     },
     "summary": {
-      "zh-CN": "以Markdown笔记本组织笔记、待办和附件，支持搜索与同步。",
-      "en": "Organizes Markdown notes, tasks and attachments into notebooks with search and synchronization."
+      "zh-CN": "覆盖桌面、移动端、CLI 与网页剪藏扩展的开源 Markdown 笔记与待办应用，支持标签、附件、全文检索、端到端加密同步及插件/MCP 接入。",
+      "en": "Cross-platform Markdown note and task app with desktop, mobile, CLI, and web-clipper clients, full-text search, encrypted sync, plugins, and MCP note-reading support."
     },
     "use_cases": {
       "zh-CN": [
@@ -192,6 +192,43 @@ Discovered through a third-party index of 逛逛GitHub articles. The index recor
         "en": "Provides complete note clients, search and extensions with ongoing maintenance and security updates."
       },
       "low_star": false
+    },
+    "ai_profile": {
+      "subdomain": "documents-office-publishing",
+      "interfaces": [
+        "desktop-app",
+        "mobile-app",
+        "cli",
+        "browser-extension"
+      ],
+      "capabilities": [
+        "markdown-notebook-organization",
+        "cross-device-encrypted-sync",
+        "full-text-note-search",
+        "web-page-clipping",
+        "plugin-and-mcp-note-access"
+      ],
+      "inputs": [
+        "markdown",
+        "text",
+        "url-webpage",
+        "image"
+      ],
+      "outputs": [
+        "markdown"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows",
+        "android",
+        "ios"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

@@ -167,6 +167,36 @@ This review checked official documentation, license text and maintenance changes
       "source_pages": [
         2
       ]
+    },
+    "ai_profile": {
+      "subdomain": "documents-office-publishing",
+      "interfaces": [
+        "agent-skill",
+        "cli"
+      ],
+      "capabilities": [
+        "spec-and-template-pptx-generation",
+        "slide-overflow-and-overlap-linting",
+        "per-slide-rendered-visual-review",
+        "windows-com-live-powerpoint-editing"
+      ],
+      "inputs": [
+        "json-yaml",
+        "office-doc-ppt-xlsx",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "office-doc-ppt-xlsx",
+        "image"
+      ],
+      "platforms": [
+        "cross-platform",
+        "windows"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

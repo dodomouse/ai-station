@@ -116,8 +116,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOJWpdTQ",
     "category": "ai",
     "summary": {
-      "zh-CN": "用配置文件组织语言模型微调和后训练的工具。",
-      "en": "A tool for organizing language-model fine-tuning and post-training through configuration files."
+      "zh-CN": "基于 YAML 配置的 Python 语言与多模态模型微调框架，支持全参数微调、LoRA、量化微调与偏好对齐，串联数据预处理、多机多卡训练与评测导出。",
+      "en": "YAML-driven Python CLI and PyTorch post-training framework for full fine-tuning, LoRA, QLoRA, multimodal training, and preference alignment across multi-GPU and multi-node clusters."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,7 +165,40 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "Getting started",
         "url": "https://docs.axolotl.ai/docs/getting-started.html"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "llm-training-quantization",
+      "interfaces": [
+        "cli",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "yaml-configured-llm-finetuning",
+        "lora-and-qlora-adapter-training",
+        "preference-and-post-training-alignment",
+        "multimodal-dataset-preprocessing",
+        "multi-gpu-distributed-training"
+      ],
+      "inputs": [
+        "json-yaml",
+        "model-weights",
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "model-weights"
+      ],
+      "platforms": [
+        "linux",
+        "cuda-gpu",
+        "docker"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-gpu",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "axolotl-ai-cloud/axolotl",

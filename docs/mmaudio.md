@@ -85,8 +85,8 @@ After installing PyTorch, run `pip install -e .` in the source directory, then `
     "repo_node_id": "R_kgDONaLDzA",
     "category": "media",
     "summary": {
-      "zh-CN": "根据视频画面和文字提示合成同步音效，输出 FLAC 音频和带声音的 MP4 视频。",
-      "en": "Generates synchronized sound effects from video and text prompts, exporting FLAC audio and an MP4 with sound."
+      "zh-CN": "基于 PyTorch 的视频音效合成工具（demo.py），可根据无声视频画面与文字提示生成同步环境声和动作音效，输出独立 FLAC 与带音轨 MP4。",
+      "en": "PyTorch CLI and inference toolkit (demo.py) synthesizing synchronized Foley and ambient sound effects from silent video clips and text prompts into FLAC and MP4."
     },
     "editorial": {
       "status": "reviewed",
@@ -126,7 +126,37 @@ After installing PyTorch, run `pip install -e .` in the source directory, then `
         "title": "Demo CLI",
         "url": "https://github.com/hkchengrex/MMAudio/blob/974010a026c731054592d8f777218bd9d85a6c24/demo.py"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "asr-audio-music",
+      "interfaces": [
+        "cli",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "video-to-audio-foley-synthesis",
+        "text-to-sound-effect-generation",
+        "synchronized-mp4-audio-compositing",
+        "standalone-flac-track-export"
+      ],
+      "inputs": [
+        "video",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "audio",
+        "video"
+      ],
+      "platforms": [
+        "linux",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": "python demo.py --duration=8 --video=rain.mp4 --prompt \"rain on glass\"",
+      "constraints": [
+        "requires-gpu",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "hkchengrex/MMAudio",

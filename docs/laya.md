@@ -59,8 +59,8 @@ Discovery uses a third-party WeChat article index; the original article body was
     "repo_node_id": "R_kgDOUfqq7Q",
     "category": "ai",
     "summary": {
-      "zh-CN": "面向文本分类、选项判断、评分和路由的非自回归决策引擎，输出结构化结果与置信信息。",
-      "en": "A non-autoregressive decision engine for classification, choice selection, scoring and routing, producing structured outputs and confidence information."
+      "zh-CN": "支持 CPU/GPU 的非自回归决策推理引擎（含 Python 库、HTTP 服务与 MCP 扩展），用于文本分类、选项判断、评分路由并输出置信度。",
+      "en": "Non-autoregressive Python decision engine (with HTTP server and MCP extras) for text classification, choice selection, scoring, and routing with confidence outputs."
     },
     "editorial": {
       "status": "reviewed",
@@ -128,6 +128,37 @@ Discovery uses a third-party WeChat article index; the original article body was
         "https://raw.githubusercontent.com/NandhaKishorM/laya/main/README.md",
         "https://github.com/NandhaKishorM/laya/releases/tag/v0.4.35",
         "https://github.com/NandhaKishorM/laya/blob/b1d656952f0f9581ea691a70cb6f38abf3eb13a9/LICENSE"
+      ]
+    },
+    "ai_profile": {
+      "subdomain": "llm-inference-serving",
+      "interfaces": [
+        "python-sdk",
+        "http-api",
+        "mcp-server",
+        "cli"
+      ],
+      "capabilities": [
+        "non-autoregressive-decision-inference",
+        "structured-choice-and-classification",
+        "calibrated-confidence-scoring",
+        "agent-and-model-request-routing"
+      ],
+      "inputs": [
+        "text",
+        "json-yaml",
+        "model-weights"
+      ],
+      "outputs": [
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
       ]
     }
   },

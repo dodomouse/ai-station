@@ -77,8 +77,6 @@ GitHub：[bangtutorial/bang-motion](https://github.com/bangtutorial/bang-motion)
 - [仓库元数据](https://api.github.com/repos/bangtutorial/bang-motion)，仓库 ID：`1358561036`。
 - 本次读取的 README Git blob SHA：`85143d82b377ad1ccc69222c475d3704c992aaca`。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/049_bangtutorial-bang-motion.md`。
-
 ## English
 
 Creates openers, promos, product clips and typography as a single HTML animation with optional video export.
@@ -145,8 +143,8 @@ GitHub metadata was fetched at 2026-11-15T10:48:22.955Z. [Shared metadata](#revi
       ]
     },
     "summary": {
-      "zh-CN": "将开场、宣传片、产品演示、动态文字和讲解组织成可播放的单个 index.html。",
-      "en": "Creates openers, promos, product clips and typography as a single HTML animation with optional video export."
+      "zh-CN": "面向编码智能体的动态网页动画技能，以连续镜头将图文编排为单个 index.html，并支持通过 Puppeteer 与 FFmpeg 导出横竖屏 MP4。",
+      "en": "Coding-agent skill creating continuous-camera openers, product promos, kinetic typography, and narrated explainers as a single `index.html` with Puppeteer/FFmpeg MP4 export."
     },
     "use_cases": {
       "zh-CN": [
@@ -228,6 +226,37 @@ GitHub metadata was fetched at 2026-11-15T10:48:22.955Z. [Shared metadata](#revi
       "pending_reasons": [],
       "english_scope": "editorial_digest",
       "source_card_preserved": true
+    },
+    "ai_profile": {
+      "subdomain": "video-animation-engines",
+      "interfaces": [
+        "agent-skill",
+        "cli"
+      ],
+      "capabilities": [
+        "single-html-continuous-camera-motion",
+        "kinetic-typography-and-promo-scenes",
+        "narration-synced-landscape-portrait-layout",
+        "puppeteer-ffmpeg-frame-to-mp4-export"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "image",
+        "video",
+        "audio"
+      ],
+      "outputs": [
+        "html-css",
+        "video"
+      ],
+      "platforms": [
+        "cross-platform",
+        "browser"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-browser-runtime"
+      ]
     }
   },
   "snapshot": {

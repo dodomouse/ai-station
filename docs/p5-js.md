@@ -114,8 +114,8 @@ Reviewed against official GitHub repository documentation and API snapshot; upst
     "repo_node_id": "MDEwOlJlcG9zaXRvcnk4NDI0MDQw",
     "category": "media",
     "summary": {
-      "zh-CN": "开源 JavaScript 创意编程库，通过 setup()/draw() 编写 2D、WebGL 与 WebGPU 生成式动画草图，支持 saveGif() 及无头浏览器配合 FFmpeg 导出视频。",
-      "en": "Open-source JavaScript creative-coding library for 2D, WebGL, and WebGPU generative sketches via setup()/draw(), with saveGif() and headless browser + FFmpeg video export."
+      "zh-CN": "开源 JavaScript 创意编程库，通过 setup()/draw() 编写 2D、WebGL 与 WebGPU 生成式动画，支持导出 GIF 与视频。",
+      "en": "Open-source JavaScript creative-coding library for 2D, WebGL, and WebGPU generative sketches via setup()/draw(), with saveGif() and headless browser video export."
     },
     "editorial": {
       "status": "reviewed",
@@ -159,7 +159,36 @@ Reviewed against official GitHub repository documentation and API snapshot; upst
         "title": "Release v2.4.0",
         "url": "https://github.com/processing/p5.js/releases/tag/v2.4.0"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "video-animation-engines",
+      "interfaces": [
+        "js-ts-sdk"
+      ],
+      "capabilities": [
+        "2d-webgl-webgpu-creative-coding",
+        "setup-draw-generative-animation",
+        "builtin-gif-sketch-export",
+        "interactive-canvas-visualization"
+      ],
+      "inputs": [
+        "source-code"
+      ],
+      "outputs": [
+        "html-css",
+        "image",
+        "video"
+      ],
+      "platforms": [
+        "browser",
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-browser-runtime",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "processing/p5.js",

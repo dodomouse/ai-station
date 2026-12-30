@@ -1,4 +1,4 @@
-# 狗头军师
+# Goutoujunshi
 
 [English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
@@ -88,8 +88,6 @@ GitHub：[shengjidaguai-china/goutoujunshi](https://github.com/shengjidaguai-chi
 - [仓库元数据](https://api.github.com/repos/shengjidaguai-china/goutoujunshi)，仓库 ID：`1306722822`。
 - 本次读取的 README Git blob SHA：`6dfe600da6be443fc4e21e5378846d9bc089eee4`。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/038_shengjidaguai-china-goutoujunshi.md`。
-
 ## English
 
 ### Current catalog status
@@ -147,7 +145,7 @@ The latest 30 default-branch commits show documentation and license changes insi
   "metadata": {
     "schema_version": 1,
     "id": "goutoujunshi",
-    "name": "狗头军师",
+    "name": "Goutoujunshi",
     "repository": "shengjidaguai-china/goutoujunshi",
     "repo_node_id": "R_kgDOTeMCBg",
     "category": "productivity",
@@ -166,8 +164,8 @@ The latest 30 default-branch commits show documentation and license changes insi
       ]
     },
     "summary": {
-      "zh-CN": "可分析用户叙述、聊天截图和已导出文本，给出回复草案与行动选项。",
-      "en": "An agent skill that uses user-supplied stories or conversation material to draft replies and possible next steps."
+      "zh-CN": "面向 AI 助手的人际沟通分析技能，结合用户叙述、聊天截图与导出记录，按关系阶段、互惠与风险给出事实梳理、回复草案与行动选项。",
+      "en": "Interpersonal communication agent skill analyzing narratives, chat screenshots, and exported logs by stage, reciprocity, and risk to draft replies and action options."
     },
     "use_cases": {
       "zh-CN": [
@@ -244,6 +242,33 @@ The latest 30 default-branch commits show documentation and license changes insi
         "en": "The latest 30 default-branch commits show documentation and license changes inside the window; earlier functional changes fall outside it."
       },
       "historical": true
+    },
+    "ai_profile": {
+      "subdomain": "agent-skills-prompts",
+      "interfaces": [
+        "agent-skill"
+      ],
+      "capabilities": [
+        "conversation-context-analysis",
+        "chat-screenshot-log-interpretation",
+        "reply-draft-generation",
+        "reciprocity-and-risk-assessment",
+        "opt-in-local-relationship-memory"
+      ],
+      "inputs": [
+        "text",
+        "image",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "markdown",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": []
     }
   },
   "snapshot": {

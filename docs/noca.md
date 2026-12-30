@@ -140,8 +140,8 @@ Reviewed against public articles and official GitHub documentation; upstream sof
     "repo_node_id": "R_kgDOTfjnzQ",
     "category": "automation",
     "summary": {
-      "zh-CN": "面向研究者的实验性计算机使用工具包，让 AI 智能体在隔离目标机的桌面、浏览器与终端执行任务并审计操作。",
-      "en": "Experimental toolkit for running AI computer-use agents on isolated desktop, browser and terminal targets with audited controls."
+      "zh-CN": "NVIDIA 实验性计算机操作智能体工具包（含 Go CLI 与 OpenShell 沙盒），让 AI 在隔离目标机的桌面、浏览器与终端执行任务并记录审批审计。",
+      "en": "NVIDIA's experimental Go CLI and OpenShell-sandboxed computer-use agent toolkit operating isolated desktop, browser, and terminal targets with approvals and audit logs."
     },
     "editorial": {
       "status": "reviewed",
@@ -181,7 +181,42 @@ Reviewed against public articles and official GitHub documentation; upstream sof
         "title": "Discovery article",
         "url": "https://mp.weixin.qq.com/s?__biz=MzIyOTY1ODAzNQ==&mid=2247490285&idx=1&sn=35fed6c458b4ae74ea86cd79d863d7b2&chksm=e8be0631dfc98f27743a5b6a819edd40b069ee4af2e868fca4327568abb76c38cefdd31ace11"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "desktop-mobile-automation",
+      "interfaces": [
+        "cli",
+        "docker-service",
+        "http-api"
+      ],
+      "capabilities": [
+        "isolated-vm-computer-use-agent",
+        "openshell-sandbox-credential-isolation",
+        "desktop-browser-terminal-control",
+        "tool-approval-audit-logging"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "desktop-screen",
+        "browser-dom"
+      ],
+      "outputs": [
+        "json-yaml",
+        "text",
+        "desktop-screen"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "apple-silicon",
+        "docker"
+      ],
+      "callable_entrypoint": "noca task result",
+      "constraints": [
+        "requires-docker",
+        "requires-api-key"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "NVIDIA/NOCA",

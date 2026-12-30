@@ -114,8 +114,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkxOTg2MTY5Nzg=",
     "category": "data",
     "summary": {
-      "zh-CN": "计算、训练向量嵌入和重排序模型的 Python 库。",
-      "en": "A Python library for computing and training embeddings and rerankers."
+      "zh-CN": "基于 PyTorch 与 Transformers 的 Python 库，用于推理和微调稠密、稀疏、多向量嵌入模型及 Cross-Encoder 重排序模型。",
+      "en": "Python library built on PyTorch and Transformers for running and fine-tuning dense, sparse, and multi-vector embedding models plus Cross-Encoder rerankers for RAG."
     },
     "editorial": {
       "status": "reviewed",
@@ -159,7 +159,36 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "Quickstart",
         "url": "https://www.sbert.net/docs/quickstart.html"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "rag-evaluation-safety",
+      "interfaces": [
+        "python-sdk"
+      ],
+      "capabilities": [
+        "dense-sparse-embedding-inference",
+        "cross-encoder-reranking",
+        "multi-vector-retrieval-encoding",
+        "embedding-model-fine-tuning"
+      ],
+      "inputs": [
+        "text",
+        "model-weights"
+      ],
+      "outputs": [
+        "vector-embedding",
+        "model-weights"
+      ],
+      "platforms": [
+        "cross-platform",
+        "cuda-gpu",
+        "apple-silicon"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "huggingface/sentence-transformers",

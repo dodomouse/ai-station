@@ -112,8 +112,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOL_2xwg",
     "category": "ai",
     "summary": {
-      "zh-CN": "整合模型对话、智能体、知识库和文件工具的桌面 AI 工作台。",
-      "en": "A desktop AI workspace combining model conversations, agents, knowledge bases, and file tools."
+      "zh-CN": "跨平台桌面 AI 工作台，整合云端与本地模型对话（Ollama/LM Studio）、支持 MCP/Skills 的智能体及 PDF/Office 本地知识库。",
+      "en": "Cross-platform desktop AI workspace integrating cloud and local LLM chat (Ollama/LM Studio), configurable agents with MCP and Skills, OCR, and PDF/Office/web RAG knowledge bases."
     },
     "editorial": {
       "status": "reviewed",
@@ -153,7 +153,38 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "GitHub 仓库元数据 / Repository metadata",
         "url": "https://api.github.com/repos/CherryHQ/cherry-studio"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "ai-chat-workspaces",
+      "interfaces": [
+        "desktop-app"
+      ],
+      "capabilities": [
+        "multi-provider-and-local-llm-chat",
+        "desktop-agent-mcp-and-skill-execution",
+        "local-rag-knowledge-base-indexing",
+        "pdf-office-and-ocr-document-ingestion"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "pdf-document",
+        "office-doc-ppt-xlsx",
+        "image"
+      ],
+      "outputs": [
+        "text",
+        "markdown"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "CherryHQ/cherry-studio",

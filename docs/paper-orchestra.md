@@ -122,8 +122,8 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
     "repo_node_id": "R_kgDOSR3Uuw",
     "category": "productivity",
     "summary": {
-      "zh-CN": "多智能体框架，将想法与实验日志自动写成可提交的 LaTeX 论文并完成文献综述与图表。",
-      "en": "A multi-agent framework that turns ideas and experiment logs into submission-ready LaTeX papers with literature synthesis and figures."
+      "zh-CN": "Google Research 开源的多智能体学术写作 Python CLI，将研究想法与实验日志转化为含文献综述与图表的可提交 LaTeX 论文。",
+      "en": "Google Research's multi-agent Python CLI (paper_writing_cli.py) turning ideas and experiment logs into submission-ready LaTeX papers with citations and plots."
     },
     "editorial": {
       "status": "reviewed",
@@ -163,7 +163,41 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
         "title": "GitHub Trending daily",
         "url": "https://github.com/trending?since=daily"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "documents-office-publishing",
+      "interfaces": [
+        "cli",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "multi-agent-latex-paper-authoring",
+        "automated-literature-synthesis",
+        "experiment-log-to-manuscript",
+        "scientific-figure-generation"
+      ],
+      "inputs": [
+        "text",
+        "markdown",
+        "sql-tabular-data"
+      ],
+      "outputs": [
+        "text",
+        "image",
+        "pdf-document"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": "python paper_writing_cli.py",
+      "constraints": [
+        "requires-api-key",
+        "online-service-dependent"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "google-research/paper-orchestra",

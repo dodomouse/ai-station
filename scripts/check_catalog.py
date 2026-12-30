@@ -5,6 +5,7 @@ import argparse
 import calendar
 from collections import Counter
 from datetime import datetime, timedelta, timezone
+import hashlib
 import json
 from pathlib import Path
 import re
@@ -19,7 +20,7 @@ CATEGORIES = {
     "media": ("图像与音视频", "Images, audio and video"),
     "productivity": ("文档与效率", "Documents and productivity", "Productivity"),
     "automation": ("自动化", "Automation"),
-    "operations": ("部署与运维", "Operations", "Deployment and operations"),
+    "operations": ("部署与运维", "Deployment and operations", "Operations"),
     "data": ("数据处理", "Data processing"),
     "terminal": ("终端与 Shell", "Terminal and shell", "Terminal and Shell"),
     "knowledge": ("知识与学习", "Knowledge and learning"),
@@ -151,6 +152,137 @@ def anchors(text):
     return result
 
 
+# Immutable 2026-11-17 ledger, including entries later removed from the index.
+LEGACY_SHA256 = "4f67e78aa9b41aa9904639fe90db6d0d915346f713befe478dc13109d3f7f00c"
+TABLE_HEADERS = {
+    "en": "| Project | Purpose | Category | Stars |",
+    "zh-CN": "| 项目 | 用途 | 分类 | Star |",
+}
+SEPARATOR = "| --- | --- | --- | ---: |"
+BROWSE_TOTAL = {"en": r"Each of the (\d+) projects", "zh-CN": r"(\d+) 个项目按主要用途"}
+CATEGORY_BLOCK = re.compile(
+    r"""^<a id=["']included-([\w-]+)["']></a>\s*<details(?:\s[^>]*)?>(.*?)^</details>[ \t]*$""",
+    re.M | re.S,
+)
+
+
+def legacy_digest(rows):
+    encoded = json.dumps(sorted(rows), ensure_ascii=False, separators=(",", ":"))
+    return hashlib.sha256(encoded.encode("utf-8")).hexdigest()
+
+
+def read_evidence(text):
+    """Only the review fold is data. Other sections can include JSON examples."""
+    sections = re.findall(r"^## Review evidence[ \t]*\n(.*?)(?=^#{1,2} |\Z)", text, re.M | re.S)
+    if len(sections) != 1:
+        raise ValueError("expected exactly one review-evidence heading")
+    folds = re.findall(r"<details(?:\s[^>]*)?>(.*?)</details>", sections[0], re.S)
+    blocks = [block for fold in folds for block in JSON_BLOCK.findall(fold)]
+    if len(blocks) != 1:
+        raise ValueError("expected exactly one JSON evidence block inside a details block")
+    data = json.loads(blocks[0], object_pairs_hook=no_duplicate_keys)
+    if not isinstance(data, dict):
+        raise ValueError("JSON evidence must be an object")
+    return data
+
+
+def category_label(key, lang):
+    return CATEGORIES[key][0 if lang == "zh-CN" else 1]
+
+
+def cell(value):
+    return value.replace("|", r"\|")
+
+
+def validate_profile(profile, ontology, path, error):
+    if not isinstance(profile, dict):
+        error(path, "ai_profile must be dict")
+        return
+    facets = {"interfaces": "interfaces", "capabilities": None, "inputs": "modalities",
+              "outputs": "modalities", "platforms": "platforms", "constraints": "constraints"}
+    extra = sorted(set(profile) - {"subdomain", "callable_entrypoint", *facets})
+    if extra:
+        error(path, f"ai_profile unexpected keys: {extra}")
+
+    def valid(key, value, vocab):
+        if not isinstance(value, str) or not value.strip():
+            error(path, f"ai_profile.{key} requires nonempty strings")
+        elif ontology is not None and vocab and value not in ontology.get(vocab, ()):
+            error(path, f"ai_profile.{key} unknown value: {value}")
+
+    valid("subdomain", profile.get("subdomain"), "subdomains")
+    for key, vocab in facets.items():
+        values = profile.get(key)
+        if not isinstance(values, list) or (not values and key != "constraints"):
+            kind = "a list" if key == "constraints" else "a nonempty list"
+            error(path, f"ai_profile.{key} must be {kind}")
+            continue
+        if all(isinstance(item, str) for item in values) and len(values) != len(set(values)):
+            error(path, f"ai_profile.{key} contains duplicates")
+        if key == "capabilities" and not 2 <= len(values) <= 8:
+            error(path, "ai_profile.capabilities must contain 2..8 items")
+        for value in values:
+            valid(key, value, vocab)
+            if key == "capabilities" and isinstance(value, str) and not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", value):
+                error(path, f"ai_profile.capabilities invalid capability slug: {value!r}")
+    if "callable_entrypoint" not in profile or profile["callable_entrypoint"] is not None:
+        valid("callable_entrypoint", profile.get("callable_entrypoint"), None)
+
+
+def check_tables(text, entries, counts, readme, lang, error):
+    order = {}
+    seen = Counter()
+    for match in CATEGORY_BLOCK.finditer(text):
+        key, body = match.groups()
+        if key not in counts or key in order:
+            error(readme, f"unexpected or repeated category: {key}")
+            continue
+        order[key] = []
+        label = category_label(key, lang)
+        unit = "项" if lang == "zh-CN" else "projects"
+        if not body.endswith("\n\n") or body.endswith("\n\n\n"):
+            error(readme, f"{key}: expected one blank line before </details>")
+        lines = body.strip("\n").splitlines()
+        summary = f"<summary><strong>{label}</strong> · {counts[key]} {unit}</summary>"
+        if not lines or lines[0] != summary:
+            error(readme, f"{key}: category summary count or label differs from entries")
+        if lines[1:4] != ["", TABLE_HEADERS[lang], SEPARATOR]:
+            error(readme, f"{key}: invalid category table header or separator")
+        for line in lines[4:]:
+            if not line.startswith("| ") or not line.endswith(" |"):
+                error(readme, f"{key}: expected a continuous category table without blank lines")
+                continue
+            columns = [c.strip() for c in re.split(r"(?<!\\)\|", line[1:-1])]
+            if len(columns) != 4:
+                error(readme, f"{key}: index row requires exactly four columns")
+                continue
+            link, purpose, category, stars = columns
+            target = re.fullmatch(r"\[(.*?)\]\((docs/[^)#]+)#([^)]+)\)", link)
+            if not target or target[2] not in entries:
+                error(readme, f"{key}: invalid or unknown entry {link}")
+                continue
+            name, path, anchor = target.groups()
+            order[key].append(path)
+            seen[path] += 1
+            entry = entries[path]
+            if anchor != INDEX_ANCHORS[readme]:
+                error(readme, f"entry link must target {INDEX_ANCHORS[readme]}: {path}")
+            if key != entry["category"] or category != label:
+                error(readme, f"index category label differs for {path}")
+            if stars != str(entry["stars"]):
+                error(readme, f"index Stars differ for {path}")
+            if name != cell(entry["names"][lang]):
+                error(readme, f"index name differs for {path}")
+            if purpose != cell(str(entry["summary"].get(lang, ""))):
+                error(readme, f"index summary differs for {path}")
+    if set(order) != set(counts):
+        error(readme, "expected a details table for each category")
+    for path in entries:
+        if seen[path] != 1:
+            error(readme, f"entry must appear exactly once in category lists: {path} (found {seen[path]})")
+    return order
+
+
 def check_catalog(root, now=None):
     root = Path(root).resolve()
     now = (now or datetime.now(timezone.utc)).astimezone(timezone.utc)
@@ -203,6 +335,8 @@ def check_catalog(root, now=None):
             error(policy_path, f"{key} must equal {expected!r} for this policy")
     legacy_records = required(policy, "legacy_admissions", list, policy_path)
     legacy = {}
+    historical = {}
+    ledger = []
     legacy_keys = [set(), set(), set()]
     for record in legacy_records:
         fields = tuple(required(record, k, str, policy_path) for k in ("id", "repository", "repo_node_id"))
@@ -218,6 +352,10 @@ def check_catalog(root, now=None):
                 error(policy_path, "duplicate legacy identity: " + key)
             key_set.add(key)
         legacy[fields] = baseline
+        historical[fields[0], fields[2]] = (baseline, fields[1].lower())
+        ledger.append((*fields, record.get("baseline_evaluated_at") if baseline else ""))
+    if legacy_digest(ledger) != LEGACY_SHA256:
+        error(policy_path, "legacy_admissions differ from the fixed 275-record ledger")
 
     explicit_records = policy.get("explicit_admissions", []) if isinstance(policy, dict) else []
     if not isinstance(explicit_records, list):
@@ -300,6 +438,20 @@ def check_catalog(root, now=None):
             error(path, f"star growth must be at least {minimum} net Stars")
         return len(errors) == start_errors
 
+    ontology = None
+    vocabulary = root / "knowledge-graph/ontology.json"
+    if vocabulary.exists():
+        try:
+            ontology = json.loads(vocabulary.read_text(encoding="utf-8"), object_pairs_hook=no_duplicate_keys)
+            if not isinstance(ontology, dict) or any(
+                not isinstance(ontology.get(key), (list, dict))
+                for key in ("subdomains", "interfaces", "modalities", "platforms", "constraints")
+            ):
+                raise ValueError("invalid ontology vocabulary")
+        except (OSError, ValueError) as exc:
+            error(vocabulary, str(exc))
+            ontology = None
+
     docs = sorted((root / "docs").glob("*.md"))
     if not docs:
         error("docs", "no entries found")
@@ -307,26 +459,14 @@ def check_catalog(root, now=None):
         path = file.relative_to(root).as_posix()
         text = file.read_text(encoding="utf-8")
         texts[path] = text
-        blocks = list(JSON_BLOCK.finditer(text))
-        if len(blocks) != 1:
-            error(path, "expected exactly one JSON evidence block")
-            continue
-        block = blocks[0]
-        before = text[:block.start()]
-        if before.rfind("<details>") < before.rfind("</details>") or "<details>" not in before or "</details>" not in text[block.end():]:
-            error(path, "review JSON must be inside a details block")
-        if "review-evidence" not in anchors(text):
-            error(path, "missing review-evidence anchor")
-        if not {"中文", "english"} <= anchors(text):
-            error(path, "entry requires Chinese and English sections")
         try:
-            data = json.loads(block[1], object_pairs_hook=no_duplicate_keys)
+            data = read_evidence(text)
         except ValueError as exc:
             error(path, f"invalid JSON: {exc}")
             continue
-        if not isinstance(data, dict):
-            error(path, "JSON evidence must be an object")
-            continue
+        before = text.split("## Review evidence", 1)[0]
+        if not {"中文", "english"} <= anchors(before):
+            error(path, "entry requires Chinese and English sections")
         evaluated_at = timestamp(required(data, "evaluated_at", str, path), "evaluated_at", path)
         eligibility = required(data, "eligibility", dict, path)
         metadata = required(data, "metadata", dict, path)
@@ -343,8 +483,30 @@ def check_catalog(root, now=None):
         repo = required(metadata, "repository", str, path)
         node_id = required(metadata, "repo_node_id", str, path)
         category = required(metadata, "category", str, path)
-        required(metadata, "name", str, path)
-        bilingual(required(metadata, "summary", dict, path), path)
+        name = required(metadata, "name", str, path) or ""
+        name_zh = required(metadata, "name_zh", str, path) if "name_zh" in metadata else name
+        summary = required(metadata, "summary", dict, path)
+        bilingual(summary, path)
+        for field in ("name", "name_zh"):
+            value = metadata.get(field)
+            if isinstance(value, str) and any(c in value for c in "\r\n[]"):
+                error(path, f"metadata.{field} must be a single line without square brackets")
+        for lang in ("en", "zh-CN"):
+            value = summary.get(lang)
+            if isinstance(value, str) and re.search(r"[\r\n]", value):
+                error(path, f"metadata.summary.{lang} must be a single line")
+        if ontology is not None or "ai_profile" in metadata:
+            validate_profile(metadata.get("ai_profile"), ontology, path, error)
+        alternatives = required(metadata, "alternatives", list, path) if "alternatives" in metadata else []
+        if any(not isinstance(v, str) or not v.strip() for v in alternatives):
+            error(path, "alternatives must contain nonempty strings")
+        elif entry_id in alternatives or len(set(alternatives)) != len(alternatives):
+            error(path, "alternatives must not contain duplicates or self references")
+        current = repo
+        if "current_repository" in metadata:
+            current = required(metadata, "current_repository", str, path)
+            if not re.fullmatch(r"[^/\s]+/[^/\s]+", current or ""):
+                error(path, "current_repository must be owner/name")
         if entry_id != file.stem:
             error(path, "metadata.id must match filename")
         if category not in CATEGORIES:
@@ -355,8 +517,15 @@ def check_catalog(root, now=None):
         legacy_identity = identity in legacy
         is_legacy = legacy_identity and evaluated_at is not None and evaluated_at == legacy[identity]
         identity_keys = ((entry_id or "").lower(), (repo or "").lower(), node_id)
-        if not legacy_identity and any(key in keys for key, keys in zip(identity_keys, legacy_keys)):
+        # A transfer can change the name only on a fresh assessment. Both stable
+        # identifiers must match, and another historical name stays reserved.
+        baseline, old_name = historical.get((entry_id, node_id), (None, None))
+        renamed = (baseline is not None and evaluated_at is not None and evaluated_at != baseline
+                   and (identity_keys[1] == old_name or identity_keys[1] not in legacy_keys[1]))
+        if not legacy_identity and not renamed and any(key in keys for key, keys in zip(identity_keys, legacy_keys)):
             error(path, "legacy admission identity mismatch: id, repository and repo_node_id must all match")
+        if current and current.lower() in legacy_keys[1] and current.lower() != old_name:
+            error(path, "legacy admission identity mismatch: repository reserved for a different entry")
         star_exception = False
         if eligibility.get("admission_basis") == "user_directed_exception" or "exception_id" in eligibility:
             if eligibility.get("admission_basis") != "user_directed_exception":
@@ -454,9 +623,17 @@ def check_catalog(root, now=None):
         if headers.get("评估时间 / Evaluated at") != data.get("evaluated_at"):
             error(path, "evaluation header differs from evidence")
         entries[path] = {"id": entry_id, "repo": repo, "node_id": node_id,
-                         "category": category, "stars": stars, "legacy": is_legacy}
+                         "category": category, "stars": stars, "current_repository": current,
+                         "names": {"en": name, "zh-CN": name_zh or ""}, "summary": summary,
+                         "alternatives": alternatives}
 
-    for field in ("id", "repo", "node_id"):
+    ids = {entry["id"] for entry in entries.values()}
+    for path, entry in entries.items():
+        for target in entry["alternatives"]:
+            if isinstance(target, str) and target not in ids:
+                error(path, f"alternatives references unknown id: {target}")
+
+    for field in ("id", "repo", "node_id", "current_repository"):
         counts = Counter((str(e[field]).lower() if field != "node_id" else str(e[field])) for e in entries.values())
         for value, count in counts.items():
             if count > 1:
@@ -465,6 +642,7 @@ def check_catalog(root, now=None):
     expected_counts = Counter(e["category"] for e in entries.values())
     if (root / "README.en.md").exists():
         error("README.en.md", "obsolete English index: use README.md")
+    orders, featured = {}, {}
     for readme in INDEX_ANCHORS:
         file = root / readme
         if not file.is_file():
@@ -474,42 +652,21 @@ def check_catalog(root, now=None):
         texts[readme] = text
         if re.search(r'^##\s+(?:候选|Candidates)(?:\s|[（(]|$)|/badge/candidates-|(?:id|href)=[\'"]#?candidates?(?:-|[\'"])', text, re.M | re.I):
             error(readme, "candidate sections, anchors and badges are not supported")
-        section = None
-        seen, nav_seen, summary_seen = Counter(), Counter(), Counter()
+        lang = "en" if readme == "README.md" else "zh-CN"
+        orders[readme] = check_tables(text, entries, expected_counts, readme, lang, error)
+        section = re.search(r"""<a id=["']featured["']></a>(.*?)(?=<a id=|\Z)""", text, re.S)
+        featured[readme] = re.findall(r"\]\(docs/([^#)]+)\.md#", section[1]) if section else []
+        if not featured[readme] or any(key not in ids for key in featured[readme]):
+            error(readme, "missing or invalid featured entries")
+        if re.findall(BROWSE_TOTAL[lang], text) != [str(len(entries))]:
+            error(readme, "browse project count differs from entries")
+        nav_seen = Counter()
         for line_no, line in enumerate(text.splitlines(), 1):
-            if line.startswith("## ") or "</details>" in line:
-                section = None
-            marker = re.search(r'id=[\'"]included-([^\'"]+)[\'"]', line)
-            if marker:
-                section = marker[1]
-                if section not in expected_counts:
-                    error(readme, f"line {line_no}: unknown category section {section}")
-            summary = re.search(r"<summary>.*?·\s*(\d+)\s*(?:项|projects)", line)
-            if summary and section:
-                summary_seen[section] += 1
-                if int(summary[1]) != expected_counts[section]:
-                    error(readme, f"line {line_no}: category summary count differs from entries")
-            match = re.match(r"\| \[.*?\]\((docs/[^)#]+)(?:#[^)]+)?\) \|", line)
-            if match and section:
-                path = match[1]
-                seen[path] += 1
-                if path not in entries:
-                    error(readme, f"line {line_no}: unknown entry {path}")
-                    continue
-                entry = entries[path]
-                if section != entry["category"]:
-                    error(readme, f"line {line_no}: index category differs for {path}")
-                columns = line.strip().strip("|").split("|")
-                if len(columns) < 4:
-                    error(readme, f"line {line_no}: index row requires at least four columns")
-                    continue
-                if columns[-1].strip() != str(entry["stars"]):
-                    error(readme, f"line {line_no}: index Stars differ for {path}")
-                if columns[-2].strip() not in CATEGORIES.get(entry["category"], ()):
-                    error(readme, f"line {line_no}: index category label differs for {path}")
-            nav = re.match(r"\| \[.*?\]\(#included-([^)]+)\) \|", line)
+            nav = re.match(r"\| \[(.*?)\]\(#included-([^)]+)\) \|", line)
             if nav:
-                category = nav[1]
+                label, category = nav.groups()
+                if category in CATEGORIES and label != category_label(category, lang):
+                    error(readme, f"line {line_no}: navigation category label differs for {category}")
                 nav_seen[category] += 1
                 columns = [c.strip() for c in line.strip().strip("|").split("|")]
                 if len(columns) != 3:
@@ -523,24 +680,27 @@ def check_catalog(root, now=None):
         for category in expected_counts:
             if nav_seen[category] != 1:
                 error(readme, f"navigation must contain category exactly once: {category}")
-            if summary_seen[category] != 1:
-                error(readme, f"category summary must appear exactly once: {category}")
         totals = re.findall(
             r"(?:现有\s*|The catalog contains\s+)(\d+)(?:\s*个(?:已收录)?项目| (?:included )?projects)",
             text.replace("**", ""),
         )
         if not totals or any(int(n) != len(entries) for n in totals):
             error(readme, "intro project count differs from entries")
-        for path in entries:
-            if seen[path] != 1:
-                error(readme, f"entry must appear exactly once in category lists: {path} (found {seen[path]})")
         for badge, expected in (("included", len(entries)), ("categories", len(expected_counts))):
+            suffix = "included projects" if badge == "included" else "categories"
+            if re.findall(r"""alt=["'](\d+) """ + suffix + r"""["']""", text) != [str(expected)]:
+                error(readme, f"{badge} badge alt count differs from entries")
             values = re.findall(r"/badge/" + badge + r"-(\d+)-", text)
             if not values or any(int(v) != expected for v in values):
                 error(readme, f"{badge} badge count differs from entries")
         values = re.findall(r"^## (?:已收录|Included)\s*[（(](\d+)[）)]", text, re.M)
         if len(values) != 1 or int(values[0]) != len(entries):
             error(readme, "included heading count differs from entries")
+
+    if len(orders) == 2 and orders["README.md"] != orders["README.zh-CN.md"]:
+        error("README", "category entry order differs between languages")
+    if len(featured) == 2 and featured["README.md"] != featured["README.zh-CN.md"]:
+        error("README", "featured entries differ between languages")
 
     for path, text in texts.items():
         prose = re.sub(r"^```.*?^```\s*$", "", text, flags=re.M | re.S)

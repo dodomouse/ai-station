@@ -90,8 +90,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDOObWEYA",
     "category": "ai",
     "summary": {
-      "zh-CN": "面向企业 Gemini Code Assist 工作流的终端 AI 智能体，可读取代码、编辑文件和运行工具。",
-      "en": "A terminal AI agent maintained for enterprise Gemini Code Assist workflows, with code inspection, file editing and tool execution."
+      "zh-CN": "面向企业 Gemini Code Assist 的终端编程智能体（gemini），支持交互与脚本模式、代码编辑、GEMINI.md 规则及 MCP 工具。",
+      "en": "Terminal AI coding agent (@google/gemini-cli) for enterprise Gemini Code Assist, supporting interactive or scripted runs, file editing, GEMINI.md rules, and MCP tools."
     },
     "editorial": {
       "status": "reviewed",
@@ -160,6 +160,40 @@ This review checked official documentation, license text and maintenance changes
       "source_url": "https://github.com/trending/typescript?since=monthly",
       "selection_threshold": 1000,
       "ranking_scope": "Selected GitHub Trending language and overall charts; not a global growth ranking."
+    },
+    "ai_profile": {
+      "subdomain": "coding-agents-ide",
+      "interfaces": [
+        "cli"
+      ],
+      "capabilities": [
+        "terminal-coding-agent",
+        "codebase-inspection-editing",
+        "mcp-tool-integration",
+        "noninteractive-scripted-runs",
+        "enterprise-code-assist-auth"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "source-code",
+        "markdown"
+      ],
+      "outputs": [
+        "source-code",
+        "text",
+        "git-diff"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": "gemini",
+      "constraints": [
+        "requires-api-key",
+        "online-service-dependent"
+      ]
     }
   },
   "snapshot": {

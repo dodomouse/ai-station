@@ -1,4 +1,4 @@
-# Claude Community Plugins：目录与校验器
+# Claude Community Plugins
 
 [English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
@@ -81,7 +81,7 @@ Discovered through a third-party index of 逛逛GitHub articles. The index recor
   "metadata": {
     "schema_version": 1,
     "id": "claude-plugins-community",
-    "name": "Claude Community Plugins：目录与校验器",
+    "name": "Claude Community Plugins",
     "repository": "anthropics/claude-plugins-community",
     "repo_node_id": "R_kgDORr03Lg",
     "category": "development",
@@ -100,8 +100,8 @@ Discovered through a third-party index of 逛逛GitHub articles. The index recor
       ]
     },
     "summary": {
-      "zh-CN": "提供Claude社区插件目录，以及可复用的插件市场CI校验器。",
-      "en": "Provides a Claude community plugin directory and a reusable marketplace CI validator."
+      "zh-CN": "只读同步的 Claude 社区插件市场目录，附带可复用的 GitHub Action CI 校验器，用于静态检查插件清单结构、固定提交哈希与外部来源漂移。",
+      "en": "Read-only Claude Code community plugin marketplace directory paired with a reusable GitHub Action CI validator checking plugin manifests, pinned SHAs, and external source drift."
     },
     "use_cases": {
       "zh-CN": [
@@ -201,6 +201,31 @@ Discovered through a third-party index of 逛逛GitHub articles. The index recor
         "en": "The validator is a reusable composite action with layered manifest checks and regression tests. These executable capabilities establish its tool value in this review."
       },
       "low_star": false
+    },
+    "ai_profile": {
+      "subdomain": "agent-skills-prompts",
+      "interfaces": [
+        "agent-skill",
+        "cli"
+      ],
+      "capabilities": [
+        "community-plugin-marketplace-directory",
+        "plugin-manifest-ci-schema-validation",
+        "pinned-commit-and-source-drift-checking"
+      ],
+      "inputs": [
+        "json-yaml"
+      ],
+      "outputs": [
+        "json-yaml",
+        "text"
+      ],
+      "platforms": [
+        "linux",
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": []
     }
   },
   "snapshot": {

@@ -114,8 +114,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOJgX1Gg",
     "category": "development",
     "summary": {
-      "zh-CN": "用模型评分和传统指标评测大语言模型应用，并生成测试数据。",
-      "en": "Evaluates LLM applications and generates test data using model-based and traditional metrics."
+      "zh-CN": "面向 RAG 与大模型智能体流程的 Python 评测库，结合模型评分与传统指标，并支持合成面向任务的测试数据集。",
+      "en": "Python evaluation SDK for RAG pipelines and LLM agent workflows, combining LLM-as-a-judge and deterministic metrics with synthetic test-dataset generation."
     },
     "editorial": {
       "status": "reviewed",
@@ -159,7 +159,35 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "快速入门 / quickstart",
         "url": "https://docs.ragas.io/en/latest/getstarted/quickstart"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "rag-evaluation-safety",
+      "interfaces": [
+        "python-sdk"
+      ],
+      "capabilities": [
+        "rag-pipeline-evaluation",
+        "llm-judge-scoring",
+        "synthetic-testset-generation",
+        "agent-workflow-benchmarking"
+      ],
+      "inputs": [
+        "text",
+        "json-yaml",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "json-yaml",
+        "sql-tabular-data"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "vibrantlabsai/ragas",

@@ -112,8 +112,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOPt7f_g",
     "category": "automation",
     "summary": {
-      "zh-CN": "通过 MCP 让编码智能体控制 Chrome，并读取调试和性能信息。",
-      "en": "Lets coding agents control Chrome and inspect debugging and performance information through MCP."
+      "zh-CN": "面向编码智能体的官方 Chrome DevTools MCP 服务、独立 CLI 与配套技能，支持自动操控 Chrome、读取调试状态以及录制分析页面性能追踪。",
+      "en": "Official MCP server, standalone CLI, and agent skills enabling AI coding agents to automate Chrome, inspect live DOM/network/console DevTools state, and analyze performance traces."
     },
     "editorial": {
       "status": "reviewed",
@@ -153,7 +153,40 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "GitHub 元数据 / Repository metadata",
         "url": "https://api.github.com/repos/ChromeDevTools/chrome-devtools-mcp"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "browser-web-automation",
+      "interfaces": [
+        "mcp-server",
+        "cli",
+        "agent-skill"
+      ],
+      "capabilities": [
+        "chrome-devtools-protocol-inspection",
+        "automated-browser-ui-interaction",
+        "page-performance-trace-analysis",
+        "console-and-network-debugging"
+      ],
+      "inputs": [
+        "url-webpage",
+        "browser-dom"
+      ],
+      "outputs": [
+        "json-yaml",
+        "image",
+        "system-metrics"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows",
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-browser-runtime"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "ChromeDevTools/chrome-devtools-mcp",

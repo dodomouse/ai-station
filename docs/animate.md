@@ -1,4 +1,4 @@
-# Animate 程序化动画
+# Animate
 
 [English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
@@ -77,8 +77,6 @@ GitHub：[cth9191/animate](https://github.com/cth9191/animate)
 - [仓库元数据](https://api.github.com/repos/cth9191/animate)，仓库 ID：`1403731980`。
 - 本次读取的 README Git blob SHA：`c409111ba7a6709d728bafacbbd9aacfdc8bf300`。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/047_cth9191-animate.md`。
-
 ## English
 
 Builds procedural Canvas animations with music and timed narration, then renders video using browser tools and FFmpeg.
@@ -125,7 +123,7 @@ GitHub metadata was fetched at 2026-11-15T10:48:21.655Z. [Shared metadata](#revi
   "metadata": {
     "schema_version": 1,
     "id": "animate",
-    "name": "Animate 程序化动画",
+    "name": "Animate",
     "repository": "cth9191/animate",
     "repo_node_id": "R_kgDOU6tADA",
     "category": "media",
@@ -145,8 +143,8 @@ GitHub metadata was fetched at 2026-11-15T10:48:21.655Z. [Shared metadata](#revi
       ]
     },
     "summary": {
-      "zh-CN": "以单个 Canvas 程序化绘制和配乐，用无头浏览器与 FFmpeg 输出 MP4。",
-      "en": "Builds procedural Canvas animations with music and timed narration, then renders video using browser tools and FFmpeg."
+      "zh-CN": "面向 Claude Code 的程序化动画技能，通过分镜确认与单 Canvas 绘制剪纸、像素、数学等风格画面及配乐，经 Playwright 与 FFmpeg 导出 MP4。",
+      "en": "Claude Code agent skill that storyboards and renders procedural HTML5 Canvas animations with synthesized music and timed narration to MP4 via headless Playwright and FFmpeg."
     },
     "use_cases": {
       "zh-CN": [
@@ -228,6 +226,35 @@ GitHub metadata was fetched at 2026-11-15T10:48:21.655Z. [Shared metadata](#revi
       "pending_reasons": [],
       "english_scope": "editorial_digest",
       "source_card_preserved": true
+    },
+    "ai_profile": {
+      "subdomain": "video-animation-engines",
+      "interfaces": [
+        "agent-skill",
+        "cli"
+      ],
+      "capabilities": [
+        "procedural-canvas-storyboarding",
+        "multi-style-2d-animation-rendering",
+        "narration-timestamp-synchronization",
+        "headless-browser-ffmpeg-mp4-export"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "image",
+        "audio"
+      ],
+      "outputs": [
+        "video",
+        "html-css"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-browser-runtime"
+      ]
     }
   },
   "snapshot": {

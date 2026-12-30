@@ -111,8 +111,8 @@ Public articles published or authorized by the author were also checked for attr
       ]
     },
     "summary": {
-      "zh-CN": "读取 Git 差异或整份文件，让可配置模型生成带行号的代码审查意见。",
-      "en": "Reviews Git diffs or whole files with a configurable model and produces line-level findings."
+      "zh-CN": "阿里巴巴开源的跨平台智能体代码审查 CLI，可结合仓库上下文检索对 Git 提交差异或整仓代码做深度审计，支持会话恢复与行级结构化报告。",
+      "en": "Cross-platform agentic code-review CLI from Alibaba inspecting Git diffs or full repositories with contextual code search, session resumption, and line-level findings."
     },
     "use_cases": {
       "zh-CN": [
@@ -206,6 +206,37 @@ Public articles published or authorized by the author were also checked for attr
         "en": "Provides an executable reviewer, code-context tools and session management with file-level feedback."
       },
       "low_star": false
+    },
+    "ai_profile": {
+      "subdomain": "code-review-testing-security",
+      "interfaces": [
+        "cli"
+      ],
+      "capabilities": [
+        "agentic-git-diff-code-review",
+        "full-repo-contextual-audit",
+        "line-level-review-findings",
+        "resumable-review-workspaces"
+      ],
+      "inputs": [
+        "git-diff",
+        "source-code"
+      ],
+      "outputs": [
+        "markdown",
+        "json-yaml",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key"
+      ]
     }
   },
   "snapshot": {

@@ -112,8 +112,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOQIyqvg",
     "category": "development",
     "summary": {
-      "zh-CN": "带持久记忆、技能和跨会话状态的终端智能体工具。",
-      "en": "A terminal agent harness with persistent memory, skills and state across sessions."
+      "zh-CN": "带跨会话持久记忆的终端编程智能体（letta CLI，支持本地或云端后端），使用 Git 跟踪上下文记忆，并支持多层级技能加载、子智能体调用与定时任务。",
+      "en": "Terminal coding-agent harness (letta CLI) featuring Git-tracked persistent cross-session memory, hierarchical skills, subagent delegation, and scheduled/remote runs."
     },
     "editorial": {
       "status": "reviewed",
@@ -153,7 +153,41 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "GitHub 元数据 / Repository metadata",
         "url": "https://api.github.com/repos/letta-ai/letta-code"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "coding-agents-ide",
+      "interfaces": [
+        "cli",
+        "agent-skill"
+      ],
+      "capabilities": [
+        "git-tracked-persistent-agent-memory",
+        "cross-session-coding-harness",
+        "hierarchical-skill-loading",
+        "subagent-task-delegation",
+        "scheduled-and-remote-execution"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "source-code",
+        "markdown"
+      ],
+      "outputs": [
+        "source-code",
+        "git-diff",
+        "markdown"
+      ],
+      "platforms": [
+        "cross-platform",
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "callable_entrypoint": "letta",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "letta-ai/letta-code",

@@ -91,8 +91,8 @@ This review covers documentation and implementation evidence. The upstream proje
     "repo_node_id": "R_kgDOVfjofA",
     "category": "development",
     "summary": {
-      "zh-CN": "在 iPhone 和 iPad 上以 JIT 模拟器运行 macOS，用于系统兼容性实验。",
-      "en": "A JIT emulator for running macOS on iPhone and iPad for compatibility experiments."
+      "zh-CN": "面向 iOS 17+（A14/M1+）的实验性 JIT 模拟器应用，支持在 iPhone 上下载安装并运行 macOS，提供图形显示、键鼠触控与文件交换。",
+      "en": "Experimental JIT-backed virtual machine app for iOS 17+ (A14/M1+) that downloads and boots macOS restore images on iPhone or iPad with graphics, input, and file sharing."
     },
     "editorial": {
       "status": "reviewed",
@@ -178,6 +178,32 @@ This review covers documentation and implementation evidence. The upstream proje
       "content_review_url": "https://www.woshipm.com/ai/6492489.html",
       "content_review_kind": "author-attributed public article",
       "wechat_direct_body_read": false
+    },
+    "ai_profile": {
+      "subdomain": "api-sdk-protocols",
+      "interfaces": [
+        "mobile-app"
+      ],
+      "capabilities": [
+        "macos-on-ios-jit-emulation",
+        "macos-restore-image-installer",
+        "touch-keyboard-mouse-forwarding",
+        "host-guest-file-exchange"
+      ],
+      "inputs": [
+        "firmware-binary"
+      ],
+      "outputs": [
+        "desktop-screen"
+      ],
+      "platforms": [
+        "ios"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-hardware-device",
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

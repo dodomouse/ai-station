@@ -90,8 +90,8 @@ This review covers documentation and implementation evidence. The upstream proje
     "repo_node_id": "R_kgDOOa6Ffw",
     "category": "productivity",
     "summary": {
-      "zh-CN": "结合网页翻译、字幕翻译和词汇复习的浏览器语言学习扩展。",
-      "en": "A browser language-learning extension combining page translation, subtitle translation and vocabulary review."
+      "zh-CN": "支持 Chrome、Edge 与 Firefox 的语言学习浏览器扩展，集成网页与视频字幕翻译、自定义 AI 文本动作及 FSRS 词汇复习。",
+      "en": "Chrome, Edge, and Firefox language-learning browser extension combining webpage and video-subtitle translation, custom AI text actions, and FSRS spaced vocabulary review."
     },
     "editorial": {
       "status": "reviewed",
@@ -176,6 +176,35 @@ This review covers documentation and implementation evidence. The upstream proje
       "content_review_url": null,
       "content_review_kind": "secondary article index only",
       "wechat_direct_body_read": false
+    },
+    "ai_profile": {
+      "subdomain": "personal-productivity-utilities",
+      "interfaces": [
+        "browser-extension"
+      ],
+      "capabilities": [
+        "webpage-bilingual-translation",
+        "video-subtitle-translation",
+        "fsrs-vocabulary-review",
+        "custom-ai-text-actions"
+      ],
+      "inputs": [
+        "url-webpage",
+        "subtitle-srt",
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "platforms": [
+        "browser",
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-browser-runtime",
+        "requires-api-key"
+      ]
     }
   },
   "snapshot": {

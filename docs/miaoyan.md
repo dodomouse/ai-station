@@ -1,4 +1,4 @@
-# 妙言 / MiaoYan
+# MiaoYan
 
 [English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
@@ -54,13 +54,13 @@ Discovery uses a third-party WeChat article index; the original article body was
   "metadata": {
     "schema_version": 1,
     "id": "miaoyan",
-    "name": "妙言 / MiaoYan",
+    "name": "MiaoYan",
     "repository": "tw93/MiaoYan",
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkyNTM0NjEyMzM=",
     "category": "productivity",
     "summary": {
-      "zh-CN": "Swift 原生 macOS Markdown 笔记应用，管理本地文件与文件夹，支持双向链接、公式、Mermaid、历史记录和演示。",
-      "en": "A native Swift macOS Markdown notebook with local files and folders, links, formulas, Mermaid, history and presentation support."
+      "zh-CN": "Swift 原生 macOS 本地 Markdown 笔记应用，基于本地文件夹管理笔记，支持双向链接、数学公式、Mermaid 图表、历史版本与演示模式。",
+      "en": "Native Swift macOS Markdown notebook app for local files and folders with bidirectional links, math formulas, Mermaid diagrams, version history, and presentation mode."
     },
     "editorial": {
       "status": "reviewed",
@@ -128,6 +128,39 @@ Discovery uses a third-party WeChat article index; the original article body was
         "https://raw.githubusercontent.com/tw93/MiaoYan/main/README.md",
         "https://github.com/tw93/MiaoYan/releases/tag/V4.10.0",
         "https://github.com/tw93/MiaoYan/blob/4328742c48d02eceb3584377262ea16bf8681226/LICENSE"
+      ]
+    },
+    "aliases": {
+      "zh-CN": [
+        "妙言 / MiaoYan"
+      ],
+      "en": []
+    },
+    "ai_profile": {
+      "subdomain": "documents-office-publishing",
+      "interfaces": [
+        "desktop-app"
+      ],
+      "capabilities": [
+        "native-macos-markdown-notes",
+        "bidirectional-note-linking",
+        "mermaid-and-math-rendering",
+        "markdown-slide-presentation"
+      ],
+      "inputs": [
+        "markdown"
+      ],
+      "outputs": [
+        "markdown",
+        "svg-diagram"
+      ],
+      "platforms": [
+        "macos"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "macos-only",
+        "local-offline-capable"
       ]
     }
   },

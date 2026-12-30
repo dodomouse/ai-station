@@ -112,8 +112,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOKiqzdw",
     "category": "development",
     "summary": {
-      "zh-CN": "LiveKit 的 Python 智能体框架，用于实时语音和多模态会话。",
-      "en": "LiveKit's Python agent framework for real-time voice and multimodal conversations."
+      "zh-CN": "LiveKit 的 Python 实时音视频与电话智能体框架（livekit-agents），支持编排 STT、LLM、TTS 与实时模型，并提供工具调用与多智能体交接。",
+      "en": "LiveKit's Python framework and CLI runner (`livekit-agents`) for real-time voice, video, and telephony AI agents composing STT, LLM, TTS, tools, and handoffs."
     },
     "editorial": {
       "status": "reviewed",
@@ -153,7 +153,40 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "GitHub 仓库元数据 / Repository metadata",
         "url": "https://api.github.com/repos/livekit/agents"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "agent-orchestration-framework",
+      "interfaces": [
+        "python-sdk",
+        "cli"
+      ],
+      "capabilities": [
+        "realtime-voice-agent-pipeline",
+        "stt-llm-tts-stream-orchestration",
+        "webrtc-and-telephony-room-bridging",
+        "multi-agent-session-handoff",
+        "conversational-behavior-testing"
+      ],
+      "inputs": [
+        "audio",
+        "video",
+        "text"
+      ],
+      "outputs": [
+        "audio",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": "python myagent.py dev",
+      "constraints": [
+        "requires-api-key"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "livekit/agents",

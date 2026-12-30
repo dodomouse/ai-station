@@ -124,8 +124,8 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
     "repo_node_id": "R_kgDOQ__jdA",
     "category": "ai",
     "summary": {
-      "zh-CN": "AI 智能体主导的搜索引擎，跨多平台检索并按真实互动评分综合成简报，帮助 AI 完成调研任务。",
-      "en": "An AI agent-led search engine that scores multiple platforms by real engagement and synthesizes a grounded brief for research tasks."
+      "zh-CN": "跨宿主智能体调研技能（/last30days），并行检索 Reddit、X、YouTube、HN、Polymarket 等并按真实互动评分生成引用简报。",
+      "en": "Multi-host agent skill (/last30days) searching Reddit, X, YouTube, HN, Polymarket, GitHub, and arXiv in parallel by real engagement to synthesize cited research briefs."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,7 +165,37 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
         "title": "GitHub Trending daily",
         "url": "https://github.com/trending?since=daily"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "data-crawling-ingestion",
+      "interfaces": [
+        "agent-skill",
+        "ide-plugin",
+        "cli"
+      ],
+      "capabilities": [
+        "multi-platform-social-web-search",
+        "engagement-and-market-odds-ranking",
+        "cited-30-day-research-brief-synthesis",
+        "trending-topic-discovery-mode",
+        "preflight-source-configuration-check"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "text"
+      ],
+      "outputs": [
+        "markdown",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": "/last30days <topic or person>",
+      "constraints": [
+        "online-service-dependent"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "mvanhorn/last30days-skill",

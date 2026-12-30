@@ -112,8 +112,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOM6XxNA",
     "category": "ai",
     "summary": {
-      "zh-CN": "结合知识图谱与向量检索的 RAG 框架。",
-      "en": "A RAG framework combining knowledge graphs and vector retrieval."
+      "zh-CN": "结合实体关系知识图谱与向量检索的 Python RAG 框架，提供 Web UI、REST API 与 Docker 部署，支持增量索引、重排与多存储后端。",
+      "en": "Graph-enhanced Python RAG framework, Web UI, and REST API combining entity-relationship knowledge graphs with vector retrieval, incremental updates, and reranking."
     },
     "editorial": {
       "status": "reviewed",
@@ -153,7 +153,42 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "Usage guide",
         "url": "https://github.com/HKUDS/LightRAG/blob/main/docs/ExploreLightRAG.md"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "rag-evaluation-safety",
+      "interfaces": [
+        "python-sdk",
+        "http-api",
+        "web-ui",
+        "docker-service"
+      ],
+      "capabilities": [
+        "graph-enhanced-rag-retrieval",
+        "entity-relationship-graph-extraction",
+        "hybrid-graph-and-vector-indexing",
+        "incremental-document-upsert-delete",
+        "pluggable-storage-and-reranking"
+      ],
+      "inputs": [
+        "text",
+        "markdown",
+        "pdf-document",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "text",
+        "json-yaml",
+        "vector-embedding"
+      ],
+      "platforms": [
+        "cross-platform",
+        "docker"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "HKUDS/LightRAG",

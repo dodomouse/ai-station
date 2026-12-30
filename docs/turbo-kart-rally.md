@@ -89,8 +89,8 @@ This review covers documentation and implementation evidence. The upstream proje
     "repo_node_id": "R_kgDOUmB3cg",
     "category": "media",
     "summary": {
-      "zh-CN": "在浏览器中运行的 Three.js 卡丁车游戏和程序化内容示例。",
-      "en": "A Three.js browser kart racer and example of procedural game content."
+      "zh-CN": "无需构建步骤的浏览器 WebGL2 Three.js 卡丁车竞速示例，展示纯代码程序化生成三维几何、纹理、音效及 AI 对手控制。",
+      "en": "Buildless WebGL2 Three.js browser kart-racing game demonstrating in-code procedural 3D geometry, textures, sound synthesis, drifting physics, and AI opponents."
     },
     "editorial": {
       "status": "reviewed",
@@ -164,6 +164,33 @@ This review covers documentation and implementation evidence. The upstream proje
       "content_review_url": "https://www.woshipm.com/ai/6485839.html",
       "content_review_kind": "author-attributed public article",
       "wechat_direct_body_read": false
+    },
+    "ai_profile": {
+      "subdomain": "3d-graphics-spatial",
+      "interfaces": [
+        "web-ui"
+      ],
+      "capabilities": [
+        "procedural-3d-geometry-textures",
+        "procedural-web-audio-synthesis",
+        "webgl2-kart-physics-ai"
+      ],
+      "inputs": [
+        "source-code"
+      ],
+      "outputs": [
+        "3d-mesh-scene",
+        "audio",
+        "html-css"
+      ],
+      "platforms": [
+        "browser"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-browser-runtime",
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

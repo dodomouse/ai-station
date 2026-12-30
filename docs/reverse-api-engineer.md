@@ -126,8 +126,8 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
     "repo_node_id": "R_kgDOQtyyfg",
     "category": "development",
     "summary": {
-      "zh-CN": "捕获网站网络流量并由配置模型生成带类型 API 客户端的工具，支持 AI 代理自动浏览与编码助手集成。",
-      "en": "Captures website network traffic and uses a configured model to generate typed API clients, with agent-driven browsing and coding-assistant integration."
+      "zh-CN": "通过人工或 AI 浏览器捕获网站 HAR 流量并生成多语言类型化 API 客户端与只读 MCP 服务器的 CLI 工具及编码助手技能。",
+      "en": "CLI and coding-agent skill that captures live website HAR traffic via manual or AI browser automation and generates typed multi-language API clients and MCP servers."
     },
     "editorial": {
       "status": "reviewed",
@@ -167,7 +167,43 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
         "title": "GitHub Trending daily",
         "url": "https://github.com/trending?since=daily"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "api-sdk-protocols",
+      "interfaces": [
+        "cli",
+        "agent-skill",
+        "mcp-server"
+      ],
+      "capabilities": [
+        "har-traffic-api-discovery",
+        "typed-api-client-generation",
+        "agent-driven-browser-capture",
+        "mcp-server-code-generation",
+        "ollama-redacted-har-mode"
+      ],
+      "inputs": [
+        "url-webpage",
+        "json-yaml",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "source-code",
+        "json-yaml"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "apple-silicon",
+        "windows"
+      ],
+      "callable_entrypoint": "reverse-api-engineer",
+      "constraints": [
+        "requires-browser-runtime",
+        "requires-api-key",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "kalil0321/reverse-api-engineer",

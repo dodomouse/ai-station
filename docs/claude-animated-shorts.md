@@ -182,6 +182,34 @@ Discovery source: [the author-attributed five-project article](https://www.woshi
       "zh-CN": "面向 Claude Code 的竖屏动画短片技能。用 Three.js 与 Remotion 渲染角色、场景和声音，附带桥梁故事示例。 官方说明、使用入口和实现差异可复核。",
       "en": "A Claude Code skill for vertical animated shorts, with Three.js and Remotion scenes, sound helpers and a bridge-story example. Official documentation, usage entry points and implementation changes are inspectable.",
       "verification_level": "docs"
+    },
+    "ai_profile": {
+      "subdomain": "video-animation-engines",
+      "interfaces": [
+        "agent-skill",
+        "cli"
+      ],
+      "capabilities": [
+        "vertical-animated-short-production",
+        "threejs-and-remotion-scene-rendering",
+        "sound-helper-and-audio-sync",
+        "frame-by-frame-video-qa-checking"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "source-code",
+        "audio"
+      ],
+      "outputs": [
+        "video"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "non-commercial-license"
+      ]
     }
   },
   "snapshot": {

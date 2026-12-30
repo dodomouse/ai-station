@@ -89,8 +89,8 @@ This review covers documentation and implementation evidence. The upstream proje
     "repo_node_id": "R_kgDOLfkiww",
     "category": "ai",
     "summary": {
-      "zh-CN": "用于软件开发任务的智能体工作台，提供会话、工具执行与变更审查。",
-      "en": "An agent workspace for software development with conversations, tool execution and change review."
+      "zh-CN": "可自托管的软件工程智能体开发平台（提供 Web 界面、CLI 与隔离执行环境），支持多模型仓库代码修改、命令行工具执行与变更审查。",
+      "en": "Self-hostable autonomous software-engineering agent platform (Web UI, CLI, and container runtime) supporting repo editing, shell/tool execution, and diff review."
     },
     "editorial": {
       "status": "reviewed",
@@ -174,6 +174,43 @@ This review covers documentation and implementation evidence. The upstream proje
       "content_review_url": null,
       "content_review_kind": "secondary article index only",
       "wechat_direct_body_read": false
+    },
+    "ai_profile": {
+      "subdomain": "coding-agents-ide",
+      "interfaces": [
+        "web-ui",
+        "cli",
+        "docker-service",
+        "http-api"
+      ],
+      "capabilities": [
+        "autonomous-software-engineering-agent",
+        "sandboxed-workspace-tool-execution",
+        "interactive-code-diff-review",
+        "automated-repo-task-execution"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "source-code",
+        "git-diff"
+      ],
+      "outputs": [
+        "source-code",
+        "git-diff",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows",
+        "docker"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key",
+        "requires-docker"
+      ]
     }
   },
   "snapshot": {

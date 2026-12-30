@@ -60,8 +60,8 @@ Discovery uses a third-party WeChat article index; the original article body was
     "repo_node_id": "R_kgDOUbPzig",
     "category": "productivity",
     "summary": {
-      "zh-CN": "给 macOS 窗口添加针织风格边框，可为不同应用设置颜色或关闭装饰，并区分活动窗口。",
-      "en": "Adds knitted-style borders to macOS windows, with per-app colors, exclusions and active-window distinction."
+      "zh-CN": "给 macOS 窗口添加针织风格边框的桌面小工具，可按应用单独设置配色或关闭装饰，并高亮区分当前活动窗口。",
+      "en": "macOS desktop utility that renders knitted-style borders around application windows with per-app color themes, app exclusions, and active-window visual distinction."
     },
     "editorial": {
       "status": "reviewed",
@@ -139,6 +139,32 @@ Discovery uses a third-party WeChat article index; the original article body was
         "https://raw.githubusercontent.com/saragordic/window-sweaters/main/README.md",
         "https://github.com/saragordic/window-sweaters/releases/tag/v1.5.0",
         "https://github.com/saragordic/window-sweaters/blob/1afd03ff2c29f8c1069cc956d977372d2630f2c3/LICENSE"
+      ]
+    },
+    "ai_profile": {
+      "subdomain": "personal-productivity-utilities",
+      "interfaces": [
+        "desktop-app"
+      ],
+      "capabilities": [
+        "macos-window-border-customization",
+        "active-window-visual-highlighting",
+        "per-app-color-and-exclusion-rules"
+      ],
+      "inputs": [
+        "desktop-screen"
+      ],
+      "outputs": [
+        "desktop-screen"
+      ],
+      "platforms": [
+        "macos",
+        "apple-silicon"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "macos-only",
+        "local-offline-capable"
       ]
     }
   },

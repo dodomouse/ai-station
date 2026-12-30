@@ -126,8 +126,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOPOQxCg",
     "category": "media",
     "summary": {
-      "zh-CN": "按文字、点、框或掩码提示分割图像与视频，并跟踪视频中的目标。",
-      "en": "Segment images and videos using text, points, boxes, or masks, and track objects across video frames."
+      "zh-CN": "Meta 图像与视频分割 Python 库，支持按文字概念、点、框或掩码提示生成目标掩码与边界框，并跨帧跟踪视频目标。",
+      "en": "PyTorch image and video segmentation SDK returning instance masks, boxes, and multi-frame object tracking from open-vocabulary text concepts, points, boxes, or masks."
     },
     "editorial": {
       "status": "reviewed",
@@ -175,7 +175,40 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "GitHub 仓库元数据 / Repository metadata",
         "url": "https://api.github.com/repos/facebookresearch/sam3"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "image-generation-vision",
+      "interfaces": [
+        "python-sdk"
+      ],
+      "capabilities": [
+        "promptable-image-segmentation",
+        "open-vocabulary-concept-segmentation",
+        "video-object-tracking",
+        "interactive-mask-refinement"
+      ],
+      "inputs": [
+        "image",
+        "video",
+        "natural-language-prompt",
+        "model-weights"
+      ],
+      "outputs": [
+        "image",
+        "video",
+        "json-yaml"
+      ],
+      "platforms": [
+        "linux",
+        "cuda-gpu",
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-gpu",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "facebookresearch/sam3",

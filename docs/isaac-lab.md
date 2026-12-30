@@ -85,8 +85,8 @@ From the source root, run `uv run --extra video --extra tetrahedralization --wit
     "repo_node_id": "R_kgDOIcxRJA",
     "category": "ai",
     "summary": {
-      "zh-CN": "在仿真中训练和评估机器人策略，比较不同训练阶段的动作表现。",
-      "en": "Trains robot policies in simulation and compares behavior across checkpoints."
+      "zh-CN": "基于 Isaac Sim 与 Newton 物理后端的 GPU 机器人学习 Python 框架，模拟相机、IMU 与接触传感器训练强化学习与模仿策略。",
+      "en": "GPU-accelerated Python robot-learning framework on Isaac Sim and Newton physics for RL and imitation policy training with simulated cameras, IMUs, and contact sensors."
     },
     "editorial": {
       "status": "reviewed",
@@ -126,7 +126,41 @@ From the source root, run `uv run --extra video --extra tetrahedralization --wit
         "title": "Walking policy tutorial",
         "url": "https://github.com/isaac-sim/IsaacLab/blob/9ac1da9d12192428ccf6f27a22f057e5aa812655/notebooks/training.ipynb"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "robotics-simulation-control",
+      "interfaces": [
+        "python-sdk",
+        "docker-service"
+      ],
+      "capabilities": [
+        "gpu-accelerated-robot-rl-training",
+        "imitation-learning-policy-evaluation",
+        "simulated-camera-imu-contact-sensors",
+        "isaac-sim-newton-physics-environments"
+      ],
+      "inputs": [
+        "source-code",
+        "3d-mesh-scene",
+        "model-weights"
+      ],
+      "outputs": [
+        "model-weights",
+        "video",
+        "sensor-telemetry"
+      ],
+      "platforms": [
+        "linux",
+        "windows",
+        "cuda-gpu",
+        "docker"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-gpu",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "isaac-sim/IsaacLab",

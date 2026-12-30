@@ -116,8 +116,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOIPDwlg",
     "category": "ai",
     "summary": {
-      "zh-CN": "用模型、工具及外部集成组件构建 Agent 和 LLM 应用。",
-      "en": "Builds agents and LLM applications from models, tools and third-party integrations."
+      "zh-CN": "连接多模型供应商、工具调用、嵌入向量、检索器与第三方外部服务的 Python 开发框架，可与 LangGraph 组合编排有状态智能体应用。",
+      "en": "Python framework unifying LLM providers, tool calling, embeddings, retrievers, and third-party service integrations to compose RAG pipelines and stateful LangGraph agents."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,7 +165,35 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "集成指南 / integration guide",
         "url": "https://docs.langchain.com/oss/python/integrations/providers/overview"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "agent-orchestration-framework",
+      "interfaces": [
+        "python-sdk"
+      ],
+      "capabilities": [
+        "unified-llm-provider-abstraction",
+        "tool-calling-agent-construction",
+        "retriever-and-embedding-integrations",
+        "composable-runnable-chains"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "text",
+        "json-yaml"
+      ],
+      "outputs": [
+        "text",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "langchain-ai/langchain",

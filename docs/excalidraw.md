@@ -69,8 +69,8 @@ The GitHub snapshot on 2026-12-25 recorded 138,032 stars, meeting the total-star
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkyMzEyODM0NTI=",
     "category": "media",
     "summary": {
-      "zh-CN": "用手绘风格的协作白板把文字转成可编辑的图表，支持导出 PNG、SVG 和场景文件。",
-      "en": "Turn text into editable diagrams on a collaborative whiteboard and export PNG, SVG or scene files."
+      "zh-CN": "手绘风格白板网页应用与可嵌入 React 组件，支持将文本或智能体生成的 Mermaid 转为可编辑图表并导出 .excalidraw、PNG 与 SVG。",
+      "en": "Browser whiteboard and React editor component that turns text or agent-generated Mermaid into editable hand-drawn diagrams, .excalidraw scene files, PNG, and SVG."
     },
     "editorial": {
       "status": "reviewed",
@@ -110,7 +110,37 @@ The GitHub snapshot on 2026-12-25 recorded 138,032 stars, meeting the total-star
         "title": "仓库数据 / Repository metadata",
         "url": "https://api.github.com/repos/excalidraw/excalidraw"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "diagrams-visualization",
+      "interfaces": [
+        "web-ui",
+        "js-ts-sdk"
+      ],
+      "capabilities": [
+        "hand-drawn-whiteboard-diagramming",
+        "mermaid-to-diagram-import",
+        "editable-scene-authoring",
+        "svg-png-diagram-export",
+        "embeddable-react-canvas"
+      ],
+      "inputs": [
+        "text",
+        "markdown",
+        "json-yaml"
+      ],
+      "outputs": [
+        "svg-diagram",
+        "image",
+        "json-yaml"
+      ],
+      "platforms": [
+        "browser",
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": []
+    }
   },
   "snapshot": {
     "full_name": "excalidraw/excalidraw",

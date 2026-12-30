@@ -60,8 +60,8 @@ Discovery uses a third-party WeChat article index; the original article body was
     "repo_node_id": "R_kgDORi26-Q",
     "category": "media",
     "summary": {
-      "zh-CN": "用 HTML/CSS 和可定位时间的动画制作视频，通过无头浏览器与 FFmpeg 确定性渲染 MP4；提供 CLI、Agent 技能和桌面工作台。",
-      "en": "Creates videos from HTML/CSS and seekable animations, rendering MP4 with headless Chromium and FFmpeg through a CLI, agent skills or desktop studio."
+      "zh-CN": "基于 HTML/CSS 可定位动画的程序化视频引擎，提供 CLI、Agent 技能与桌面工作台，经无头 Chromium 与 FFmpeg 渲染 MP4。",
+      "en": "Programmatic video engine with CLI, agent skills, and desktop studio that turns seekable HTML/CSS animations into deterministic MP4 renders via Chromium and FFmpeg."
     },
     "editorial": {
       "status": "reviewed",
@@ -199,6 +199,37 @@ Discovery uses a third-party WeChat article index; the original article body was
         "https://raw.githubusercontent.com/heygen-com/hyperframes/main/README.md",
         "https://github.com/heygen-com/hyperframes/releases/tag/v0.9.56",
         "https://github.com/heygen-com/hyperframes/blob/5d5e2c062a4876e590f8d5a9fe59833d7b1e3684/LICENSE"
+      ]
+    },
+    "ai_profile": {
+      "subdomain": "video-animation-engines",
+      "interfaces": [
+        "cli",
+        "agent-skill",
+        "desktop-app"
+      ],
+      "capabilities": [
+        "html-css-programmatic-video",
+        "seekable-timeline-animation",
+        "deterministic-headless-chromium-rendering",
+        "ffmpeg-mp4-video-encoding"
+      ],
+      "inputs": [
+        "html-css",
+        "source-code",
+        "audio",
+        "image"
+      ],
+      "outputs": [
+        "video"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-browser-runtime",
+        "local-offline-capable"
       ]
     }
   },

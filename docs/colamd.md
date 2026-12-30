@@ -59,8 +59,8 @@ Discovery uses a third-party WeChat article index; the original article body was
     "repo_node_id": "R_kgDORzjgdQ",
     "category": "productivity",
     "summary": {
-      "zh-CN": "跨平台 Markdown 编辑器，提供所见即所得与源码视图、文件同步、大纲和主题，并支持导出常用文档格式。",
-      "en": "A cross-platform Markdown editor with WYSIWYG and source views, disk synchronization, outlines, themes and common document exports."
+      "zh-CN": "跨平台桌面 Markdown 编辑器应用（支持 macOS/Windows/Linux），提供所见即所得与源码双视图、外部文件修改实时同步、大纲主题及常用格式导出。",
+      "en": "Cross-platform desktop Markdown editor application offering dual WYSIWYG and source views, live external file sync, document outlines, themes, and common format exports."
     },
     "editorial": {
       "status": "reviewed",
@@ -128,6 +128,35 @@ Discovery uses a third-party WeChat article index; the original article body was
         "https://raw.githubusercontent.com/marswaveai/ColaMD/main/README.md",
         "https://github.com/marswaveai/ColaMD/releases/tag/v2.7.12",
         "https://github.com/marswaveai/ColaMD/blob/7c22490221d826bbd4b0232be2b9278aecfc44ae/LICENSE"
+      ]
+    },
+    "ai_profile": {
+      "subdomain": "documents-office-publishing",
+      "interfaces": [
+        "desktop-app"
+      ],
+      "capabilities": [
+        "wysiwyg-and-source-markdown-editing",
+        "live-filesystem-change-synchronization",
+        "document-outline-and-theme-switching",
+        "multi-format-document-export"
+      ],
+      "inputs": [
+        "markdown"
+      ],
+      "outputs": [
+        "markdown",
+        "pdf-document",
+        "html-css"
+      ],
+      "platforms": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
       ]
     }
   },

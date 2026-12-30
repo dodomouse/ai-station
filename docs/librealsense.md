@@ -13,7 +13,7 @@ GitHub：[realsenseai/librealsense](https://github.com/realsenseai/librealsense)
 
 ## 中文
 
-在 Python 中用 `pyrealsense2.pipeline` 接收相机帧，读取目标像素的深度，为机器人估计物体距离。
+librealsense 是面向 RealSense 深度相机的跨平台 SDK（含 C++ 核心库与 `pyrealsense2` Python 绑定）；程序可用 `pyrealsense2.pipeline` 采集彩色与深度流、读取相机内外参并测量像素距离，服务于三维视觉、空间重建与机器人感知。
 
 ### 主要功能
 
@@ -39,7 +39,7 @@ GitHub：[realsenseai/librealsense](https://github.com/realsenseai/librealsense)
 
 ## English
 
-Use `pyrealsense2.pipeline` to receive camera frames and sample pixel depths to estimate object distances.
+librealsense is the cross-platform SDK for RealSense depth cameras with C++ APIs and `pyrealsense2` Python bindings; applications use `pyrealsense2.pipeline` to stream color and Z16 depth frames, query calibration parameters, and measure 3D distances for computer vision and robotics.
 
 ### Features
 
@@ -85,8 +85,8 @@ Connect the camera and run `pip install pyrealsense2`. From the repository root,
     "repo_node_id": "MDEwOlJlcG9zaXRvcnk0NjM3NDE5OQ==",
     "category": "data",
     "summary": {
-      "zh-CN": "从 RealSense 相机采集彩色帧、深度帧和标定参数，供机器人感知使用。",
-      "en": "Captures color, depth and calibration data from RealSense cameras for robot perception."
+      "zh-CN": "面向 RealSense 深度相机的跨平台 C++/Python SDK（pyrealsense2），支持彩色与深度流采集、相机标定读取及三维视觉感知。",
+      "en": "Cross-platform RealSense SDK with C++ APIs and pyrealsense2 Python bindings for streaming RGB-D color and Z16 depth frames, querying calibration, and 3D vision/robotics."
     },
     "editorial": {
       "status": "reviewed",
@@ -130,7 +130,39 @@ Connect the camera and run `pip install pyrealsense2`. From the repository root,
         "title": "Depth tutorial",
         "url": "https://github.com/realsenseai/librealsense/blob/50d06ec64d2c9b3d857ba0a1cb9cd04a38ef2160/wrappers/python/examples/python-tutorial-1-depth.py"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "3d-graphics-spatial",
+      "interfaces": [
+        "c-cpp-sdk",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "rgbd-depth-and-color-streaming",
+        "camera-intrinsics-extrinsics-calibration",
+        "pixel-depth-distance-measurement",
+        "cross-platform-realsense-driver-sdk"
+      ],
+      "inputs": [
+        "sensor-telemetry",
+        "image"
+      ],
+      "outputs": [
+        "image",
+        "sensor-telemetry"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "windows",
+        "macos"
+      ],
+      "callable_entrypoint": "pyrealsense2.pipeline",
+      "constraints": [
+        "requires-hardware-device",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "realsenseai/librealsense",

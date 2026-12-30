@@ -114,8 +114,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkxNTE2MzYxOTQ=",
     "category": "operations",
     "summary": {
-      "zh-CN": "统一部署和调用多种机器学习模型的推理服务器。",
-      "en": "An inference server for deploying and calling models from multiple machine-learning frameworks."
+      "zh-CN": "支持 Docker 部署与 HTTP/gRPC 接口的多框架模型推理服务器，接入 TensorRT、PyTorch 与 ONNX 并提供动态批处理与指标监控。",
+      "en": "Production HTTP/gRPC and Docker inference server deploying TensorRT, PyTorch, ONNX, and Python models with dynamic batching, model ensembles, and runtime metrics."
     },
     "editorial": {
       "status": "reviewed",
@@ -159,7 +159,43 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "Model repository",
         "url": "https://github.com/triton-inference-server/server/blob/main/docs/user_guide/model_repository.md"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "llm-inference-serving",
+      "interfaces": [
+        "http-api",
+        "grpc-api",
+        "docker-service"
+      ],
+      "capabilities": [
+        "multi-framework-model-serving",
+        "dynamic-and-sequence-batching",
+        "model-ensemble-pipelines",
+        "inference-metrics-telemetry"
+      ],
+      "inputs": [
+        "model-weights",
+        "json-yaml",
+        "image",
+        "text"
+      ],
+      "outputs": [
+        "json-yaml",
+        "system-metrics",
+        "vector-embedding",
+        "text"
+      ],
+      "platforms": [
+        "linux",
+        "docker",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-docker",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "triton-inference-server/server",

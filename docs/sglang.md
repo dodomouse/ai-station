@@ -114,8 +114,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOLCAjRg",
     "category": "ai",
     "summary": {
-      "zh-CN": "面向语言、多模态和扩散模型的推理框架。",
-      "en": "An inference framework for language, multimodal, and diffusion models."
+      "zh-CN": "面向大语言模型、视觉语言模型与 SGLang Diffusion 图像音视频生成的高性能 Python/Docker 推理服务框架及强化学习采样后端。",
+      "en": "High-throughput Python and Docker inference serving engine for LLMs, VLMs, and SGLang Diffusion image/video/audio generation, agent serving, and RL rollout sampling."
     },
     "editorial": {
       "status": "reviewed",
@@ -159,7 +159,43 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "Cookbook",
         "url": "https://cookbook.sglang.io/"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "llm-inference-serving",
+      "interfaces": [
+        "python-sdk",
+        "http-api",
+        "docker-service",
+        "cli"
+      ],
+      "capabilities": [
+        "llm-vlm-high-throughput-serving",
+        "diffusion-multimodal-generation",
+        "rl-rollout-inference-backend",
+        "multi-accelerator-execution"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "image",
+        "model-weights"
+      ],
+      "outputs": [
+        "text",
+        "json-yaml",
+        "image",
+        "video"
+      ],
+      "platforms": [
+        "linux",
+        "docker",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-gpu",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "sgl-project/sglang",

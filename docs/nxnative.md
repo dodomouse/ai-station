@@ -59,8 +59,8 @@ Discovery uses a third-party WeChat article index; the original article body was
     "repo_node_id": "R_kgDOVG4bQg",
     "category": "development",
     "summary": {
-      "zh-CN": "将用户自有 Switch 游戏程序转换为原生 Apple 平台应用，提供 Horizon 系统调用和图形接口的兼容层，适合研究静态重编译。",
-      "en": "Translates user-owned Switch game programs into native Apple applications, with Horizon and graphics compatibility layers for static-recompilation research."
+      "zh-CN": "面向静态重编译研究的转换工具链，通过 Horizon 系统调用与着色器图形兼容层将用户自备的 Switch 游戏程序转为原生 Apple Silicon 应用。",
+      "en": "Static-recompilation research toolchain translating user-supplied Switch game binaries into native Apple Silicon apps via Horizon syscall and shader compatibility layers."
     },
     "editorial": {
       "status": "reviewed",
@@ -132,6 +132,35 @@ Discovery uses a third-party WeChat article index; the original article body was
         "https://raw.githubusercontent.com/seedds/nxnative/main/README.md",
         "https://github.com/seedds/nxnative/commit/ba9ce21258c90bcf2b90be5555ba5333c227e752",
         "https://github.com/seedds/nxnative/blob/aca80c3151b49539318528cf3c0b3f1d3afa34a2/LICENSE"
+      ]
+    },
+    "ai_profile": {
+      "subdomain": "api-sdk-protocols",
+      "interfaces": [
+        "cli"
+      ],
+      "capabilities": [
+        "switch-binary-static-recompilation",
+        "horizon-os-syscall-compatibility",
+        "glsl-to-metal-shader-translation",
+        "native-apple-silicon-packaging"
+      ],
+      "inputs": [
+        "firmware-binary"
+      ],
+      "outputs": [
+        "firmware-binary",
+        "source-code"
+      ],
+      "platforms": [
+        "macos",
+        "apple-silicon",
+        "ios"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "apple-silicon-only",
+        "local-offline-capable"
       ]
     }
   },

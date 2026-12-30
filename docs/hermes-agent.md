@@ -134,8 +134,8 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
     "repo_node_id": "R_kgDOPRF1Gw",
     "category": "ai",
     "summary": {
-      "zh-CN": "具有内置学习闭环的自改进 AI 智能体，能从经验中生成技能、持久化记忆，并通过消息网关在多种平台与运行后端上工作。",
-      "en": "A self-improving AI agent with a built-in learning loop that creates skills from experience, persists memory, and runs across platforms and backends via a messaging gateway."
+      "zh-CN": "内置学习闭环的自改进智能体（hermes），支持从经验生成技能、FTS5 跨会话记忆、定时调度、多平台 IM 网关及本地/容器/云沙箱多后端执行。",
+      "en": "Self-improving CLI and multi-channel IM agent (hermes) with autonomous skill synthesis, FTS5 memory, cron scheduling, local/Docker/cloud sandboxes, and trace generation."
     },
     "editorial": {
       "status": "reviewed",
@@ -175,7 +175,46 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
         "title": "GitHub Trending daily",
         "url": "https://github.com/trending?since=daily"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "agent-orchestration-framework",
+      "interfaces": [
+        "cli",
+        "agent-skill",
+        "docker-service"
+      ],
+      "capabilities": [
+        "self-improving-skill-synthesis",
+        "cross-session-fts5-memory",
+        "multi-channel-im-gateway",
+        "cron-scheduled-agent-tasks",
+        "multi-backend-sandbox-execution",
+        "tool-use-trajectory-generation"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "audio",
+        "source-code"
+      ],
+      "outputs": [
+        "text",
+        "source-code",
+        "markdown",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows",
+        "android",
+        "docker"
+      ],
+      "callable_entrypoint": "hermes",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "NousResearch/hermes-agent",

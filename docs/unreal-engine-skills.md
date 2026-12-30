@@ -90,8 +90,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDOS0wqzw",
     "category": "development",
     "summary": {
-      "zh-CN": "指导 Claude Code 通过 MCP 操作 Unreal Editor 的技能和会话钩子。",
-      "en": "Skills and session hooks that guide Claude Code in operating Unreal Editor through MCP."
+      "zh-CN": "Epic Games 官方 Claude Code 插件与技能钩子，指导智能体通过 MCP 操作 Unreal Editor 的场景、蓝图、材质、动画与测试。",
+      "en": "Epic Games Claude Code plugin, skills, and hooks guiding coding agents to inspect and operate Unreal Editor scenes, Blueprints, materials, animations, and tests via MCP."
     },
     "editorial": {
       "status": "reviewed",
@@ -160,6 +160,36 @@ This review checked official documentation, license text and maintenance changes
       "source_url": "https://github.com/trending/shell?since=monthly",
       "selection_threshold": 1000,
       "ranking_scope": "Selected GitHub Trending language and overall charts; not a global growth ranking."
+    },
+    "ai_profile": {
+      "subdomain": "3d-graphics-spatial",
+      "interfaces": [
+        "agent-skill"
+      ],
+      "capabilities": [
+        "unreal-editor-mcp-control",
+        "blueprint-material-scene-workflows",
+        "on-demand-toolset-discovery",
+        "unreal-context-session-hooks"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "3d-mesh-scene",
+        "source-code"
+      ],
+      "outputs": [
+        "3d-mesh-scene",
+        "source-code"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

@@ -112,8 +112,6 @@ GitHub：[yetone/magpie](https://github.com/yetone/magpie)
 - README 会更新。采用工具前复核平台、接口、额度、收费和许可。
 - 问法匹配属于用途归纳，不证明用户已使用项目，也不证明项目效果。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/031_yetone-magpie.md`。
-
 ## English
 
 A local gateway that routes coding-agent requests across configured model providers and accounts, with optional failover and masking.
@@ -188,8 +186,8 @@ GitHub metadata was fetched at 2026-11-15T10:48:18.536Z. [Shared metadata](#revi
       ]
     },
     "summary": {
-      "zh-CN": "通过本地网关统一管理编码智能体的模型与服务商。提供多账号路由、故障转移及可选请求脱敏。",
-      "en": "A local gateway that routes coding-agent requests across configured model providers and accounts, with optional failover and masking."
+      "zh-CN": "提供 CLI、TUI、Web 与桌面端的本地大模型网关，支持多协议转换、已登录订阅复用、多账号故障转移、用量统计与可选隐私脱敏。",
+      "en": "Local LLM gateway (CLI, TUI, Web UI, and desktop app) translating OpenAI/Anthropic/Gemini APIs with subscription reuse, multi-account failover, and privacy masking."
     },
     "use_cases": {
       "zh-CN": [
@@ -271,6 +269,43 @@ GitHub metadata was fetched at 2026-11-15T10:48:18.536Z. [Shared metadata](#revi
       "pending_reasons": [],
       "english_scope": "editorial_digest",
       "source_card_preserved": true
+    },
+    "ai_profile": {
+      "subdomain": "llm-inference-serving",
+      "interfaces": [
+        "cli",
+        "http-api",
+        "web-ui",
+        "desktop-app",
+        "docker-service"
+      ],
+      "capabilities": [
+        "multi-provider-protocol-translation",
+        "coding-agent-subscription-routing",
+        "multi-account-failover",
+        "intent-based-model-routing",
+        "request-privacy-masking"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "json-yaml"
+      ],
+      "outputs": [
+        "text",
+        "json-yaml",
+        "system-metrics"
+      ],
+      "platforms": [
+        "macos",
+        "windows",
+        "linux",
+        "docker",
+        "android"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key"
+      ]
     }
   },
   "snapshot": {

@@ -59,8 +59,8 @@ Discovery uses a third-party WeChat article index; the original article body was
     "repo_node_id": "R_kgDORKUN8g",
     "category": "development",
     "summary": {
-      "zh-CN": "通过编码 Agent 生成独立游戏工程与素材，支持 Godot、Bevy、Babylon.js 和 Three.js 等目标，并提供运行验证流程。",
-      "en": "Uses coding agents to generate standalone game projects and assets for targets including Godot, Bevy, Babylon.js and Three.js, with runtime verification workflows."
+      "zh-CN": "面向编码智能体的独立游戏生成工作流与素材脚本，支持构建并运行验证 Godot 4、Bevy、Babylon.js 与 Three.js 游戏工程。",
+      "en": "Agent workflow and Python asset scripts enabling Claude Code or Codex to build and runtime-verify standalone games for Godot 4, Bevy, Babylon.js, and Three.js."
     },
     "editorial": {
       "status": "reviewed",
@@ -146,6 +146,36 @@ Discovery uses a third-party WeChat article index; the original article body was
         "https://raw.githubusercontent.com/htdt/godogen/master/README.md",
         "https://github.com/htdt/godogen/commit/40542b6c8efbdc40112c2b004fbaa6d67141846d",
         "https://github.com/htdt/godogen/blob/40542b6c8efbdc40112c2b004fbaa6d67141846d/LICENSE.md"
+      ]
+    },
+    "ai_profile": {
+      "subdomain": "3d-graphics-spatial",
+      "interfaces": [
+        "agent-skill",
+        "cli"
+      ],
+      "capabilities": [
+        "multi-engine-game-generation",
+        "godot-bevy-threejs-scaffolding",
+        "game-asset-and-audio-pipelines",
+        "runtime-gameplay-verification"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "source-code"
+      ],
+      "outputs": [
+        "source-code",
+        "3d-mesh-scene",
+        "image",
+        "audio"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
       ]
     }
   },

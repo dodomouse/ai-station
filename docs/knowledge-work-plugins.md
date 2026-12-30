@@ -97,8 +97,8 @@ Public articles published or authorized by the author were also checked for attr
     "repo_node_id": "R_kgDOQ_-q4g",
     "category": "productivity",
     "summary": {
-      "zh-CN": "为知识工作提供按岗位组织的智能体技能、命令和连接器配置。",
-      "en": "Role-oriented agent skills, commands and connector configurations for knowledge work."
+      "zh-CN": "面向 Claude Cowork 与 Claude Code 的岗位化知识工作插件集，将文档起草、数据分析与业务运营技能、命令及外部连接器打包复用。",
+      "en": "Installable role-based plugins for Claude Cowork and Claude Code bundling agent skills, commands, references, and connectors for document, analytics, and ops workflows."
     },
     "editorial": {
       "status": "reviewed",
@@ -181,6 +181,38 @@ Public articles published or authorized by the author were also checked for attr
       "content_review_url": "https://www.woshipm.com/ai/6487701.html",
       "content_review_kind": "author-attributed public article",
       "wechat_direct_body_read": false
+    },
+    "ai_profile": {
+      "subdomain": "agent-skills-prompts",
+      "interfaces": [
+        "agent-skill",
+        "ide-plugin"
+      ],
+      "capabilities": [
+        "role-based-knowledge-work-skills",
+        "document-and-analysis-workflows",
+        "business-operations-automation",
+        "saas-connector-plugin-packaging"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "office-doc-ppt-xlsx",
+        "markdown",
+        "sql-tabular-data"
+      ],
+      "outputs": [
+        "markdown",
+        "office-doc-ppt-xlsx",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key",
+        "online-service-dependent"
+      ]
     }
   },
   "snapshot": {

@@ -112,8 +112,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOK4sStA",
     "category": "ai",
     "summary": {
-      "zh-CN": "结合文档解析、知识组织和智能体检索的 RAG 引擎。",
-      "en": "A RAG engine combining document parsing, knowledge organization, and agentic retrieval."
+      "zh-CN": "支持 Docker 部署的 RAG 引擎与问答服务，整合深度文档解析分块、知识图谱组织、重排序及带引用溯源的智能体检索。",
+      "en": "Self-hosted Docker RAG service, web UI, and API combining template-driven deep document chunking, knowledge-graph/wiki organization, reranking, and cited agentic retrieval."
     },
     "editorial": {
       "status": "reviewed",
@@ -153,7 +153,44 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "Quickstart",
         "url": "https://github.com/infiniflow/ragflow/blob/main/docs/quickstart.mdx"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "rag-evaluation-safety",
+      "interfaces": [
+        "docker-service",
+        "web-ui",
+        "http-api"
+      ],
+      "capabilities": [
+        "deep-document-parsing",
+        "template-based-chunking",
+        "knowledge-graph-extraction",
+        "multi-step-agentic-retrieval",
+        "citation-grounded-qa"
+      ],
+      "inputs": [
+        "pdf-document",
+        "office-doc-ppt-xlsx",
+        "markdown",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "text",
+        "json-yaml",
+        "markdown"
+      ],
+      "platforms": [
+        "linux",
+        "windows",
+        "docker"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-docker",
+        "requires-api-key",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "infiniflow/ragflow",

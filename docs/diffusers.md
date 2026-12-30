@@ -112,8 +112,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOHa8MBQ",
     "category": "media",
     "summary": {
-      "zh-CN": "基于 PyTorch 的扩散模型工具库，提供图像、视频和音频生成流水线。",
-      "en": "A PyTorch-based diffusion library with pipelines for image, video, and audio generation."
+      "zh-CN": "Hugging Face 基于 PyTorch 的扩散模型 Python 库（diffusers），提供预训练图像、视频、音频生成流水线、可替换采样调度器与微调示例。",
+      "en": "Hugging Face Python/PyTorch diffusion library (`DiffusionPipeline.from_pretrained`) offering modular pretrained pipelines and noise schedulers for image, video, and audio generation."
     },
     "editorial": {
       "status": "reviewed",
@@ -153,7 +153,41 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "GitHub 仓库元数据 / Repository metadata",
         "url": "https://api.github.com/repos/huggingface/diffusers"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "image-generation-vision",
+      "interfaces": [
+        "python-sdk"
+      ],
+      "capabilities": [
+        "pretrained-image-video-audio-diffusion-pipelines",
+        "interchangeable-sampling-noise-schedulers",
+        "modular-denoising-network-composition",
+        "diffusion-finetuning-and-cache-acceleration"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "model-weights",
+        "image"
+      ],
+      "outputs": [
+        "image",
+        "video",
+        "audio"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows",
+        "cuda-gpu",
+        "apple-silicon"
+      ],
+      "callable_entrypoint": "DiffusionPipeline.from_pretrained",
+      "constraints": [
+        "requires-gpu",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "huggingface/diffusers",

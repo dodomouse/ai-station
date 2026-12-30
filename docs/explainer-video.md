@@ -118,8 +118,8 @@ Reviewed against official GitHub repository documentation and API snapshot; upst
     "repo_node_id": "R_kgDOWI3rMQ",
     "category": "media",
     "summary": {
-      "zh-CN": "面向编程智能体的开源科普与产品动画视频技能，用纯 Three.js 与 Canvas 代码零付费 API 成本复刻 Kurzgesagt、Vox、3Blue1Brown 等 100+ YouTube 3D/2D 视觉风格并本地导出 1080p MP4。",
-      "en": "Open-source agent skill teaching coding assistants to recreate 100+ YouTube 3D and 2D explainer visual styles (such as Kurzgesagt, Vox, and 3Blue1Brown) in pure Three.js and Canvas code at zero paid API cost."
+      "zh-CN": "面向编程智能体的纯代码动画视频技能，含 132 套 Three.js/Canvas 风格模板、readcheck 自检与本地 1080p MP4 导出。",
+      "en": "Coding-agent skill with 132 Three.js/Canvas templates for YouTube-style 3D/2D explainer videos, readcheck layout QA, and local headless Chromium/FFmpeg 1080p MP4 export."
     },
     "editorial": {
       "status": "reviewed",
@@ -159,7 +159,40 @@ Reviewed against official GitHub repository documentation and API snapshot; upst
         "title": "Live style gallery",
         "url": "https://doorlessai.github.io/explainer-video/"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "video-animation-engines",
+      "interfaces": [
+        "agent-skill",
+        "ide-plugin",
+        "cli"
+      ],
+      "capabilities": [
+        "programmatic-3d-2d-explainer-video",
+        "threejs-canvas-style-templates",
+        "text-collision-layout-qa",
+        "headless-browser-mp4-rendering",
+        "tts-voiceover-foley-muxing"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "text"
+      ],
+      "outputs": [
+        "video",
+        "html-css",
+        "audio",
+        "subtitle-srt"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": "npx skills add doorlessai/explainer-video",
+      "constraints": [
+        "requires-browser-runtime",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "doorlessai/explainer-video",

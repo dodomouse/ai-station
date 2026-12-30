@@ -114,8 +114,6 @@ GitHub：[storytold/craft-anything](https://github.com/storytold/craft-anything)
 - [Claude Code 接入说明](https://github.com/storytold/craft-anything/blob/main/docs/claude-code.md)：本机助手接入及其他后端边界。确认日期：2026-11-03。
 - 项目变化较快。采用前复核实际版本、平台发行、智能体适配与检查覆盖范围。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/032_storytold-craft-anything.md`。
-
 ## English
 
 An early application-research and rebuilding workspace that combines inspection, agent-assisted implementation and comparison.
@@ -191,8 +189,8 @@ GitHub metadata was fetched at 2026-11-15T10:48:18.538Z. [Shared metadata](#revi
       ]
     },
     "summary": {
-      "zh-CN": "研究网站、应用或游戏，再让编码智能体创建自己的版本。提供研究、构建、比较与修改流程，以及 CLI、MCP 和检查证据。",
-      "en": "An early application-research and rebuilding workspace that combines inspection, agent-assisted implementation and comparison."
+      "zh-CN": "集桌面工作台、CLI（craft-anything-cli）与 MCP 服务于一体的应用研究与重建工具，支持界面或二进制分析并驱动编码智能体重建与视觉对比。",
+      "en": "Desktop workbench, Rust/WASM inspector, CLI (`craft-anything-cli`), and MCP server for clean-room or deep binary/web analysis, agent-driven rebuilding, and viewport diffing."
     },
     "use_cases": {
       "zh-CN": [
@@ -275,6 +273,43 @@ GitHub metadata was fetched at 2026-11-15T10:48:18.538Z. [Shared metadata](#revi
       "pending_reasons": [],
       "english_scope": "editorial_digest",
       "source_card_preserved": true
+    },
+    "ai_profile": {
+      "subdomain": "api-sdk-protocols",
+      "interfaces": [
+        "desktop-app",
+        "cli",
+        "mcp-server",
+        "web-ui"
+      ],
+      "capabilities": [
+        "clean-room-ui-and-deep-binary-inspection",
+        "rust-disassembly-and-format-parsing",
+        "agent-assisted-application-rebuilding",
+        "multi-viewport-layout-comparison",
+        "evidence-backed-inspection-history"
+      ],
+      "inputs": [
+        "url-webpage",
+        "firmware-binary",
+        "image",
+        "source-code"
+      ],
+      "outputs": [
+        "source-code",
+        "json-yaml",
+        "image"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "browser"
+      ],
+      "callable_entrypoint": "craft-anything-cli",
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

@@ -108,8 +108,8 @@ Public articles published or authorized by the author were also checked for attr
       ]
     },
     "summary": {
-      "zh-CN": "提供物理时空模拟数据的统一读取、下载和模型基准工具。",
-      "en": "Provides unified loading, download and model benchmarks for spatiotemporal physics simulations."
+      "zh-CN": "提供 PyTorch WellDataset 接口、Hugging Face 流式加载、参考模型与多步预测评估指标的物理时空模拟数据集与基准库。",
+      "en": "Python dataset and benchmark suite (the_well / WellDataset) providing PyTorch DataLoader and Hugging Face streaming access to spatiotemporal physics simulations."
     },
     "use_cases": {
       "zh-CN": [
@@ -203,6 +203,36 @@ Public articles published or authorized by the author were also checked for attr
         "en": "Includes unified data access, reference training and evaluation code for research workflows."
       },
       "low_star": false
+    },
+    "ai_profile": {
+      "subdomain": "data-crawling-ingestion",
+      "interfaces": [
+        "python-sdk",
+        "cli",
+        "dataset-corpus"
+      ],
+      "capabilities": [
+        "spatiotemporal-physics-datasets",
+        "pytorch-dataloader-streaming",
+        "surrogate-model-benchmarking",
+        "multi-step-rollout-evaluation"
+      ],
+      "inputs": [
+        "model-weights",
+        "json-yaml"
+      ],
+      "outputs": [
+        "model-weights",
+        "system-metrics"
+      ],
+      "platforms": [
+        "cross-platform",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": "WellDataset",
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

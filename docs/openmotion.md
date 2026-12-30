@@ -130,8 +130,8 @@ Reviewed against public articles and official GitHub documentation; upstream sof
     "repo_node_id": "R_kgDOSaLB4g",
     "category": "media",
     "summary": {
-      "zh-CN": "开源智能体视频工作台，用 HTML 与 Motion.md 编写可编辑视频工程，经 MCP 接入本地 Agent 复刻参考视频并渲染 MP4。",
-      "en": "Open-source agentic video studio that codes editable video projects in HTML and Motion.md, connects to local agents via MCP, and renders MP4s."
+      "zh-CN": "开源智能体视频工作台、技能与 MCP 服务，用 HTML 与 Motion.md 编写可编辑视频工程，支持拆解复刻参考视频并在时间轴渲染 MP4。",
+      "en": "Open-source agentic video studio, skill, and MCP service that codes editable video projects in HTML and Motion.md, reconstructs reference videos, and renders MP4s."
     },
     "editorial": {
       "status": "reviewed",
@@ -171,7 +171,44 @@ Reviewed against public articles and official GitHub documentation; upstream sof
         "title": "Discovery article",
         "url": "https://mp.weixin.qq.com/s?__biz=MzIyOTY1ODAzNQ==&mid=2247489491&idx=1&sn=f38b9c513e90111621f83dfc533e93f3&chksm=e8be0b0fdfc98219acafe3a6f3ff2ca365ad12e09ea42f5bf055099a64e546491dd04ef74383"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "video-animation-engines",
+      "interfaces": [
+        "web-ui",
+        "mcp-server",
+        "agent-skill"
+      ],
+      "capabilities": [
+        "html-and-motion-md-video-coding",
+        "reference-video-deconstruction",
+        "timeline-studio-mp4-rendering",
+        "multimodal-asset-composition"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "markdown",
+        "html-css",
+        "video"
+      ],
+      "outputs": [
+        "video",
+        "html-css",
+        "markdown"
+      ],
+      "platforms": [
+        "cross-platform",
+        "browser",
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "callable_entrypoint": "npx skills add nexu-io/openmotion --skill openmotion",
+      "constraints": [
+        "requires-api-key",
+        "requires-browser-runtime"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "nexu-io/openmotion",

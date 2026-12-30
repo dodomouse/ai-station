@@ -102,8 +102,8 @@ Discovered through a third-party index of 逛逛GitHub articles. The index recor
       ]
     },
     "summary": {
-      "zh-CN": "通过本机登录的ChatGPT网页会话，为Codex提供第三方模型桥接。",
-      "en": "Provides a third-party bridge from a signed-in local ChatGPT Web session to Codex."
+      "zh-CN": "第三方跨平台桌面启动器与 MCP 桥接工具，通过内置独立浏览器中已登录的本机 ChatGPT 网页会话为 Codex 提供流式模型对话、文件工具访问与审批续接。",
+      "en": "Third-party cross-platform desktop launcher, isolated browser, and MCP bridge connecting a signed-in local ChatGPT Web session to Codex project files, tools, and approvals."
     },
     "use_cases": {
       "zh-CN": [
@@ -185,6 +185,37 @@ Discovered through a third-party index of 逛逛GitHub articles. The index recor
         "en": "Implements browser bridging and session management with desktop releases and continuation fixes."
       },
       "low_star": false
+    },
+    "ai_profile": {
+      "subdomain": "mcp-servers-bridges",
+      "interfaces": [
+        "desktop-app",
+        "mcp-server"
+      ],
+      "capabilities": [
+        "chatgpt-web-session-to-codex-bridge",
+        "isolated-embedded-browser-profile",
+        "mcp-workspace-file-and-tool-access",
+        "long-task-session-continuation"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "source-code"
+      ],
+      "outputs": [
+        "text",
+        "source-code"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "online-service-dependent",
+        "requires-browser-runtime"
+      ]
     }
   },
   "snapshot": {

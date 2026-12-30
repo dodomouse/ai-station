@@ -115,8 +115,8 @@ Public articles published or authorized by the author were also checked for attr
       ]
     },
     "summary": {
-      "zh-CN": "用于分析编译后程序的逆向工程框架，提供反汇编、反编译与脚本扩展。",
-      "en": "A reverse-engineering framework for compiled programs with disassembly, decompilation and scripting."
+      "zh-CN": "跨平台编译二进制逆向工程框架（ghidraRun），支持多指令集反汇编、反编译、图形交互与自动化无头分析，并提供 Java 与 Python 脚本扩展。",
+      "en": "Cross-platform reverse-engineering suite (ghidraRun) providing multi-architecture disassembly, decompilation, GUI and headless batch modes, and Java/Python scripting."
     },
     "use_cases": {
       "zh-CN": [
@@ -236,6 +236,39 @@ Public articles published or authorized by the author were also checked for attr
         "en": "Provides implemented binary analysis, extensibility, release packages and documentation."
       },
       "low_star": false
+    },
+    "ai_profile": {
+      "subdomain": "code-review-testing-security",
+      "interfaces": [
+        "desktop-app",
+        "cli",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "binary-disassembly",
+        "native-code-decompilation",
+        "multi-architecture-executable-analysis",
+        "headless-automated-reverse-engineering",
+        "java-python-analysis-scripting"
+      ],
+      "inputs": [
+        "firmware-binary"
+      ],
+      "outputs": [
+        "source-code",
+        "text",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "callable_entrypoint": "ghidraRun",
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

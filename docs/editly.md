@@ -115,8 +115,8 @@ Reviewed against official GitHub documentation and API snapshots; upstream softw
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkyNTU5NDA5Mzk=",
     "category": "media",
     "summary": {
-      "zh-CN": "声明式 JSON5 视频合成 CLI 与 Node.js 库，支持 GL 转场、幻灯片、标题、Canvas/Fabric.js/Shadertoy 图层与音频闪避。",
-      "en": "Declarative JSON5 CLI and Node.js library for programmatic video assembly with GL transitions, slides, titles, Canvas/Fabric.js/Shadertoy layers, and audio ducking."
+      "zh-CN": "声明式 JSON5 视频合成 CLI 与 Node.js 库，支持 GL 转场、标题、Canvas/Shadertoy 图层与音频闪避，导出 MP4/GIF。",
+      "en": "Declarative JSON5 CLI and Node.js ESM library for programmatic MP4/GIF video assembly with GL transitions, titles, Canvas/Shadertoy layers, and audio ducking."
     },
     "editorial": {
       "status": "reviewed",
@@ -156,7 +156,41 @@ Reviewed against official GitHub documentation and API snapshots; upstream softw
         "title": "Issue #337",
         "url": "https://github.com/mifi/editly/issues/337"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "video-animation-engines",
+      "interfaces": [
+        "cli",
+        "js-ts-sdk"
+      ],
+      "capabilities": [
+        "declarative-video-assembly",
+        "opengl-scene-transitions",
+        "canvas-shader-compositing",
+        "audio-mixing-ducking",
+        "multi-aspect-ratio-export"
+      ],
+      "inputs": [
+        "json-yaml",
+        "video",
+        "image",
+        "audio"
+      ],
+      "outputs": [
+        "video",
+        "image"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": "editly spec.json5",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "mifi/editly",

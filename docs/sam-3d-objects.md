@@ -85,8 +85,8 @@ Follow `doc/setup.md` and check that `checkpoints/hf/pipeline.yaml` is in place.
     "repo_node_id": "R_kgDOP5R0-Q",
     "category": "media",
     "summary": {
-      "zh-CN": "从单张照片和物体掩码重建三维道具，估计形状、纹理和姿态。",
-      "en": "Reconstructs 3D props from a photo and object masks, estimating shape, texture and pose."
+      "zh-CN": "基于 PyTorch 的单图三维物体重建工具，从照片与目标掩码估计形状、纹理、姿态与场景布局，并导出 PLY 三维高斯文件。",
+      "en": "PyTorch Python inference pipeline reconstructing 3D object shape, texture, pose, and multi-object layout from a single photo and masks, exporting PLY 3D Gaussian splats."
     },
     "editorial": {
       "status": "reviewed",
@@ -126,7 +126,38 @@ Follow `doc/setup.md` and check that `checkpoints/hf/pipeline.yaml` is in place.
         "title": "Setup and checkpoints",
         "url": "https://github.com/facebookresearch/sam-3d-objects/blob/f91db411c50efee93d8db7aeb323885650f6f722/doc/setup.md"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "3d-graphics-spatial",
+      "interfaces": [
+        "python-sdk",
+        "cli"
+      ],
+      "capabilities": [
+        "single-image-3d-reconstruction",
+        "3d-gaussian-splatting-export",
+        "multi-object-pose-layout",
+        "mask-guided-prop-extraction"
+      ],
+      "inputs": [
+        "image",
+        "model-weights"
+      ],
+      "outputs": [
+        "3d-mesh-scene",
+        "point-cloud"
+      ],
+      "platforms": [
+        "linux",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": "python demo.py",
+      "constraints": [
+        "linux-only",
+        "requires-gpu",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "facebookresearch/sam-3d-objects",

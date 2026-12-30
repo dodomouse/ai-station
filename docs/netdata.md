@@ -104,8 +104,8 @@ Discovered through Frontier Now, which attributes a Netdata article to AI开源�
       ]
     },
     "summary": {
-      "zh-CN": "采集主机、容器与应用指标，并在本地存储、检测异常和触发告警。",
-      "en": "Collects host, container and application metrics, with local storage, anomaly detection and alerts."
+      "zh-CN": "实时主机、容器与应用监控守护进程（Netdata Agent），提供自动发现、秒级指标采样、本地时序存储、异常检测、多节点流转与告警。",
+      "en": "Real-time host, container, and application monitoring daemon (Netdata Agent) offering per-second metric collection, local storage, anomaly detection, and alerting."
     },
     "use_cases": {
       "zh-CN": [
@@ -181,6 +181,39 @@ Discovered through Frontier Now, which attributes a Netdata article to AI开源�
         "en": "Includes implemented collectors, storage and alerting, with platform installation guides and ongoing maintenance."
       },
       "low_star": false
+    },
+    "ai_profile": {
+      "subdomain": "observability-storage-systems",
+      "interfaces": [
+        "cli",
+        "http-api",
+        "web-ui",
+        "docker-service"
+      ],
+      "capabilities": [
+        "per-second-metrics-collection",
+        "host-container-auto-discovery",
+        "local-timeseries-anomaly-detection",
+        "multi-node-metric-streaming-alerts"
+      ],
+      "inputs": [
+        "system-metrics"
+      ],
+      "outputs": [
+        "system-metrics",
+        "json-yaml"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows",
+        "docker"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "source-available-components",
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

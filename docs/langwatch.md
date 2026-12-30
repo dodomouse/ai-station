@@ -118,8 +118,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOKRXhvA",
     "category": "operations",
     "summary": {
-      "zh-CN": "统一查看智能体轨迹、模拟测试、编码助手会话和模型网关用量。",
-      "en": "Combines agent traces, simulation tests, coding-assistant sessions and model-gateway usage."
+      "zh-CN": "集智能体轨迹观测、模拟对话测试与模型网关于一体的自托管平台，支持记录编码助手会话、诊断失败调用并配置路由、虚拟密钥与预算上限。",
+      "en": "Self-hosted AI observability and gateway platform recording agent and coding-assistant traces, running simulated multi-turn tests, and enforcing virtual-key budgets."
     },
     "editorial": {
       "status": "reviewed",
@@ -171,7 +171,39 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "智能体测试指南 / agent-testing guide",
         "url": "https://langwatch.ai/docs/agent-testing/overview"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "observability-storage-systems",
+      "interfaces": [
+        "web-ui",
+        "http-api",
+        "docker-service",
+        "cli"
+      ],
+      "capabilities": [
+        "agent-and-coding-session-tracing",
+        "multi-turn-agent-simulation-testing",
+        "llm-gateway-budget-controls",
+        "virtual-api-key-routing"
+      ],
+      "inputs": [
+        "json-yaml",
+        "text"
+      ],
+      "outputs": [
+        "json-yaml",
+        "system-metrics"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "docker"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "langwatch/langwatch",

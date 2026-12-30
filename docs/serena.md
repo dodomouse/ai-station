@@ -115,8 +115,6 @@ GitHub：[oraios/serena](https://github.com/oraios/serena)
 - README 会更新。采用工具前复核平台、接口、额度、收费和许可。
 - 问法匹配属于用途归纳，不证明用户已使用项目，也不证明项目效果。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/020_oraios-serena.md`。
-
 ## English
 
 ### Current catalog status
@@ -197,7 +195,7 @@ Existing license records distinguish MIT SolidLSP from the GPL-3.0-or-later Sere
     },
     "summary": {
       "zh-CN": "为编程智能体提供符号级检索、编辑、重构和调试工具。通过 MCP 接入助手，使用语言服务器或 JetBrains 后端。",
-      "en": "Code navigation and editing tools that use language servers or an optional JetBrains integration to work with symbols."
+      "en": "MCP server for coding agents providing symbol-level code search, symbolic editing, refactoring, and diagnostics via language servers or an optional JetBrains plugin."
     },
     "use_cases": {
       "zh-CN": [
@@ -286,6 +284,37 @@ Existing license records distinguish MIT SolidLSP from the GPL-3.0-or-later Sere
         "en": "SolidLSP is MIT and the application GPL-3.0-or-later. API detection is NOASSERTION; the current single-license gate keeps the entry pending rather than declaring it closed source."
       },
       "historical": true
+    },
+    "ai_profile": {
+      "subdomain": "code-search-ast-graph",
+      "interfaces": [
+        "mcp-server",
+        "ide-plugin"
+      ],
+      "capabilities": [
+        "lsp-symbol-navigation",
+        "symbolic-code-editing",
+        "semantic-code-refactoring",
+        "mcp-coding-agent-tools",
+        "ide-diagnostics-debugging"
+      ],
+      "inputs": [
+        "source-code",
+        "json-yaml"
+      ],
+      "outputs": [
+        "source-code",
+        "json-yaml",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable",
+        "source-available-components"
+      ]
     }
   },
   "snapshot": {

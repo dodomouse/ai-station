@@ -89,8 +89,8 @@ This review covers documentation and implementation evidence. The upstream proje
     "repo_node_id": "R_kgDOS-b1TA",
     "category": "development",
     "summary": {
-      "zh-CN": "组织源码安全审计，并用脚本检查覆盖记录和结构化发现。",
-      "en": "A source-security audit skill with validators for coverage records and structured findings."
+      "zh-CN": "Cloudflare 开源的源码安全审计智能体技能与 Node.js 校验脚本，组织分阶段入口与边界审查，并验证覆盖台账与结构化发现。",
+      "en": "Cloudflare coding-agent security audit skill and Node.js validators enforcing multi-stage entry/boundary review, coverage ledger checks, and structured JSON findings."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,6 +165,34 @@ This review covers documentation and implementation evidence. The upstream proje
       "content_review_url": "https://www.woshipm.com/ai/6487701.html",
       "content_review_kind": "author-attributed public article",
       "wechat_direct_body_read": false
+    },
+    "ai_profile": {
+      "subdomain": "code-review-testing-security",
+      "interfaces": [
+        "agent-skill",
+        "cli"
+      ],
+      "capabilities": [
+        "staged-source-security-audit",
+        "attack-surface-boundary-review",
+        "audit-coverage-ledger-validation",
+        "structured-finding-verification"
+      ],
+      "inputs": [
+        "source-code",
+        "json-yaml"
+      ],
+      "outputs": [
+        "json-yaml",
+        "markdown"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

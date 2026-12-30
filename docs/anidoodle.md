@@ -1,4 +1,4 @@
-# 代码手绘插画与动画
+# Anidoodle
 
 [English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
@@ -78,8 +78,6 @@ GitHub：[alexgreensh/anidoodle](https://github.com/alexgreensh/anidoodle)
 - [仓库元数据](https://api.github.com/repos/alexgreensh/anidoodle)，仓库 ID：`1381356320`。
 - 本次读取的 README Git blob SHA：`06877244f1abf0cab77e5060bfdc5cac4d19cd63`。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/046_alexgreensh-anidoodle.md`。
-
 ## English
 
 A code-based drawing and animation toolkit for stylized illustrations, characters and interactive browser output.
@@ -127,7 +125,7 @@ GitHub metadata was fetched at 2026-11-15T10:48:21.510Z. [Shared metadata](#revi
   "metadata": {
     "schema_version": 1,
     "id": "anidoodle",
-    "name": "代码手绘插画与动画",
+    "name": "Anidoodle",
     "repository": "alexgreensh/anidoodle",
     "repo_node_id": "R_kgDOUlXTIA",
     "category": "media",
@@ -147,8 +145,8 @@ GitHub metadata was fetched at 2026-11-15T10:48:21.510Z. [Shared metadata](#revi
       ]
     },
     "summary": {
-      "zh-CN": "以代码描述笔画，提供 32 种插画风格和逐笔绘制示例。",
-      "en": "A code-based drawing and animation toolkit for stylized illustrations, characters and interactive browser output."
+      "zh-CN": "面向 Claude Code/Codex 的代码手绘插画与逐笔动画技能及 Node.js/FFmpeg 工具集，内置 32 种画风、角色连续性控制与代码配乐。",
+      "en": "Coding-agent skill and Node.js/FFmpeg procedural drawing toolkit describing brush strokes in code across 32 illustration styles for animations, shorts, and interactive web art."
     },
     "use_cases": {
       "zh-CN": [
@@ -231,6 +229,37 @@ GitHub metadata was fetched at 2026-11-15T10:48:21.510Z. [Shared metadata](#revi
       "pending_reasons": [],
       "english_scope": "editorial_digest",
       "source_card_preserved": true
+    },
+    "ai_profile": {
+      "subdomain": "video-animation-engines",
+      "interfaces": [
+        "agent-skill",
+        "cli"
+      ],
+      "capabilities": [
+        "code-driven-stroke-by-stroke-drawing",
+        "multi-shot-character-continuity",
+        "stylized-2d-illustration-rendering",
+        "procedural-soundtrack-and-mp4-export"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "image",
+        "source-code"
+      ],
+      "outputs": [
+        "image",
+        "video",
+        "html-css"
+      ],
+      "platforms": [
+        "cross-platform",
+        "browser"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-browser-runtime"
+      ]
     }
   },
   "snapshot": {

@@ -112,8 +112,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOJFTWgw",
     "category": "development",
     "summary": {
-      "zh-CN": "通过 Python 或 JavaScript SDK 管理供智能体使用的隔离执行环境。",
-      "en": "Manages isolated execution environments for agents through Python and JavaScript SDKs."
+      "zh-CN": "通过 Python 与 JS/TS SDK（e2b）为 AI 智能体提供云端或自托管隔离沙箱运行时，支持终端命令执行、Code Interpreter 与 GUI 桌面操控。",
+      "en": "Python and JS/TS SDKs (`e2b`) and cloud/self-hosted sandbox runtime providing AI agents with isolated Linux shell execution, stateful Code Interpreter, and GUI Desktop control."
     },
     "editorial": {
       "status": "reviewed",
@@ -153,7 +153,38 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "GitHub 元数据 / Repository metadata",
         "url": "https://api.github.com/repos/e2b-dev/E2B"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "desktop-mobile-automation",
+      "interfaces": [
+        "python-sdk",
+        "js-ts-sdk",
+        "http-api"
+      ],
+      "capabilities": [
+        "isolated-agent-linux-sandbox-execution",
+        "stateful-code-interpreter-runtime",
+        "virtual-desktop-mouse-keyboard-screen-control"
+      ],
+      "inputs": [
+        "source-code",
+        "text",
+        "desktop-screen"
+      ],
+      "outputs": [
+        "text",
+        "json-yaml",
+        "image"
+      ],
+      "platforms": [
+        "linux",
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "e2b-dev/E2B",

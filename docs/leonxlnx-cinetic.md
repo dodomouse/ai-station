@@ -124,8 +124,8 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
     "repo_node_id": "R_kgDOUxXGPw",
     "category": "media",
     "summary": {
-      "zh-CN": "面向编码智能体的动效设计 skill，让 AI 根据 brief 生成带可编辑源码的影片。",
-      "en": "A motion design skill for coding agents that turns a brief into a film with editable source code."
+      "zh-CN": "面向编码智能体的动效设计技能（$cinetic-studio）与插件，从简报覆盖脚本节奏、字形合成、配乐剪辑及带可编辑源码的 1080p60 影片导出。",
+      "en": "Motion-design skill ($cinetic-studio) and Codex/Claude plugin guiding agents from a brief through timed scripts, kinetic typography, audio pacing, and 1080p60 rendering."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,7 +165,37 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
         "title": "GitHub Trending daily",
         "url": "https://github.com/trending?since=daily"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "video-animation-engines",
+      "interfaces": [
+        "agent-skill",
+        "ide-plugin"
+      ],
+      "capabilities": [
+        "brief-to-motion-film-authoring",
+        "timed-script-and-soundtrack-pacing",
+        "kinetic-typography-and-compositing",
+        "editable-python-skia-remotion-source",
+        "export-verification-checks"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "text",
+        "audio"
+      ],
+      "outputs": [
+        "video",
+        "source-code"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": "npx skills add Leonxlnx/cinetic --skill cinetic-studio",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "Leonxlnx/cinetic",

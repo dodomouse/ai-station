@@ -138,8 +138,8 @@ Reviewed against public articles and official GitHub documentation; upstream sof
     "repo_node_id": "R_kgDOTpy2mA",
     "category": "ai",
     "summary": {
-      "zh-CN": "为 AI 编码智能体提供跨会话、跨智能体的长期项目记忆，保存工程经验与仓库知识供后续任务检索复用。",
-      "en": "Provides long-term project memory for AI coding agents, preserving engineering experience and repository knowledge for retrieval in later sessions."
+      "zh-CN": "面向 Codex、Claude Code 等 11 款编码客户端的 CLI 与技能记忆插件，支持跨会话自动沉淀并检索仓库架构、流程记忆与工程经验。",
+      "en": "CLI and skill plugin providing cross-session, cross-agent engineering memory (repo maps, procedures, preferences, and past fixes) across 11 AI coding harnesses."
     },
     "editorial": {
       "status": "reviewed",
@@ -179,7 +179,43 @@ Reviewed against public articles and official GitHub documentation; upstream sof
         "title": "Discovery article",
         "url": "https://mp.weixin.qq.com/s?__biz=MzIyOTY1ODAzNQ==&mid=2247489924&idx=1&sn=74c41a91623c76335bcf293de195f0d8&chksm=e8be0558dfc98c4ed71694fb5d36f7a3bbc1c2acf2c366989f78808580d33beb68eb4847060b"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "agent-memory-context",
+      "interfaces": [
+        "cli",
+        "agent-skill",
+        "ide-plugin"
+      ],
+      "capabilities": [
+        "cross-agent-coding-memory",
+        "repository-architecture-recall",
+        "reusable-procedure-memory",
+        "background-turn-extraction",
+        "explicit-memory-search-forget"
+      ],
+      "inputs": [
+        "text",
+        "source-code",
+        "markdown"
+      ],
+      "outputs": [
+        "text",
+        "markdown",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "callable_entrypoint": "memorax-code setup",
+      "constraints": [
+        "requires-api-key",
+        "online-service-dependent"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "memorax-ai/memorax-code",

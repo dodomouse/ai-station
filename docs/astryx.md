@@ -159,7 +159,37 @@ Reviewed against public articles and official GitHub documentation; upstream sof
         "title": "Discovery article",
         "url": "https://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&mid=2247538734&idx=1&sn=663aff51de396b45a5d7825f27439e6c&chksm=f9a28be7ced502f1d2d79aee06cdc63c341d4aef6baba8f94daeef6405661ea49ce76ea67c3c"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "ui-frontend-design",
+      "interfaces": [
+        "js-ts-sdk",
+        "cli"
+      ],
+      "capabilities": [
+        "accessible-react-design-system",
+        "agent-guidance-agents-md-injection",
+        "css-custom-property-theming",
+        "component-swizzling-and-codemods"
+      ],
+      "inputs": [
+        "source-code",
+        "html-css"
+      ],
+      "outputs": [
+        "source-code",
+        "html-css",
+        "markdown"
+      ],
+      "platforms": [
+        "browser",
+        "cross-platform"
+      ],
+      "callable_entrypoint": "npx @astryxdesign/cli init",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "meta/astryx",

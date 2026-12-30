@@ -171,7 +171,38 @@ Reviewed against public articles and official GitHub documentation; upstream sof
         "title": "Discovery article",
         "url": "https://mp.weixin.qq.com/s?__biz=MzIyOTY1ODAzNQ==&mid=2247489418&idx=1&sn=1a07fbd26540fcf944e1a141efc8f3ca&chksm=e8be0b56dfc982405d33734e652965c373cb00a8e1dd0904e3d38337449a3825e6c638d4cfc3"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "observability-storage-systems",
+      "interfaces": [
+        "cli",
+        "web-ui"
+      ],
+      "capabilities": [
+        "coding-agent-http-mitm-trace-capture",
+        "turn-by-turn-prompt-context-diffing",
+        "per-request-token-and-cache-accounting",
+        "auth-header-redacted-jsonl-logging",
+        "self-contained-html-trace-export"
+      ],
+      "inputs": [
+        "json-yaml"
+      ],
+      "outputs": [
+        "json-yaml",
+        "html-css"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows",
+        "cross-platform"
+      ],
+      "callable_entrypoint": "claude-tap --tap-client codex",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "liaohch3/claude-tap",

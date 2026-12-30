@@ -116,8 +116,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOJVxJug",
     "category": "ai",
     "summary": {
-      "zh-CN": "通过可视化工作区构建 AI 流程、RAG 管线和 Agent 应用。",
-      "en": "Builds AI workflows, retrieval pipelines and agents in a visual workspace."
+      "zh-CN": "支持 Docker 自托管的大模型应用可视化开发平台，集成工作流编排、RAG 知识库检索管线、沙箱工具调用 Agent、应用发布 HTTP API 与运行日志管理。",
+      "en": "Self-hosted Docker or cloud LLM application platform providing a visual workflow builder, RAG document pipelines, sandboxed tool-using agents, HTTP APIs, and run observability."
     },
     "editorial": {
       "status": "reviewed",
@@ -161,7 +161,43 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "Docker 部署指南 / Docker deployment guide",
         "url": "https://github.com/langgenius/dify/blob/main/docker/README.md"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "agent-orchestration-framework",
+      "interfaces": [
+        "web-ui",
+        "http-api",
+        "docker-service"
+      ],
+      "capabilities": [
+        "visual-llm-workflow-orchestration",
+        "rag-document-ingestion-and-retrieval",
+        "sandboxed-agent-code-and-tool-execution",
+        "multi-provider-model-gateway-and-observability"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "pdf-document",
+        "markdown",
+        "json-yaml"
+      ],
+      "outputs": [
+        "text",
+        "json-yaml",
+        "markdown"
+      ],
+      "platforms": [
+        "docker",
+        "linux",
+        "macos",
+        "windows",
+        "browser"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-docker"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "langgenius/dify",

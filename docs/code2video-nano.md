@@ -127,8 +127,8 @@ Reviewed from the user-provided GitHub link under the explicit 2026-12-23 Star-t
     "repo_node_id": "R_kgDOWY2c3g",
     "category": "media",
     "summary": {
-      "zh-CN": "21 个 Code2Video 程序化视频项目的创作简报与 23 组基线/Nano Skills 渲染源码对照库，覆盖 Blender、ModernGL/GLSL、Three.js 与 C++17。",
-      "en": "Creative briefs and 23 baseline vs. Nano Skills procedural video rendering source comparisons across 21 Code2Video projects using Blender, ModernGL/GLSL, Three.js, and C++17."
+      "zh-CN": "收录 21 个 Code2Video 创作简报、离线对比页与 23 组基线/技能版程序化视频渲染源码（含 render.sh），覆盖 Blender、GLSL、Three.js 与 C++17。",
+      "en": "Reference corpus and offline HTML diff viewer of 21 Code2Video briefs (`PROMPT.md`) and 23 baseline-vs-skill rendering codebases across Blender, ModernGL/GLSL, Three.js, and C++17."
     },
     "editorial": {
       "status": "reviewed",
@@ -172,7 +172,38 @@ Reviewed from the user-provided GitHub link under the explicit 2026-12-23 Star-t
         "title": "File Inventory (files.csv)",
         "url": "https://github.com/nanolize/code2video-nano/blob/main/files.csv"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "video-animation-engines",
+      "interfaces": [
+        "dataset-corpus",
+        "web-ui",
+        "cli"
+      ],
+      "capabilities": [
+        "procedural-code2video-benchmark-corpus",
+        "baseline-vs-skill-source-comparison",
+        "blender-glsl-threejs-cpp-render-scripts",
+        "offline-html-code-diff-browsing"
+      ],
+      "inputs": [
+        "markdown",
+        "source-code"
+      ],
+      "outputs": [
+        "video",
+        "source-code"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "browser"
+      ],
+      "callable_entrypoint": "render.sh",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "nanolize/code2video-nano",

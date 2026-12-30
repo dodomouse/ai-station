@@ -99,8 +99,8 @@ Discovered through a third-party index of 逛逛GitHub articles. The index recor
       ]
     },
     "summary": {
-      "zh-CN": "在 Apple Silicon Mac 上运行兼容的 iOS 应用，提供键鼠和手柄映射。",
-      "en": "Runs compatible iOS applications on Apple Silicon Macs with keyboard, mouse and controller mapping."
+      "zh-CN": "面向 Apple Silicon Mac 的原生桌面工具，通过应用包装运行兼容的 ARM64 iOS 应用，提供键鼠触控映射、手柄支持与分辨率管理。",
+      "en": "Native Apple Silicon macOS 12+ desktop utility wrapping compatible ARM64 iOS applications to run on Mac with touch-to-keyboard, mouse, gamepad, and resolution controls."
     },
     "use_cases": {
       "zh-CN": [
@@ -182,6 +182,35 @@ Discovered through a third-party index of 逛逛GitHub articles. The index recor
         "en": "Implements application wrapping and input mapping, with recent fixes addressing launch compatibility."
       },
       "low_star": false
+    },
+    "ai_profile": {
+      "subdomain": "personal-productivity-utilities",
+      "interfaces": [
+        "desktop-app"
+      ],
+      "capabilities": [
+        "ios-arm64-app-wrapping-on-mac",
+        "touch-to-keymouse-mapping",
+        "gamepad-controller-remapping",
+        "custom-window-resolution-control"
+      ],
+      "inputs": [
+        "firmware-binary"
+      ],
+      "outputs": [
+        "desktop-screen"
+      ],
+      "platforms": [
+        "macos",
+        "apple-silicon",
+        "ios"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "apple-silicon-only",
+        "macos-only",
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

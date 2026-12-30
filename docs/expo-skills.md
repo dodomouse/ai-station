@@ -90,8 +90,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDOQfkh9A",
     "category": "development",
     "summary": {
-      "zh-CN": "为 AI 编程智能体提供 Expo 应用开发、升级、调试和 EAS 发布工作流。",
-      "en": "Supplies AI coding agents with workflows for Expo development, upgrades, debugging and EAS delivery."
+      "zh-CN": "面向 AI 编程智能体的 Expo 技能包，覆盖路由、原生界面、模块开发、版本升级、模拟器调试及 EAS 构建与发布流程。",
+      "en": "Agent skill pack guiding coding assistants through Expo routing, native UI, module development, simulator debugging, SDK upgrades, and EAS build and update delivery."
     },
     "editorial": {
       "status": "reviewed",
@@ -159,6 +159,35 @@ This review checked official documentation, license text and maintenance changes
       "source_url": "https://github.com/trending/shell?since=monthly",
       "selection_threshold": 1000,
       "ranking_scope": "Selected GitHub Trending language and overall charts; not a global growth ranking."
+    },
+    "ai_profile": {
+      "subdomain": "agent-skills-prompts",
+      "interfaces": [
+        "agent-skill",
+        "ide-plugin"
+      ],
+      "capabilities": [
+        "expo-app-development-workflows",
+        "react-native-upgrade-guidance",
+        "eas-build-update-delivery",
+        "mobile-simulator-debugging",
+        "native-module-scaffolding"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "source-code"
+      ],
+      "outputs": [
+        "source-code",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "ios",
+        "android"
+      ],
+      "callable_entrypoint": "npx skills@latest add expo/skills",
+      "constraints": []
     }
   },
   "snapshot": {

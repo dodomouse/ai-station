@@ -159,6 +159,36 @@ This review checked official documentation, license text and maintenance changes
       "source_url": "https://github.com/trending/typescript?since=monthly",
       "selection_threshold": 1000,
       "ranking_scope": "Selected GitHub Trending language and overall charts; not a global growth ranking."
+    },
+    "ai_profile": {
+      "subdomain": "ui-frontend-design",
+      "interfaces": [
+        "agent-skill"
+      ],
+      "capabilities": [
+        "mcp-assisted-ui-design",
+        "design-system-spec-extraction",
+        "react-and-react-native-conversion",
+        "site-architecture-generation"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "image",
+        "source-code"
+      ],
+      "outputs": [
+        "source-code",
+        "html-css",
+        "markdown"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": "npx skills add google-labs-code/stitch-skills",
+      "constraints": [
+        "online-service-dependent",
+        "requires-api-key"
+      ]
     }
   },
   "snapshot": {

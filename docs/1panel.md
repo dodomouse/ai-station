@@ -60,8 +60,8 @@ Discovery uses a third-party WeChat article index; the original article body was
     "repo_node_id": "R_kgDOHrwnHA",
     "category": "operations",
     "summary": {
-      "zh-CN": "Linux 服务器的网页管理面板，管理容器、数据库、文件、站点与证书，并提供部分模型和 GPU 管理能力。",
-      "en": "A web-based Linux server panel for containers, databases, files, websites and certificates, with model and GPU management features."
+      "zh-CN": "基于 Web 的 Linux 服务器运维管理面板，统一管理容器、数据库、站点、证书，并支持 GPU 监控与 vLLM 模型管理。",
+      "en": "Web-based Linux server management panel for Docker containers, databases, websites, SSL certificates, GPU monitoring, and local vLLM model services."
     },
     "editorial": {
       "status": "reviewed",
@@ -139,6 +139,37 @@ Discovery uses a third-party WeChat article index; the original article body was
         "https://raw.githubusercontent.com/1Panel-dev/1Panel/dev-v2/README.md",
         "https://github.com/1Panel-dev/1Panel/releases/tag/v2.5.0",
         "https://github.com/1Panel-dev/1Panel/blob/b00478c312443b88ad8cc7610bd3d3c8343a4a37/LICENSE"
+      ]
+    },
+    "ai_profile": {
+      "subdomain": "devops-containers-infra",
+      "interfaces": [
+        "web-ui",
+        "cli"
+      ],
+      "capabilities": [
+        "linux-server-web-administration",
+        "container-and-database-management",
+        "tls-certificate-provisioning",
+        "gpu-metrics-monitoring",
+        "vllm-service-management"
+      ],
+      "inputs": [
+        "json-yaml",
+        "system-metrics"
+      ],
+      "outputs": [
+        "system-metrics",
+        "json-yaml"
+      ],
+      "platforms": [
+        "linux",
+        "docker"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "linux-only",
+        "local-offline-capable"
       ]
     }
   },

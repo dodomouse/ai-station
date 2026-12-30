@@ -92,8 +92,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDOSEVU0g",
     "category": "development",
     "summary": {
-      "zh-CN": "为 AI 智能体连接 ego lite 浏览器的开源 Skill 与工具层，通过 JavaScript 操作页面并使用独立任务工作区。",
-      "en": "An open-source skill and tool layer connecting AI agents to the ego lite browser, with JavaScript page actions and separate task workspaces."
+      "zh-CN": "连接编码智能体与 ego lite 浏览器的开源技能与工具层，支持页面快照、点击填表、截图、独立任务 Space 及人工接管。",
+      "en": "Agent skill and JavaScript bridge connecting coding agents to the ego lite browser for DOM snapshots, clicks, form filling, screenshots, and isolated task Spaces."
     },
     "editorial": {
       "status": "reviewed",
@@ -162,6 +162,37 @@ This review checked official documentation, license text and maintenance changes
       "source_url": "https://github.com/trending/javascript?since=monthly",
       "selection_threshold": 1000,
       "ranking_scope": "Selected GitHub Trending language and overall charts; not a global growth ranking."
+    },
+    "ai_profile": {
+      "subdomain": "browser-web-automation",
+      "interfaces": [
+        "agent-skill"
+      ],
+      "capabilities": [
+        "browser-dom-inspection",
+        "web-page-interaction",
+        "isolated-tab-workspaces",
+        "screenshot-capture",
+        "human-in-the-loop-takeover"
+      ],
+      "inputs": [
+        "url-webpage",
+        "browser-dom",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "browser-dom",
+        "image",
+        "text"
+      ],
+      "platforms": [
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": "npx skills add citrolabs/ego-lite",
+      "constraints": [
+        "requires-browser-runtime"
+      ]
     }
   },
   "snapshot": {

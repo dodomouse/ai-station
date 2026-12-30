@@ -116,8 +116,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOIv2ufA",
     "category": "ai",
     "summary": {
-      "zh-CN": "用模块化程序组织语言模型调用，并优化提示词与模型参数。",
-      "en": "Organizes model calls as modular programs and optimizes prompts or model parameters."
+      "zh-CN": "斯坦福声明式 Python 语言模型编程框架（dspy），以可组合模块描述分类、RAG 与智能体流程，并依据评测指标与样本自动编译优化提示词与模型参数。",
+      "en": "Declarative Python LLM programming framework (`dspy`) defining tasks as composable modules/signatures and automatically optimizing prompts or model weights against evaluation metrics."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,7 +165,38 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "模型接口迁移说明 / model API migration guide",
         "url": "https://github.com/stanfordnlp/dspy/blob/main/docs/docs/community/normalized-lm-api-migration.md"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "agent-orchestration-framework",
+      "interfaces": [
+        "python-sdk"
+      ],
+      "capabilities": [
+        "declarative-llm-signature-and-module-programming",
+        "metric-driven-automatic-prompt-optimization",
+        "modular-rag-and-agent-pipeline-compilation",
+        "program-level-weight-finetuning-optimization"
+      ],
+      "inputs": [
+        "text",
+        "json-yaml",
+        "source-code"
+      ],
+      "outputs": [
+        "text",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "stanfordnlp/dspy",

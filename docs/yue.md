@@ -1,4 +1,4 @@
-# YuE2 推理代码 / YuE2 inference code
+# YuE
 
 [English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
@@ -87,7 +87,7 @@ Public articles published or authorized by the author were also checked for attr
   "metadata": {
     "schema_version": 1,
     "id": "yue",
-    "name": "YuE2 推理代码 / YuE2 inference code",
+    "name": "YuE",
     "repository": "multimodal-art-projection/YuE",
     "repo_node_id": "R_kgDONuVFoA",
     "category": "media",
@@ -109,8 +109,8 @@ Public articles published or authorized by the author were also checked for attr
       ]
     },
     "summary": {
-      "zh-CN": "通过可编辑旋律与和弦计划生成包含人声和伴奏的歌曲。",
-      "en": "Generates vocals and accompaniment from editable melody and chord plans."
+      "zh-CN": "通过可编辑旋律与和弦计划生成人声与伴奏歌曲的 YuE2 分阶段 Python 推理库及编排技能（Apache-2.0 代码，权重采用 CC BY-NC）。",
+      "en": "Staged Python song-generation SDK and creative Agent Skill producing vocals and accompaniment from editable melody and chord plans (Apache-2.0 YuE2 code; CC BY-NC weights)."
     },
     "use_cases": {
       "zh-CN": [
@@ -202,6 +202,38 @@ Public articles published or authorized by the author were also checked for attr
         "en": "Provides staged inference, editable music plans and hardware adaptation, with weight restrictions stated separately."
       },
       "low_star": false
+    },
+    "ai_profile": {
+      "subdomain": "asr-audio-music",
+      "interfaces": [
+        "python-sdk",
+        "cli",
+        "agent-skill"
+      ],
+      "capabilities": [
+        "full-song-vocal-accompaniment-generation",
+        "editable-melody-chord-planning",
+        "staged-music-synthesis-pipeline",
+        "agent-skill-music-orchestration"
+      ],
+      "inputs": [
+        "text",
+        "natural-language-prompt",
+        "model-weights"
+      ],
+      "outputs": [
+        "audio"
+      ],
+      "platforms": [
+        "linux",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-gpu",
+        "non-commercial-license",
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

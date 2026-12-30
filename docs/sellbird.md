@@ -177,7 +177,41 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
         "title": "GitHub Trending daily",
         "url": "https://github.com/trending?since=daily"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "ai-chat-workspaces",
+      "interfaces": [
+        "cli",
+        "web-ui",
+        "agent-skill"
+      ],
+      "capabilities": [
+        "lead-and-signal-discovery",
+        "email-deliverability-verification",
+        "personalized-cold-email-sequences",
+        "inbound-reply-triage",
+        "claude-codex-agent-integration"
+      ],
+      "inputs": [
+        "url-webpage",
+        "natural-language-prompt",
+        "text"
+      ],
+      "outputs": [
+        "text",
+        "sql-tabular-data"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows",
+        "docker"
+      ],
+      "callable_entrypoint": "sellbird connect",
+      "constraints": [
+        "online-service-dependent"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "ethanplusai/sellbird",

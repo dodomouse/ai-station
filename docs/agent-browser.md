@@ -92,8 +92,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDOQ3j5Tg",
     "category": "development",
     "summary": {
-      "zh-CN": "为 AI 智能体提供网页快照、元素操作和浏览器会话管理命令。",
-      "en": "Provides web snapshots, element actions and browser-session commands for AI agents."
+      "zh-CN": "面向 AI 智能体的浏览器控制 CLI 与 MCP 服务，将网页无障碍树转为带引用编号的文本快照，并执行导航、点击、输入、截图与 CDP 会话管理。",
+      "en": "CLI and MCP server for AI agents that converts webpage accessibility trees into referenced text snapshots and executes navigation, clicks, inputs, and screenshots."
     },
     "editorial": {
       "status": "reviewed",
@@ -163,6 +163,38 @@ This review checked official documentation, license text and maintenance changes
       "source_url": "https://github.com/trending?since=monthly",
       "selection_threshold": 1000,
       "ranking_scope": "Selected GitHub Trending language and overall charts; not a global growth ranking."
+    },
+    "ai_profile": {
+      "subdomain": "browser-web-automation",
+      "interfaces": [
+        "cli",
+        "mcp-server"
+      ],
+      "capabilities": [
+        "accessibility-tree-page-snapshot",
+        "referenced-dom-element-interaction",
+        "isolated-browser-session-control",
+        "cdp-remote-browser-attachment",
+        "webpage-screenshot-and-download"
+      ],
+      "inputs": [
+        "url-webpage",
+        "browser-dom"
+      ],
+      "outputs": [
+        "text",
+        "image",
+        "browser-dom"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-browser-runtime"
+      ]
     }
   },
   "snapshot": {

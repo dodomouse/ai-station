@@ -98,8 +98,6 @@ GitHub：[ghostty-org/ghostty](https://github.com/ghostty-org/ghostty)
 - README 会更新。采用工具前复核平台、接口、额度、收费和许可。
 - 问法匹配属于用途归纳，不证明用户已使用项目，也不证明项目效果。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/012_ghostty-org-ghostty.md`。
-
 ## English
 
 A terminal emulator with a native interface, GPU rendering, tabs and split panes.
@@ -171,8 +169,8 @@ GitHub metadata was fetched at 2026-11-15T10:48:14.646Z. [Shared metadata](#revi
       ]
     },
     "summary": {
-      "zh-CN": "使用原生界面和 GPU 渲染的终端模拟器。支持多窗口、标签页与分屏，另提供可嵌入终端库。",
-      "en": "A terminal emulator with a native interface, GPU rendering, tabs and split panes."
+      "zh-CN": "采用原生界面与 GPU 渲染的 macOS/Linux 终端模拟器，支持标签分屏、现代终端协议、AppleScript 及 libghostty 嵌入库。",
+      "en": "GPU-accelerated native terminal emulator for macOS and Linux with tabs, splits, modern escape protocols, AppleScript hooks, and the embeddable C/Zig libghostty library."
     },
     "use_cases": {
       "zh-CN": [
@@ -254,6 +252,35 @@ GitHub metadata was fetched at 2026-11-15T10:48:14.646Z. [Shared metadata](#revi
       "pending_reasons": [],
       "english_scope": "editorial_digest",
       "source_card_preserved": true
+    },
+    "ai_profile": {
+      "subdomain": "terminal-shell-cli",
+      "interfaces": [
+        "desktop-app",
+        "c-cpp-sdk"
+      ],
+      "capabilities": [
+        "gpu-accelerated-terminal-emulation",
+        "tabs-and-split-panes",
+        "modern-terminal-escape-protocols",
+        "applescript-shortcuts-automation",
+        "embeddable-libghostty-vt-library"
+      ],
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text",
+        "desktop-screen"
+      ],
+      "platforms": [
+        "macos",
+        "linux"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

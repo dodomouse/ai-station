@@ -85,8 +85,8 @@ Run `pip install mujoco` and start Python in the repository root. Run `import mu
     "repo_node_id": "MDEwOlJlcG9zaXRvcnk0MDA1MDExMzY=",
     "category": "ai",
     "summary": {
-      "zh-CN": "模拟机器人关节动力学和接触，生成控制测试与强化学习所需的状态轨迹。",
-      "en": "Simulates articulated robots and contacts to generate state trajectories for control tests and reinforcement learning."
+      "zh-CN": "支持 C 与 Python 接口（mujoco.mj_step）及交互查看器的多关节接触动力学物理仿真引擎，用于机器人建模、控制策略测试与强化学习轨迹生成。",
+      "en": "General-purpose C and Python physics engine (mujoco.mj_step) and interactive viewer simulating articulated multi-joint dynamics and contact for robotics, control, and RL."
     },
     "editorial": {
       "status": "reviewed",
@@ -130,7 +130,39 @@ Run `pip install mujoco` and start Python in the repository root. Run `import mu
         "title": "Humanoid model",
         "url": "https://github.com/google-deepmind/mujoco/blob/17aaf9377f7ccaf6ccda1d9dbabe5712335be290/model/humanoid/humanoid.xml"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "robotics-simulation-control",
+      "interfaces": [
+        "python-sdk",
+        "c-cpp-sdk",
+        "desktop-app"
+      ],
+      "capabilities": [
+        "articulated-rigid-body-dynamics",
+        "contact-physics-simulation",
+        "mjcf-robot-model-loading",
+        "control-policy-trajectory-rollout"
+      ],
+      "inputs": [
+        "3d-mesh-scene",
+        "sensor-telemetry",
+        "source-code"
+      ],
+      "outputs": [
+        "sensor-telemetry"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": "import mujoco",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "google-deepmind/mujoco",

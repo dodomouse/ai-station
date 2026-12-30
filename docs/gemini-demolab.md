@@ -126,8 +126,8 @@ Reviewed against public articles and official GitHub documentation; upstream sof
     "repo_node_id": "R_kgDOVQvlIg",
     "category": "development",
     "summary": {
-      "zh-CN": "Gemini 团队开源的 AI 编码智能体 Skill 库，提供深度研究、前端设计与 2.5D 视差网站构建等可复用工作流。",
-      "en": "A library of reusable skills from the Gemini team that gives coding agents workflows for deep research, frontend design, and 2.5D parallax website building."
+      "zh-CN": "Gemini 团队开源的编码智能体技能库，包含多子代理深度研究、前端界面设计以及带 Playwright 对比度校验的 4K 2.5D 视差网站构建流程。",
+      "en": "Gemini team skill pack for coding agents offering cited multi-agent deep research, frontend web app design, and 4K 2.5D parallax site generation with Playwright QA."
     },
     "editorial": {
       "status": "reviewed",
@@ -167,7 +167,40 @@ Reviewed against public articles and official GitHub documentation; upstream sof
         "title": "Discovery article",
         "url": "https://mp.weixin.qq.com/s?__biz=MzIyOTY1ODAzNQ==&mid=2247489975&idx=1&sn=981cd6a8758dcc52ea28f525e174fede&chksm=e8be056bdfc98c7dde23ae4d5a00bf6bb9a0efebc9d2a1e57dbd20680e34996f97732016f0b5"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "agent-skills-prompts",
+      "interfaces": [
+        "agent-skill",
+        "ide-plugin"
+      ],
+      "capabilities": [
+        "multi-agent-deep-research",
+        "frontend-web-app-design",
+        "2-5d-parallax-website-generation",
+        "rgba-layer-asset-pipeline",
+        "playwright-contrast-qa"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "url-webpage",
+        "image"
+      ],
+      "outputs": [
+        "markdown",
+        "html-css",
+        "source-code",
+        "image"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": "npx skills add google-gemini/demolab --skill nano-banana-parallax",
+      "constraints": [
+        "requires-api-key",
+        "requires-browser-runtime"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "google-gemini/demolab",

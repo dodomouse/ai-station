@@ -90,8 +90,8 @@ This review covers documentation and implementation evidence. The upstream proje
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkyMTQ4NDc4MQ==",
     "category": "operations",
     "summary": {
-      "zh-CN": "集中管理服务器、数据库和其他基础设施的特权访问与审计。",
-      "en": "A platform for managing and auditing privileged access to servers, databases and infrastructure."
+      "zh-CN": "开源堡垒机与特权访问管理（PAM）平台，统一管控 SSH、RDP、Kubernetes 与数据库的身份认证、细粒度权限、会话录像与安全审计。",
+      "en": "Self-hosted Linux privileged access management and bastion platform unifying RBAC permissions, session recording, and auditing across SSH, RDP, Kubernetes, and databases."
     },
     "editorial": {
       "status": "reviewed",
@@ -176,6 +176,40 @@ This review covers documentation and implementation evidence. The upstream proje
       "content_review_url": "https://www.woshipm.com/share/6471994.html",
       "content_review_kind": "author-attributed public article",
       "wechat_direct_body_read": false
+    },
+    "ai_profile": {
+      "subdomain": "devops-containers-infra",
+      "interfaces": [
+        "web-ui",
+        "docker-service",
+        "http-api"
+      ],
+      "capabilities": [
+        "privileged-access-management",
+        "ssh-rdp-k8s-db-bastion",
+        "rbac-identity-authorization",
+        "session-recording-and-auditing"
+      ],
+      "inputs": [
+        "text",
+        "sql-tabular-data",
+        "json-yaml"
+      ],
+      "outputs": [
+        "json-yaml",
+        "system-metrics",
+        "text"
+      ],
+      "platforms": [
+        "linux",
+        "docker"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "linux-only",
+        "local-offline-capable",
+        "source-available-components"
+      ]
     }
   },
   "snapshot": {

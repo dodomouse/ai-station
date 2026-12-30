@@ -101,8 +101,6 @@ GitHub：[alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design)
 - README 会更新。采用工具前复核平台、接口、额度、收费和许可。
 - 问法匹配属于用途归纳，不证明用户已使用项目，也不证明项目效果。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/004_alchaincyf-huashu-design.md`。
-
 ## English
 
 An agent skill for producing HTML designs, app prototypes, presentations, animations and explanatory graphics.
@@ -172,8 +170,8 @@ Demo stickers have separate terms; the main MIT license does not cover them.
       ]
     },
     "summary": {
-      "zh-CN": "面向智能体的 HTML 原生设计技能。可制作网页、App 原型、可编辑 PPTX、动画和信息图。",
-      "en": "An agent skill for producing HTML designs, app prototypes, presentations, animations and explanatory graphics."
+      "zh-CN": "面向编码智能体的 HTML 原生设计技能，支持多方向视觉探索、交互式网页与 App 原型、导出可编辑 PPTX 的幻灯片、信息图及 MP4/GIF 动效。",
+      "en": "HTML-native design skill for coding agents producing interactive web/app prototypes, slide decks with editable PPTX export, infographics, and MP4/GIF motion graphics."
     },
     "use_cases": {
       "zh-CN": [
@@ -260,6 +258,39 @@ Demo stickers have separate terms; the main MIT license does not cover them.
         "zh-CN": "当前 README 说明演示贴纸采用单独许可，主代码的 MIT 许可不覆盖这些素材。",
         "en": "Demo stickers have separate terms; the main MIT license does not cover them."
       }
+    },
+    "ai_profile": {
+      "subdomain": "ui-frontend-design",
+      "interfaces": [
+        "agent-skill"
+      ],
+      "capabilities": [
+        "interactive-html-app-prototyping",
+        "html-slides-to-editable-pptx",
+        "infographic-and-social-card-design",
+        "timeline-motion-mp4-gif-export",
+        "multi-direction-brand-design-audit"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "html-css",
+        "office-doc-ppt-xlsx",
+        "video",
+        "pdf-document"
+      ],
+      "platforms": [
+        "cross-platform",
+        "browser"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-browser-runtime",
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

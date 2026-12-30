@@ -120,8 +120,8 @@ Reviewed against public articles and official GitHub documentation; upstream sof
     "repo_node_id": "R_kgDOVwVmZA",
     "category": "development",
     "summary": {
-      "zh-CN": "让编程智能体分块把老项目改写为 Rust，并用录制回放比对与门禁证明行为未变。",
-      "en": "Lets coding agents port legacy apps to Rust piece by piece, proving behavior is unchanged with recorded replay and gates."
+      "zh-CN": "提供 CLI、MCP 服务与智能体技能的渐进式 Rust 迁移工具，结合 FFI 桥接、原版录制回放比对与门禁验证行为一致性。",
+      "en": "CLI, MCP server, and agent plugin that ports legacy applications to Rust incrementally via FFI bridges, proving behavioral equivalence with recorded replay diffs and gates."
     },
     "editorial": {
       "status": "reviewed",
@@ -161,7 +161,39 @@ Reviewed against public articles and official GitHub documentation; upstream sof
         "title": "Discovery article",
         "url": "https://mp.weixin.qq.com/s?__biz=MzIyOTY1ODAzNQ==&mid=2247489445&idx=1&sn=f25d5b6fd88a3fce202892be0536d2cb&chksm=e8be0b79dfc9826f20e5201797bd7c38fcccbe91d319cf64385a7a886fe2c1075a43e62cb5b5"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "coding-agents-ide",
+      "interfaces": [
+        "cli",
+        "mcp-server",
+        "agent-skill"
+      ],
+      "capabilities": [
+        "incremental-rust-migration",
+        "record-replay-behavior-verification",
+        "ffi-bridge-scaffolding",
+        "hotspot-profiling-porting"
+      ],
+      "inputs": [
+        "source-code"
+      ],
+      "outputs": [
+        "source-code",
+        "firmware-binary",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": "rust-anything setup",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "erkamyaman/rust-anything",

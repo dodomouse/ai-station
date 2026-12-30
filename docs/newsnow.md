@@ -119,8 +119,8 @@ This review inspected pinned documentation, endpoint code, dependencies and lice
     "repo_node_id": "R_kgDOM13h9A",
     "category": "productivity",
     "summary": {
-      "zh-CN": "聚合多站热点与实时新闻，支持 GitHub 登录同步，并通过官方 MCP 为 AI 客户端提供新闻标题和原文链接。",
-      "en": "Aggregates trending and recent news, supports GitHub sign-in and synchronization, and supplies news titles and original links to AI clients through its official MCP adapter."
+      "zh-CN": "可自托管的多站点实时热点新闻聚合 Web 应用，配套官方 stdio MCP 服务向 AI 客户端提供科技、财经与综合新闻标题和原文链接。",
+      "en": "Self-hostable real-time news aggregator web app and stdio MCP server (newsnow-mcp-server) supplying trending headlines and source links across tech and finance feeds."
     },
     "editorial": {
       "status": "reviewed",
@@ -249,6 +249,39 @@ This review inspected pinned documentation, endpoint code, dependencies and lice
       "submitted_date": "2026-11-18",
       "source_url": "https://github.com/newsnext/newsnow",
       "repository_url": "https://github.com/newsnext/newsnow"
+    },
+    "ai_profile": {
+      "subdomain": "data-crawling-ingestion",
+      "interfaces": [
+        "web-ui",
+        "mcp-server",
+        "docker-service",
+        "http-api"
+      ],
+      "capabilities": [
+        "multi-source-trending-news-aggregation",
+        "mcp-headline-feed-retrieval",
+        "cached-rss-source-polling",
+        "github-oauth-preference-sync"
+      ],
+      "inputs": [
+        "url-webpage",
+        "json-yaml"
+      ],
+      "outputs": [
+        "json-yaml",
+        "text",
+        "url-webpage"
+      ],
+      "platforms": [
+        "cross-platform",
+        "docker",
+        "browser"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "online-service-dependent"
+      ]
     }
   },
   "snapshot": {

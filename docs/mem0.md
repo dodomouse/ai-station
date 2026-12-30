@@ -116,8 +116,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOJxtHSw",
     "category": "ai",
     "summary": {
-      "zh-CN": "为智能体和应用提取、保存并检索用户、会话和任务记忆。",
-      "en": "Extracts, stores and retrieves user, session and task memories for agents and applications."
+      "zh-CN": "提供 Python/JS SDK 与自托管服务的智能体记忆层，支持在多轮大模型任务间提取、存储并检索用户偏好、会话事实与智能体记忆。",
+      "en": "Python/JavaScript SDK and self-hostable memory service that extracts, stores, and retrieves user, session, and agent-level memories across multi-turn LLM workflows."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,7 +165,40 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "模型说明 / model guide",
         "url": "https://docs.mem0.ai/components/llms/overview"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "agent-memory-context",
+      "interfaces": [
+        "python-sdk",
+        "js-ts-sdk",
+        "http-api"
+      ],
+      "capabilities": [
+        "cross-session-agent-memory",
+        "user-preference-extraction",
+        "contextual-memory-retrieval",
+        "self-hosted-memory-api"
+      ],
+      "inputs": [
+        "text",
+        "json-yaml"
+      ],
+      "outputs": [
+        "text",
+        "json-yaml",
+        "vector-embedding"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "mem0ai/mem0",

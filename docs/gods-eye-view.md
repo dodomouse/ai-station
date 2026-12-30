@@ -90,8 +90,8 @@ This review covers documentation and implementation evidence. The upstream proje
     "repo_node_id": "R_kgDOTCSrMw",
     "category": "media",
     "summary": {
-      "zh-CN": "在交互式三维地球上叠加公开交通、地理与环境数据。",
-      "en": "An interactive 3D globe combining public transport, geographic and environmental data."
+      "zh-CN": "支持 Node.js 与 Docker 部署的交互式三维地球 Web 应用，叠加卫星、航班、船舶、地理与环境公开图层，支持地图导入与街景联动。",
+      "en": "Self-hosted Node.js and Docker 3D globe web app overlaying satellite, flight, vessel, geographic, and environmental data layers with street-view and map imports."
     },
     "editorial": {
       "status": "reviewed",
@@ -176,6 +176,37 @@ This review covers documentation and implementation evidence. The upstream proje
       "content_review_url": "https://www.woshipm.com/share/6473850.html",
       "content_review_kind": "author-attributed public article",
       "wechat_direct_body_read": false
+    },
+    "ai_profile": {
+      "subdomain": "3d-graphics-spatial",
+      "interfaces": [
+        "web-ui",
+        "docker-service"
+      ],
+      "capabilities": [
+        "interactive-3d-globe-visualization",
+        "satellite-flight-vessel-overlays",
+        "street-level-imagery-navigation",
+        "geospatial-map-layer-import"
+      ],
+      "inputs": [
+        "json-yaml",
+        "audio"
+      ],
+      "outputs": [
+        "3d-mesh-scene",
+        "desktop-screen"
+      ],
+      "platforms": [
+        "browser",
+        "docker",
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "non-commercial-license",
+        "online-service-dependent"
+      ]
     }
   },
   "snapshot": {

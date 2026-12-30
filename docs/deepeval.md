@@ -116,8 +116,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOKFeYBA",
     "category": "development",
     "summary": {
-      "zh-CN": "评测大语言模型应用、智能体轨迹和单步工具行为。",
-      "en": "Evaluates LLM applications, agent trajectories and individual steps using automated metrics."
+      "zh-CN": "面向大语言模型应用的 Python 评测框架与 CLI，用自动化与模型评分指标测试 RAG 检索质量、完整智能体轨迹、工具调用与子智能体交接，并可接入 CI/CD。",
+      "en": "Python LLM evaluation framework and CLI for unit-testing RAG pipelines, LLM outputs, full agent trajectories, tool calls, and subagent handoffs locally or inside CI/CD."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,7 +165,39 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "指标说明 / metrics guide",
         "url": "https://deepeval.com/docs/metrics-introduction#using-a-custom-llm"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "rag-evaluation-safety",
+      "interfaces": [
+        "python-sdk",
+        "cli"
+      ],
+      "capabilities": [
+        "llm-and-rag-metric-evaluation",
+        "agent-trajectory-and-tool-call-grading",
+        "subagent-handoff-verification",
+        "ci-cd-llm-regression-testing"
+      ],
+      "inputs": [
+        "text",
+        "json-yaml",
+        "source-code"
+      ],
+      "outputs": [
+        "json-yaml",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "confident-ai/deepeval",

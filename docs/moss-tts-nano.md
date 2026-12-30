@@ -114,8 +114,8 @@ moss-tts-nano generate --backend onnx --voice Junhao \
     "repo_node_id": "R_kgDOR_Oz7Q",
     "category": "media",
     "summary": {
-      "zh-CN": "MOSS-TTS-Nano 是支持中文等 20 种语言的轻量语音合成模型，可用 ONNX 在 CPU 上生成旁白。",
-      "en": "MOSS-TTS-Nano synthesizes speech in 20 languages including Chinese and runs locally on CPU via ONNX."
+      "zh-CN": "支持中文等 20 种语言的轻量级本地语音合成 CLI 与服务，可通过 ONNX 在 CPU 上免费合成多镜头 WAV 旁白与授权音色克隆。",
+      "en": "Lightweight 20-language text-to-speech CLI and local server (moss-tts-nano) running on CPU via ONNX for Chinese/multilingual WAV voiceovers and authorized voice cloning."
     },
     "editorial": {
       "status": "reviewed",
@@ -159,7 +159,38 @@ moss-tts-nano generate --backend onnx --voice Junhao \
         "title": "Python package",
         "url": "https://github.com/OpenMOSS/MOSS-TTS-Nano/blob/dc75ef90620157bc73cd2950614c79b4eba3ee01/pyproject.toml"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "tts-speech-voice",
+      "interfaces": [
+        "cli",
+        "http-api",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "cpu-onnx-multilingual-tts",
+        "20-language-speech-synthesis",
+        "preset-and-cloned-voice-narration",
+        "local-wav-batch-generation"
+      ],
+      "inputs": [
+        "text",
+        "audio"
+      ],
+      "outputs": [
+        "audio"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": "moss-tts-nano generate --backend onnx",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "OpenMOSS/MOSS-TTS-Nano",

@@ -89,8 +89,8 @@ This review covers documentation and implementation evidence. The upstream proje
     "repo_node_id": "MDEwOlJlcG9zaXRvcnk4ODU5NDc0",
     "category": "development",
     "summary": {
-      "zh-CN": "把 Android DEX、APK 和 Java 字节码转换为便于阅读的 Java 源码。",
-      "en": "A decompiler that turns Android DEX, APK and Java bytecode into readable Java source."
+      "zh-CN": "跨平台 Android APK、DEX 与 Java 字节码反编译器，提供 CLI 与桌面界面，支持资源解码、代码搜索跳转、反混淆、smali 调试及插件扩展。",
+      "en": "Cross-platform CLI and GUI decompiler converting Android APK, DEX, and Java bytecode into readable Java source with resource decoding, deobfuscation, and smali debugging."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,6 +165,37 @@ This review covers documentation and implementation evidence. The upstream proje
       "content_review_url": "https://www.woshipm.com/ai/6480438.html",
       "content_review_kind": "author-attributed public article",
       "wechat_direct_body_read": false
+    },
+    "ai_profile": {
+      "subdomain": "code-review-testing-security",
+      "interfaces": [
+        "cli",
+        "desktop-app"
+      ],
+      "capabilities": [
+        "apk-dex-to-java-decompilation",
+        "android-resource-decoding",
+        "bytecode-deobfuscation",
+        "smali-level-debugging",
+        "extensible-decompiler-plugins"
+      ],
+      "inputs": [
+        "firmware-binary"
+      ],
+      "outputs": [
+        "source-code",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

@@ -162,6 +162,36 @@ This review checked official documentation, license text and maintenance changes
       "submitted_date": "2026-11-17",
       "source_url": "https://github.com/microsoft/TokenEconomizer",
       "repository_url": "https://github.com/microsoft/TokenEconomizer"
+    },
+    "ai_profile": {
+      "subdomain": "agent-memory-context",
+      "interfaces": [
+        "cli",
+        "agent-skill"
+      ],
+      "capabilities": [
+        "unused-tool-context-pruning",
+        "failure-loop-detection",
+        "repo-experience-microskills",
+        "session-token-cost-accounting"
+      ],
+      "inputs": [
+        "text",
+        "json-yaml",
+        "source-code"
+      ],
+      "outputs": [
+        "text",
+        "json-yaml",
+        "markdown"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key"
+      ]
     }
   },
   "snapshot": {

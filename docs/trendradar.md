@@ -81,8 +81,8 @@ The repository had 63,753 stars on 2026-11-20. A 2026-10-29 commit preserves the
     "repo_node_id": "R_kgDOOhDnFA",
     "category": "productivity",
     "summary": {
-      "zh-CN": "聚合国内新闻热榜与国内外 RSS 订阅，跟踪话题排名变化，支持 AI 检索、翻译和简报推送。",
-      "en": "Tracks Chinese news rankings and RSS feeds from China and abroad, with AI-assisted search, translation and briefing delivery."
+      "zh-CN": "带 MCP 服务的 Python/Docker 新闻热榜与国内外 RSS 聚合器，跟踪话题排名趋势并支持 AI 检索、翻译与飞书/Telegram 简报推送。",
+      "en": "Python/Docker news ranking and RSS aggregator with an MCP server, tracking topic rank trends with AI filtering, translation, and Feishu/Telegram/email briefings."
     },
     "ai_task_relevance": {
       "supports_ai_tasks": true,
@@ -106,12 +106,67 @@ The repository had 63,753 stars on 2026-11-20. A 2026-10-29 commit preserves the
       }
     ],
     "sources": [
-      {"url": "https://api.github.com/repos/sansan0/TrendRadar", "accessed_at": "2026-11-20T14:19:16Z"},
-      {"url": "https://github.com/sansan0/TrendRadar/blob/86584f5544c66d4e22132f9b87c44a7ea3a32fea/README.md", "accessed_at": "2026-11-20T14:20:07Z"},
-      {"url": "https://github.com/sansan0/TrendRadar/blob/86584f5544c66d4e22132f9b87c44a7ea3a32fea/config/config.yaml", "accessed_at": "2026-11-20T14:20:07Z"},
-      {"url": "https://github.com/sansan0/TrendRadar/blob/86584f5544c66d4e22132f9b87c44a7ea3a32fea/README-MCP-FAQ.md", "accessed_at": "2026-11-20T14:20:07Z"},
-      {"url": "https://github.com/sansan0/TrendRadar/blob/86584f5544c66d4e22132f9b87c44a7ea3a32fea/pyproject.toml", "accessed_at": "2026-11-20T14:20:07Z"}
-    ]
+      {
+        "url": "https://api.github.com/repos/sansan0/TrendRadar",
+        "accessed_at": "2026-11-20T14:19:16Z"
+      },
+      {
+        "url": "https://github.com/sansan0/TrendRadar/blob/86584f5544c66d4e22132f9b87c44a7ea3a32fea/README.md",
+        "accessed_at": "2026-11-20T14:20:07Z"
+      },
+      {
+        "url": "https://github.com/sansan0/TrendRadar/blob/86584f5544c66d4e22132f9b87c44a7ea3a32fea/config/config.yaml",
+        "accessed_at": "2026-11-20T14:20:07Z"
+      },
+      {
+        "url": "https://github.com/sansan0/TrendRadar/blob/86584f5544c66d4e22132f9b87c44a7ea3a32fea/README-MCP-FAQ.md",
+        "accessed_at": "2026-11-20T14:20:07Z"
+      },
+      {
+        "url": "https://github.com/sansan0/TrendRadar/blob/86584f5544c66d4e22132f9b87c44a7ea3a32fea/pyproject.toml",
+        "accessed_at": "2026-11-20T14:20:07Z"
+      }
+    ],
+    "editorial": {
+      "status": "reviewed",
+      "reviewed_at": {
+        "zh-CN": "2026-11-20T14:20:07Z",
+        "en": "2026-11-20T14:20:07Z"
+      },
+      "verification_level": "docs"
+    },
+    "ai_profile": {
+      "subdomain": "data-crawling-ingestion",
+      "interfaces": [
+        "cli",
+        "mcp-server",
+        "docker-service"
+      ],
+      "capabilities": [
+        "hot-ranking-rss-aggregation",
+        "topic-trend-rank-tracking",
+        "mcp-news-archive-search",
+        "multilingual-ai-briefing-push"
+      ],
+      "inputs": [
+        "url-webpage",
+        "json-yaml",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "markdown",
+        "json-yaml",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform",
+        "docker"
+      ],
+      "callable_entrypoint": "uv run python -m trendradar",
+      "constraints": [
+        "online-service-dependent"
+      ]
+    }
   },
   "snapshot": {
     "schema_version": 1,

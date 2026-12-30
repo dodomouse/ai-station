@@ -106,8 +106,8 @@ Public articles published or authorized by the author were also checked for attr
       ]
     },
     "summary": {
-      "zh-CN": "集中保存和分发机密、证书与密钥，并管理访问、租约和撤销。",
-      "en": "Centrally stores and distributes secrets, certificates and keys with access, lease and revocation management."
+      "zh-CN": "开源机密与密钥管理服务端、HTTP API 与 CLI，提供加密存储、动态凭据签发、PKI 证书管理、加解密接口以及租约续期与撤销。",
+      "en": "Open-source secrets and key management server, HTTP API, and CLI providing encrypted secret storage, dynamic credentials, PKI certificates, leases, and revocation."
     },
     "use_cases": {
       "zh-CN": [
@@ -199,6 +199,38 @@ Public articles published or authorized by the author were also checked for attr
         "en": "Implements secret lifecycle and backend functionality with ongoing security-fix releases."
       },
       "low_star": false
+    },
+    "ai_profile": {
+      "subdomain": "devops-containers-infra",
+      "interfaces": [
+        "cli",
+        "http-api"
+      ],
+      "capabilities": [
+        "centralized-secret-storage",
+        "dynamic-credential-issuance",
+        "encryption-and-pki-management",
+        "lease-renewal-and-revocation"
+      ],
+      "inputs": [
+        "json-yaml",
+        "text"
+      ],
+      "outputs": [
+        "json-yaml",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows",
+        "docker"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

@@ -13,7 +13,7 @@ GitHub：[opencv/opencv](https://github.com/opencv/opencv)
 
 ## 中文
 
-机器人视觉程序可用 `cv2.calibrateCamera` 估计相机矩阵和畸变系数，再用 `cv2.undistort` 校正送入视觉模型的图像。
+计算机视觉与图像处理流水线可用 C++/Python（`cv2`）接口处理图像与视频，例如调用 `cv2.calibrateCamera` 估计相机内参矩阵和畸变系数，再用 `cv2.undistort` 校正送入视觉模型的图像。
 
 ### 主要功能
 
@@ -25,7 +25,7 @@ GitHub：[opencv/opencv](https://github.com/opencv/opencv)
 
 ### 使用限制
 
-棋盘格尺寸按内角点数填写。换用机器人相机时，应以该相机在工作分辨率下拍摄的多角度照片重新标定。
+棋盘格尺寸按内角点数填写。换用不同相机时，应以该相机在工作分辨率下拍摄的多角度照片重新标定。
 
 ### 开始使用
 
@@ -39,7 +39,7 @@ GitHub：[opencv/opencv](https://github.com/opencv/opencv)
 
 ## English
 
-Robot vision pipelines can estimate the camera matrix and distortion coefficients with `cv2.calibrateCamera`, then correct frames with `cv2.undistort` before model inference.
+Computer-vision pipelines can process images and video with OpenCV's C++ and Python (`cv2`) APIs, such as estimating camera intrinsics and distortion coefficients via `cv2.calibrateCamera` and rectifying frames with `cv2.undistort` before model inference.
 
 ### Features
 
@@ -51,7 +51,7 @@ Use Python, NumPy and OpenCV bindings with `cv2.aruco`, plus the repository’s 
 
 ### Limitations
 
-Specify the chessboard size in inner corners. For a robot camera, recalibrate with images taken from multiple angles at its operating resolution.
+Specify the chessboard size in inner corners. For a different camera, recalibrate with images taken from multiple angles at its operating resolution.
 
 ### Getting started
 
@@ -85,8 +85,8 @@ From `samples/python`, run `python calibrate.py` on the bundled chessboard image
     "repo_node_id": "MDEwOlJlcG9zaXRvcnk1MTA4MDUx",
     "category": "data",
     "summary": {
-      "zh-CN": "处理机器人相机图像，从标定板照片估计相机内参并校正镜头畸变。",
-      "en": "Processes robot camera images, estimates intrinsics from calibration targets and corrects lens distortion."
+      "zh-CN": "通用 C++ 与 Python（cv2）计算机视觉基础库，支持图像与视频帧处理、棋盘格/ChArUco 相机内参标定、镜头畸变校正及视觉模型前处理。",
+      "en": "General-purpose C++ and Python (cv2) computer-vision library for image/video processing, camera calibration, lens undistortion, marker detection, and DNN preprocessing."
     },
     "editorial": {
       "status": "reviewed",
@@ -126,7 +126,43 @@ From `samples/python`, run `python calibrate.py` on the bundled chessboard image
         "title": "Camera calibration example",
         "url": "https://github.com/opencv/opencv/blob/f7b7576188f56055e9f9fcf06c5a0b26eb8456ec/samples/python/calibrate.py"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "image-generation-vision",
+      "interfaces": [
+        "c-cpp-sdk",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "image-and-video-frame-processing",
+        "camera-intrinsics-calibration",
+        "lens-distortion-rectification",
+        "fiducial-charuco-detection",
+        "vision-preprocessing-pipelines"
+      ],
+      "inputs": [
+        "image",
+        "video"
+      ],
+      "outputs": [
+        "image",
+        "video",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows",
+        "android",
+        "ios",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": "cv2.calibrateCamera",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "opencv/opencv",

@@ -133,8 +133,8 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
     "repo_node_id": "R_kgDOPEtKuQ",
     "category": "ai",
     "summary": {
-      "zh-CN": "面向金融 K 线序列的开源基础模型，用于 OHLCV 时序预测，并提供微调与回测流程。",
-      "en": "Open-source foundation model for financial candlestick sequences, used for OHLCV forecasting with finetuning and backtesting pipelines."
+      "zh-CN": "面向金融 K 线序列的开源基础模型与 KronosPredictor Python 接口，支持 OHLCV 概率时序预测及 Qlib 微调与回测流程。",
+      "en": "Financial candlestick foundation model and Python KronosPredictor SDK for probabilistic single- or batch-asset OHLCV forecasting with Qlib fine-tuning and backtesting."
     },
     "editorial": {
       "status": "reviewed",
@@ -174,7 +174,36 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
         "title": "GitHub Trending daily",
         "url": "https://github.com/trending?since=daily"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "finance-quant-research",
+      "interfaces": [
+        "python-sdk"
+      ],
+      "capabilities": [
+        "candlestick-ohlcv-forecasting",
+        "hierarchical-kline-tokenization",
+        "probabilistic-trajectory-sampling",
+        "multi-asset-batch-gpu-inference",
+        "qlib-finetuning-and-backtesting"
+      ],
+      "inputs": [
+        "sql-tabular-data",
+        "model-weights"
+      ],
+      "outputs": [
+        "sql-tabular-data",
+        "model-weights"
+      ],
+      "platforms": [
+        "cross-platform",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": "KronosPredictor",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "shiyu-coder/Kronos",

@@ -73,8 +73,8 @@ The project appears in the account's [author-published article dated 2026-11-16]
     "repo_node_id": "R_kgDOVpPffg",
     "category": "ai",
     "summary": {
-      "zh-CN": "面向人形机器人的动作跟踪研究实现。使用可微世界模型训练全身动作控制策略。",
-      "en": "A humanoid motion-tracking research implementation that trains whole-body control with a differentiable world model."
+      "zh-CN": "面向宇树 G1 人形机器人的 Python 动作跟踪研究代码库，使用可微世界模型训练与回放全身运动控制策略。",
+      "en": "Python humanoid robotics research codebase training and replaying Unitree G1 whole-body motion-tracking control policies with a differentiable world model."
     },
     "editorial": {
       "status": "reviewed",
@@ -140,6 +140,36 @@ The project appears in the account's [author-published article dated 2026-11-16]
       "article_url": "https://www.woshipm.com/ai/6494405.html",
       "published_date": "2026-11-16",
       "body_verification": "author_published_article"
+    },
+    "ai_profile": {
+      "subdomain": "robotics-simulation-control",
+      "interfaces": [
+        "python-sdk",
+        "cli"
+      ],
+      "capabilities": [
+        "humanoid-whole-body-control",
+        "differentiable-world-model-training",
+        "motion-tracking-policy-playback",
+        "unitree-g1-locomotion-tasks"
+      ],
+      "inputs": [
+        "sensor-telemetry",
+        "model-weights"
+      ],
+      "outputs": [
+        "model-weights",
+        "sensor-telemetry"
+      ],
+      "platforms": [
+        "linux",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-gpu",
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

@@ -100,8 +100,6 @@ GitHub：[tt-a1i/archify](https://github.com/tt-a1i/archify)
 - README 会更新。采用工具前复核平台、接口、额度、收费和许可。
 - 问法匹配属于用途归纳，不证明用户已使用项目，也不证明项目效果。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/025_tt-a1i-archify.md`。
-
 ## English
 
 Turns ideas, plans and repository material into interactive HTML diagrams and explanatory pages with source references.
@@ -171,8 +169,8 @@ GitHub metadata was fetched at 2026-11-15T10:48:17.071Z. [Shared metadata](#revi
       ]
     },
     "summary": {
-      "zh-CN": "把想法、计划或代码仓资料生成交互式 HTML 图示。可制作架构图、流程图和带来源的解释页面。",
-      "en": "Turns ideas, plans and repository material into interactive HTML diagrams and explanatory pages with source references."
+      "zh-CN": "面向编码智能体的架构可视化技能与 Node.js CLI，将代码仓、方案或问题生成带提交源码引用的交互式单文件 HTML 架构图、时序图与变更对比页。",
+      "en": "Coding-agent skill and Node.js CLI workflow turning repositories, plans, and questions into interactive standalone HTML architecture, sequence, ERD, and architecture-delta pages."
     },
     "use_cases": {
       "zh-CN": [
@@ -254,6 +252,37 @@ GitHub metadata was fetched at 2026-11-15T10:48:17.071Z. [Shared metadata](#revi
       "pending_reasons": [],
       "english_scope": "editorial_digest",
       "source_card_preserved": true
+    },
+    "ai_profile": {
+      "subdomain": "diagrams-visualization",
+      "interfaces": [
+        "agent-skill",
+        "cli"
+      ],
+      "capabilities": [
+        "interactive-html-architecture-diagrams",
+        "commit-linked-codebase-explainers",
+        "before-after-architecture-delta-diff",
+        "multi-diagram-flow-sequence-erd-layout"
+      ],
+      "inputs": [
+        "source-code",
+        "git-diff",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "html-css",
+        "svg-diagram",
+        "pdf-document"
+      ],
+      "platforms": [
+        "cross-platform",
+        "browser"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

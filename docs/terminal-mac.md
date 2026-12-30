@@ -131,6 +131,35 @@ Discovery uses a third-party WeChat article index; the original article body was
         "https://github.com/govijr/terminal-mac/commit/66458219780a710b683af7fdd6e59be872a29939",
         "https://github.com/govijr/terminal-mac/blob/74c548f27910ba2d228637780740e5fd3f9e0450/LICENSE"
       ]
+    },
+    "ai_profile": {
+      "subdomain": "desktop-mobile-automation",
+      "interfaces": [
+        "cli"
+      ],
+      "capabilities": [
+        "isolated-macos-vm-sandbox",
+        "terminal-inline-display-streaming",
+        "computer-use-input-injection"
+      ],
+      "inputs": [
+        "desktop-screen",
+        "text"
+      ],
+      "outputs": [
+        "desktop-screen",
+        "image"
+      ],
+      "platforms": [
+        "macos",
+        "apple-silicon"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "macos-only",
+        "apple-silicon-only",
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

@@ -112,8 +112,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOJJioGw",
     "category": "development",
     "summary": {
-      "zh-CN": "用 Python 编写对话式 AI 应用，并在浏览器中展示消息与工具执行步骤。",
-      "en": "Build conversational AI applications in Python, with browser views for messages and tool execution steps."
+      "zh-CN": "用于构建对话式 AI 网页界面的 Python 框架与 CLI（chainlit run），支持消息回调、热重载与工具执行步骤可视化（上游仓库已归档）。",
+      "en": "Python framework and CLI (`chainlit run`) for building conversational AI web UIs with message callbacks, hot reload, and step-by-step tool execution views (archived upstream)."
     },
     "editorial": {
       "status": "reviewed",
@@ -153,7 +153,36 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "GitHub 仓库元数据 / Repository metadata",
         "url": "https://api.github.com/repos/Chainlit/chainlit"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "ai-chat-workspaces",
+      "interfaces": [
+        "python-sdk",
+        "cli",
+        "web-ui"
+      ],
+      "capabilities": [
+        "python-conversational-chat-ui",
+        "step-decorator-tool-trace-visualization",
+        "hot-reload-agent-prototyping"
+      ],
+      "inputs": [
+        "source-code",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "html-css",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform",
+        "browser"
+      ],
+      "callable_entrypoint": "chainlit run demo.py -w",
+      "constraints": [
+        "archived-upstream"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "Chainlit/chainlit",

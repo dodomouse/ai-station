@@ -112,8 +112,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDONtOTwg",
     "category": "media",
     "summary": {
-      "zh-CN": "通过形状生成和纹理合成两个阶段，把图像转换为带纹理的 3D 资产。",
-      "en": "Convert images into textured 3D assets through separate shape-generation and texture-synthesis stages."
+      "zh-CN": "两阶段图像转带纹理 3D 资产系统（DiT 形状生成与 Paint 纹理合成），提供 Python 接口、Gradio、API 服务与 Blender 插件。",
+      "en": "Two-stage image-to-3D asset pipeline (Hunyuan3D-DiT shape generation and Hunyuan3D-Paint texturing) offering Python APIs, Gradio UI, HTTP server, and a Blender add-on."
     },
     "editorial": {
       "status": "reviewed",
@@ -153,7 +153,38 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "GitHub 仓库元数据 / Repository metadata",
         "url": "https://api.github.com/repos/Tencent-Hunyuan/Hunyuan3D-2"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "3d-graphics-spatial",
+      "interfaces": [
+        "python-sdk",
+        "web-ui",
+        "http-api",
+        "blender-addon"
+      ],
+      "capabilities": [
+        "image-to-3d-mesh-generation",
+        "3d-mesh-texture-synthesis",
+        "glb-obj-asset-export",
+        "blender-addon-3d-integration"
+      ],
+      "inputs": [
+        "image",
+        "3d-mesh-scene"
+      ],
+      "outputs": [
+        "3d-mesh-scene"
+      ],
+      "platforms": [
+        "cross-platform",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-gpu",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "Tencent-Hunyuan/Hunyuan3D-2",

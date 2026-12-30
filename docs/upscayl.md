@@ -164,6 +164,35 @@ This review checked official documentation, license text and maintenance changes
       "source_url": "https://github.com/trending/typescript?since=monthly&spoken_language_code=en",
       "selection_threshold": 1000,
       "ranking_scope": "Selected GitHub Trending language and overall charts; not a global growth ranking."
+    },
+    "ai_profile": {
+      "subdomain": "image-generation-vision",
+      "interfaces": [
+        "desktop-app"
+      ],
+      "capabilities": [
+        "local-ai-image-upscaling",
+        "batch-image-super-resolution",
+        "custom-ncnn-model-loading",
+        "vulkan-gpu-inference"
+      ],
+      "inputs": [
+        "image",
+        "model-weights"
+      ],
+      "outputs": [
+        "image"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-gpu",
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

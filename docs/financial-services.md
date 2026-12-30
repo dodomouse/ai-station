@@ -106,8 +106,8 @@ Public articles published or authorized by the author were also checked for attr
       ]
     },
     "summary": {
-      "zh-CN": "为金融研究与运营提供智能体模板、技能、数据连接器和部署脚本。",
-      "en": "Provides agent templates, skills, data connectors and deployment scripts for financial research and operations."
+      "zh-CN": "面向 Claude Cowork 与 Managed Agents 的金融研究与运营套件，包含分析估值技能、数据连接器、部署脚本及 Office 插件管理工具。",
+      "en": "Claude plugins, agent skills, data connectors, and Office add-in deployment scripts for financial research, valuation modeling, meeting prep, and reconciliation."
     },
     "use_cases": {
       "zh-CN": [
@@ -199,6 +199,40 @@ Public articles published or authorized by the author were also checked for attr
         "en": "Includes executable deployment, manifest generation and Office administration scripts alongside domain skills."
       },
       "low_star": false
+    },
+    "ai_profile": {
+      "subdomain": "finance-quant-research",
+      "interfaces": [
+        "agent-skill",
+        "ide-plugin",
+        "cli"
+      ],
+      "capabilities": [
+        "financial-research-drafting",
+        "valuation-modeling-workflows",
+        "reconciliation-operations",
+        "financial-data-connectors",
+        "office-addin-deployment"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "sql-tabular-data",
+        "office-doc-ppt-xlsx",
+        "pdf-document"
+      ],
+      "outputs": [
+        "markdown",
+        "office-doc-ppt-xlsx",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key",
+        "online-service-dependent"
+      ]
     }
   },
   "snapshot": {

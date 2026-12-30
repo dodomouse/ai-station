@@ -60,8 +60,8 @@ Discovery uses a third-party WeChat article index; the original article body was
     "repo_node_id": "R_kgDOTRrGxQ",
     "category": "ai",
     "summary": {
-      "zh-CN": "可自托管的多用户、多 Agent 助手，提供专家库、网页/CLI/消息渠道、定时任务、知识库及 MCP/ACP 接口。",
-      "en": "A self-hosted multi-user, multi-agent assistant with expert libraries, web/CLI/messaging access, scheduled tasks, knowledge bases and MCP/ACP interfaces."
+      "zh-CN": "可自托管的多用户、多智能体协作助手平台，提供专家角色库、Web/CLI/消息渠道接入、定时任务、知识图谱与 MCP/ACP 接口。",
+      "en": "Self-hosted multi-user, multi-agent assistant platform providing expert personas, Web/CLI/IM messaging access, scheduled tasks, knowledge graphs, and MCP/ACP interfaces."
     },
     "editorial": {
       "status": "reviewed",
@@ -139,6 +139,43 @@ Discovery uses a third-party WeChat article index; the original article body was
         "https://raw.githubusercontent.com/TencentCloud/Octop/main/README.md",
         "https://github.com/TencentCloud/Octop/releases/tag/v1.0.3b6",
         "https://github.com/TencentCloud/Octop/blob/bf134dbd379036ce7545c7df1a1da7e381ece9ff/LICENSE"
+      ]
+    },
+    "ai_profile": {
+      "subdomain": "ai-chat-workspaces",
+      "interfaces": [
+        "web-ui",
+        "cli",
+        "mcp-server",
+        "http-api"
+      ],
+      "capabilities": [
+        "multi-user-agent-workspace",
+        "expert-persona-orchestration",
+        "im-channel-and-scheduled-tasks",
+        "knowledge-base-graph-rag",
+        "mcp-acp-tool-integration"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "text",
+        "pdf-document"
+      ],
+      "outputs": [
+        "text",
+        "markdown",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows",
+        "docker"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key"
       ]
     }
   },

@@ -98,8 +98,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDOJ8zHyg",
     "category": "productivity",
     "summary": {
-      "zh-CN": "支持网页双语阅读、划词和字幕翻译的浏览器扩展与用户脚本，可选择传统翻译引擎、云端大模型或本地 AI。",
-      "en": "A browser extension and userscript for bilingual web reading, selection and subtitle translation, with a choice of conventional translation engines, cloud LLMs or local AI."
+      "zh-CN": "支持网页双语对照、段落上下文划词、文件图片与 YouTube 字幕翻译总结的浏览器扩展及用户脚本，可自由切换传统翻译引擎、云端大模型与本地 AI。",
+      "en": "Browser extension and userscript for bilingual web reading, selection translation, and YouTube subtitle summaries via translation APIs, cloud LLMs, or local WebGPU AI."
     },
     "editorial": {
       "status": "reviewed",
@@ -169,6 +169,39 @@ This review checked official documentation, license text and maintenance changes
       "submitted_date": "2026-11-17",
       "source_url": "https://github.com/fishjar/kiss-translator",
       "repository_url": "https://github.com/fishjar/kiss-translator"
+    },
+    "ai_profile": {
+      "subdomain": "personal-productivity-utilities",
+      "interfaces": [
+        "browser-extension"
+      ],
+      "capabilities": [
+        "bilingual-webpage-translation",
+        "contextual-selection-translation",
+        "youtube-bilingual-subtitle-summary",
+        "multi-engine-llm-local-ai-comparison",
+        "document-and-image-translation"
+      ],
+      "inputs": [
+        "url-webpage",
+        "text",
+        "subtitle-srt",
+        "image"
+      ],
+      "outputs": [
+        "text",
+        "subtitle-srt",
+        "browser-dom"
+      ],
+      "platforms": [
+        "browser",
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-browser-runtime",
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

@@ -85,8 +85,8 @@ Create src in a new workspace and run `vcs import --input https://raw.githubuser
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkzMTI4NTk0Mg==",
     "category": "development",
     "summary": {
-      "zh-CN": "通过源码清单搭建机器人开发环境，连接感知、规划和控制节点。",
-      "en": "Builds a robotics workspace from a source manifest and connects perception, planning and control nodes."
+      "zh-CN": "ROS 2 机器人中间件源码清单与分布式运行时，通过 DDS 话题、服务和动作接口连接 C++ 与 Python 的感知、规划和控制节点。",
+      "en": "ROS 2 robotics middleware source manifest and distributed runtime connecting C++ and Python perception, planning, and control nodes via DDS topics, services, and actions."
     },
     "editorial": {
       "status": "reviewed",
@@ -130,7 +130,38 @@ Create src in a new workspace and run `vcs import --input https://raw.githubuser
         "title": "Ubuntu source build",
         "url": "https://docs.ros.org/en/jazzy/Installation/Alternatives/Ubuntu-Development-Setup.html"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "robotics-simulation-control",
+      "interfaces": [
+        "ros2-node",
+        "cli",
+        "c-cpp-sdk",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "dds-pubsub-robotics-messaging",
+        "robotics-service-action-rpc",
+        "multi-repo-workspace-build",
+        "distributed-node-orchestration"
+      ],
+      "inputs": [
+        "sensor-telemetry",
+        "source-code",
+        "json-yaml"
+      ],
+      "outputs": [
+        "sensor-telemetry"
+      ],
+      "platforms": [
+        "linux",
+        "cross-platform"
+      ],
+      "callable_entrypoint": "ros2 run",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "ros2/ros2",

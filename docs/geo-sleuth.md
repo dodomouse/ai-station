@@ -59,8 +59,8 @@ Discovery uses a third-party WeChat article index; the original article body was
     "repo_node_id": "R_kgDOUf44tQ",
     "category": "ai",
     "summary": {
-      "zh-CN": "为 Agent 提供照片地理定位流程，综合地形、天际线、道路和地图检索，输出候选位置、观察方向与证据。",
-      "en": "Provides an agent workflow for locating photos from terrain, skylines, roads and map searches, returning candidate locations, viewing directions and evidence."
+      "zh-CN": "面向智能体的照片地理定位工具流，综合地形、天际线、道路特征、反向识图与行政边界检索，输出可复核的候选坐标、观察朝向与证据。",
+      "en": "Python-backed agent geolocation workflow analyzing terrain, skylines, roads, reverse-image search, and map boundaries to output candidate locations and evidence."
     },
     "editorial": {
       "status": "reviewed",
@@ -135,6 +135,36 @@ Discovery uses a third-party WeChat article index; the original article body was
         "https://raw.githubusercontent.com/Oldcircle/geo-sleuth/main/README.md",
         "https://github.com/Oldcircle/geo-sleuth/commit/8245bf551b6b2469cbcedb021a980ff40c7530c2",
         "https://github.com/Oldcircle/geo-sleuth/blob/8245bf551b6b2469cbcedb021a980ff40c7530c2/LICENSE"
+      ]
+    },
+    "ai_profile": {
+      "subdomain": "image-generation-vision",
+      "interfaces": [
+        "cli",
+        "agent-skill"
+      ],
+      "capabilities": [
+        "photo-geolocation-analysis",
+        "terrain-skyline-road-matching",
+        "reverse-image-map-search",
+        "administrative-boundary-lookup",
+        "evidence-backed-location-hypotheses"
+      ],
+      "inputs": [
+        "image"
+      ],
+      "outputs": [
+        "json-yaml",
+        "markdown",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-browser-runtime",
+        "online-service-dependent"
       ]
     }
   },

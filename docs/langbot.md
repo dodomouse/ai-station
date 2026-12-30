@@ -136,8 +136,8 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
     "repo_node_id": "R_kgDOIkq04Q",
     "category": "ai",
     "summary": {
-      "zh-CN": "把大语言模型接入多种 IM 平台的生产级智能体机器人平台，支持 RAG、工作流与 MCP。",
-      "en": "A production-grade agentic IM bot platform connecting LLMs to chat platforms, with RAG, workflows, and MCP."
+      "zh-CN": "把大模型接入飞书、企微、钉钉、微信、Slack 等平台的智能体 IM 机器人平台，内置 RAG、工作流、Web 面板、lbctl CLI 与 /mcp 接口。",
+      "en": "Agentic IM bot platform with Web UI, lbctl CLI, Docker, and /mcp endpoint connecting LLMs, RAG, and workflows to Slack, Discord, Telegram, WeChat, Feishu, and QQ."
     },
     "editorial": {
       "status": "reviewed",
@@ -177,7 +177,46 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
         "title": "GitHub Trending daily",
         "url": "https://github.com/trending?since=daily"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "ai-chat-workspaces",
+      "interfaces": [
+        "web-ui",
+        "cli",
+        "mcp-server",
+        "http-api",
+        "docker-service",
+        "agent-skill"
+      ],
+      "capabilities": [
+        "multi-platform-im-bot-gateway",
+        "rag-knowledge-base-chat",
+        "visual-event-workflow-builder",
+        "plugin-and-mcp-tool-ecosystem",
+        "agent-managed-lbctl-mcp-admin"
+      ],
+      "inputs": [
+        "text",
+        "natural-language-prompt",
+        "image",
+        "json-yaml"
+      ],
+      "outputs": [
+        "text",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "linux",
+        "macos",
+        "windows",
+        "docker"
+      ],
+      "callable_entrypoint": "lbctl",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "langbot-app/LangBot",

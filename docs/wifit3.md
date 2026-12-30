@@ -109,8 +109,8 @@ Public articles published or authorized by the author were also checked for attr
       ]
     },
     "summary": {
-      "zh-CN": "使用支持的USB无线网卡分析无线网络状态与安全配置。",
-      "en": "Uses supported USB wireless adapters to analyze wireless-network state and security configuration."
+      "zh-CN": "自带用户态 USB 无线驱动栈的跨平台命令行无线网络审计工具，支持多网卡抓包、实时信道扫描、接入点与客户端识别及数据包界面。",
+      "en": "Cross-platform CLI wireless auditing tool with a userspace USB adapter driver stack for multi-card capture, channel scanning, AP/client discovery, and packet inspection."
     },
     "use_cases": {
       "zh-CN": [
@@ -202,6 +202,36 @@ Public articles published or authorized by the author were also checked for attr
         "en": "Implements USB backends, wireless parsing and an interactive interface with a documented hardware matrix."
       },
       "low_star": false
+    },
+    "ai_profile": {
+      "subdomain": "devops-containers-infra",
+      "interfaces": [
+        "cli"
+      ],
+      "capabilities": [
+        "wifi-network-security-auditing",
+        "userspace-usb-adapter-capture",
+        "live-channel-ap-client-scanning",
+        "wireless-packet-inspection"
+      ],
+      "inputs": [
+        "sensor-telemetry",
+        "system-metrics"
+      ],
+      "outputs": [
+        "system-metrics",
+        "text"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-hardware-device",
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

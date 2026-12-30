@@ -1,4 +1,4 @@
-# AI Website Cloner Template：网站复刻与迁移模板
+# AI Website Cloner Template
 
 [English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
@@ -106,8 +106,6 @@ GitHub：[JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/a
 - 助手入口核对：[Claude Code 桥接文件](https://github.com/JCodesMore/ai-website-cloner-template/blob/ee3f5a2f31fd549b9593fa4f7cf6d2955ee593bb/.claude/commands/clone-website.md)。
 - 更新时按仓库 ID `1180745961` 去重，复核技能、环境和支持范围，同步用途索引与最后确认日期。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/057_JCodesMore-ai-website-cloner-template.md`。
-
 ## English
 
 A Next.js template and agent workflow for observing existing webpages and rebuilding their layout, assets and interactions as editable code.
@@ -154,7 +152,7 @@ GitHub metadata was fetched at 2026-11-15T10:48:23.782Z. [Shared metadata](#revi
   "metadata": {
     "schema_version": 1,
     "id": "ai-website-cloner-template",
-    "name": "AI Website Cloner Template：网站复刻与迁移模板",
+    "name": "AI Website Cloner Template",
     "repository": "JCodesMore/ai-website-cloner-template",
     "repo_node_id": "R_kgDORmDA6Q",
     "category": "development",
@@ -176,8 +174,8 @@ GitHub metadata was fetched at 2026-11-15T10:48:23.782Z. [Shared metadata](#revi
       ]
     },
     "summary": {
-      "zh-CN": "用编码助手观察目标网页，再以 Next.js 重建页面、素材和交互。通过浏览器对照差异并修正。",
-      "en": "A Next.js template and agent workflow for observing existing webpages and rebuilding their layout, assets and interactions as editable code."
+      "zh-CN": "基于 Next.js 16 与 `/clone-website` 编码智能体技能的网站复刻模板，采集目标网页结构与交互状态并通过浏览器视觉对照重建前端代码。",
+      "en": "Next.js 16/Tailwind v4 starter template and `/clone-website` coding-agent skill for inspecting live webpages, rebuilding responsive UI components, and diffing behavior."
     },
     "use_cases": {
       "zh-CN": [
@@ -259,6 +257,38 @@ GitHub metadata was fetched at 2026-11-15T10:48:23.782Z. [Shared metadata](#revi
       "pending_reasons": [],
       "english_scope": "editorial_digest",
       "source_card_preserved": true
+    },
+    "ai_profile": {
+      "subdomain": "ui-frontend-design",
+      "interfaces": [
+        "agent-skill",
+        "cli",
+        "web-ui"
+      ],
+      "capabilities": [
+        "live-webpage-layout-cloning",
+        "nextjs-tailwind-component-reconstruction",
+        "responsive-viewport-visual-diffing",
+        "interaction-and-scroll-state-capture"
+      ],
+      "inputs": [
+        "url-webpage",
+        "browser-dom",
+        "image"
+      ],
+      "outputs": [
+        "source-code",
+        "html-css",
+        "image"
+      ],
+      "platforms": [
+        "cross-platform",
+        "browser"
+      ],
+      "callable_entrypoint": "/clone-website https://example.com",
+      "constraints": [
+        "requires-browser-runtime"
+      ]
     }
   },
   "snapshot": {

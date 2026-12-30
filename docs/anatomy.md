@@ -101,8 +101,6 @@ GitHub：[wheresryan22/anatomy](https://github.com/wheresryan22/anatomy)
 - README 会更新。采用工具前复核平台、接口、额度、收费和许可。
 - 问法匹配属于用途归纳，不证明用户已使用项目，也不证明项目效果。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/027_wheresryan22-anatomy.md`。
-
 ## English
 
 Creates interactive isometric explanations of machines, instruments and mechanisms using browser-based graphics.
@@ -169,8 +167,8 @@ GitHub metadata was fetched at 2026-11-15T10:48:17.783Z. [Shared metadata](#revi
       ]
     },
     "summary": {
-      "zh-CN": "用交互式等轴测图解释机械、仪器和抽象机制。生成 SVG、HTML 或 React 组件，可叠加 WebGL 与 3D 效果。",
-      "en": "Creates interactive isometric explanations of machines, instruments and mechanisms using browser-based graphics."
+      "zh-CN": "面向编码智能体的机械隐喻原理图技能与 Node.js 工具包，生成带交互与因果读数的等轴测 SVG、WebGL 着色器层、独立 HTML 或 React 组件。",
+      "en": "Coding-agent skill and zero-API Node.js toolkit that maps technical mechanisms into interactive isometric SVG, WebGL shader, standalone HTML, or React explainer diagrams."
     },
     "use_cases": {
       "zh-CN": [
@@ -252,6 +250,37 @@ GitHub metadata was fetched at 2026-11-15T10:48:17.783Z. [Shared metadata](#revi
       "pending_reasons": [],
       "english_scope": "editorial_digest",
       "source_card_preserved": true
+    },
+    "ai_profile": {
+      "subdomain": "diagrams-visualization",
+      "interfaces": [
+        "agent-skill",
+        "cli"
+      ],
+      "capabilities": [
+        "interactive-isometric-svg-diagrams",
+        "mechanical-metaphor-explainers",
+        "webgl-shader-layer-compositing",
+        "standalone-html-and-react-export"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "source-code"
+      ],
+      "outputs": [
+        "svg-diagram",
+        "html-css",
+        "source-code"
+      ],
+      "platforms": [
+        "cross-platform",
+        "browser"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-browser-runtime",
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

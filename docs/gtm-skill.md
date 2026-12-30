@@ -92,8 +92,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDOVT8RUg",
     "category": "productivity",
     "summary": {
-      "zh-CN": "面向 AI 助手的营销与销售技能集，提供客户研究、开发信起草、跟进、邮件送达率检查和客户访谈流程。",
-      "en": "A marketing and sales skill collection for AI assistants, covering customer research, cold-email drafting, follow-ups, deliverability checks and customer interviews."
+      "zh-CN": "面向 AI 助手的营销与销售（GTM）技能集，提供客户调研、有据可查的开发信起草、跟进、送达率检查与客户访谈归纳流程。",
+      "en": "Agent Skills pack for go-to-market teams covering prospect research, source-grounded cold-email drafting, follow-ups, deliverability checks, and interview synthesis."
     },
     "editorial": {
       "status": "reviewed",
@@ -173,6 +173,34 @@ This review checked official documentation, license text and maintenance changes
       "source_pages": [
         7
       ]
+    },
+    "ai_profile": {
+      "subdomain": "agent-skills-prompts",
+      "interfaces": [
+        "agent-skill",
+        "ide-plugin"
+      ],
+      "capabilities": [
+        "prospect-research-workflows",
+        "evidence-backed-cold-email-drafting",
+        "email-deliverability-checks",
+        "customer-interview-synthesis",
+        "human-approved-outreach-guardrails"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "text",
+        "markdown"
+      ],
+      "outputs": [
+        "markdown",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": []
     }
   },
   "snapshot": {

@@ -126,8 +126,8 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
     "repo_node_id": "R_kgDONXs8_A",
     "category": "development",
     "summary": {
-      "zh-CN": "生成式 UI 框架，用 OpenUI Lang 让模型流式输出可渲染界面，并提供编码代理技能。",
-      "en": "A generative UI framework where models stream structured UI via OpenUI Lang, with an agent skill."
+      "zh-CN": "跨框架生成式 UI 开发套件、CLI 与编码智能体技能，通过紧凑的 OpenUI Lang 让模型流式渲染前端组件与聊天平台交互卡片。",
+      "en": "Framework-agnostic generative UI SDK, CLI, and Agent Skill streaming compact OpenUI Lang from LLMs into live React, Vue, Svelte, SwiftUI, Compose, and IM components."
     },
     "editorial": {
       "status": "reviewed",
@@ -167,7 +167,42 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
         "title": "GitHub Trending daily",
         "url": "https://github.com/trending?since=daily"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "ui-frontend-design",
+      "interfaces": [
+        "js-ts-sdk",
+        "python-sdk",
+        "cli",
+        "agent-skill"
+      ],
+      "capabilities": [
+        "token-efficient-generative-ui-streaming",
+        "schema-derived-llm-system-prompts",
+        "multi-framework-ui-component-rendering",
+        "chat-platform-interactive-card-compilation"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "json-yaml",
+        "text"
+      ],
+      "outputs": [
+        "html-css",
+        "source-code",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "browser",
+        "ios",
+        "android"
+      ],
+      "callable_entrypoint": "npx @openuidev/cli@latest create",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "thesysdev/openui",

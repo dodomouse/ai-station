@@ -90,8 +90,8 @@ This review covers documentation and implementation evidence. The upstream proje
     "repo_node_id": "R_kgDOT3ChxQ",
     "category": "ai",
     "summary": {
-      "zh-CN": "可自行部署的 AI 团队工作台，集中管理长期记忆、例行任务与智能体电脑。",
-      "en": "A self-hostable AI team workspace with persistent memory, routines and agent computers."
+      "zh-CN": "基于 Docker 自托管的 AI 团队协作工作台，支持多智能体群聊委派、长期记忆、定时例行任务、浏览器操作与沙箱电脑。",
+      "en": "Self-hostable Docker AI team workspace with multi-agent group chats, delegation, persistent memory, routines, browser use, and local or remote sandbox computers."
     },
     "editorial": {
       "status": "reviewed",
@@ -175,6 +175,38 @@ This review covers documentation and implementation evidence. The upstream proje
       "content_review_url": "https://www.woshipm.com/ai/6475152.html",
       "content_review_kind": "author-attributed public article",
       "wechat_direct_body_read": false
+    },
+    "ai_profile": {
+      "subdomain": "ai-chat-workspaces",
+      "interfaces": [
+        "web-ui",
+        "docker-service"
+      ],
+      "capabilities": [
+        "multi-agent-team-workspace",
+        "persistent-agent-memory",
+        "scheduled-agent-routines",
+        "sandboxed-computer-use"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "url-webpage",
+        "text"
+      ],
+      "outputs": [
+        "text",
+        "markdown",
+        "source-code"
+      ],
+      "platforms": [
+        "cross-platform",
+        "docker"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-docker",
+        "requires-api-key"
+      ]
     }
   },
   "snapshot": {

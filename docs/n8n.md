@@ -116,8 +116,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkxOTMyMTU1NTQ=",
     "category": "automation",
     "summary": {
-      "zh-CN": "把可视化流程、自定义代码、业务集成和 AI Agent 组合起来。",
-      "en": "Combines visual workflows, custom code, business integrations and AI agents."
+      "zh-CN": "支持 Docker 自托管的可视化工作流与 AI Agent 自动化平台，通过节点画布串联业务系统、大模型、自定义 JS/Python 代码与人工审批。",
+      "en": "Self-hostable visual workflow and AI agent automation platform (Docker and Web UI) connecting business APIs, LLMs, custom JS/Python code nodes, and human approval steps."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,7 +165,42 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "工作流模板 / workflow templates",
         "url": "https://n8n.io/workflows"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "workflow-scheduling-iot",
+      "interfaces": [
+        "web-ui",
+        "docker-service",
+        "http-api"
+      ],
+      "capabilities": [
+        "visual-node-workflow-automation",
+        "ai-agent-tool-orchestration",
+        "inline-js-python-code-nodes",
+        "human-in-the-loop-approvals"
+      ],
+      "inputs": [
+        "json-yaml",
+        "natural-language-prompt",
+        "source-code"
+      ],
+      "outputs": [
+        "json-yaml",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform",
+        "docker",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-docker",
+        "source-available-components"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "n8n-io/n8n",

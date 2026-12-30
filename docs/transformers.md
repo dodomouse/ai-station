@@ -90,8 +90,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkxNTUyMjA2NDE=",
     "category": "ai",
     "summary": {
-      "zh-CN": "用于加载、训练和推理文本、视觉、音频及多模态模型的 Python 模型框架。",
-      "en": "A Python framework for loading, training and running text, vision, audio and multimodal models."
+      "zh-CN": "Hugging Face Python 模型框架，通过统一的模型、处理器与 pipeline 接口支持文本、视觉、音频及多模态模型的加载、训练与推理。",
+      "en": "Hugging Face Python framework providing unified model, processor, and pipeline APIs for loading, fine-tuning, and running text, vision, audio, and multimodal models."
     },
     "editorial": {
       "status": "reviewed",
@@ -160,6 +160,40 @@ This review checked official documentation, license text and maintenance changes
       "source_url": "https://github.com/trending/python?since=monthly&spoken_language_code=en",
       "selection_threshold": 1000,
       "ranking_scope": "Selected GitHub Trending language and overall charts; not a global growth ranking."
+    },
+    "ai_profile": {
+      "subdomain": "llm-training-quantization",
+      "interfaces": [
+        "python-sdk",
+        "cli"
+      ],
+      "capabilities": [
+        "unified-multimodal-model-loading",
+        "task-inference-pipelines",
+        "pretrained-model-fine-tuning",
+        "shared-tokenizer-processor-api"
+      ],
+      "inputs": [
+        "text",
+        "image",
+        "audio",
+        "model-weights"
+      ],
+      "outputs": [
+        "text",
+        "vector-embedding",
+        "model-weights",
+        "audio"
+      ],
+      "platforms": [
+        "cross-platform",
+        "cuda-gpu",
+        "apple-silicon"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

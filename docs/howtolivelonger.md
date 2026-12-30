@@ -1,4 +1,4 @@
-# 程序员延寿指南
+# HowToLiveLonger
 
 [English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
@@ -90,8 +90,6 @@ README 列出 64 篇研究摘要，覆盖食物、运动、睡眠和日常习惯
 - [仓库元数据](https://api.github.com/repos/geekan/HowToLiveLonger)，仓库 ID：`482152820`。
 - 本次读取的 README Git blob SHA：`331165062b159929d558d97c73dffdea9dc29823`。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/035_geekan-HowToLiveLonger.md`。
-
 ## English
 
 ### Current catalog status
@@ -146,7 +144,7 @@ GitHub metadata was fetched at 2026-11-15T10:48:19.390Z. [Shared metadata](#revi
   "metadata": {
     "schema_version": 1,
     "id": "howtolivelonger",
-    "name": "程序员延寿指南",
+    "name": "HowToLiveLonger",
     "repository": "geekan/HowToLiveLonger",
     "repo_node_id": "R_kgDOHL0RdA",
     "category": "productivity",
@@ -166,8 +164,8 @@ GitHub metadata was fetched at 2026-11-15T10:48:19.390Z. [Shared metadata](#revi
       ]
     },
     "summary": {
-      "zh-CN": "README 列出 64 篇研究摘要，覆盖食物、运动、睡眠和日常习惯。",
-      "en": "A reading collection that summarizes research on food, activity, sleep and other habits."
+      "zh-CN": "整理 64 篇饮食、运动与睡眠研究摘要的健康资料库，配套 data/evidence.json 与附带文献出处的 howtolivelonger 技能。",
+      "en": "Longevity research digest (64 study summaries and data/evidence.json) paired with the howtolivelonger agent skill for source-cited diet, sleep, and exercise queries."
     },
     "use_cases": {
       "zh-CN": [
@@ -239,6 +237,34 @@ GitHub metadata was fetched at 2026-11-15T10:48:19.390Z. [Shared metadata](#revi
       "english_scope": "editorial_digest",
       "source_card_preserved": true,
       "historical": true
+    },
+    "ai_profile": {
+      "subdomain": "personal-productivity-utilities",
+      "interfaces": [
+        "documentation-book",
+        "dataset-corpus",
+        "agent-skill"
+      ],
+      "capabilities": [
+        "longevity-study-digest-lookup",
+        "structured-evidence-json-corpus",
+        "citation-backed-health-habit-qa"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "json-yaml"
+      ],
+      "outputs": [
+        "markdown",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

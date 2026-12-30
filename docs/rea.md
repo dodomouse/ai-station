@@ -1,4 +1,4 @@
-# REA — Reverse Engineer Anything
+# REA
 
 [English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
@@ -101,8 +101,6 @@ GitHub：[morluto/rea](https://github.com/morluto/rea)
 - README 会更新。采用工具前复核平台、接口、额度、收费和许可。
 - 问法匹配属于用途归纳，不证明用户已使用项目，也不证明项目效果。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/018_morluto-rea.md`。
-
 ## English
 
 CLI and MCP tooling for examining binaries, JavaScript, desktop apps and websites with multiple analysis backends.
@@ -149,7 +147,7 @@ GitHub metadata was fetched at 2026-11-15T10:48:16.197Z. [Shared metadata](#revi
   "metadata": {
     "schema_version": 1,
     "id": "rea",
-    "name": "REA — Reverse Engineer Anything",
+    "name": "REA",
     "repository": "morluto/rea",
     "repo_node_id": "R_kgDOSB6hVQ",
     "category": "development",
@@ -172,8 +170,8 @@ GitHub metadata was fetched at 2026-11-15T10:48:16.197Z. [Shared metadata](#revi
       ]
     },
     "summary": {
-      "zh-CN": "通过 MCP 和 CLI 连接逆向分析工具。可分析原生二进制、JavaScript、Electron、.NET 及网站。",
-      "en": "CLI and MCP tooling for examining binaries, JavaScript, desktop apps and websites with multiple analysis backends."
+      "zh-CN": "通过 MCP 与 CLI 连接多种逆向分析后端，支持检查原生二进制、JavaScript、Electron、.NET、Android APK 及网络抓包记录。",
+      "en": "CLI and MCP reverse-engineering bridge connecting Ghidra/IDA/JADX and static analyzers to inspect native binaries, JavaScript, Electron, .NET, APKs, and HAR captures."
     },
     "use_cases": {
       "zh-CN": [
@@ -255,6 +253,40 @@ GitHub metadata was fetched at 2026-11-15T10:48:16.197Z. [Shared metadata](#revi
       "pending_reasons": [],
       "english_scope": "editorial_digest",
       "source_card_preserved": true
+    },
+    "ai_profile": {
+      "subdomain": "api-sdk-protocols",
+      "interfaces": [
+        "cli",
+        "mcp-server"
+      ],
+      "capabilities": [
+        "binary-reverse-engineering",
+        "electron-js-static-analysis",
+        "dotnet-apk-inspection",
+        "network-har-capture-analysis",
+        "runtime-process-tracing"
+      ],
+      "inputs": [
+        "firmware-binary",
+        "source-code",
+        "url-webpage",
+        "json-yaml"
+      ],
+      "outputs": [
+        "source-code",
+        "json-yaml",
+        "text"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": "rea",
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

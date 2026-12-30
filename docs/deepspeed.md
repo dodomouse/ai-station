@@ -114,8 +114,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkyMzU4NjAyMDQ=",
     "category": "ai",
     "summary": {
-      "zh-CN": "用于模型训练与推理的分布式优化库。",
-      "en": "A distributed optimization library for model training and inference."
+      "zh-CN": "面向 PyTorch 大模型训练与推理的分布式系统优化库与启动器，提供 ZeRO/ZeRO-Infinity 状态分片、CPU/NVMe 内存卸载以及数据、流水线与序列并行。",
+      "en": "PyTorch distributed training and inference optimization library and launcher providing ZeRO/ZeRO-Infinity sharding, CPU/NVMe offloading, and data/pipeline/sequence parallelism."
     },
     "editorial": {
       "status": "reviewed",
@@ -159,7 +159,40 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "Advanced installation",
         "url": "https://www.deepspeed.ai/tutorials/advanced-install/"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "llm-training-quantization",
+      "interfaces": [
+        "python-sdk",
+        "cli",
+        "c-cpp-sdk"
+      ],
+      "capabilities": [
+        "zero-and-zero-infinity-state-sharding",
+        "cpu-and-nvme-optimizer-offloading",
+        "data-pipeline-and-sequence-parallelism",
+        "distributed-inference-kernel-optimization"
+      ],
+      "inputs": [
+        "model-weights",
+        "json-yaml",
+        "source-code"
+      ],
+      "outputs": [
+        "model-weights",
+        "system-metrics"
+      ],
+      "platforms": [
+        "linux",
+        "cuda-gpu",
+        "windows"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-gpu",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "deepspeedai/DeepSpeed",

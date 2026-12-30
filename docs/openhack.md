@@ -122,8 +122,8 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
     "repo_node_id": "R_kgDOSlie6Q",
     "category": "development",
     "summary": {
-      "zh-CN": "本地 AI 安全扫描器，使用所选 AI 提供方对源码进行代理审查，并在 Docker 沙箱中对已授权 Web 应用执行渗透测试与证据复核。",
-      "en": "Local AI security scanner that runs agent-based source reviews and Docker-sandboxed pentests against authorized web apps with a user-configured AI provider."
+      "zh-CN": "本地 AI 安全扫描 CLI 与 Web 面板，支持多代理源码漏洞审计及 Docker 沙箱内的已授权 Web 应用渗透测试与 PoC 证据复核。",
+      "en": "Local AI security CLI (openhack scan) and web dashboard running multi-agent source vulnerability reviews and Docker-sandboxed web pentests with PoC verification."
     },
     "editorial": {
       "status": "reviewed",
@@ -163,7 +163,39 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
         "title": "GitHub Trending daily",
         "url": "https://github.com/trending?since=daily"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "code-review-testing-security",
+      "interfaces": [
+        "cli",
+        "web-ui",
+        "docker-service"
+      ],
+      "capabilities": [
+        "agentic-source-vulnerability-review",
+        "docker-sandboxed-web-pentesting",
+        "adversarial-finding-verification",
+        "poc-exploit-generation"
+      ],
+      "inputs": [
+        "source-code",
+        "url-webpage"
+      ],
+      "outputs": [
+        "json-yaml",
+        "markdown",
+        "source-code"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "docker"
+      ],
+      "callable_entrypoint": "openhack scan",
+      "constraints": [
+        "requires-api-key"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "openhackai/OpenHack",

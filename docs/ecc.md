@@ -109,8 +109,8 @@ Public articles published or authorized by the author were also checked for attr
       ]
     },
     "summary": {
-      "zh-CN": "为编码智能体组合规划、审查、记忆、上下文管理和工程检查。",
-      "en": "Combines planning, review, memory, context management and engineering checks for coding agents."
+      "zh-CN": "面向 Claude Code、Codex 等编码智能体的工程套件，组合技能、角色、Hooks、上下文预算管理、会话记忆与 AgentShield 检查。",
+      "en": "Engineering workflow harness for coding agents combining skills, roles, hooks, context-budget management, session memory, and AgentShield verification checks."
     },
     "use_cases": {
       "zh-CN": [
@@ -204,6 +204,36 @@ Public articles published or authorized by the author were also checked for attr
         "en": "Includes executable hooks, context processing and regression tests beyond prompt collections."
       },
       "low_star": false
+    },
+    "ai_profile": {
+      "subdomain": "agent-skills-prompts",
+      "interfaces": [
+        "agent-skill",
+        "ide-plugin",
+        "cli"
+      ],
+      "capabilities": [
+        "coding-workflow-orchestration",
+        "context-budget-management",
+        "agent-session-memory",
+        "security-rule-scanning",
+        "engineering-verification-hooks"
+      ],
+      "inputs": [
+        "source-code",
+        "natural-language-prompt",
+        "markdown"
+      ],
+      "outputs": [
+        "source-code",
+        "markdown",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": []
     }
   },
   "snapshot": {

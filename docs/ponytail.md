@@ -110,8 +110,8 @@ Public articles published or authorized by the author were also checked for attr
       ]
     },
     "summary": {
-      "zh-CN": "帮助编码智能体复用已有实现、审查变更，并记录任务成本与测试状态。",
-      "en": "Helps coding agents reuse existing implementation, review changes and record task cost and test status."
+      "zh-CN": "面向 Claude Code、Codex 等编码智能体的技能与插件集，促进已有实现复用、执行变更或全仓审查，并通过状态栏与本地面板记录成本和测试。",
+      "en": "Coding-agent skill pack, status band, and local task board for Claude Code and Codex promoting code reuse, diff/repo auditing, and token-cost and test tracking."
     },
     "use_cases": {
       "zh-CN": [
@@ -223,6 +223,40 @@ Public articles published or authorized by the author were also checked for attr
         "en": "Includes implemented local status, task recording and code mapping around the skill."
       },
       "low_star": false
+    },
+    "ai_profile": {
+      "subdomain": "coding-agents-ide",
+      "interfaces": [
+        "agent-skill",
+        "ide-plugin",
+        "web-ui"
+      ],
+      "capabilities": [
+        "codebase-implementation-reuse",
+        "diff-and-repository-audit-skill",
+        "session-token-cost-tracking",
+        "test-status-band-dashboard"
+      ],
+      "inputs": [
+        "source-code",
+        "git-diff",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "markdown",
+        "system-metrics",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform",
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

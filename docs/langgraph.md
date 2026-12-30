@@ -116,8 +116,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOKFU0lQ",
     "category": "ai",
     "summary": {
-      "zh-CN": "构建具有状态、持久执行和人工介入能力的 Agent 工作流。",
-      "en": "Builds agent workflows with state, durable execution and human intervention."
+      "zh-CN": "用于构建有状态多步骤智能体的 Python 图编排框架，支持状态转移与分支控制、持久化检查点、中断恢复执行以及运行中人工介入检查或修改状态。",
+      "en": "Python graph orchestration framework for stateful multi-step AI agents with explicit state transitions, durable checkpointing, execution recovery, and human-in-the-loop."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,7 +165,35 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "持久执行说明 / durable execution guide",
         "url": "https://docs.langchain.com/oss/python/langgraph/durable-execution"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "agent-orchestration-framework",
+      "interfaces": [
+        "python-sdk"
+      ],
+      "capabilities": [
+        "stateful-graph-agent-orchestration",
+        "durable-checkpointed-execution",
+        "interruption-and-crash-recovery",
+        "human-in-the-loop-state-editing"
+      ],
+      "inputs": [
+        "source-code",
+        "json-yaml",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "json-yaml",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "langchain-ai/langgraph",

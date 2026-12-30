@@ -1,4 +1,4 @@
-# 麦田（Maitian）
+# Maitian
 
 [English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
@@ -125,13 +125,13 @@ Reviewed against public articles and official GitHub documentation; upstream sof
   "metadata": {
     "schema_version": 1,
     "id": "mdldm-maitian",
-    "name": "麦田（Maitian）",
+    "name": "Maitian",
     "repository": "CzzzzzzJ/mdldm-maitian",
     "repo_node_id": "R_kgDOVt2VFA",
     "category": "automation",
     "summary": {
-      "zh-CN": "给自媒体创作者的 Agent 驱动多平台发布工作台：发布 skill 让 Claude Code / Codex 看片、写各平台文案、生成并校验发布工程，中控自动填写上传页、定时发布并汇总各平台数据与转化。",
-      "en": "An Agent-driven publishing workstation for self-media creators: a publish skill lets Claude Code / Codex watch videos, draft platform-specific copy and build/validate publishing projects, while the controller auto-fills upload pages, schedules posts and aggregates traffic and conversion data."
+      "zh-CN": "面向自媒体创作者的智能体多平台发布工作台，结合编码智能体发布 Skill、Node.js 中控与 Chrome 插件完成看片写文案、自动填表分发与数据复盘。",
+      "en": "Agent-driven creator publishing workstation combining a coding-agent skill, Node.js hub CLI, and Chrome extension to draft copy, autofill video uploads, and track stats."
     },
     "editorial": {
       "status": "reviewed",
@@ -171,7 +171,51 @@ Reviewed against public articles and official GitHub documentation; upstream sof
         "title": "Discovery article",
         "url": "https://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&mid=2247538736&idx=1&sn=36e970efb8b69b95f8b66a102b628a62&chksm=f9a28bf9ced502efdef49a8ff57a21c4e68439e40de0a3164def6c16c66e89fa0dd22087163d"
       }
-    ]
+    ],
+    "aliases": {
+      "zh-CN": [
+        "麦田（Maitian）"
+      ],
+      "en": []
+    },
+    "ai_profile": {
+      "subdomain": "browser-web-automation",
+      "interfaces": [
+        "agent-skill",
+        "cli",
+        "browser-extension",
+        "web-ui"
+      ],
+      "capabilities": [
+        "multi-platform-video-publishing",
+        "platform-copywriting-generation",
+        "chrome-upload-form-autofill",
+        "scheduled-distribution-analytics",
+        "utm-conversion-attribution"
+      ],
+      "inputs": [
+        "video",
+        "image",
+        "json-yaml",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "json-yaml",
+        "text",
+        "url-webpage",
+        "sql-tabular-data"
+      ],
+      "platforms": [
+        "macos",
+        "windows",
+        "browser"
+      ],
+      "callable_entrypoint": "node src/hub.mjs doctor",
+      "constraints": [
+        "requires-browser-runtime",
+        "online-service-dependent"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "CzzzzzzJ/mdldm-maitian",

@@ -90,8 +90,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDOSa6n_g",
     "category": "ai",
     "summary": {
-      "zh-CN": "收集多个编程智能体的会话轨迹，将经过审阅的工作经验提供给后续智能体复用。",
-      "en": "Collects coding-agent session traces and makes reviewed working knowledge reusable by later agents."
+      "zh-CN": "面向编程智能体的 CLI、MCP 服务与技能工具（beacon），将多智能体会话轨迹采集为本地 JSONL，并将审阅后的项目经验供后续智能体复用。",
+      "en": "CLI, MCP server, and agent-skill toolkit (`beacon`) that captures coding-agent session traces as local JSONL and exposes reviewed working memory for reuse."
     },
     "editorial": {
       "status": "reviewed",
@@ -160,6 +160,38 @@ This review checked official documentation, license text and maintenance changes
       "source_url": "https://github.com/trending/go?since=monthly",
       "selection_threshold": 1000,
       "ranking_scope": "Selected GitHub Trending language and overall charts; not a global growth ranking."
+    },
+    "ai_profile": {
+      "subdomain": "agent-memory-context",
+      "interfaces": [
+        "cli",
+        "mcp-server",
+        "agent-skill"
+      ],
+      "capabilities": [
+        "coding-agent-trace-capture",
+        "jsonl-session-logging",
+        "reviewed-memory-curation",
+        "mcp-working-knowledge-retrieval"
+      ],
+      "inputs": [
+        "json-yaml",
+        "source-code",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "json-yaml",
+        "markdown"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "callable_entrypoint": "beacon traces",
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

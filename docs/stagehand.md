@@ -112,8 +112,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOLk6wNA",
     "category": "automation",
     "summary": {
-      "zh-CN": "为浏览器智能体提供交互、观察和结构化数据提取 SDK。",
-      "en": "Provides browser-agent SDKs for interaction, observation and structured data extraction."
+      "zh-CN": "提供 TS、Python、Go SDK 与本地 browse CLI 的浏览器智能体框架，通过 act/observe/extract 操控页面并提取结构化数据。",
+      "en": "Browser-automation framework providing TypeScript, Python, and Go SDKs (act, observe, extract) plus a local browse CLI for agent web control and structured extraction."
     },
     "editorial": {
       "status": "reviewed",
@@ -153,7 +153,40 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "GitHub 元数据 / Repository metadata",
         "url": "https://api.github.com/repos/browserbase/stagehand"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "browser-web-automation",
+      "interfaces": [
+        "js-ts-sdk",
+        "python-sdk",
+        "go-sdk",
+        "cli"
+      ],
+      "capabilities": [
+        "natural-language-web-actions",
+        "dom-observation-and-locators",
+        "structured-webpage-extraction",
+        "persistent-browser-sessions"
+      ],
+      "inputs": [
+        "url-webpage",
+        "browser-dom",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "json-yaml",
+        "browser-dom",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform",
+        "browser"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-browser-runtime"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "browserbase/stagehand",

@@ -124,8 +124,8 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
     "repo_node_id": "R_kgDOS4cbDA",
     "category": "ai",
     "summary": {
-      "zh-CN": "把开源模型分布到 GPU、内存与 SSD 的本地推理引擎，可一键接入多种编码代理。",
-      "en": "An open-source inference engine that spreads models across GPU, RAM and SSD and connects to coding agents."
+      "zh-CN": "把稀疏 MoE GGUF 模型分层调度至 GPU、内存与 SSD 的本地推理引擎，提供桌面端、CLI、Docker 与 OpenAI 兼容 API。",
+      "en": "Local GGUF inference engine (desktop app, CLI, Docker, and OpenAI-compatible API) that tiers sparse MoE experts across GPU, RAM, and NVMe SSD for local coding agents."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,7 +165,43 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
         "title": "GitHub Trending daily",
         "url": "https://github.com/trending?since=daily"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "llm-inference-serving",
+      "interfaces": [
+        "cli",
+        "http-api",
+        "desktop-app",
+        "docker-service"
+      ],
+      "capabilities": [
+        "gpu-ram-ssd-moe-offloading",
+        "predictive-expert-prefetching",
+        "openai-compatible-local-serving",
+        "speculative-decoding-compilation"
+      ],
+      "inputs": [
+        "model-weights",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "text",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "macos",
+        "apple-silicon",
+        "linux",
+        "windows",
+        "cuda-gpu",
+        "docker"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "magnitudedev/magnitude",

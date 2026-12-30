@@ -124,8 +124,8 @@ Reviewed against public articles and official GitHub documentation; upstream sof
     "repo_node_id": "R_kgDOV7c0bQ",
     "category": "development",
     "summary": {
-      "zh-CN": "把编码 Agent 变成游戏创作工作台，提供可 Remix 的游戏模板、MCP 工具与自动测试。",
-      "en": "Turns coding agents into a game-creation studio with remixable templates, MCP tools, and automated testing."
+      "zh-CN": "集成 Web 工作台、Agent Skill 与 12 项 MCP 工具的开源游戏开发平台，提供 25 款可 Remix 的 2D/3D 模板与无头自动试玩。",
+      "en": "Open-source game-creation studio, Agent Skill, and 12-tool MCP server offering 25 remixable 2D/Three.js templates, balance simulation, and headless browser playtesting."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,7 +165,46 @@ Reviewed against public articles and official GitHub documentation; upstream sof
         "title": "Discovery article",
         "url": "https://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&mid=2247538941&idx=1&sn=6c04462ac32a533255973dcb78036af3&chksm=f9a28b34ced50222ef78da88436873f703781bbe9850faf73fb86597063f5adfbb903ef2bdf7"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "3d-graphics-spatial",
+      "interfaces": [
+        "web-ui",
+        "mcp-server",
+        "agent-skill",
+        "cli"
+      ],
+      "capabilities": [
+        "agentic-game-studio-workbench",
+        "playable-2d-3d-template-remixing",
+        "automated-balance-logic-simulation",
+        "headless-browser-playtest-capture"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "source-code",
+        "image",
+        "audio"
+      ],
+      "outputs": [
+        "source-code",
+        "html-css",
+        "video",
+        "image"
+      ],
+      "platforms": [
+        "cross-platform",
+        "macos",
+        "linux",
+        "windows",
+        "browser"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key",
+        "requires-browser-runtime"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "nexu-io/opengame",

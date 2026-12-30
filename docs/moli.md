@@ -1,4 +1,4 @@
-# Moli：面向 AI 智能体的无头浏览器
+# Moli
 
 [English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
@@ -105,8 +105,6 @@ moli fetch --dump markdown --wait-until done https://example.com
 - 后续入口：[官方中文说明](https://github.com/lexmount/moli/blob/main/docs/README.zh-CN.md)、[技能目录](https://github.com/lexmount/moli/tree/main/skills)、[发行版本](https://github.com/lexmount/moli/releases)。本次未验证各发行包或逐项执行技能。
 - 按仓库 ID `1329849289` 去重；后续复核平台、协议兼容和许可时，同步更新用途索引与最后确认日期。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/059_lexmount-moli.md`。
-
 ## English
 
 A Rust headless browser for JavaScript execution, page extraction and browser automation, with optional layout, screenshots and PDF output.
@@ -155,7 +153,7 @@ The code offers Apache-2.0 or MIT. The API value remains Apache-2.0 and the fing
   "metadata": {
     "schema_version": 1,
     "id": "moli",
-    "name": "Moli：面向 AI 智能体的无头浏览器",
+    "name": "Moli",
     "repository": "lexmount/moli",
     "repo_node_id": "R_kgDOT0PjyQ",
     "category": "development",
@@ -182,8 +180,8 @@ The code offers Apache-2.0 or MIT. The API value remains Apache-2.0 and the fing
       ]
     },
     "summary": {
-      "zh-CN": "Rust 编写的独立无头浏览器，支持 JavaScript 网页运行、Markdown 与语义树提取、按需布局，以及 CLI、CDP 和 WebDriver 自动化。",
-      "en": "A Rust headless browser for JavaScript execution, page extraction and browser automation, with optional layout, screenshots and PDF output."
+      "zh-CN": "Rust 编写的独立无头浏览器 CLI、CDP/WebDriver 服务与技能包，支持 JS 网页执行、Markdown/语义树提取及按需截图与 PDF。",
+      "en": "Standalone Rust headless browser CLI, CDP/WebDriver server, and agent skills (moli) for JS page execution, Markdown/semantic-tree extraction, screenshots, and PDFs."
     },
     "use_cases": {
       "zh-CN": [
@@ -269,6 +267,39 @@ The code offers Apache-2.0 or MIT. The API value remains Apache-2.0 and the fing
         "zh-CN": "源码默认可选 Apache-2.0 或 MIT。API 单值仍保存 Apache-2.0，指纹对应 LICENSE-APACHE；第三方组件和测试素材仍按各自声明。",
         "en": "The code offers Apache-2.0 or MIT. The API value remains Apache-2.0 and the fingerprint covers LICENSE-APACHE; component and fixture notices remain separate."
       }
+    },
+    "ai_profile": {
+      "subdomain": "browser-web-automation",
+      "interfaces": [
+        "cli",
+        "http-api",
+        "agent-skill"
+      ],
+      "capabilities": [
+        "standalone-rust-headless-browser",
+        "javascript-dom-markdown-extraction",
+        "cdp-and-webdriver-automation",
+        "on-demand-layout-screenshot-pdf"
+      ],
+      "inputs": [
+        "url-webpage",
+        "html-css"
+      ],
+      "outputs": [
+        "markdown",
+        "json-yaml",
+        "browser-dom",
+        "image"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": "moli fetch --dump markdown --wait-until done https://example.com",
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

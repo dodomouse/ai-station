@@ -146,6 +146,32 @@ Discovery uses a third-party WeChat article index; the original article body was
         "https://github.com/mike007jd/voxel-musou/commit/3e6d5501d0c103c4869a6f6ae15bac0126f7d788",
         "https://github.com/mike007jd/voxel-musou/blob/aba5fb8f43b713e88e8ac3a3105e48f01941dc7f/LICENSE"
       ]
+    },
+    "ai_profile": {
+      "subdomain": "3d-graphics-spatial",
+      "interfaces": [
+        "web-ui"
+      ],
+      "capabilities": [
+        "threejs-voxel-action-gameplay",
+        "buildless-esm-browser-rendering",
+        "localstorage-save-validation"
+      ],
+      "inputs": [
+        "source-code"
+      ],
+      "outputs": [
+        "3d-mesh-scene",
+        "html-css"
+      ],
+      "platforms": [
+        "browser"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-browser-runtime",
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

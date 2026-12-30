@@ -92,8 +92,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDORKpZAg",
     "category": "data",
     "summary": {
-      "zh-CN": "在 Claude Code 中检查网站技术 SEO、内容和结构化数据，并整理改进建议。",
-      "en": "Audits technical SEO, content and structured data inside Claude Code and organizes improvement recommendations."
+      "zh-CN": "面向 Claude Code 的网站 SEO 审查插件与 `/seo` 命令集，结合 Python 与浏览器脚本检查抓取索引、性能、Schema.org 与 AI 搜索可读性。",
+      "en": "Claude Code plugin and `/seo` slash-command suite with Python and browser scripts auditing crawlability, sitemaps, page performance, Schema.org markup, and AI-search readiness."
     },
     "editorial": {
       "status": "reviewed",
@@ -163,6 +163,35 @@ This review checked official documentation, license text and maintenance changes
       "source_url": "https://github.com/trending?since=monthly",
       "selection_threshold": 1000,
       "ranking_scope": "Selected GitHub Trending language and overall charts; not a global growth ranking."
+    },
+    "ai_profile": {
+      "subdomain": "data-crawling-ingestion",
+      "interfaces": [
+        "agent-skill",
+        "cli"
+      ],
+      "capabilities": [
+        "technical-seo-crawl-and-sitemap-audit",
+        "schema-org-structured-data-validation",
+        "ai-search-accessibility-checking",
+        "page-performance-and-content-reporting"
+      ],
+      "inputs": [
+        "url-webpage",
+        "html-css"
+      ],
+      "outputs": [
+        "markdown",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": "/seo page",
+      "constraints": [
+        "requires-browser-runtime",
+        "requires-api-key"
+      ]
     }
   },
   "snapshot": {

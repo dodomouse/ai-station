@@ -130,8 +130,8 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
     "repo_node_id": "R_kgDORnOeDA",
     "category": "automation",
     "summary": {
-      "zh-CN": "通用浏览器自动化 CLI，让 AI 代理通过已登录的 Chrome 操作网站并生成站点适配器。",
-      "en": "A general browser-automation CLI for AI agents to operate websites through logged-in Chrome."
+      "zh-CN": "结合 Chrome 桥接扩展与智能体技能的浏览器自动化 CLI（opencli），免导出 Cookie 复用登录态，提供 170+ 站点 JSON 命令。",
+      "en": "Browser-automation CLI (opencli), Chrome bridge extension, and Agent Skills turning a logged-in Chrome session into deterministic JSON commands across 170+ websites."
     },
     "editorial": {
       "status": "reviewed",
@@ -171,7 +171,42 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
         "title": "GitHub Trending daily",
         "url": "https://github.com/trending?since=daily"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "browser-web-automation",
+      "interfaces": [
+        "cli",
+        "browser-extension",
+        "agent-skill",
+        "desktop-app"
+      ],
+      "capabilities": [
+        "logged-in-chrome-cli-automation",
+        "site-specific-json-adapters",
+        "session-isolated-dom-interaction",
+        "adapter-authoring-autofix-skills"
+      ],
+      "inputs": [
+        "url-webpage",
+        "browser-dom",
+        "text"
+      ],
+      "outputs": [
+        "json-yaml",
+        "image",
+        "markdown"
+      ],
+      "platforms": [
+        "macos",
+        "windows",
+        "linux",
+        "browser"
+      ],
+      "callable_entrypoint": "opencli doctor",
+      "constraints": [
+        "requires-browser-runtime"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "jackwener/OpenCLI",

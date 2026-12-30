@@ -1,4 +1,4 @@
-# 微舆（BettaFish）
+# BettaFish
 
 [English index](../README.md) · [中文目录](../README.zh-CN.md) · [English](#english) · [中文](#中文)
 
@@ -12,9 +12,6 @@ GitHub：[666ghj/BettaFish](https://github.com/666ghj/BettaFish)
 | 许可证 / License | 待复核 / Review needed |
 | 评估时间 / Evaluated at | 2026-11-15T11:54:08.129868Z |
 | 快照时间 / Snapshot fetched at | 2026-11-15T10:48:12.351Z |
-
-
-
 
 历史资格见[收录依据](#review-evidence)中的 `eligibility_history`。 / Earlier decisions are retained in `eligibility_history` in the [review evidence](#review-evidence).
 
@@ -111,8 +108,6 @@ GitHub：[666ghj/BettaFish](https://github.com/666ghj/BettaFish)
 - README 会更新。采用工具前复核平台、接口、额度、收费和许可。
 - 问法匹配属于用途归纳，不证明用户已使用项目，也不证明项目效果。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/002_666ghj-BettaFish.md`。
-
 ## English
 
 ### Current catalog status
@@ -170,7 +165,7 @@ The current README still restricts commercial use alongside a GPL label. License
   "metadata": {
     "schema_version": 1,
     "id": "bettafish",
-    "name": "微舆（BettaFish）",
+    "name": "BettaFish",
     "repository": "666ghj/BettaFish",
     "repo_node_id": "R_kgDOMQfyrg",
     "category": "ai",
@@ -193,8 +188,8 @@ The current README still restricts commercial use alongside a GPL label. License
       ]
     },
     "summary": {
-      "zh-CN": "多智能体舆情分析系统，组合网页搜索、社媒分析和数据库查询。通过协作汇总资料，输出 HTML 等格式的分析报告。",
-      "en": "Multi-agent research software that combines web, social and database material into public-opinion reports."
+      "zh-CN": "基于 Python/Flask 与 Docker 的多智能体舆情研究系统，协同网页社媒检索、情感分析与数据库查询，生成 HTML/PDF/Markdown 报告。",
+      "en": "Python/Flask web app, Docker stack, and CLI multi-agent public-opinion research system combining web/social crawling, sentiment analysis, SQL queries, and HTML/PDF/MD reports."
     },
     "use_cases": {
       "zh-CN": [
@@ -272,6 +267,43 @@ The current README still restricts commercial use alongside a GPL label. License
         "en": "The current README still restricts commercial use alongside a GPL label. License scope remains unresolved."
       },
       "historical": true
+    },
+    "ai_profile": {
+      "subdomain": "agent-orchestration-framework",
+      "interfaces": [
+        "web-ui",
+        "cli",
+        "docker-service"
+      ],
+      "capabilities": [
+        "forum-moderated-multi-agent-research",
+        "web-and-social-media-opinion-crawling",
+        "comment-sentiment-classification",
+        "private-sql-database-insight-querying",
+        "interactive-html-pdf-markdown-reporting"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "url-webpage",
+        "sql-tabular-data"
+      ],
+      "outputs": [
+        "html-css",
+        "pdf-document",
+        "markdown"
+      ],
+      "platforms": [
+        "docker",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key",
+        "requires-browser-runtime",
+        "non-commercial-license"
+      ]
     }
   },
   "snapshot": {

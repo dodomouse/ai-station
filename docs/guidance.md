@@ -116,8 +116,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOIaS4dw",
     "category": "development",
     "summary": {
-      "zh-CN": "在 Python 中组合生成、条件和循环，并使用正则或语法约束输出。",
-      "en": "Combines model generation with Python control flow and output constraints expressed as regex or grammars."
+      "zh-CN": "受约束大模型编程 Python 库，融合条件循环控制流与正则或上下文无关文法约束，支持 Transformers、llama.cpp 与 OpenAI。",
+      "en": "Python library for constrained LLM programming that interleaves generation with conditionals and loops while enforcing regex or context-free grammar output schemas."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,7 +165,35 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "功能示例 / feature examples",
         "url": "https://github.com/guidance-ai/guidance/blob/main/README.md#features"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "api-sdk-protocols",
+      "interfaces": [
+        "python-sdk"
+      ],
+      "capabilities": [
+        "grammar-constrained-llm-generation",
+        "regex-structured-output",
+        "interleaved-python-control-flow",
+        "offline-mock-grammar-validation"
+      ],
+      "inputs": [
+        "source-code",
+        "natural-language-prompt",
+        "text"
+      ],
+      "outputs": [
+        "text",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "guidance-ai/guidance",

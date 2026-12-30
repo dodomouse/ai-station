@@ -110,8 +110,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOIWuq5w",
     "category": "ai",
     "summary": {
-      "zh-CN": "连接数据、索引与语言模型的 RAG 和智能体开发框架。",
-      "en": "A framework for RAG and agent applications that connects data, indexes, and language models."
+      "zh-CN": "面向 RAG 与上下文增强智能体的 Python 数据框架，提供多源数据连接器、向量与结构化索引、检索器、查询引擎及重排序扩展接口。",
+      "en": "Python data framework for RAG and context-augmented agents providing data connectors, vector and structured indexes, retrievers, query engines, and pluggable rerankers."
     },
     "editorial": {
       "status": "reviewed",
@@ -151,7 +151,38 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "Framework documentation",
         "url": "https://developers.llamaindex.ai/python/framework/"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "rag-evaluation-safety",
+      "interfaces": [
+        "python-sdk"
+      ],
+      "capabilities": [
+        "multi-source-data-connector-ingestion",
+        "vector-and-structured-rag-indexing",
+        "query-engine-and-retriever-pipelines",
+        "reranking-and-citation-synthesis",
+        "context-augmented-agent-workflows"
+      ],
+      "inputs": [
+        "pdf-document",
+        "markdown",
+        "sql-tabular-data",
+        "text"
+      ],
+      "outputs": [
+        "text",
+        "json-yaml",
+        "vector-embedding"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "run-llama/llama_index",

@@ -112,8 +112,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOODGMVA",
     "category": "development",
     "summary": {
-      "zh-CN": "GitHub 官方 MCP 服务，把仓库、代码和协作流程提供给智能体。",
-      "en": "GitHub's official MCP server exposes repositories, code and collaboration workflows to agents."
+      "zh-CN": "GitHub 官方远程 HTTP 与本地 Docker MCP 服务，按工具集向智能体开放仓库代码检索、提交分析、Issue/PR 管理与 CI 检查。",
+      "en": "GitHub's official remote HTTP and Docker MCP server exposing configurable toolsets for repository browsing, code search, issue and PR management, and CI inspection."
     },
     "editorial": {
       "status": "reviewed",
@@ -153,7 +153,42 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "GitHub 元数据 / Repository metadata",
         "url": "https://api.github.com/repos/github/github-mcp-server"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "mcp-servers-bridges",
+      "interfaces": [
+        "mcp-server",
+        "docker-service",
+        "http-api"
+      ],
+      "capabilities": [
+        "github-repository-browsing",
+        "code-and-commit-search",
+        "issue-and-pr-management",
+        "ci-workflow-inspection",
+        "configurable-mcp-toolsets"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "json-yaml",
+        "source-code"
+      ],
+      "outputs": [
+        "json-yaml",
+        "source-code",
+        "git-diff",
+        "markdown"
+      ],
+      "platforms": [
+        "cross-platform",
+        "docker"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key",
+        "online-service-dependent"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "github/github-mcp-server",

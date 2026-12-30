@@ -123,8 +123,8 @@ Reviewed against official GitHub repository documentation, API snapshot, and pub
     "repo_node_id": "R_kgDOU3RjOg",
     "category": "media",
     "summary": {
-      "zh-CN": "纯 Rust 开源动态图形与视觉特效工作台，提供独立 effectcraft-cli 无头渲染器与 stdio MCP 服务、308 种特效、JSON .ecproj 工程及 Lottie/MP4 导出。",
-      "en": "Pure-Rust open-source motion graphics and VFX studio providing a standalone effectcraft-cli headless renderer and stdio MCP server, 308 effects, JSON .ecproj projects, and Lottie/MP4 export."
+      "zh-CN": "纯 Rust 动效工作台，提供 effectcraft-cli 无头渲染与 MCP 服务、308 种特效、JSON 工程及 Lottie/MP4 导出。",
+      "en": "Pure-Rust motion graphics studio with effectcraft-cli headless renderer and stdio MCP server for editing JSON .ecproj timelines, 308 VFX effects, and Lottie/MP4 export."
     },
     "editorial": {
       "status": "reviewed",
@@ -172,7 +172,46 @@ Reviewed against official GitHub repository documentation, API snapshot, and pub
         "title": "Discovery post (X)",
         "url": "https://x.com/wuyi_ai/status/2134535268153852140"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "video-animation-engines",
+      "interfaces": [
+        "desktop-app",
+        "cli",
+        "mcp-server",
+        "agent-skill",
+        "web-ui"
+      ],
+      "capabilities": [
+        "motion-graphics-compositing",
+        "headless-video-rendering",
+        "keyframe-timeline-editing",
+        "bidirectional-lottie-conversion",
+        "json-project-authoring"
+      ],
+      "inputs": [
+        "json-yaml",
+        "image",
+        "video",
+        "audio"
+      ],
+      "outputs": [
+        "video",
+        "json-yaml",
+        "image"
+      ],
+      "platforms": [
+        "cross-platform",
+        "macos",
+        "windows",
+        "linux",
+        "browser"
+      ],
+      "callable_entrypoint": "effectcraft-cli mcp",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "storytold/effectcraft",

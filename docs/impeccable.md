@@ -100,8 +100,8 @@ Discovered through a third-party index of 逛逛GitHub articles. The index recor
       ]
     },
     "summary": {
-      "zh-CN": "为编码智能体提供前端设计、审查和调整命令。",
-      "en": "Provides frontend design, review and refinement commands for coding agents."
+      "zh-CN": "面向编码智能体的前端设计技能与 CLI 引擎，提供 init、polish、critique 与 audit 命令优化网页视觉细节与设计一致性。",
+      "en": "Multi-host coding-agent design skill and CLI engine providing init, polish, critique, and audit commands to refine web UI visuals, interaction quality, and consistency."
     },
     "use_cases": {
       "zh-CN": [
@@ -185,6 +185,36 @@ Discovered through a third-party index of 逛逛GitHub articles. The index recor
         "en": "Provides multi-tool installation and executable runtime components with explicit design commands."
       },
       "low_star": false
+    },
+    "ai_profile": {
+      "subdomain": "ui-frontend-design",
+      "interfaces": [
+        "agent-skill",
+        "cli"
+      ],
+      "capabilities": [
+        "frontend-ui-visual-polishing",
+        "design-consistency-auditing",
+        "interactive-ux-critique",
+        "multi-agent-design-rule-installer"
+      ],
+      "inputs": [
+        "html-css",
+        "source-code",
+        "natural-language-prompt"
+      ],
+      "outputs": [
+        "html-css",
+        "source-code",
+        "markdown"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

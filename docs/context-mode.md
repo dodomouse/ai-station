@@ -169,7 +169,43 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
         "title": "GitHub Trending daily",
         "url": "https://github.com/trending?since=daily"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "agent-memory-context",
+      "interfaces": [
+        "cli",
+        "mcp-server",
+        "agent-skill",
+        "ide-plugin"
+      ],
+      "capabilities": [
+        "tool-output-local-sqlite-indexing",
+        "context-window-payload-compression",
+        "sandboxed-code-mode-data-filtering",
+        "multi-agent-hook-and-mcp-integration"
+      ],
+      "inputs": [
+        "text",
+        "source-code",
+        "url-webpage",
+        "json-yaml"
+      ],
+      "outputs": [
+        "text",
+        "json-yaml"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows",
+        "cross-platform"
+      ],
+      "callable_entrypoint": "context-mode setup",
+      "constraints": [
+        "source-available-components",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "mksglu/context-mode",

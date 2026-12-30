@@ -118,8 +118,8 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
     "repo_node_id": "R_kgDORHhxQA",
     "category": "development",
     "summary": {
-      "zh-CN": "面向 Codex、Claude Code、Cursor 等编码代理的 Markdown 技能库，提供 3D 场景、Web 交互、游戏开发与程序化视频的可复用实现步骤和示例。",
-      "en": "A Markdown skill library for coding agents such as Codex, Claude Code, and Cursor, with reusable procedures and examples for 3D scenes, web interaction, game development, and procedural film."
+      "zh-CN": "面向 Codex、Claude Code 与 Cursor 的 Markdown 技能库，覆盖 3D 场景、Web 交互、游戏与程序化视频。",
+      "en": "Markdown SKILL.md library for Codex, Claude Code, and Cursor offering reusable playbooks for Three.js 3D scenes, web UI motion, game dev, and procedural film."
     },
     "editorial": {
       "status": "reviewed",
@@ -159,7 +159,38 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
         "title": "GitHub Trending daily",
         "url": "https://github.com/trending?since=daily"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "agent-skills-prompts",
+      "interfaces": [
+        "agent-skill"
+      ],
+      "capabilities": [
+        "threejs-3d-web-skills",
+        "interactive-ui-motion-recipes",
+        "game-dev-shader-workflows",
+        "procedural-film-choreography"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "markdown",
+        "html-css"
+      ],
+      "outputs": [
+        "source-code",
+        "html-css",
+        "3d-mesh-scene",
+        "video"
+      ],
+      "platforms": [
+        "cross-platform",
+        "browser"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "MengTo/Skills",

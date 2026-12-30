@@ -108,8 +108,8 @@ Public articles published or authorized by the author were also checked for attr
       ]
     },
     "summary": {
-      "zh-CN": "扫描智能体技能中的可疑指令、代码行为和安全问题。",
-      "en": "Scans agent skills for suspicious instructions, code behavior and security issues."
+      "zh-CN": "提供 CLI、Docker 与可选 MCP 的智能体技能安全扫描工具，解析技能包与嵌套制品以检查可疑指令、代码风险及覆盖诊断。",
+      "en": "Python/Docker CLI and optional MCP scanner that parses agent skill bundles and nested artifacts to detect suspicious instructions, code risks, and coverage gaps."
     },
     "use_cases": {
       "zh-CN": [
@@ -203,6 +203,37 @@ Public articles published or authorized by the author were also checked for attr
         "en": "Includes implemented parsers, reports and resource bounds, with ongoing fixes for analysis gaps."
       },
       "low_star": false
+    },
+    "ai_profile": {
+      "subdomain": "code-review-testing-security",
+      "interfaces": [
+        "cli",
+        "mcp-server",
+        "docker-service"
+      ],
+      "capabilities": [
+        "agent-skill-security-scanning",
+        "prompt-injection-detection",
+        "nested-bundle-static-analysis",
+        "provenance-coverage-diagnostics"
+      ],
+      "inputs": [
+        "markdown",
+        "source-code",
+        "json-yaml"
+      ],
+      "outputs": [
+        "json-yaml",
+        "text"
+      ],
+      "platforms": [
+        "cross-platform",
+        "docker"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

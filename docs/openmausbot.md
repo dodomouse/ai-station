@@ -81,8 +81,8 @@ Public articles published or authorized by the author were also checked for attr
     "repo_node_id": "R_kgDOT1lw9w",
     "category": "ai",
     "summary": {
-      "zh-CN": "以联系人和群聊组织多个编码智能体。可为各机器人配置模型、工作目录、连接应用和执行环境。",
-      "en": "A desktop chat interface for coordinating agents with separate models, workspaces and connected applications."
+      "zh-CN": "跨平台桌面多智能体协作客户端，以联系人和群聊组织 Claude、Codex 等编码助手，集成独立工作区、审批卡片、定时任务与 MCP 控制。",
+      "en": "Desktop multi-agent chat coordinator (macOS, Windows, Ubuntu) organizing coding agents into contacts and group chats with approval cards, schedules, and MCP control."
     },
     "editorial": {
       "status": "reviewed",
@@ -163,6 +163,38 @@ Public articles published or authorized by the author were also checked for attr
       },
       "index_url": "https://www.noking.tech/github-radar/",
       "body_verification": "author_published_mirror"
+    },
+    "ai_profile": {
+      "subdomain": "ai-chat-workspaces",
+      "interfaces": [
+        "desktop-app",
+        "mcp-server"
+      ],
+      "capabilities": [
+        "multi-agent-group-chat-coordination",
+        "per-agent-workspace-routing",
+        "human-approval-cards",
+        "scheduled-coding-agent-jobs",
+        "mcp-agent-control-interface"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "source-code"
+      ],
+      "outputs": [
+        "text",
+        "source-code",
+        "git-diff"
+      ],
+      "platforms": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-api-key"
+      ]
     }
   },
   "snapshot": {

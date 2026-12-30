@@ -85,8 +85,8 @@ Set up the toolchain and clone the repository recursively. Run `make px4_sitl gz
     "repo_node_id": "MDEwOlJlcG9zaXRvcnk1Mjk4Nzkw",
     "category": "automation",
     "summary": {
-      "zh-CN": "在 Gazebo 中运行飞控软件，检查模拟飞行器的传感器数据和状态。",
-      "en": "Runs autopilot software in Gazebo to inspect simulated vehicle state and sensor data."
+      "zh-CN": "开源无人机与无人车飞控系统，具备 uORB 通信、DDS/ROS 2 桥接、飞行日志分析及 make px4_sitl Gazebo 软件在环仿真。",
+      "en": "Open-source flight-control autopilot stack with uORB messaging, DDS-to-ROS 2 connectivity, flight telemetry logging, and make px4_sitl Gazebo vehicle simulation."
     },
     "editorial": {
       "status": "reviewed",
@@ -126,7 +126,37 @@ Set up the toolchain and clone the repository recursively. Run `make px4_sitl gz
         "title": "Gazebo simulation",
         "url": "https://docs.px4.io/main/en/sim_gazebo_gz/"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "robotics-simulation-control",
+      "interfaces": [
+        "cli",
+        "c-cpp-sdk",
+        "ros2-node"
+      ],
+      "capabilities": [
+        "drone-flight-control",
+        "sitl-gazebo-simulation",
+        "uorb-dds-ros2-messaging",
+        "flight-telemetry-logging"
+      ],
+      "inputs": [
+        "sensor-telemetry",
+        "source-code"
+      ],
+      "outputs": [
+        "sensor-telemetry",
+        "firmware-binary"
+      ],
+      "platforms": [
+        "linux",
+        "embedded-mcu"
+      ],
+      "callable_entrypoint": "make px4_sitl gz_x500",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "PX4/PX4-Autopilot",

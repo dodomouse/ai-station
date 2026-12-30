@@ -112,8 +112,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDONRaG_w",
     "category": "development",
     "summary": {
-      "zh-CN": "MCP 官方参考服务集合，展示工具、资源和数据接入方式。",
-      "en": "Official MCP reference servers demonstrating tools, resources and data access."
+      "zh-CN": "MCP 官方 TypeScript/Python 参考服务器集合，涵盖 Filesystem、Git、Fetch、Memory 等 stdio 与 HTTP 工具接入示例。",
+      "en": "Official TypeScript and Python MCP reference servers (Filesystem, Git, Fetch, Memory, Time, Everything) demonstrating stdio and Streamable HTTP tool integrations."
     },
     "editorial": {
       "status": "reviewed",
@@ -153,7 +153,38 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "GitHub 元数据 / Repository metadata",
         "url": "https://api.github.com/repos/modelcontextprotocol/servers"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "mcp-servers-bridges",
+      "interfaces": [
+        "mcp-server"
+      ],
+      "capabilities": [
+        "mcp-filesystem-access",
+        "mcp-git-repository-tools",
+        "mcp-web-content-fetching",
+        "mcp-knowledge-graph-memory",
+        "mcp-protocol-reference-testing"
+      ],
+      "inputs": [
+        "json-yaml",
+        "text",
+        "url-webpage",
+        "source-code"
+      ],
+      "outputs": [
+        "json-yaml",
+        "text",
+        "markdown"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "modelcontextprotocol/servers",

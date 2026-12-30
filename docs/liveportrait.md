@@ -112,8 +112,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOMRlcpg",
     "category": "media",
     "summary": {
-      "zh-CN": "用驱动视频或运动模板为人物及动物肖像生成动画。",
-      "en": "Animate human and animal portraits using driving video or motion templates."
+      "zh-CN": "基于驱动视频或可复用运动模板的人物与动物肖像动画生成工具，提供命令行推理（python inference.py）与 Gradio 交互界面。",
+      "en": "Portrait-animation CLI (inference.py) and Gradio WebUI that animates human or animal still portraits and videos using driving footage or reusable motion templates."
     },
     "editorial": {
       "status": "reviewed",
@@ -153,7 +153,39 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "GitHub 仓库元数据 / Repository metadata",
         "url": "https://api.github.com/repos/KlingAIResearch/LivePortrait"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "video-animation-engines",
+      "interfaces": [
+        "cli",
+        "web-ui",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "video-driven-portrait-animation",
+        "reusable-motion-template-transfer",
+        "human-and-animal-portrait-reenactment",
+        "driving-video-auto-cropping"
+      ],
+      "inputs": [
+        "image",
+        "video"
+      ],
+      "outputs": [
+        "video"
+      ],
+      "platforms": [
+        "linux",
+        "windows",
+        "macos",
+        "apple-silicon",
+        "cuda-gpu"
+      ],
+      "callable_entrypoint": "python inference.py",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "KlingAIResearch/LivePortrait",

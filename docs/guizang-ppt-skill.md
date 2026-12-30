@@ -92,8 +92,8 @@ This review checked official documentation, license text and maintenance changes
     "repo_node_id": "R_kgDOSKkbmA",
     "category": "productivity",
     "summary": {
-      "zh-CN": "指导智能体制作单文件 HTML 演示文稿，提供电子杂志和瑞士网格风格，以及本地浏览器演讲者视图。",
-      "en": "Guides agents to create single-file HTML slide decks with magazine and Swiss-grid styles plus a local browser presenter view."
+      "zh-CN": "指导智能体生成单文件 HTML 演示文稿的技能与 Node.js 版式/对比度校验脚本，内置电子杂志与瑞士网格风格及本地浏览器双窗演讲者视图。",
+      "en": "Agent skill and Node.js layout/contrast validators for generating single-file HTML slide decks in magazine or Swiss-grid styles with a synced browser presenter view."
     },
     "editorial": {
       "status": "reviewed",
@@ -180,6 +180,38 @@ This review checked official documentation, license text and maintenance changes
       "source_title": "办公室 Skill 从夯到拉(纯主观)",
       "source_pages": [
         1
+      ]
+    },
+    "ai_profile": {
+      "subdomain": "documents-office-publishing",
+      "interfaces": [
+        "agent-skill",
+        "cli",
+        "web-ui"
+      ],
+      "capabilities": [
+        "single-file-html-slide-decks",
+        "magazine-and-swiss-grid-themes",
+        "browser-presenter-view-sync",
+        "nodejs-layout-contrast-validation",
+        "playwright-slide-measurement"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "markdown",
+        "text"
+      ],
+      "outputs": [
+        "html-css"
+      ],
+      "platforms": [
+        "cross-platform",
+        "browser"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-browser-runtime",
+        "local-offline-capable"
       ]
     }
   },

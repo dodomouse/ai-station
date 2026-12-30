@@ -90,8 +90,8 @@ This review covers documentation and implementation evidence. The upstream proje
     "repo_node_id": "R_kgDOUViyVQ",
     "category": "media",
     "summary": {
-      "zh-CN": "根据 MacBook 屏幕开合角度，为实时桌面画面添加倾斜、模糊和渐暗效果。",
-      "en": "Applies tilt, blur and dimming to live desktop content as a MacBook lid moves."
+      "zh-CN": "基于 ScreenCaptureKit 与 Metal 的 macOS 菜单栏工具，按 MacBook 屏幕开合角为实时画面施加透视倾斜、模糊与渐暗。",
+      "en": "macOS 14+ menu-bar app using ScreenCaptureKit, Metal, and the MacBook lid-angle sensor to apply real-time perspective tilt, blur, and dimming to live desktop displays."
     },
     "editorial": {
       "status": "reviewed",
@@ -166,6 +166,34 @@ This review covers documentation and implementation evidence. The upstream proje
       "content_review_url": "https://www.woshipm.com/ai/6466407.html",
       "content_review_kind": "author-attributed public article",
       "wechat_direct_body_read": false
+    },
+    "ai_profile": {
+      "subdomain": "personal-productivity-utilities",
+      "interfaces": [
+        "desktop-app"
+      ],
+      "capabilities": [
+        "lid-angle-sensor-tracking",
+        "screencapturekit-live-capture",
+        "metal-perspective-blur-dimming",
+        "macos-menubar-display-effects"
+      ],
+      "inputs": [
+        "desktop-screen",
+        "sensor-telemetry"
+      ],
+      "outputs": [
+        "desktop-screen"
+      ],
+      "platforms": [
+        "macos"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "macos-only",
+        "requires-hardware-device",
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

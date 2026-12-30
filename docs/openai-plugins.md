@@ -120,8 +120,8 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
     "repo_node_id": "R_kgDOReoB_w",
     "category": "development",
     "summary": {
-      "zh-CN": "Codex 插件示例合集，提供带技能、MCP 配置、命令与钩子的可复用插件，帮助编码智能体完成设计转代码、规划调研与应用构建调试等具体任务。",
-      "en": "A curated collection of Codex plugin examples with skills, MCP configs, commands and hooks that help coding agents with design-to-code, planning, research and app building tasks."
+      "zh-CN": "OpenAI Codex 插件示例合集，打包可复用技能、MCP 配置、命令与钩子，辅助编码智能体完成设计转代码、规划调研与跨端应用构建。",
+      "en": "Curated OpenAI Codex plugin collection bundling skills, MCP configs, commands, and hooks for Figma design-to-code, Notion research, and iOS/macOS/Web app building."
     },
     "editorial": {
       "status": "reviewed",
@@ -161,7 +161,39 @@ Discovered on GitHub Trending daily and reviewed against official GitHub documen
         "title": "GitHub Trending daily",
         "url": "https://github.com/trending?since=daily"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "agent-skills-prompts",
+      "interfaces": [
+        "agent-skill"
+      ],
+      "capabilities": [
+        "codex-plugin-manifest-templates",
+        "figma-design-to-code-workflows",
+        "ios-macos-web-app-scaffolding",
+        "mcp-and-hook-bundle-configs"
+      ],
+      "inputs": [
+        "natural-language-prompt",
+        "json-yaml",
+        "markdown"
+      ],
+      "outputs": [
+        "source-code",
+        "markdown",
+        "json-yaml"
+      ],
+      "platforms": [
+        "cross-platform",
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "openai/plugins",

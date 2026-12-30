@@ -110,8 +110,6 @@ GitHub：[nextpad-plus-plus/nextpad-plus-plus-macos](https://github.com/nextpad-
 - README 会更新。采用工具前复核平台、接口、额度、收费和许可。
 - 问法匹配属于用途归纳，不证明用户已使用项目，也不证明项目效果。
 
-知识库原卡：`004_技术学习/005_GitHub收藏/005_项目详解/019_nextpad-plus-plus-nextpad-plus-plus-macos.md`。
-
 ## English
 
 ### Current catalog status
@@ -192,8 +190,8 @@ The current name is Nextpad++ for macOS; the old name remains an alias. API lice
       ]
     },
     "summary": {
-      "zh-CN": "基于 Notepad++ 代码库的原生 macOS 编辑器。提供多标签、分屏、语法高亮、正则搜索、宏和逐步移植的插件。",
-      "en": "A macOS adaptation of the Notepad++ editing workflow, including tabs, search, highlighting, macros and plugin migration."
+      "zh-CN": "基于 Notepad++ 代码库移植的原生 macOS 文本与代码编辑器，支持多标签分屏、语法高亮、跨文件正则查找替换、宏录制与插件管理。",
+      "en": "Native macOS Universal Binary text and code editor adapted from Notepad++, featuring multi-tab split views, syntax highlighting, cross-file regex search, and macros."
     },
     "use_cases": {
       "zh-CN": [
@@ -282,6 +280,35 @@ The current name is Nextpad++ for macOS; the old name remains an alias. API lice
         "en": "The current name is Nextpad++ for macOS; the old name remains an alias. API license detection is NOASSERTION, so review remains open."
       },
       "historical": true
+    },
+    "ai_profile": {
+      "subdomain": "personal-productivity-utilities",
+      "interfaces": [
+        "desktop-app"
+      ],
+      "capabilities": [
+        "native-macos-code-text-editing",
+        "cross-file-regex-search-replace",
+        "macro-recording-playback",
+        "multi-tab-split-view-comparison"
+      ],
+      "inputs": [
+        "source-code",
+        "text"
+      ],
+      "outputs": [
+        "source-code",
+        "text"
+      ],
+      "platforms": [
+        "macos",
+        "apple-silicon"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "macos-only",
+        "local-offline-capable"
+      ]
     }
   },
   "snapshot": {

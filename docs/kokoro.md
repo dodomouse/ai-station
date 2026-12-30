@@ -86,8 +86,8 @@ for index, (_, _, audio) in enumerate(segments, start=1):
     "repo_node_id": "R_kgDONoqeNg",
     "category": "media",
     "summary": {
-      "zh-CN": "用 Kokoro-82M 在 CPU 上分段合成普通话、英语等多语种旁白，导出 24 kHz WAV。",
-      "en": "Synthesize Mandarin, English and other voiceovers on a CPU with Kokoro-82M and save each segment as a 24 kHz WAV."
+      "zh-CN": "Kokoro-82M 轻量语音模型的 Python 推理库（KPipeline），支持在本地 CPU 上分段合成普通话、英语等多语种 24 kHz WAV。",
+      "en": "Python inference library (from kokoro import KPipeline) for Kokoro-82M that synthesizes Mandarin, English, and multilingual narration segments on CPU into 24 kHz WAVs."
     },
     "editorial": {
       "status": "reviewed",
@@ -131,7 +131,32 @@ for index, (_, _, audio) in enumerate(segments, start=1):
         "title": "Kokoro-82M voice list",
         "url": "https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "tts-speech-voice",
+      "interfaces": [
+        "python-sdk"
+      ],
+      "capabilities": [
+        "kokoro-82m-cpu-tts-inference",
+        "mandarin-english-multilingual-voices",
+        "paragraph-segmented-wav-synthesis",
+        "phoneme-g2p-pipeline"
+      ],
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "audio"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": "from kokoro import KPipeline",
+      "constraints": [
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "hexgrad/kokoro",

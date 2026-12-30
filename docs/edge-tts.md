@@ -86,8 +86,8 @@ The [repository metadata](https://api.github.com/repos/rany2/edge-tts) showed 12
     "repo_node_id": "MDEwOlJlcG9zaXRvcnkzNjYxNDY0NDc=",
     "category": "media",
     "summary": {
-      "zh-CN": "通过命令行调用 Microsoft Edge 在线语音服务，同时生成 MP3 旁白和 SRT 字幕，无需 API 密钥。",
-      "en": "Generate MP3 narration and SRT subtitles with the Microsoft Edge online speech service from the CLI, without an API key."
+      "zh-CN": "通过命令行与 Python 库调用 Microsoft Edge 在线语音服务，无需 API 密钥即可同步生成 MP3 配音与 SRT 定时字幕。",
+      "en": "Python CLI and library that calls the Microsoft Edge online speech service over WebSocket to synthesize MP3 voiceovers and matching SRT subtitles without an API key."
     },
     "editorial": {
       "status": "reviewed",
@@ -135,7 +135,34 @@ The [repository metadata](https://api.github.com/repos/rany2/edge-tts) showed 12
         "title": "Troubleshooting",
         "url": "https://github.com/rany2/edge-tts/blob/9176e8bed3575e5572127044f2bf0d0ced5337d2/TROUBLESHOOTING.md"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "tts-speech-voice",
+      "interfaces": [
+        "cli",
+        "python-sdk"
+      ],
+      "capabilities": [
+        "text-to-speech-synthesis",
+        "srt-subtitle-generation",
+        "multilingual-neural-voices",
+        "prosody-rate-pitch-control"
+      ],
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "audio",
+        "subtitle-srt"
+      ],
+      "platforms": [
+        "cross-platform"
+      ],
+      "callable_entrypoint": "uvx edge-tts --list-voices",
+      "constraints": [
+        "online-service-dependent"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "rany2/edge-tts",

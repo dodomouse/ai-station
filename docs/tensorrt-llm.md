@@ -116,8 +116,8 @@ This is a documentation review; the upstream software was not installed or run. 
     "repo_node_id": "R_kgDOKH5Now",
     "category": "ai",
     "summary": {
-      "zh-CN": "面向 NVIDIA GPU 的语言模型与视觉生成推理优化库。",
-      "en": "An inference optimization library for language models and visual generation on NVIDIA GPUs."
+      "zh-CN": "面向 NVIDIA GPU 的大模型与视觉生成推理优化库，提供 Python LLM API、融合注意力/MoE 算子、推测解码与多卡多节点部署。",
+      "en": "NVIDIA GPU inference optimization library and Python LLM API providing fused attention/MoE kernels, speculative decoding, and single-GPU to multi-node serving."
     },
     "editorial": {
       "status": "reviewed",
@@ -165,7 +165,41 @@ This is a documentation review; the upstream software was not installed or run. 
         "title": "Quickstart",
         "url": "https://nvidia.github.io/TensorRT-LLM/quick-start-guide.html"
       }
-    ]
+    ],
+    "ai_profile": {
+      "subdomain": "llm-inference-serving",
+      "interfaces": [
+        "python-sdk",
+        "c-cpp-sdk",
+        "docker-service"
+      ],
+      "capabilities": [
+        "cuda-llm-kernel-optimization",
+        "prefill-decode-disaggregation",
+        "speculative-decoding-acceleration",
+        "multi-gpu-multi-node-serving"
+      ],
+      "inputs": [
+        "model-weights",
+        "natural-language-prompt",
+        "image"
+      ],
+      "outputs": [
+        "text",
+        "image",
+        "video"
+      ],
+      "platforms": [
+        "linux",
+        "cuda-gpu",
+        "docker"
+      ],
+      "callable_entrypoint": null,
+      "constraints": [
+        "requires-gpu",
+        "local-offline-capable"
+      ]
+    }
   },
   "snapshot": {
     "full_name": "NVIDIA/TensorRT-LLM",
