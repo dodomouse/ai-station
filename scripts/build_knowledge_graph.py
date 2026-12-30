@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Deterministically compile docs/*.md + ontology.json into an AI knowledge graph and llms.txt."""
+"""Deterministically compile docs/*.md + ontology.json into an AI knowledge graph and full llms.txt."""
 
 import argparse
 from collections import defaultdict
@@ -104,6 +104,37 @@ def extract_review_json(text: str, path_label: str) -> dict:
     return json.loads(m.group(1))
 
 
+def validate_ontology_query_expansion(ontology: dict) -> list[str]:
+    errors = []
+    stopwords = ontology.get("query_stopwords", [])
+    if not isinstance(stopwords, list) or any(not isinstance(s, str) or not s.strip() for s in stopwords):
+        errors.append("ontology.json: query_stopwords must be a list of non-empty strings")
+    aliases = ontology.get("intent_aliases", [])
+    if not isinstance(aliases, list):
+        errors.append("ontology.json: intent_aliases must be a list")
+        return errors
+    seen_ids = set()
+    valid_subs = set(ontology.get("subdomains", {}))
+    for item in aliases:
+        if not isinstance(item, dict):
+            errors.append("ontology.json: each intent_aliases item must be an object")
+            continue
+        iid = item.get("id")
+        if not isinstance(iid, str) or not CAP_SLUG_RE.fullmatch(iid) or iid in seen_ids:
+            errors.append(f"ontology.json: invalid or duplicate intent_aliases id {iid!r}")
+        seen_ids.add(iid)
+        for key in ("triggers", "expand_tokens", "boost_subdomains"):
+            vals = item.get(key)
+            if not isinstance(vals, list) or not vals or any(not isinstance(v, str) or not v.strip() for v in vals):
+                errors.append(f"ontology.json: intent {iid!r} {key} must be a non-empty list of strings")
+                continue
+            if key == "boost_subdomains":
+                bad = [s for s in vals if s not in valid_subs]
+                if bad:
+                    errors.append(f"ontology.json: intent {iid!r} unknown boost_subdomains {bad}")
+    return errors
+
+
 def validate_ai_profile(entry_id: str, prof: dict, ontology: dict) -> list[str]:
     errors = []
     if not isinstance(prof, dict):
@@ -169,7 +200,7 @@ def compile_knowledge_graph(root: Path, require_all_profiles: bool = True) -> tu
     if not docs:
         raise ValueError("No docs/*.md entries found")
 
-    errors: list[str] = []
+    errors: list[str] = validate_ontology_query_expansion(ontology)
     tools: list[dict] = []
     edges: set[tuple[str, str, str]] = set()
 
@@ -304,6 +335,11 @@ def compile_knowledge_graph(root: Path, require_all_profiles: bool = True) -> tu
             "capability_count": len(indexes["by_capability"]),
             "edge_count": len(sorted_edges),
             "workflow_count": len(WORKFLOW_CHAINS),
+            "intent_alias_count": len(ontology.get("intent_aliases", [])),
+        },
+        "query_expansion": {
+            "query_stopwords": ontology.get("query_stopwords", []),
+            "intent_aliases": ontology.get("intent_aliases", []),
         },
         "nodes": {
             "categories": [
@@ -332,28 +368,28 @@ def compile_knowledge_graph(root: Path, require_all_profiles: bool = True) -> tu
         "indexes": indexes,
     }
 
-    llms_txt = render_llms_txt(graph, ontology)
+    llms_txt = render_llms_txt(graph)
     return graph, llms_txt, errors
 
 
-def render_llms_txt(graph: dict, ontology: dict) -> str:
+def render_llms_txt(graph: dict) -> str:
     stats = graph["stats"]
     tools_by_id = {t["id"]: t for t in graph["nodes"]["tools"]}
     lines = [
         "# ai-station",
         "",
-        f"> AI-native open-source engineering dictionary and capability knowledge graph covering {stats['tool_count']} verified GitHub repositories across {stats['subdomain_count']} functional subdomains.",
+        f"> AI-native open-source engineering dictionary and capability knowledge graph covering all {stats['tool_count']} verified GitHub repositories across {stats['subdomain_count']} functional subdomains.",
         "",
         "## How AI Agents Should Query This Repository",
         "",
-        "1. **Fast CLI Graph Query (recommended when shell execution is available, <50ms, zero dependencies):**",
-        "   - Search by task/capability & callable interface: `python3 scripts/query_catalog.py --q \"browser automation\" --interface cli,mcp-server,agent-skill --json`",
-        "   - Filter by subdomain / input / output modality: `python3 scripts/query_catalog.py --subdomain tts-speech-voice --output audio --exclude-archived --json`",
-        "   - Inspect one tool + 1-hop alternatives & workflow neighbors: `python3 scripts/query_catalog.py --tool ffmpeg --json`",
-        "   - List all subdomains, interfaces, or workflow chains: `python3 scripts/query_catalog.py --list-subdomains`",
-        "2. **Direct Knowledge-Graph File Access (when shell execution is unavailable):**",
-        "   - Controlled ontology & valid facets: [knowledge-graph/ontology.json](knowledge-graph/ontology.json)",
-        "   - Compiled entity-relation graph & O(1) inverted indexes (`by_subdomain`, `by_interface`, `by_capability`, `by_input`, `by_output`): [knowledge-graph/catalog-graph.json](knowledge-graph/catalog-graph.json)",
+        "1. **Fast CLI Graph Query (recommended when shell execution is available, <50ms, supports colloquial Chinese & English task queries):**",
+        "   - Natural-language task lookup: `python3 scripts/query_catalog.py --q \"我要画PCB板子\" --json` or `python3 scripts/query_catalog.py --q \"画电路板\" --json`",
+        "   - Filter by callable interface / modality: `python3 scripts/query_catalog.py --q \"browser automation\" --interface cli,mcp-server,agent-skill --exclude-archived --json`",
+        "   - Inspect one tool + 1-hop alternatives & workflow neighbors: `python3 scripts/query_catalog.py --tool kicad --json`",
+        "2. **Direct File Access (when shell execution is unavailable):**",
+        "   - Every single one of the catalog's tools is indexed below by functional subdomain with its ID, GitHub `owner/repo`, callable interfaces, entrypoint, and capability summary (zero Top-N truncation).",
+        "   - Controlled ontology & intent aliases: [knowledge-graph/ontology.json](knowledge-graph/ontology.json)",
+        "   - Full entity-relation graph & O(1) inverted indexes: [knowledge-graph/catalog-graph.json](knowledge-graph/catalog-graph.json)",
         "   - Detailed setup, version floors, limitations & verifiable sources per tool: `docs/<tool_id>.md`",
         "",
         "## Callable Interface Distribution",
@@ -367,17 +403,29 @@ def render_llms_txt(graph: dict, ontology: dict) -> str:
         chain_str = " -> ".join(f"`{s}`" for s in wf["stages"])
         lines.append(f"- **{wf['id']}** ({wf['title']['en']}): {chain_str}")
 
-    lines.extend(["", "## Functional Subdomains & Top Indexed Tools", ""])
+    lines.extend(
+        [
+            "",
+            f"## Complete Subdomain & Tool Capability Directory (All {stats['tool_count']} Tools)",
+            "",
+        ]
+    )
     for sub_node in graph["nodes"]["subdomains"]:
         sid = sub_node["id"]
         tids = graph["indexes"]["by_subdomain"].get(sid, [])
-        sample = ", ".join(
-            f"[{tools_by_id[t]['name']}]({tools_by_id[t]['doc_path']}) (`{t}`)"
-            for t in tids[:5]
-        )
-        lines.append(f"- **`{sid}`** ({sub_node['tool_count']} tools) — {sub_node['description']}. Top: {sample}")
+        lines.append(f"### `{sid}` ({sub_node['tool_count']} tools) — {sub_node['description']}")
+        lines.append("")
+        for tid in tids:
+            t = tools_by_id[tid]
+            ifaces = ",".join(t["interfaces"])
+            entry_part = f" · entry: `{t['callable_entrypoint']}`" if t["callable_entrypoint"] else ""
+            arch_part = " · [ARCHIVED]" if t["archived"] else ""
+            lines.append(
+                f"- [{t['name']}]({t['doc_path']}) (`{tid}` · `{t['repository']}` · interfaces: `{ifaces}`{entry_part}{arch_part}): "
+                f"{t['summary']['en']}"
+            )
+        lines.append("")
 
-    lines.append("")
     return "\n".join(lines)
 
 

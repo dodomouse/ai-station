@@ -702,6 +702,10 @@ def check_catalog(root, now=None):
     if len(featured) == 2 and featured["README.md"] != featured["README.zh-CN.md"]:
         error("README", "featured entries differ between languages")
 
+    for name in ("SKILL.md", "llms.txt"):
+        if (root / name).is_file():
+            texts[name] = (root / name).read_text(encoding="utf-8")
+
     for path, text in texts.items():
         prose = re.sub(r"^```.*?^```\s*$", "", text, flags=re.M | re.S)
         missing_indexes = INDEX_ANCHORS.keys() - {path} if path in INDEX_ANCHORS else set()
@@ -730,7 +734,7 @@ def check_catalog(root, now=None):
                     error(path, f"entry link must target {INDEX_ANCHORS[path]}: {url}")
             if not target.exists():
                 error(path, "broken local link: " + url)
-            elif parts.fragment and target.is_file() and target.suffix == ".md":
+            elif parts.fragment and target.is_file() and (target.suffix == ".md" or relative == "llms.txt"):
                 target_text = texts.get(relative)
                 if target_text is None:
                     target_text = target.read_text(encoding="utf-8")

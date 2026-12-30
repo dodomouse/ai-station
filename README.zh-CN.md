@@ -30,6 +30,8 @@
 
 ## 如何查找
 
+使用 Claude Code、Codex 或 Gemini 时，可加载仓库根目录的 [SKILL.md](SKILL.md)，让智能体根据任务选择工具。
+
 **能使用 Shell 的智能体**可在仓库根目录运行 [query_catalog.py](scripts/query_catalog.py)。先按任务和接口搜索，再把结果中的 `id` 传给 `--tool`，查看调用入口、使用限制和关联工具。
 
 ```sh

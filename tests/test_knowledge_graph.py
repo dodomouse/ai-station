@@ -223,11 +223,49 @@ class RealRepositoryKnowledgeGraphChecks(unittest.TestCase):
         self.assertEqual(0, BUILD_KG.main(["--root", str(REPO), "--check"]))
         graph = QUERY_KG.load_graph(REPO)
         self.assertGreaterEqual(graph["stats"]["tool_count"], 500)
-        # Verify representative AI capability & interface lookups resolve accurately
-        pcb_hits = QUERY_KG.query_tools(graph, query="PCB Gerber schematic", interfaces={"cli"})
-        self.assertTrue(any(r["id"] == "kicad" for r in pcb_hits[:3]))
-        cv_hits = QUERY_KG.query_tools(graph, query="camera calibration lens undistortion")
-        self.assertTrue(any(r["id"] == "opencv" for r in cv_hits[:3]))
+        llms_text = (REPO / "llms.txt").read_text(encoding="utf-8")
+        # Verify zero Top-5 truncation: every indexed tool doc_path appears in llms.txt
+        for tool in graph["nodes"]["tools"]:
+            self.assertIn(f"({tool['doc_path']})", llms_text)
+
+    def test_real_repository_colloquial_task_queries_hit_expected_tools(self):
+        graph = QUERY_KG.load_graph(REPO)
+        benchmark = [
+            ("我要画PCB板子", ["kicad"]),
+            ("画电路板", ["kicad"]),
+            ("我想自己画一块电路板发给厂家打样", ["kicad"]),
+            ("给单片机写实时系统固件并在电脑上做虚拟仿真测试", ["zephyr", "platformio-core", "esp-idf"]),
+            ("用代码做机械零件和外壳的三维尺寸建模并出二维工程图纸", ["freecad", "text-to-cad"]),
+            ("测测我电脑的显卡显存和内存能带得动多大的本地大模型", ["llmfit"]),
+            ("把扫描件文档里的数学公式和复杂表格提取成结构化文稿", ["mineru", "docling", "paddleocr"]),
+            ("让智能体直接操作我已经登录好账号的浏览器网页点按钮填表", ["opencli", "browser-use", "agent-browser"]),
+            ("给口播或外语视频配音并按说话时间轴自动对齐字幕", ["voicestudio", "whisperx", "moneyprinterturbo"]),
+            ("根据一段无声视频的画面动作自动配出同步的脚步声和环境音效", ["mmaudio", "earshot"]),
+            ("只拍一张照片就把里面的物体还原成带材质贴图的三维立体模型", ["hunyuan3d-2", "sam-3d-objects", "moge"]),
+            ("不用穿动捕服，拿几个普通摄像头拍视频就能提取人体三维骨骼动作", ["freemocap"]),
+            ("把传统图形界面的桌面软件封装成智能体能直接调用的终端命令", ["cli-anything"]),
+            ("抓包分析网页背后的隐藏网络请求，自动生成能直接调用的代码客户端", ["reverse-api-engineer", "rea"]),
+            ("把安卓手机安装包反编译回能看懂的源代码查查里面干了什么", ["jadx", "ghidra", "rea"]),
+            ("改一个底层函数之前，先帮我查清楚整个代码库里哪些调用链会受牵连", ["code-review-graph", "code-graph-rag", "graphify"]),
+            ("让编程助手记住我上次对话改代码的踩坑经验，下次开新窗口还能接着用", ["claude-mem", "memorax-code", "ai-memory"]),
+            ("在苹果自研芯片笔记本上断网本地克隆一段人声给长文章配旁白", ["voicestudio", "mlx-audio", "qwen3-tts"]),
+            ("找几个多空辩论的智能体帮我做国内沪深股票财报研报分析和策略回测", ["tradingagents-cn", "tradingagents", "vibe-research"]),
+            ("用代码把微积分和线性代数公式推导做成一步步动起来的教学演示视频", ["manim", "manimgl", "huashu-art-motion"]),
+            ("只有一张普通显卡，想省显存微调训练一个自己的语言模型", ["unsloth", "llamafactory", "bitsandbytes"]),
+            ("automatically cut out awkward dead air and silent pauses from a recorded talk video", ["auto-editor", "ffmpeg-skill", "autoclip"]),
+            ("turn a screenshot or screen recording of a website into working frontend webpage code", ["screenshot-to-code", "ai-website-cloner-template", "open-design"]),
+            ("figure out where on earth a mystery street photo was taken by matching mountains, roads, and skylines", ["geo-sleuth"]),
+            ("record my computer speaker audio during online calls to make searchable meeting notes locally without inviting a bot", ["anarlog", "yogurt", "cicada"]),
+            ("lock an autonomous coding assistant inside a sandbox so it cannot read private folders or connect to unauthorized websites", ["openshell", "anthropic-sandbox-runtime", "open-sandbox"]),
+            ("plan collision-free grasping paths for a multi-joint robot arm in a physics simulator", ["moveit2", "mujoco", "genesis"]),
+        ]
+        for query, expected_any in benchmark:
+            with self.subTest(query=query):
+                top5 = [r["id"] for r in QUERY_KG.query_tools(graph, query=query, limit=5)]
+                self.assertTrue(
+                    any(exp in top5 for exp in expected_any),
+                    f"Query {query!r} top5={top5} missed expected {expected_any}",
+                )
 
     def test_real_repository_readme_tables_in_sync(self):
         import subprocess, sys

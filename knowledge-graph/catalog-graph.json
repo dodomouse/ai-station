@@ -8,7 +8,918 @@
     "interface_count": 20,
     "capability_count": 2188,
     "edge_count": 9485,
-    "workflow_count": 6
+    "workflow_count": 6,
+    "intent_alias_count": 30
+  },
+  "query_expansion": {
+    "query_stopwords": [
+      "我要",
+      "我想",
+      "帮我找",
+      "帮我查",
+      "帮我",
+      "请问",
+      "怎么用",
+      "怎么",
+      "如何",
+      "用什么",
+      "有什么",
+      "有没有",
+      "哪个",
+      "哪些",
+      "推荐",
+      "找一个",
+      "找几个",
+      "找个",
+      "做一个",
+      "做个",
+      "弄一个",
+      "弄个",
+      "搞一个",
+      "搞个",
+      "画一块",
+      "画一个",
+      "画个",
+      "写一个",
+      "写个",
+      "搭一个",
+      "搭个",
+      "测测",
+      "查查",
+      "看看",
+      "想要",
+      "需要",
+      "能够",
+      "可以",
+      "自己",
+      "开源工具",
+      "什么工具",
+      "工具",
+      "开源",
+      "项目",
+      "仓库",
+      "板子",
+      "转换成",
+      "转换为",
+      "提取成",
+      "导出成",
+      "导出为",
+      "转成",
+      "转为",
+      "变成",
+      "做成",
+      "i want to",
+      "how to",
+      "help me",
+      "find a",
+      "looking for",
+      "tool for",
+      "open source"
+    ],
+    "intent_aliases": [
+      {
+        "id": "pcb-circuit-eda",
+        "triggers": [
+          "电路板",
+          "线路板",
+          "印制板",
+          "打板",
+          "打样",
+          "画板",
+          "硬件电路",
+          "原理图",
+          "布线",
+          "pcb",
+          "gerber",
+          "circuit board",
+          "schematic"
+        ],
+        "expand_tokens": [
+          "pcb",
+          "schematic",
+          "gerber",
+          "eda",
+          "drc",
+          "kicad"
+        ],
+        "boost_subdomains": [
+          "embedded-firmware-eda"
+        ]
+      },
+      {
+        "id": "embedded-mcu-rtos",
+        "triggers": [
+          "单片机",
+          "嵌入式",
+          "实时系统",
+          "实时操作系统",
+          "固件",
+          "烧录",
+          "微控制器",
+          "虚拟仿真测试",
+          "板卡仿真",
+          "rtos",
+          "mcu",
+          "stm32",
+          "esp32",
+          "qemu",
+          "firmware"
+        ],
+        "expand_tokens": [
+          "firmware",
+          "embedded",
+          "rtos",
+          "mcu",
+          "qemu",
+          "platformio",
+          "zephyr",
+          "esp32"
+        ],
+        "boost_subdomains": [
+          "embedded-firmware-eda"
+        ]
+      },
+      {
+        "id": "mechanical-3d-cad",
+        "triggers": [
+          "三维建模",
+          "3d建模",
+          "尺寸建模",
+          "参数化建模",
+          "机械零件",
+          "机械结构",
+          "结构件",
+          "外壳",
+          "工程图",
+          "二维图纸",
+          "cad",
+          "step-stl",
+          "freecad"
+        ],
+        "expand_tokens": [
+          "cad",
+          "parametric",
+          "mechanical",
+          "drawing",
+          "step",
+          "stl",
+          "freecad"
+        ],
+        "boost_subdomains": [
+          "3d-graphics-spatial"
+        ]
+      },
+      {
+        "id": "robotics-sim-ros2",
+        "triggers": [
+          "机械臂",
+          "移动机器人",
+          "人形机器人",
+          "强化学习仿真",
+          "运动控制",
+          "轨迹规划",
+          "避障抓取",
+          "物理仿真",
+          "飞控",
+          "无人机",
+          "ros2",
+          "mujoco",
+          "gazebo",
+          "robot arm",
+          "collision-free",
+          "grasping",
+          "physics simulator"
+        ],
+        "expand_tokens": [
+          "ros2",
+          "robot",
+          "simulation",
+          "trajectory",
+          "collision",
+          "motion-planning",
+          "mujoco",
+          "moveit"
+        ],
+        "boost_subdomains": [
+          "robotics-simulation-control"
+        ]
+      },
+      {
+        "id": "vram-hardware-fit",
+        "triggers": [
+          "显存估算",
+          "带得动",
+          "跑得动",
+          "能跑多大",
+          "能跑哪些模型",
+          "能跑什么模型",
+          "显存够不够",
+          "显卡显存",
+          "vram fit",
+          "hardware fit",
+          "fit my machine"
+        ],
+        "expand_tokens": [
+          "llmfit",
+          "vram",
+          "ram",
+          "fit",
+          "hardware",
+          "quantization",
+          "estimate"
+        ],
+        "boost_subdomains": [
+          "llm-inference-serving"
+        ]
+      },
+      {
+        "id": "local-llm-serving",
+        "triggers": [
+          "本地跑大模型",
+          "本地推理",
+          "模型网关",
+          "多账号轮询",
+          "推理服务",
+          "local llm",
+          "model gateway",
+          "inference engine"
+        ],
+        "expand_tokens": [
+          "local",
+          "inference",
+          "serving",
+          "gateway",
+          "gguf",
+          "mlx"
+        ],
+        "boost_subdomains": [
+          "llm-inference-serving"
+        ]
+      },
+      {
+        "id": "apple-silicon-local-ai",
+        "triggers": [
+          "苹果自研芯片",
+          "苹果芯片",
+          "苹果电脑",
+          "m系列芯片",
+          "apple silicon"
+        ],
+        "expand_tokens": [
+          "apple-silicon",
+          "mlx",
+          "macos",
+          "local-offline-capable"
+        ],
+        "boost_subdomains": [
+          "tts-speech-voice",
+          "llm-inference-serving"
+        ]
+      },
+      {
+        "id": "llm-finetuning-quantization",
+        "triggers": [
+          "微调",
+          "省显存",
+          "单卡训练",
+          "低比特量化",
+          "分布式训练",
+          "强化学习后训练",
+          "lora",
+          "qlora",
+          "finetune",
+          "fine-tuning",
+          "quantization"
+        ],
+        "expand_tokens": [
+          "finetuning",
+          "lora",
+          "qlora",
+          "quantization",
+          "vram",
+          "unsloth",
+          "llamafactory"
+        ],
+        "boost_subdomains": [
+          "llm-training-quantization"
+        ]
+      },
+      {
+        "id": "tts-voiceover-cloning",
+        "triggers": [
+          "配音",
+          "配旁白",
+          "旁白",
+          "朗读",
+          "文字转语音",
+          "文本转语音",
+          "语音合成",
+          "音色克隆",
+          "克隆声音",
+          "克隆一段人声",
+          "声音克隆",
+          "tts",
+          "voiceover",
+          "voice cloning"
+        ],
+        "expand_tokens": [
+          "tts",
+          "speech",
+          "voice",
+          "narration",
+          "cloning",
+          "voicestudio",
+          "wav"
+        ],
+        "boost_subdomains": [
+          "tts-speech-voice"
+        ]
+      },
+      {
+        "id": "asr-alignment-foley-audio",
+        "triggers": [
+          "语音转文字",
+          "语音识别",
+          "音频转写",
+          "录音转文字",
+          "转写",
+          "听写",
+          "说话人分离",
+          "对齐字幕",
+          "时间轴",
+          "强制对齐",
+          "无声视频",
+          "环境音效",
+          "脚步声",
+          "配音效",
+          "拟音",
+          "asr",
+          "stt",
+          "transcribe",
+          "diarization",
+          "foley",
+          "sound effects"
+        ],
+        "expand_tokens": [
+          "asr",
+          "transcription",
+          "whisper",
+          "whisperx",
+          "alignment",
+          "timestamp",
+          "subtitle",
+          "foley",
+          "mmaudio",
+          "sound-effects"
+        ],
+        "boost_subdomains": [
+          "asr-audio-music",
+          "tts-speech-voice"
+        ]
+      },
+      {
+        "id": "math-formula-animation",
+        "triggers": [
+          "公式推导",
+          "微积分",
+          "线性代数",
+          "数学公式",
+          "数学动画",
+          "教学演示视频",
+          "3blue1brown",
+          "manim"
+        ],
+        "expand_tokens": [
+          "manim",
+          "manimgl",
+          "mathematical",
+          "formula",
+          "latex",
+          "animation",
+          "3b1b"
+        ],
+        "boost_subdomains": [
+          "video-animation-engines"
+        ]
+      },
+      {
+        "id": "video-silence-clipping",
+        "triggers": [
+          "去静音",
+          "剪掉停顿",
+          "静音片段",
+          "自动剪辑",
+          "播客切片",
+          "高光切片",
+          "dead air",
+          "silent pauses",
+          "silence",
+          "highlight clips"
+        ],
+        "expand_tokens": [
+          "silence",
+          "auto-editor",
+          "autoclip",
+          "ffmpeg",
+          "trimming",
+          "clipping"
+        ],
+        "boost_subdomains": [
+          "video-animation-engines"
+        ]
+      },
+      {
+        "id": "programmatic-video-animation",
+        "triggers": [
+          "动画视频",
+          "解说视频",
+          "程序化动画",
+          "代码生成视频",
+          "动态图形",
+          "竖屏短视频",
+          "remotion",
+          "motion graphics"
+        ],
+        "expand_tokens": [
+          "video",
+          "animation",
+          "motion",
+          "render",
+          "mp4",
+          "timeline"
+        ],
+        "boost_subdomains": [
+          "video-animation-engines"
+        ]
+      },
+      {
+        "id": "photo-geolocation",
+        "triggers": [
+          "照片定位",
+          "拍摄地点",
+          "街景定位",
+          "where on earth",
+          "street photo",
+          "geolocation",
+          "skylines"
+        ],
+        "expand_tokens": [
+          "geolocation",
+          "geo-sleuth",
+          "skyline",
+          "terrain",
+          "coordinates",
+          "street"
+        ],
+        "boost_subdomains": [
+          "image-generation-vision",
+          "data-crawling-ingestion"
+        ]
+      },
+      {
+        "id": "vision-ocr-image-processing",
+        "triggers": [
+          "抠图",
+          "去背景",
+          "图像超分",
+          "老照片修复",
+          "画质增强",
+          "放大图片",
+          "实时换脸",
+          "目标检测",
+          "实例分割",
+          "姿态估计",
+          "相机标定",
+          "镜头畸变",
+          "图文识别",
+          "扫描识字",
+          "ocr",
+          "upscale",
+          "camera calibration",
+          "object detection"
+        ],
+        "expand_tokens": [
+          "vision",
+          "image",
+          "ocr",
+          "upscaling",
+          "calibration",
+          "detection",
+          "segmentation"
+        ],
+        "boost_subdomains": [
+          "image-generation-vision"
+        ]
+      },
+      {
+        "id": "image-to-3d-mesh",
+        "triggers": [
+          "单张照片",
+          "拍一张照片",
+          "立体模型",
+          "材质贴图",
+          "三维重建",
+          "网格重建",
+          "点云配准",
+          "三维点云",
+          "image to 3d",
+          "3d reconstruction",
+          "point cloud"
+        ],
+        "expand_tokens": [
+          "3d-mesh",
+          "textured",
+          "reconstruction",
+          "hunyuan3d",
+          "sam-3d",
+          "moge",
+          "point-cloud",
+          "glb"
+        ],
+        "boost_subdomains": [
+          "3d-graphics-spatial"
+        ]
+      },
+      {
+        "id": "markerless-mocap",
+        "triggers": [
+          "动捕",
+          "动作捕捉",
+          "骨骼动作",
+          "普通摄像头",
+          "多机位",
+          "无标记",
+          "motion capture",
+          "mocap",
+          "markerless"
+        ],
+        "expand_tokens": [
+          "motion-capture",
+          "markerless",
+          "freemocap",
+          "skeleton",
+          "triangulation",
+          "blender"
+        ],
+        "boost_subdomains": [
+          "3d-graphics-spatial"
+        ]
+      },
+      {
+        "id": "pdf-ocr-formula-markdown",
+        "triggers": [
+          "扫描件",
+          "数学公式",
+          "复杂表格",
+          "结构化文稿",
+          "pdf解析",
+          "扫描版pdf",
+          "office转",
+          "做ppt",
+          "生成ppt",
+          "幻灯片",
+          "演示文稿",
+          "双链笔记",
+          "pdf to markdown",
+          "slide deck"
+        ],
+        "expand_tokens": [
+          "pdf",
+          "markdown",
+          "formula",
+          "table",
+          "ocr",
+          "layout",
+          "docling",
+          "mineru",
+          "markitdown"
+        ],
+        "boost_subdomains": [
+          "documents-office-publishing"
+        ]
+      },
+      {
+        "id": "local-meeting-notes",
+        "triggers": [
+          "会议纪要",
+          "线上会议",
+          "不拉机器人",
+          "录系统声音",
+          "meeting notes",
+          "online calls",
+          "speaker audio",
+          "without inviting a bot",
+          "bot-free"
+        ],
+        "expand_tokens": [
+          "meeting",
+          "notepad",
+          "transcription",
+          "bot-free",
+          "anarlog",
+          "yogurt",
+          "audio"
+        ],
+        "boost_subdomains": [
+          "documents-office-publishing",
+          "asr-audio-music"
+        ]
+      },
+      {
+        "id": "ui-screenshot-cloner",
+        "triggers": [
+          "截图转代码",
+          "录屏转网页",
+          "复刻网站",
+          "网页复刻",
+          "前端设计",
+          "组件库",
+          "screenshot",
+          "screen recording",
+          "frontend webpage",
+          "clone website"
+        ],
+        "expand_tokens": [
+          "screenshot-to-code",
+          "cloner",
+          "frontend",
+          "html-css",
+          "react",
+          "ui"
+        ],
+        "boost_subdomains": [
+          "ui-frontend-design"
+        ]
+      },
+      {
+        "id": "architecture-diagrams-charts",
+        "triggers": [
+          "画架构图",
+          "技术栈图",
+          "系统架构图",
+          "流程图",
+          "拓扑图",
+          "手绘白板",
+          "思维导图",
+          "architecture diagram",
+          "flowchart",
+          "excalidraw"
+        ],
+        "expand_tokens": [
+          "diagram",
+          "architecture",
+          "svg",
+          "flowchart",
+          "visualization",
+          "whiteboard"
+        ],
+        "boost_subdomains": [
+          "diagrams-visualization"
+        ]
+      },
+      {
+        "id": "browser-logged-in-automation",
+        "triggers": [
+          "登录好",
+          "已经登录",
+          "已登录",
+          "免登录",
+          "点按钮",
+          "填表",
+          "操作浏览器",
+          "控制浏览器",
+          "无头浏览器",
+          "网页自动化",
+          "headless browser",
+          "logged-in",
+          "browser automation"
+        ],
+        "expand_tokens": [
+          "browser",
+          "chrome",
+          "logged-in",
+          "opencli",
+          "browser-use",
+          "playwright",
+          "dom",
+          "headless"
+        ],
+        "boost_subdomains": [
+          "browser-web-automation"
+        ]
+      },
+      {
+        "id": "desktop-mobile-gui-control",
+        "triggers": [
+          "控制电脑",
+          "操作桌面",
+          "桌面自动化",
+          "控制手机",
+          "操作手机",
+          "安卓自动化",
+          "苹果手机自动化",
+          "模拟器控制",
+          "computer use",
+          "mobile automation"
+        ],
+        "expand_tokens": [
+          "desktop",
+          "mobile",
+          "android",
+          "ios",
+          "accessibility",
+          "gui"
+        ],
+        "boost_subdomains": [
+          "desktop-mobile-automation"
+        ]
+      },
+      {
+        "id": "gui-to-cli-wrapping",
+        "triggers": [
+          "封装成",
+          "包装成",
+          "桌面软件",
+          "图形界面",
+          "终端命令",
+          "软件转cli",
+          "变成命令行",
+          "转成命令行",
+          "wrap gui as cli",
+          "cli harness"
+        ],
+        "expand_tokens": [
+          "cli-anything",
+          "harness",
+          "gui",
+          "headless",
+          "cli",
+          "wrapping"
+        ],
+        "boost_subdomains": [
+          "terminal-shell-cli"
+        ]
+      },
+      {
+        "id": "api-reverse-engineering",
+        "triggers": [
+          "抓包",
+          "隐藏网络请求",
+          "隐藏接口",
+          "逆向接口",
+          "逆向api",
+          "代码客户端",
+          "生成客户端",
+          "reverse engineer api",
+          "capture traffic"
+        ],
+        "expand_tokens": [
+          "reverse-api-engineer",
+          "rea",
+          "traffic",
+          "har",
+          "client",
+          "reverse",
+          "api"
+        ],
+        "boost_subdomains": [
+          "api-sdk-protocols"
+        ]
+      },
+      {
+        "id": "apk-binary-decompile",
+        "triggers": [
+          "安装包",
+          "安卓反编译",
+          "反编译",
+          "二进制逆向",
+          "反混淆",
+          "apk",
+          "dex",
+          "decompiler",
+          "binary reverse"
+        ],
+        "expand_tokens": [
+          "decompiler",
+          "apk",
+          "dex",
+          "android",
+          "jadx",
+          "ghidra",
+          "reverse-engineering"
+        ],
+        "boost_subdomains": [
+          "code-review-testing-security"
+        ]
+      },
+      {
+        "id": "code-graph-impact-search",
+        "triggers": [
+          "调用链",
+          "受牵连",
+          "影响范围",
+          "影响面",
+          "爆炸半径",
+          "代码图谱",
+          "语法树",
+          "call graph",
+          "blast radius",
+          "codebase graph"
+        ],
+        "expand_tokens": [
+          "call-graph",
+          "impact",
+          "blast-radius",
+          "ast",
+          "code-review-graph",
+          "code-graph-rag",
+          "graphify"
+        ],
+        "boost_subdomains": [
+          "code-search-ast-graph"
+        ]
+      },
+      {
+        "id": "agent-session-memory",
+        "triggers": [
+          "记住上次",
+          "上次对话",
+          "踩坑经验",
+          "开新窗口",
+          "接着用",
+          "跨会话记忆",
+          "长期记忆",
+          "智能体记忆",
+          "会话交接",
+          "上下文压缩",
+          "cross-session memory",
+          "agent memory"
+        ],
+        "expand_tokens": [
+          "cross-session",
+          "memory",
+          "observations",
+          "claude-mem",
+          "ai-memory",
+          "memorax",
+          "handoff"
+        ],
+        "boost_subdomains": [
+          "agent-memory-context"
+        ]
+      },
+      {
+        "id": "finance-stock-quant",
+        "triggers": [
+          "多空辩论",
+          "沪深",
+          "财报研报",
+          "策略回测",
+          "量化交易",
+          "a股",
+          "股票分析",
+          "行情数据",
+          "quant trading",
+          "backtesting",
+          "stock research"
+        ],
+        "expand_tokens": [
+          "a-share",
+          "trading",
+          "backtest",
+          "debate",
+          "stock",
+          "finance",
+          "tradingagents"
+        ],
+        "boost_subdomains": [
+          "finance-quant-research"
+        ]
+      },
+      {
+        "id": "agent-sandbox-isolation",
+        "triggers": [
+          "隔离沙箱",
+          "限制读写",
+          "未授权网站",
+          "安全沙箱",
+          "隔离执行",
+          "sandbox",
+          "private folders",
+          "unauthorized websites"
+        ],
+        "expand_tokens": [
+          "sandbox",
+          "openshell",
+          "filesystem-access-control",
+          "network-policy",
+          "isolation"
+        ],
+        "boost_subdomains": [
+          "devops-containers-infra"
+        ]
+      }
+    ]
   },
   "nodes": {
     "categories": [

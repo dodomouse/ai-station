@@ -30,6 +30,8 @@ Use it as an open-source reference dictionary for the AI era—whether you are l
 
 ## Find a tool
 
+For task-based tool selection in Claude Code, Codex or Gemini, load [SKILL.md](SKILL.md) from the repository root.
+
 **AI agents with shell access** can run [query_catalog.py](scripts/query_catalog.py) from the repository root. Search by task and interface, then pass a result’s `id` to `--tool` to inspect its entrypoint, constraints and related tools.
 
 ```sh

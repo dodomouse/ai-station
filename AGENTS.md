@@ -1,5 +1,12 @@
 # 协作与仓库链接收录流程
 
+## AI 工具选型与知识图谱检索（任务优先路由）
+
+用户为具体任务寻找或调用开源工具时（如“我要画 PCB 板子”“把 PDF 转成 Markdown”“做配音动画视频”），优先按 [SKILL.md](SKILL.md) 检索工具，跳过下方的仓库收录流程。
+有 Shell 时，在仓库根目录运行 `python3 scripts/query_catalog.py --q "<任务需求>" --json`，再用 `python3 scripts/query_catalog.py --tool <id> --json` 查看详情。
+无 Shell 时，读取 `llms.txt` 和 `knowledge-graph/catalog-graph.json`，按能力和接口定位工具 ID。
+推荐或调用前，阅读 `docs/<id>.md`，核对实际调用入口、输入输出和环境限制。
+
 ## GitHub 与 Git 操作
 
 - 本机禁止使用 GitHub CLI（`gh`）。核对仓库时使用 GitHub 连接器或 GitHub API；提交与推送使用原生 Git。

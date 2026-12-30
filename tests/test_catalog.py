@@ -754,6 +754,21 @@ Example. [Evidence](#review-evidence)
         self.change("README.md", "docs/missing.md#english", "docs/example.md#missing")
         self.assert_error("missing local anchor")
 
+    def test_optional_agent_guides_check_links_and_anchors(self):
+        self.assert_valid()
+        for name in ("SKILL.md", "llms.txt"):
+            with self.subTest(name=name):
+                guide = self.root / name
+                guide.write_text("# Tools\n[Example](docs/example.md#english) [Top](#tools)\n", encoding="utf-8")
+                self.assert_valid()
+                self.change(name, "docs/example.md", "docs/missing.md")
+                self.assert_error(f"{name}: broken local link")
+                self.change(name, "docs/missing.md#english", "docs/example.md#absent")
+                self.assert_error(f"{name}: missing local anchor: docs/example.md#absent")
+                self.change(name, "#tools", "#absent")
+                self.assert_error(f"{name}: missing local anchor: #absent")
+                guide.unlink()
+
     def test_language_indexes_link_to_each_other(self):
         for name, other in (("README.md", "README.zh-CN.md"), ("README.zh-CN.md", "README.md")):
             with self.subTest(name=name):
