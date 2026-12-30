@@ -9,7 +9,7 @@
 <p align="center">AI 时代开源工程双语字典。按任务查找，先看入口、环境与限制。</p>
 
 <p align="center">
-  <a href="#included"><img src="https://img.shields.io/badge/included-1237-2563eb?style=flat-square" alt="1237 included projects" /></a>
+  <a href="#included"><img src="https://img.shields.io/badge/included-1238-2563eb?style=flat-square" alt="1238 included projects" /></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-9-0f766e?style=flat-square" alt="9 categories" /></a>
   <img src="https://img.shields.io/badge/languages-English%20%2F%20%E4%B8%AD%E6%96%87-7c3aed?style=flat-square" alt="English and Chinese" />
 </p>
@@ -22,7 +22,7 @@
   <img src="assets/readme/hero.zh-CN.svg" alt="AI 时代开源工程字典：覆盖 AI 工具、开发、音视频、文档、数据、自动化与运维" width="960" />
 </p>
 
-现有 **1237 个已收录项目**，覆盖九类用途。每个项目用一份双语字典词条说明用途、可调用入口、功能、环境要求、使用限制、入门方式和可核验来源。
+现有 **1238 个已收录项目**，覆盖九类用途。每个项目用一份双语字典词条说明用途、可调用入口、功能、环境要求、使用限制、入门方式和可核验来源。
 
 可将其作为 AI 时代的开源工程速查字典：既覆盖 AI 原生项目，也涵盖 Codex、Claude Code、Gemini 可直接调用的 CLI/MCP/SDK 与基础工程工具。先在词条中确认环境与限制，再按上游官方说明开始使用。
 
@@ -98,13 +98,13 @@ python3 scripts/query_catalog.py --tool hindsight --json
 
 ## 分类导航
 
-选择分类后展开列表。1237 个项目按主要用途各列一次。
+选择分类后展开列表。1238 个项目按主要用途各列一次。
 
 | 分类 | 可以找到 | 数量 |
 | --- | --- | ---: |
 | [AI 工具](#included-ai) | 模型、智能体、记忆与知识库 | [314](#included-ai) |
 | [开发辅助](#included-development) | 编码、审查、界面与工程工具 | [371](#included-development) |
-| [图像与音视频](#included-media) | 图像、动画、音频与视频制作 | [231](#included-media) |
+| [图像与音视频](#included-media) | 图像、动画、音频与视频制作 | [232](#included-media) |
 | [文档与效率](#included-productivity) | 写作、笔记、办公与日常工具 | [65](#included-productivity) |
 | [自动化](#included-automation) | 任务调度、设备与应用控制 | [50](#included-automation) |
 | [部署与运维](#included-operations) | 部署、监控、系统与服务管理 | [42](#included-operations) |
@@ -114,7 +114,7 @@ python3 scripts/query_catalog.py --tool hindsight --json
 
 <a id="included"></a>
 
-## 已收录（1237）
+## 已收录（1238）
 
 点击名称查看双语介绍。下表 Star 为某一时点的快照，不作实时排名。
 
@@ -826,7 +826,7 @@ python3 scripts/query_catalog.py --tool hindsight --json
 <a id="included-media"></a>
 
 <details>
-<summary><strong>图像与音视频</strong> · 231 项</summary>
+<summary><strong>图像与音视频</strong> · 232 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
@@ -835,6 +835,7 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [ACE Music V1 Flash](docs/ace-music-v1-flash.md#中文) | 基于循环 2B 语言模型与 DiT 的开源本地流式全曲音乐生成系统，支持 30 语种人声或器乐 48 kHz 歌曲合成，跨 MLX/PyTorch/vLLM/C++ 并提供桌面端、CLI、Python 库与 Agent Skill。 | 图像与音视频 | 8356 |
 | [ACE-Step](docs/ace-step.md#中文) | 开源音乐生成基座模型与 CLI/API 工具链（acestep、infer-api.py），支持文本歌词生曲、Audio2Audio 重混、音色克隆、歌词编辑与 LoRA 微调。 | 图像与音视频 | 5356 |
 | [ACE-Step 1.5](docs/ace-step-1-5.md#中文) | 开源本地音乐生成与编辑模型（LM 规划器 + DiT 架构），支持提示词与 50+ 语种歌词生成最长 10 分钟歌曲、翻唱重绘、人声转伴奏及 LoRA 微调，提供 CLI、HTTP API、Gradio 与 Docker。 | 图像与音视频 | 16973 |
+| [Agent Sprite Forge](docs/agent-sprite-forge.md#中文) | 让智能体根据文字或已有图像制作 2D 游戏精灵、动作和地图，并导出动画图集。 | 图像与音视频 | 14465 |
 | [amazon-kinesis-video-streams-webrtc-sdk-c](docs/amazon-kinesis-video-streams-webrtc-sdk-c.md#中文) | 在原生应用中建立 WebRTC 会话，实时收发音视频流。 | 图像与音视频 | 1209 |
 | [Anatomy](docs/anatomy.md#中文) | 面向编码智能体的机械隐喻原理图技能与 Node.js 工具包，生成带交互与因果读数的等轴测 SVG、WebGL 着色器层、独立 HTML 或 React 组件。 | 图像与音视频 | 27394 |
 | [angle](docs/angle.md#中文) | 把 OpenGL ES 调用转换到目标图形后端，为浏览器应用渲染图像。 | 图像与音视频 | 4160 |

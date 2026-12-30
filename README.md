@@ -9,7 +9,7 @@
 <p align="center">An open-source engineering dictionary for the AI era. Look up by task, verify setup and limits.</p>
 
 <p align="center">
-  <a href="#included"><img src="https://img.shields.io/badge/included-1237-2563eb?style=flat-square" alt="1237 included projects" /></a>
+  <a href="#included"><img src="https://img.shields.io/badge/included-1238-2563eb?style=flat-square" alt="1238 included projects" /></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-9-0f766e?style=flat-square" alt="9 categories" /></a>
   <img src="https://img.shields.io/badge/languages-English%20%2F%20%E4%B8%AD%E6%96%87-7c3aed?style=flat-square" alt="English and Chinese" />
 </p>
@@ -22,7 +22,7 @@
   <img src="assets/readme/hero.en.svg" alt="An open-source engineering dictionary for the AI era covering AI tools, development, media, documents, data, automation and operations" width="960" />
 </p>
 
-The catalog contains **1237 included projects** across nine categories. Each project has one bilingual dictionary entry covering its purpose, callable entrypoints, features, requirements, limitations, getting started and verifiable sources.
+The catalog contains **1238 included projects** across nine categories. Each project has one bilingual dictionary entry covering its purpose, callable entrypoints, features, requirements, limitations, getting started and verifiable sources.
 
 Use it as an open-source reference dictionary for the AI era—whether you are looking for an AI-native tool, a CLI/MCP/SDK building block that Codex, Claude Code or Gemini can call directly, or a source codebase worth studying. Read the entry in your browser, check its constraints, then follow the upstream setup guide.
 
@@ -98,13 +98,13 @@ Entries retained in the 2026-11-17 migration (`legacy_admissions`) and user-auth
 
 ## Browse by category
 
-Choose a category, then expand its list. Each of the 1237 projects appears once in the directory, under its primary use.
+Choose a category, then expand its list. Each of the 1238 projects appears once in the directory, under its primary use.
 
 | Category | Find | Count |
 | --- | --- | ---: |
 | [AI tools](#included-ai) | Models, agents, memory and knowledge bases | [314](#included-ai) |
 | [Development](#included-development) | Coding, review, interfaces and engineering | [371](#included-development) |
-| [Images, audio and video](#included-media) | Images, animation, audio and video creation | [231](#included-media) |
+| [Images, audio and video](#included-media) | Images, animation, audio and video creation | [232](#included-media) |
 | [Documents and productivity](#included-productivity) | Writing, notes, office and everyday tools | [65](#included-productivity) |
 | [Automation](#included-automation) | Scheduling, devices and application control | [50](#included-automation) |
 | [Deployment and operations](#included-operations) | Deployment, monitoring, systems and services | [42](#included-operations) |
@@ -114,7 +114,7 @@ Choose a category, then expand its list. Each of the 1237 projects appears once 
 
 <a id="included"></a>
 
-## Included (1237)
+## Included (1238)
 
 Open a name for its bilingual entry. Stars below are point-in-time snapshots, not a live ranking.
 
@@ -826,7 +826,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 <a id="included-media"></a>
 
 <details>
-<summary><strong>Images, audio and video</strong> · 231 projects</summary>
+<summary><strong>Images, audio and video</strong> · 232 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -835,6 +835,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [ACE Music V1 Flash](docs/ace-music-v1-flash.md#english) | Apache-2.0 local streaming full-song generator built on a looped 2B LM and DiT across MLX, PyTorch/vLLM, and C++, producing up to 10-minute 48 kHz songs in 30 languages with a desktop app, CLI, Python SDK, and Agent Skill. | Images, audio and video | 8356 |
 | [ACE-Step](docs/ace-step.md#english) | Open-source diffusion music generation foundation model with CLI, HTTP API, Gradio UI, and Docker support for lyric-aligned song synthesis, Audio2Audio remixing, voice cloning, and LoRA training. | Images, audio and video | 5356 |
 | [ACE-Step 1.5](docs/ace-step-1-5.md#english) | Open-source local music generation and editing model (LM planner + DiT) supporting prompt/lyrics-to-song synthesis up to 10 minutes across 50+ languages, cover generation, audio repainting, vocal-to-BGM conversion, and LoRA training via CLI, HTTP API, Gradio UI, and Docker. | Images, audio and video | 16973 |
+| [Agent Sprite Forge](docs/agent-sprite-forge.md#english) | Use agent skills to create 2D game sprites, moves and maps from prompts or existing images, then export animation atlases. | Images, audio and video | 14465 |
 | [amazon-kinesis-video-streams-webrtc-sdk-c](docs/amazon-kinesis-video-streams-webrtc-sdk-c.md#english) | Establish WebRTC sessions in native applications and stream audio and video. | Images, audio and video | 1209 |
 | [Anatomy](docs/anatomy.md#english) | Coding-agent skill and zero-API Node.js toolkit that maps technical mechanisms into interactive isometric SVG, WebGL shader, standalone HTML, or React explainer diagrams. | Images, audio and video | 27394 |
 | [angle](docs/angle.md#english) | Translate OpenGL ES commands to native graphics backends for browser rendering. | Images, audio and video | 4160 |

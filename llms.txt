@@ -1,6 +1,6 @@
 # ai-station
 
-> AI-native open-source engineering dictionary and capability knowledge graph covering all 1237 verified GitHub repositories across 33 functional subdomains.
+> AI-native open-source engineering dictionary and capability knowledge graph covering all 1238 verified GitHub repositories across 33 functional subdomains.
 
 ## How AI Agents Should Query This Repository
 
@@ -16,9 +16,9 @@
 
 ## Callable Interface Distribution
 
-- `cli`: 554 tools
+- `cli`: 555 tools
 - `mcp-server`: 96 tools
-- `agent-skill`: 191 tools
+- `agent-skill`: 192 tools
 - `python-sdk`: 356 tools
 - `js-ts-sdk`: 127 tools
 - `c-cpp-sdk`: 114 tools
@@ -46,7 +46,7 @@
 - **robotics-design-perception-sim-control** (CAD/PCB & embedded firmware -> Vision & 3D point-cloud perception -> Physics simulation & ROS 2 control): `embedded-firmware-eda` -> `image-generation-vision` -> `3d-graphics-spatial` -> `robotics-simulation-control`
 - **llm-finetune-quantize-serve** (Post-training & quantization -> Local/distributed inference serving -> Agent workspace integration): `llm-training-quantization` -> `llm-inference-serving` -> `ai-chat-workspaces`
 
-## Complete Subdomain & Tool Capability Directory (All 1237 Tools)
+## Complete Subdomain & Tool Capability Directory (All 1238 Tools)
 
 ### `agent-orchestration-framework` (49 tools) — Multi-agent frameworks, agent runtimes, harnesses, and workflow engines
 
@@ -888,7 +888,7 @@
 - [MovieRoll](docs/movieroll.md) (`movieroll` · `Tencent-Hunyuan/MovieRoll` · interfaces: `cli` · entry: `python generate_movieroll.py`): Generate long videos through rolling inference with quantization and decoding modes for different memory budgets.
 - [code2video-nano](docs/code2video-nano.md) (`code2video-nano` · `nanolize/code2video-nano` · interfaces: `cli,dataset-corpus,web-ui` · entry: `render.sh`): Reference corpus and offline HTML diff viewer of 21 Code2Video briefs (`PROMPT.md`) and 23 baseline-vs-skill rendering codebases across Blender, ModernGL/GLSL, Three.js, and C++17.
 
-### `image-generation-vision` (50 tools) — Image generation, upscaling, OCR, computer vision, and visual editing
+### `image-generation-vision` (51 tools) — Image generation, upscaling, OCR, computer vision, and visual editing
 
 - [ComfyUI](docs/comfyui.md) (`comfyui` · `Comfy-Org/ComfyUI` · interfaces: `cli,desktop-app,http-api,web-ui`): Visual node-graph desktop/web application and local HTTP API workflow engine for composing, queuing, and executing image, video, and audio generative AI diffusion pipelines.
 - [Immich](docs/immich.md) (`immich` · `immich-app/immich` · interfaces: `docker-service,mobile-app,web-ui`): Self-hosted Docker photo and video library with web and mobile backup apps, supporting RAW/LivePhoto media, EXIF maps, face clustering, and local CLIP visual search.
@@ -907,6 +907,7 @@
 - [rembg](docs/rembg.md) (`rembg` · `danielgatis/rembg` · interfaces: `cli,http-api,python-sdk` · entry: `rembg i`): CLI, Python library, and HTTP service using ONNX segmentation models to batch-remove image backgrounds, watch folders, and export transparent PNGs or foreground masks.
 - [unilm](docs/unilm.md) (`unilm` · `microsoft/unilm` · interfaces: `python-sdk`): Select a pretrained multimodal model and extract image and text features for cross-modal retrieval.
 - [SAM 2 (Segment Anything Model 2)](docs/sam2.md) (`sam2` · `facebookresearch/sam2` · interfaces: `python-sdk,web-ui` · entry: `from sam2.build_sam import build_sam2_video_predictor`): Python library for promptable image and video segmentation. Generate masks from clicks or boxes, segment images automatically and track multiple objects with per-frame masks.
+- [Agent Sprite Forge](docs/agent-sprite-forge.md) (`agent-sprite-forge` · `0x0funky/agent-sprite-forge` · interfaces: `agent-skill,cli` · entry: `$generate2dsprite`): Use agent skills to create 2D game sprites, moves and maps from prompts or existing images, then export animation atlases.
 - [DiffSynth-Studio](docs/diffsynth-studio.md) (`diffsynth-studio` · `modelscope/DiffSynth-Studio` · interfaces: `python-sdk` · entry: `QwenImage21Pipeline.from_pretrained`): Generate or edit images with diffusion pipelines and apply a super-resolution LoRA to restore detail.
 - [Ian Xiaohei Illustrations](docs/ian-xiaohei-illustrations.md) (`ian-xiaohei-illustrations` · `helloianneo/ian-xiaohei-illustrations` · interfaces: `agent-skill`): Codex agent skill that plans article shot lists and generates 16:9 white-background hand-drawn Xiaohei metaphor PNG illustrations with concise Chinese callout checks.
 - [vision_transformer](docs/vision-transformer.md) (`vision-transformer` · `google-research/vision_transformer` · interfaces: `python-sdk`): Load vision transformers in a notebook and compare image classification predictions.

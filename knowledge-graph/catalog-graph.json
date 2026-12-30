@@ -2,12 +2,12 @@
   "schema_version": "ai-station-knowledge-graph/v1",
   "ontology_version": "ai-station-ontology/v1",
   "stats": {
-    "tool_count": 1237,
+    "tool_count": 1238,
     "category_count": 9,
     "subdomain_count": 33,
     "interface_count": 20,
-    "capability_count": 3466,
-    "edge_count": 16813,
+    "capability_count": 3470,
+    "edge_count": 16829,
     "workflow_count": 6,
     "intent_alias_count": 32
   },
@@ -1020,7 +1020,7 @@
       },
       {
         "id": "media",
-        "tool_count": 231
+        "tool_count": 232
       },
       {
         "id": "productivity",
@@ -1141,7 +1141,7 @@
       {
         "id": "image-generation-vision",
         "description": "Image generation, upscaling, OCR, computer vision, and visual editing",
-        "tool_count": 50
+        "tool_count": 51
       },
       {
         "id": "3d-graphics-spatial",
@@ -1217,7 +1217,7 @@
     "interfaces": [
       {
         "id": "cli",
-        "tool_count": 554
+        "tool_count": 555
       },
       {
         "id": "mcp-server",
@@ -1225,7 +1225,7 @@
       },
       {
         "id": "agent-skill",
-        "tool_count": 191
+        "tool_count": 192
       },
       {
         "id": "python-sdk",
@@ -2858,6 +2858,54 @@
         "constraints": [
           "online-service-dependent"
         ],
+        "alternatives": []
+      },
+      {
+        "id": "agent-sprite-forge",
+        "name": "Agent Sprite Forge",
+        "aliases": {
+          "en": [
+            "agent-sprite-forge"
+          ],
+          "zh-CN": []
+        },
+        "repository": "0x0funky/agent-sprite-forge",
+        "repo_node_id": "R_kgDOSK6S5Q",
+        "category": "media",
+        "subdomain": "image-generation-vision",
+        "stars": 14465,
+        "archived": false,
+        "doc_path": "docs/agent-sprite-forge.md",
+        "summary": {
+          "en": "Use agent skills to create 2D game sprites, moves and maps from prompts or existing images, then export animation atlases.",
+          "zh-CN": "让智能体根据文字或已有图像制作 2D 游戏精灵、动作和地图，并导出动画图集。"
+        },
+        "interfaces": [
+          "agent-skill",
+          "cli"
+        ],
+        "capabilities": [
+          "sprite-generation",
+          "frame-alignment",
+          "sprite-atlas-export",
+          "game-map-generation"
+        ],
+        "inputs": [
+          "image",
+          "json-yaml",
+          "natural-language-prompt",
+          "video"
+        ],
+        "outputs": [
+          "html-css",
+          "image",
+          "json-yaml"
+        ],
+        "platforms": [
+          "cross-platform"
+        ],
+        "callable_entrypoint": "$generate2dsprite",
+        "constraints": [],
         "alternatives": []
       },
       {
@@ -58948,6 +58996,86 @@
       "source": "tool:agent-reach",
       "relation": "SUPPORTS_PLATFORM",
       "target": "platform:windows"
+    },
+    {
+      "source": "tool:agent-sprite-forge",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:image"
+    },
+    {
+      "source": "tool:agent-sprite-forge",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:json-yaml"
+    },
+    {
+      "source": "tool:agent-sprite-forge",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:natural-language-prompt"
+    },
+    {
+      "source": "tool:agent-sprite-forge",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:video"
+    },
+    {
+      "source": "tool:agent-sprite-forge",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:media"
+    },
+    {
+      "source": "tool:agent-sprite-forge",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:agent-skill"
+    },
+    {
+      "source": "tool:agent-sprite-forge",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:cli"
+    },
+    {
+      "source": "tool:agent-sprite-forge",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:image-generation-vision"
+    },
+    {
+      "source": "tool:agent-sprite-forge",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:html-css"
+    },
+    {
+      "source": "tool:agent-sprite-forge",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:image"
+    },
+    {
+      "source": "tool:agent-sprite-forge",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:json-yaml"
+    },
+    {
+      "source": "tool:agent-sprite-forge",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:frame-alignment"
+    },
+    {
+      "source": "tool:agent-sprite-forge",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:game-map-generation"
+    },
+    {
+      "source": "tool:agent-sprite-forge",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:sprite-atlas-export"
+    },
+    {
+      "source": "tool:agent-sprite-forge",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:sprite-generation"
+    },
+    {
+      "source": "tool:agent-sprite-forge",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:cross-platform"
     },
     {
       "source": "tool:agent-toolkit-for-aws",
@@ -141620,6 +141748,7 @@
         "tone-js",
         "vggt",
         "trellis",
+        "agent-sprite-forge",
         "opencreator",
         "trellis-2",
         "diffsynth-studio",
@@ -142679,6 +142808,7 @@
         "rembg",
         "unilm",
         "sam2",
+        "agent-sprite-forge",
         "diffsynth-studio",
         "ian-xiaohei-illustrations",
         "vision-transformer",
@@ -143287,6 +143417,7 @@
         "stickman-video-director",
         "react-doctor",
         "garden-skills",
+        "agent-sprite-forge",
         "horizon",
         "minimax-skills",
         "yue",
@@ -143741,6 +143872,7 @@
         "vggt",
         "google-ax",
         "lm-evaluation-harness",
+        "agent-sprite-forge",
         "horizon",
         "trellis-2",
         "instructor",
@@ -148982,6 +149114,9 @@
       "frame-accurate-animation-seeking": [
         "lottie-web"
       ],
+      "frame-alignment": [
+        "agent-sprite-forge"
+      ],
       "frame-by-frame-video-qa-checking": [
         "claude-animated-shorts"
       ],
@@ -149119,6 +149254,9 @@
       ],
       "game-library-diagnostics": [
         "s2arm"
+      ],
+      "game-map-generation": [
+        "agent-sprite-forge"
       ],
       "game-prototyping": [
         "genex-desktop"
@@ -154656,6 +154794,12 @@
       "spreadsheet-formula-engine": [
         "univer"
       ],
+      "sprite-atlas-export": [
+        "agent-sprite-forge"
+      ],
+      "sprite-generation": [
+        "agent-sprite-forge"
+      ],
       "sqlite-object-mapping": [
         "wcdb"
       ],
@@ -156730,6 +156874,7 @@
         "tensorrt-llm",
         "vggt",
         "trellis",
+        "agent-sprite-forge",
         "open3d",
         "opencreator",
         "trellis-2",
@@ -156944,6 +157089,7 @@
         "google-ax",
         "semantica",
         "lm-evaluation-harness",
+        "agent-sprite-forge",
         "horizon",
         "gateway",
         "assistant-ui",
@@ -157487,6 +157633,7 @@
         "openpi",
         "tensorrt-llm",
         "google-ax",
+        "agent-sprite-forge",
         "opencreator",
         "instructor",
         "opensre",
@@ -158735,6 +158882,7 @@
         "moviepy",
         "agents",
         "vggt",
+        "agent-sprite-forge",
         "opencreator",
         "popost",
         "nerfstudio",
@@ -159130,6 +159278,7 @@
         "lemo-opuscar",
         "openmotion",
         "garden-skills",
+        "agent-sprite-forge",
         "zettlr",
         "popost",
         "assistant-ui",
@@ -159267,6 +159416,7 @@
         "tensorrt-llm",
         "e2b",
         "vggt",
+        "agent-sprite-forge",
         "opencreator",
         "minimax-skills",
         "diffsynth-studio",
@@ -159518,6 +159668,7 @@
         "google-ax",
         "semantica",
         "lm-evaluation-harness",
+        "agent-sprite-forge",
         "instructor",
         "gateway",
         "magnitude",
@@ -161600,6 +161751,7 @@
         "google-ax",
         "semantica",
         "lm-evaluation-harness",
+        "agent-sprite-forge",
         "open3d",
         "horizon",
         "instructor",
