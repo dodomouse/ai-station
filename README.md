@@ -9,7 +9,7 @@
 <p align="center">An open-source engineering dictionary for the AI era. Look up by task, verify setup and limits.</p>
 
 <p align="center">
-  <a href="#included"><img src="https://img.shields.io/badge/included-623-2563eb?style=flat-square" alt="623 included projects" /></a>
+  <a href="#included"><img src="https://img.shields.io/badge/included-639-2563eb?style=flat-square" alt="639 included projects" /></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-9-0f766e?style=flat-square" alt="9 categories" /></a>
   <img src="https://img.shields.io/badge/languages-English%20%2F%20%E4%B8%AD%E6%96%87-7c3aed?style=flat-square" alt="English and Chinese" />
 </p>
@@ -22,7 +22,7 @@
   <img src="assets/readme/hero.en.svg" alt="An open-source engineering dictionary for the AI era covering AI tools, development, media, documents, data, automation and operations" width="960" />
 </p>
 
-The catalog contains **623 included projects** across nine categories. Each project has one bilingual dictionary entry covering its purpose, callable entrypoints, features, requirements, limitations, getting started and verifiable sources.
+The catalog contains **639 included projects** across nine categories. Each project has one bilingual dictionary entry covering its purpose, callable entrypoints, features, requirements, limitations, getting started and verifiable sources.
 
 Use it as an open-source reference dictionary for the AI era—whether you are looking for an AI-native tool, a CLI/MCP/SDK building block that Codex, Claude Code or Gemini can call directly, or a source codebase worth studying. Read the entry in your browser, check its constraints, then follow the upstream setup guide.
 
@@ -98,23 +98,23 @@ Entries retained in the 2026-11-17 migration (`legacy_admissions`) and user-auth
 
 ## Browse by category
 
-Choose a category, then expand its list. Each of the 623 projects appears once in the directory, under its primary use.
+Choose a category, then expand its list. Each of the 639 projects appears once in the directory, under its primary use.
 
 | Category | Find | Count |
 | --- | --- | ---: |
 | [AI tools](#included-ai) | Models, agents, memory and knowledge bases | [137](#included-ai) |
-| [Development](#included-development) | Coding, review, interfaces and engineering | [170](#included-development) |
+| [Development](#included-development) | Coding, review, interfaces and engineering | [175](#included-development) |
 | [Images, audio and video](#included-media) | Images, animation, audio and video creation | [168](#included-media) |
 | [Documents and productivity](#included-productivity) | Writing, notes, office and everyday tools | [59](#included-productivity) |
 | [Automation](#included-automation) | Scheduling, devices and application control | [29](#included-automation) |
 | [Deployment and operations](#included-operations) | Deployment, monitoring, systems and services | [21](#included-operations) |
 | [Data processing](#included-data) | Data queries, research and analysis | [28](#included-data) |
 | [Terminal and shell](#included-terminal) | Terminals and command-line tools | [4](#included-terminal) |
-| [Knowledge and learning](#included-knowledge) | Textbooks, atlases and interactive learning | [7](#included-knowledge) |
+| [Knowledge and learning](#included-knowledge) | Textbooks, atlases and interactive learning | [18](#included-knowledge) |
 
 <a id="included"></a>
 
-## Included (623)
+## Included (639)
 
 Open a name for its bilingual entry. Stars below are point-in-time snapshots, not a live ranking.
 
@@ -268,7 +268,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 <a id="included-development"></a>
 
 <details>
-<summary><strong>Development</strong> · 170 projects</summary>
+<summary><strong>Development</strong> · 175 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -347,6 +347,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [Instructor](docs/instructor.md#english) | Python SDK and CLI built on Pydantic for extracting typed, schema-validated structured outputs from LLM providers with automatic validation retries and partial streaming. | Development | 14118 |
 | [islandcn](docs/islandcn.md#english) | A React component that shows upload progress, timers and playback status in one expandable Dynamic Island-style panel. | Development | 760 |
 | [JADX](docs/jadx.md#english) | Cross-platform CLI and GUI decompiler converting Android APK, DEX, and Java bytecode into readable Java source with resource decoding, deobfuscation, and smali debugging. | Development | 51846 |
+| [JSXGraph](docs/jsxgraph.md#english) | Zero-dependency cross-browser JavaScript/TypeScript library (`jsxgraph`, MIT/LGPL-3.0) for interactive dynamic geometry, function plotting, charting, and multi-touch SVG/Canvas math visualizations. | Development | 1540 |
 | [KiCad](docs/kicad.md#english) | Cross-platform open-source EDA suite and kicad-cli tool for electronic schematic capture, ERC, PCB layout, automated JSON DRC rule checks, and Gerber fabrication export. | Development | 3380 |
 | [Konva.js](docs/konva.md#english) | HTML5 2D Canvas JavaScript/TypeScript scene-graph framework for design editors, whiteboards, and interactive diagrams with per-shape events, drag-and-drop transforms, animations, export controls, React/Vue/Svelte/Angular integrations, and Node canvas/skia backends. | Development | 15598 |
 | [LASRecomp](docs/lasrecomp.md#english) | Static recompilation runtime translating user-supplied Switch Link's Awakening binaries into native Windows, Linux, Apple Silicon macOS, Android, and iOS executables. | Development | 2451 |
@@ -387,6 +388,9 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [Orca](docs/orca.md#english) | Cross-platform desktop coding-agent workbench and mobile companion app featuring parallel Git worktrees, split terminals, inline diff annotations, and SSH workspaces. | Development | 125338 |
 | [Outlines](docs/outlines.md#english) | Python structured-generation SDK constraining local and API LLM decoding to valid Python types, classification labels, Pydantic schemas, JSON, and tool-call payloads. | Development | 16013 |
 | [Oxc](docs/oxc.md#english) | Run Oxlint on JS/TS source for CLI diagnostics or Oxfmt to format files. Rust libraries also parse code, transform JSX, resolve modules and minify JavaScript. | Development | 24088 |
+| [Perseus](docs/perseus.md#english) | Khan Academy's MIT-licensed TypeScript/React exercise question editor, interactive widget renderer, content linter, and client-side grading monorepo (`@khanacademy/perseus`). | Development | 1609 |
+| [pinyin (hotoo/pinyin)](docs/hotoo-pinyin.md#english) | MIT-licensed JavaScript/TypeScript Chinese Hanzi-to-Pinyin conversion SDK (`pinyin`) and global CLI (`pinyin-cli`) supporting segmentation-aware transliteration and tone formatting. | Development | 7837 |
+| [pinyin-pro](docs/pinyin-pro.md#english) | Annotate Chinese reading passages and flashcards in JavaScript or TypeScript. pinyin-pro converts Chinese text to tone-marked pinyin, syllable arrays or annotated HTML and matches pinyin queries to character positions. | Development | 4789 |
 | [Pipecat](docs/pipecat.md#english) | Python real-time voice and multimodal agent framework and CLI (pipecat init) chaining streaming audio transport, STT, LLMs, and TTS across web, mobile, and telephony. | Development | 17304 |
 | [Plannotator](docs/plannotator.md#english) | Local browser review CLI and UI (plannotator review / inbox) for annotating AI agent plans, Markdown docs, HTML artifacts, and Git diffs with line-level feedback. | Development | 12679 |
 | [PlatformIO Core](docs/platformio-core.md#english) | Cross-platform embedded development CLI (pio) managing toolchains, library dependencies, multi-board firmware builds, unit testing, static analysis, and CI. | Development | 9747 |
@@ -394,6 +398,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [PR-Agent](docs/pr-agent.md#english) | LLM pull-request review tool runnable via CLI, GitHub Actions, Docker, or webhooks to generate PR descriptions, automated code reviews, and diff Q&A. | Development | 16305 |
 | [Promptfoo](docs/promptfoo.md#english) | CLI and config-driven LLM evaluation toolkit for batch comparing prompts and models, running automated red-team vulnerability scans, and gating CI/CD pipelines. | Development | 27370 |
 | [Public APIs](docs/public-apis.md#english) | Curated Markdown reference catalog of public HTTP APIs and agent-callable MCP servers, annotated with domain categories, authentication, HTTPS, and CORS indicators. | Development | 499152 |
+| [python-pinyin (pypinyin)](docs/python-pinyin.md#english) | MIT-licensed Python library and CLI (`pypinyin`) converting Chinese characters to Pinyin, Bopomofo, or Wade-Giles with phrase-based polyphonic disambiguation, tone sandhi, and custom dictionaries. | Development | 5414 |
 | [PyTorch](docs/pytorch.md#english) | Python and C++ deep-learning framework providing CPU/GPU tensor computation, automatic differentiation, torch.nn neural-network modules, and custom operator extensions. | Development | 105706 |
 | [Ragas](docs/ragas.md#english) | Python evaluation SDK for RAG pipelines and LLM agent workflows, combining LLM-as-a-judge and deterministic metrics with synthetic test-dataset generation. | Development | 16354 |
 | [Rapier](docs/rapier.md#english) | High-performance 2D and 3D Rust physics engines (f32/f64) with SIMD/multithreaded solving, URDF and MJCF robotics loaders, and C/C++, Python, JS/TS, and Bevy bindings. | Development | 6636 |
@@ -817,17 +822,28 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 <a id="included-knowledge"></a>
 
 <details>
-<summary><strong>Knowledge and learning</strong> · 7 projects</summary>
+<summary><strong>Knowledge and learning</strong> · 18 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
 | [AI Agent Engineering Book](docs/ai-agent-book.md#english) | Open online/e-book textbook, runnable Python chapter experiments, and 22 companion agent skills covering context, memory, tool use, evaluation, and continual learning. | Knowledge and learning | 58306 |
 | [AI Engineering from Scratch](docs/ai-engineering-from-scratch.md#english) | 542-lesson open AI engineering curriculum across Python, TS, Rust, Julia, and Go with a web reader, coding-agent tutor skill (`npx skills add`), labs, and local graders. | Knowledge and learning | 82505 |
 | [Claude Cookbooks](docs/claude-cookbooks.md#english) | Claude Cookbooks uses Python notebooks to show how Claude calls tools, classifies text, answers questions with retrieval-augmented generation (RAG), summarizes documents and interprets charts. | Knowledge and learning | 57013 |
+| [Companion-Space](docs/companion-space.md#english) | Apache-2.0 local 1-on-1 AI interactive whiteboard tutoring and FSRS spaced-review app supporting page/PDF/PPT sentence highlighting, misconception unpacking, double-checked practice problems, and local CLI or Ollama models. | Knowledge and learning | 1005 |
+| [Earthworm](docs/earthworm.md#english) | AGPL-3.0 open-source English-learning web app built around active whole-sentence typing, translation drills, and recall, shipping a pnpm full-stack monorepo with sentence-pack upload scripts and Docker Compose self-hosting. | Knowledge and learning | 11388 |
 | [Game-Anything](docs/game-anything.md#english) | Agent skill, ga CLI, and Python/JS SDK that builds rule-driven educational browser games from prompts and exposes JSONL training and arena evaluation environments. | Knowledge and learning | 4276 |
+| [Hanzi Writer](docs/hanzi-writer.md#english) | MIT-licensed JavaScript/TypeScript library for simplified and traditional Chinese character stroke-order animations and interactive stroke practice quizzes, shipping ESM/CJS builds and TypeScript types. | Knowledge and learning | 5116 |
 | [Human Atlas](docs/human-atlas.md#english) | Interactive browser 3D human anatomy atlas built on BodyParts3D meshes for searching, toggling, rotating, isolating, and exploding anatomical systems and structures. | Knowledge and learning | 4571 |
+| [Kolibri](docs/kolibri.md#english) | MIT-licensed offline-first teaching and learning platform (Python/PyPI, Docker, and standalone installers) providing local courseware hosting, classroom coaching, device content management, and EPUB viewing. | Knowledge and learning | 1226 |
+| [Llama Tutor](docs/llamatutor.md#english) | Next.js AI personal tutor web app powered by Meta Llama 3.1 70B on Together AI and Exa search with webpage Readability extraction and streaming Markdown conversational lessons. | Knowledge and learning | 2056 |
 | [Many PPT Skills](docs/many-ppt-skills.md#english) | Python query CLI (scripts/pick.py) and AI slide-tool registry helping agents filter HTML and PPTX presentation skills by editability, notes, templates, and styles. | Knowledge and learning | 81 |
+| [Oppia](docs/oppia.md#english) | With Oppia’s web editor, teachers turn questions, answer rules and feedback into shareable interactive lessons. In math exercises such as fractions, learners submit answers and get feedback and a next step based on their response. | Knowledge and learning | 7090 |
+| [PageLM](docs/pagelm.md#english) | NotebookLM-inspired open-source AI study platform (Node.js/React/LangChain) supporting local Ollama and cloud LLMs to transform PDFs, DOCX, Markdown, and YouTube transcripts into quizzes, flashcards, notes, debates, and TTS podcasts. | Knowledge and learning | 2098 |
+| [PonyNote (wrong-notebook)](docs/wrong-notebook.md#english) | MIT-licensed self-hosted AI wrong-question notebook (Web, Docker, NAS, desktop, and Android) supporting photo question recognition, narrated step-by-step SVG animations, variant drills, spaced repetition, and printable/Markdown worksheets. | Knowledge and learning | 1145 |
+| [Project NOMAD](docs/project-nomad.md#english) | Apache-2.0 offline-first knowledge, education, and local AI server orchestrating Ollama/OpenAI-compatible RAG chat (Qdrant), offline Wikipedia/e-books (Kiwix), Khan Academy courses (Kolibri), and offline maps (ProtoMaps) via Docker. | Knowledge and learning | 46374 |
+| [Qwerty Learner](docs/qwerty-learner.md#english) | Choose a textbook dictionary or import an English word list in the browser. Qwerty Learner plays pronunciations for dictation, records misspellings, schedules reviews and exports missed words. | Knowledge and learning | 24376 |
 | [Scientific Agent Skills](docs/scientific-agent-skills.md#english) | Composable Agent Skills collection with instructions and helper Python scripts for scientific computing libraries, research database queries, and structured data analysis. | Knowledge and learning | 57421 |
+| [TypeWords](docs/typewords.md#english) | Import an English passage into TypeWords to type along, take sentence-by-sentence dictation or study with a bilingual text. The web app tracks spelling errors during vocabulary drills and saves missed words for review. | Knowledge and learning | 12852 |
 
 </details>
 

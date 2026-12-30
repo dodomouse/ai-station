@@ -382,6 +382,18 @@
       "triggers": ["隔离沙箱", "限制读写", "未授权网站", "安全沙箱", "隔离执行", "sandbox", "private folders", "unauthorized websites"],
       "expand_tokens": ["sandbox", "openshell", "filesystem-access-control", "network-policy", "isolation"],
       "boost_subdomains": ["devops-containers-infra"]
+    },
+    {
+      "id": "k12-tutoring-wrong-notebook",
+      "triggers": ["错题本", "拍照识题", "拍照讲题", "作业辅导", "小学生辅导", "私人家教", "启发式教学", "苏格拉底", "组卷打印", "一对一伴学", "ai家教", "数学可视化", "交互习题", "wrong question", "socratic tutor", "ai tutor", "k12", "interactive math"],
+      "expand_tokens": ["tutor", "wrong-notebook", "socratic", "companion-space", "deeptutor", "openmaic", "perseus", "jsxgraph", "oppia", "kolibri", "cn-math-taxonomy", "quiz"],
+      "boost_subdomains": ["ai-books-courses-atlases", "ai-chat-workspaces", "personal-productivity-utilities", "diagrams-visualization"]
+    },
+    {
+      "id": "hanzi-pinyin-english-dictation",
+      "triggers": ["练字帖", "字帖", "笔顺", "描红", "汉字笔顺", "生字听写", "汉字听写", "语文听写", "生字默写", "拼音注音", "多音字", "汉字转拼音", "背单词", "英语默写", "单词默写", "单词听写", "英语听写", "英语跟读", "stroke order", "pinyin", "vocabulary dictation"],
+      "expand_tokens": ["hanzi-writer", "stroke", "pinyin", "pinyin-pro", "python-pinyin", "hotoo-pinyin", "qwerty-learner", "typewords", "earthworm", "vocabulary", "dictation"],
+      "boost_subdomains": ["personal-productivity-utilities", "ui-frontend-design", "api-sdk-protocols"]
     }
   ]
 }

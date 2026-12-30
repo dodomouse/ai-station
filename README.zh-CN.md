@@ -9,7 +9,7 @@
 <p align="center">AI 时代开源工程双语字典。按任务查找，先看入口、环境与限制。</p>
 
 <p align="center">
-  <a href="#included"><img src="https://img.shields.io/badge/included-623-2563eb?style=flat-square" alt="623 included projects" /></a>
+  <a href="#included"><img src="https://img.shields.io/badge/included-639-2563eb?style=flat-square" alt="639 included projects" /></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-9-0f766e?style=flat-square" alt="9 categories" /></a>
   <img src="https://img.shields.io/badge/languages-English%20%2F%20%E4%B8%AD%E6%96%87-7c3aed?style=flat-square" alt="English and Chinese" />
 </p>
@@ -22,7 +22,7 @@
   <img src="assets/readme/hero.zh-CN.svg" alt="AI 时代开源工程字典：覆盖 AI 工具、开发、音视频、文档、数据、自动化与运维" width="960" />
 </p>
 
-现有 **623 个已收录项目**，覆盖九类用途。每个项目用一份双语字典词条说明用途、可调用入口、功能、环境要求、使用限制、入门方式和可核验来源。
+现有 **639 个已收录项目**，覆盖九类用途。每个项目用一份双语字典词条说明用途、可调用入口、功能、环境要求、使用限制、入门方式和可核验来源。
 
 可将其作为 AI 时代的开源工程速查字典：既覆盖 AI 原生项目，也涵盖 Codex、Claude Code、Gemini 可直接调用的 CLI/MCP/SDK 与基础工程工具。先在词条中确认环境与限制，再按上游官方说明开始使用。
 
@@ -98,23 +98,23 @@ python3 scripts/query_catalog.py --tool hindsight --json
 
 ## 分类导航
 
-选择分类后展开列表。623 个项目按主要用途各列一次。
+选择分类后展开列表。639 个项目按主要用途各列一次。
 
 | 分类 | 可以找到 | 数量 |
 | --- | --- | ---: |
 | [AI 工具](#included-ai) | 模型、智能体、记忆与知识库 | [137](#included-ai) |
-| [开发辅助](#included-development) | 编码、审查、界面与工程工具 | [170](#included-development) |
+| [开发辅助](#included-development) | 编码、审查、界面与工程工具 | [175](#included-development) |
 | [图像与音视频](#included-media) | 图像、动画、音频与视频制作 | [168](#included-media) |
 | [文档与效率](#included-productivity) | 写作、笔记、办公与日常工具 | [59](#included-productivity) |
 | [自动化](#included-automation) | 任务调度、设备与应用控制 | [29](#included-automation) |
 | [部署与运维](#included-operations) | 部署、监控、系统与服务管理 | [21](#included-operations) |
 | [数据处理](#included-data) | 数据查询、研究与分析流程 | [28](#included-data) |
 | [终端与 Shell](#included-terminal) | 终端环境与命令行工具 | [4](#included-terminal) |
-| [知识与学习](#included-knowledge) | 教材、图谱与交互学习材料 | [7](#included-knowledge) |
+| [知识与学习](#included-knowledge) | 教材、图谱与交互学习材料 | [18](#included-knowledge) |
 
 <a id="included"></a>
 
-## 已收录（623）
+## 已收录（639）
 
 点击名称查看双语介绍。下表 Star 为某一时点的快照，不作实时排名。
 
@@ -268,7 +268,7 @@ python3 scripts/query_catalog.py --tool hindsight --json
 <a id="included-development"></a>
 
 <details>
-<summary><strong>开发辅助</strong> · 170 项</summary>
+<summary><strong>开发辅助</strong> · 175 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
@@ -347,6 +347,7 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [Instructor](docs/instructor.md#中文) | 基于 Pydantic 的大模型结构化数据抽取 Python 库（含 CLI 与批处理），支持多模型客户端接入、嵌套对象流式解析及校验失败自动重试。 | 开发辅助 | 14118 |
 | [islandcn](docs/islandcn.md#中文) | React 灵动岛组件，把上传进度、计时和播放状态集中显示在一个可展开的面板中。 | 开发辅助 | 760 |
 | [JADX](docs/jadx.md#中文) | 跨平台 Android APK、DEX 与 Java 字节码反编译器，提供 CLI 与桌面界面，支持资源解码、代码搜索跳转、反混淆、smali 调试及插件扩展。 | 开发辅助 | 51846 |
+| [JSXGraph](docs/jsxgraph.md#中文) | 零外部依赖的跨浏览器交互式几何、函数绘图与数学数据可视化 JavaScript/TypeScript 库（MIT/LGPL-3.0 双许可），支持 SVG/Canvas 渲染与多点触控交互画板。 | 开发辅助 | 1540 |
 | [KiCad](docs/kicad.md#中文) | 通用跨平台开源 EDA 套件与 kicad-cli 命令行工具，支持原理图绘制、PCB 布局、DRC JSON 规则检查与 Gerber 制造文件导出。 | 开发辅助 | 3380 |
 | [Konva.js](docs/konva.md#中文) | 面向在线设计编辑器、交互白板与流程图的 HTML5 2D Canvas JS/TS 场景图框架，提供图形事件、拖拽变换、动画导出、React/Vue/Svelte/Angular 生态绑定及 Node Skia/Canvas 后端。 | 开发辅助 | 15598 |
 | [LASRecomp](docs/lasrecomp.md#中文) | 静态重编译工具与跨平台运行层，将自备《塞尔达传说：织梦岛》Switch 版重编译为 Windows、Linux、Apple Silicon 与移动端原生应用。 | 开发辅助 | 2451 |
@@ -387,6 +388,9 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [Orca](docs/orca.md#中文) | 跨平台桌面编程智能体工作台及移动端伴侣应用，集成并行 Git worktree、分屏终端、行级差异批注回传、网页元素定位与 SSH 远程环境。 | 开发辅助 | 125338 |
 | [Outlines](docs/outlines.md#中文) | 面向本地与 API 大模型的 Python 结构化约束生成库，基于类型声明、Pydantic 模型与函数签名强制输出合法的 JSON 与工具调用结构。 | 开发辅助 | 16013 |
 | [Oxc](docs/oxc.md#中文) | 用 Oxlint 在命令行检查 JS/TS 源码并输出诊断，用 Oxfmt 格式化文件。Rust 工具库还提供语法解析、JSX 转换、模块解析与代码压缩。 | 开发辅助 | 24088 |
+| [Perseus](docs/perseus.md#中文) | Khan Academy 采用 MIT 许可开源的 TypeScript/React 交互式练习题编辑器、渲染器与自动判分套件（`@khanacademy/perseus` Monorepo），支持结构化题型交互作答、内容校验与即时评分。 | 开发辅助 | 1609 |
+| [pinyin (hotoo/pinyin)](docs/hotoo-pinyin.md#中文) | MIT 开源的 JavaScript/TypeScript 汉字转拼音工具库与命令行套件（`pinyin` 与 `pinyin-cli`），支持分词消歧、声调格式化及本地离线 CLI/SDK 调用。 | 开发辅助 | 7837 |
+| [pinyin-pro](docs/pinyin-pro.md#中文) | 用 JavaScript 或 TypeScript 给识字课文和生字卡注音。pinyin-pro 将汉字转成带声调的拼音字符串、音节数组或注音 HTML，还能按拼音查找对应汉字。 | 开发辅助 | 4789 |
 | [Pipecat](docs/pipecat.md#中文) | 用于构建实时语音与多模态交互智能体的 Python 流水线框架与 CLI（pipecat init），可串联多家语音识别、大模型、语音合成及网页/电话传输通道。 | 开发辅助 | 17304 |
 | [Plannotator](docs/plannotator.md#中文) | 面向 AI 编码智能体的本地浏览器审阅 CLI 与界面，支持批注计划、文档、HTML 产物与代码差异并将行级反馈送回会话。 | 开发辅助 | 12679 |
 | [PlatformIO Core](docs/platformio-core.md#中文) | 跨平台嵌入式开发命令行工具（pio），通过 platformio.ini 统一管理工具链与依赖，支持多开发板固件编译、单元测试、静态分析与持续集成。 | 开发辅助 | 9747 |
@@ -394,6 +398,7 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [PR-Agent](docs/pr-agent.md#中文) | 支持 CLI、GitHub Actions、Docker 与 Webhook 的大模型 PR 审查工具，提供变更摘要、代码审查与差异问答命令。 | 开发辅助 | 16305 |
 | [Promptfoo](docs/promptfoo.md#中文) | 基于声明式配置与命令行的 LLM 评测工具，支持批量对比提示词与模型、红队漏洞扫描以及 CI/CD 回归检查。 | 开发辅助 | 27370 |
 | [Public APIs](docs/public-apis.md#中文) | 按领域分类整理的公开 HTTP API 与智能体 MCP 服务参考目录，标注认证方式、HTTPS 与 CORS 支持情况。 | 开发辅助 | 499152 |
+| [python-pinyin (pypinyin)](docs/python-pinyin.md#中文) | 支持词组多音字消歧、多拼音/注音/威妥玛风格、连读变调与自定义词库的 MIT 开源 Python 汉字转拼音库及 CLI 工具（`pypinyin`）。 | 开发辅助 | 5414 |
 | [PyTorch](docs/pytorch.md#中文) | 提供 CPU/GPU 张量计算、自动微分、torch.nn 神经网络组件及 C++ 算子扩展接口的 Python 深度学习框架。 | 开发辅助 | 105706 |
 | [Ragas](docs/ragas.md#中文) | 面向 RAG 与大模型智能体流程的 Python 评测库，结合模型评分与传统指标，并支持合成面向任务的测试数据集。 | 开发辅助 | 16354 |
 | [Rapier](docs/rapier.md#中文) | 基于 Rust 的高性能 2D/3D 刚体物理引擎（含双精度与 URDF/MJCF 机器人模型加载），提供 Rust、C/C++、Python、JS/TS 与 Bevy 绑定。 | 开发辅助 | 6636 |
@@ -817,17 +822,28 @@ python3 scripts/query_catalog.py --tool hindsight --json
 <a id="included-knowledge"></a>
 
 <details>
-<summary><strong>知识与学习</strong> · 7 项</summary>
+<summary><strong>知识与学习</strong> · 18 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
 | [AI Agent Engineering Book](docs/ai-agent-book.md#中文) | 开源《AI Agent 工程实践书》在线教材、电子书、分章 Python 实验与 22 个配套技能包，系统覆盖上下文、记忆、工具调用、评测与持续改进。 | 知识与学习 | 58306 |
 | [AI Engineering from Scratch](docs/ai-engineering-from-scratch.md#中文) | 包含 542 节课与 20 个阶段的开源 AI 工程课程，提供在线阅读站、编码代理导师技能（npx skills add）、交互实验及带本地评分器的实战项目。 | 知识与学习 | 82505 |
 | [Claude Cookbooks](docs/claude-cookbooks.md#中文) | Claude Cookbooks 用 Python 和 Jupyter 笔记本演示 Claude API 的工具调用、分类、检索增强生成（RAG）、摘要和图表解读，提供从输入样本到模型回答的代码示例。 | 知识与学习 | 57013 |
+| [Companion-Space](docs/companion-space.md#中文) | Apache-2.0 开源的本地一对一 AI 交互白板伴学与 FSRS 间隔复习软件（伴学空间），支持拖入书页图片/PDF/PPT 划句开讲、定位概念误解、出题双重核验及接入本地 CLI 订阅或 Ollama。 | 知识与学习 | 1005 |
+| [Earthworm](docs/earthworm.md#中文) | 围绕整句打字、翻译默写与主动回忆设计的 AGPL-3.0 开源英语学习全栈 Web 应用，提供 pnpm 前后端单仓、句子课程包数据库导入脚本与基于 Docker Compose（PostgreSQL/Redis/Logto）的自托管部署。 | 知识与学习 | 11388 |
 | [Game-Anything](docs/game-anything.md#中文) | 面向编程智能体的教育游戏开发技能与 ga CLI，将领域知识编码为可游玩的浏览器游戏，并提供 Python/JS 智能体训练与竞技评测环境。 | 知识与学习 | 4276 |
+| [Hanzi Writer](docs/hanzi-writer.md#中文) | 支持简体字与繁体字的 MIT 开源汉字笔顺动画与交互式描红测验 JavaScript/TypeScript 库，提供 ESM/CJS 模块与类型声明，便于在识字卡片与电子字帖网页中嵌入笔顺演示与练习。 | 知识与学习 | 5116 |
 | [Human Atlas](docs/human-atlas.md#中文) | 基于 BodyParts3D 数据的浏览器交互式三维人体解剖图谱（支持 Node.js 本地运行），可按解剖系统检索、旋转、单项隔离与展开查看人体结构。 | 知识与学习 | 4571 |
+| [Kolibri](docs/kolibri.md#中文) | 支持完全离线运行的开源教学与学习平台（PyPI/Docker/多平台安装包），内置课堂教练辅导、设备内容管理与 EPUB 电子读物阅读插件。 | 知识与学习 | 1226 |
+| [Llama Tutor](docs/llamatutor.md#中文) | 基于 Next.js、Together AI（Llama 3.1 70B）与 Exa 实时网页检索构建的 AI 私人导师 Web 应用，支持网页正文提取与流式 Markdown 个性化问答辅导。 | 知识与学习 | 2056 |
 | [Many PPT Skills](docs/many-ppt-skills.md#中文) | 面向智能体的 AI 幻灯片技能登记册与 Python 查询脚本，按可编辑性、讲稿备注、模板与交付格式对比筛选 HTML/PPTX 演示工具。 | 知识与学习 | 81 |
+| [Oppia](docs/oppia.md#中文) | Oppia 让教师在网页中把题目、答案规则和反馈编成可分享的互动课程。学生在分数等数学练习中提交答案，按回答获得提示并进入相应的下一步。 | 知识与学习 | 7090 |
+| [PageLM](docs/pagelm.md#中文) | 受 NotebookLM 启发的开源 AI 学习与教育平台（Node.js/React/LangChain），支持接入本地 Ollama 或云端大模型将 PDF、Word、Markdown 与视频字幕转化为交互式测验、闪卡、笔记、辩论练习与语音播客。 | 知识与学习 | 2098 |
+| [小马错题本 (PonyNote)](docs/wrong-notebook.md#中文) | 支持 Docker、NAS、桌面与 Android 自托管的 MIT 开源 AI 错题本，提供拍照识题解析、有声分步 SVG 动画讲题、举一反三变式训练、艾宾浩斯复习与组卷打印导出。 | 知识与学习 | 1145 |
+| [Project NOMAD](docs/project-nomad.md#中文) | 基于 Docker 编排的离线优先知识、教育与本地 AI 服务器（Apache-2.0），在浏览器控制台中整合 Ollama/OpenAI 兼容本地大模型与 Qdrant RAG 文档问答、Kiwix 离线维基百科、Kolibri 可汗学院课程及 ProtoMaps 离线地图。 | 知识与学习 | 46374 |
+| [Qwerty Learner](docs/qwerty-learner.md#中文) | 在浏览器中选择课本词典或导入英语词表，跟着发音练习单词听写和拼写。Qwerty Learner 会记录错词，按记忆情况安排复习，并支持导出错词表。 | 知识与学习 | 24376 |
 | [Scientific Agent Skills](docs/scientific-agent-skills.md#中文) | 兼容 Agent Skills 规范的科学计算技能集合，附带 Python 工具脚本、科研数据库检索与结构化数据分析流程。 | 知识与学习 | 57421 |
+| [TypeWords](docs/typewords.md#中文) | 在 TypeWords 网页端导入课文做逐句英语听写，也可跟打或对照双语译文背诵。单词练习会统计拼写错误，自动把错词收入错词本。 | 知识与学习 | 12852 |
 
 </details>
 

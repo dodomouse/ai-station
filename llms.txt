@@ -1,6 +1,6 @@
 # ai-station
 
-> AI-native open-source engineering dictionary and capability knowledge graph covering all 623 verified GitHub repositories across 33 functional subdomains.
+> AI-native open-source engineering dictionary and capability knowledge graph covering all 639 verified GitHub repositories across 33 functional subdomains.
 
 ## How AI Agents Should Query This Repository
 
@@ -16,24 +16,24 @@
 
 ## Callable Interface Distribution
 
-- `cli`: 358 tools
+- `cli`: 362 tools
 - `mcp-server`: 84 tools
 - `agent-skill`: 165 tools
-- `python-sdk`: 190 tools
-- `js-ts-sdk`: 69 tools
+- `python-sdk`: 191 tools
+- `js-ts-sdk`: 74 tools
 - `c-cpp-sdk`: 36 tools
 - `rust-crate`: 11 tools
 - `go-sdk`: 6 tools
-- `http-api`: 108 tools
+- `http-api`: 111 tools
 - `grpc-api`: 3 tools
-- `web-ui`: 161 tools
-- `desktop-app`: 111 tools
-- `mobile-app`: 19 tools
+- `web-ui`: 172 tools
+- `desktop-app`: 113 tools
+- `mobile-app`: 20 tools
 - `ide-plugin`: 25 tools
 - `browser-extension`: 7 tools
 - `blender-addon`: 5 tools
 - `ros2-node`: 6 tools
-- `docker-service`: 102 tools
+- `docker-service`: 108 tools
 - `dataset-corpus`: 13 tools
 - `documentation-book`: 17 tools
 
@@ -46,7 +46,7 @@
 - **robotics-design-perception-sim-control** (CAD/PCB & embedded firmware -> Vision & 3D point-cloud perception -> Physics simulation & ROS 2 control): `embedded-firmware-eda` -> `image-generation-vision` -> `3d-graphics-spatial` -> `robotics-simulation-control`
 - **llm-finetune-quantize-serve** (Post-training & quantization -> Local/distributed inference serving -> Agent workspace integration): `llm-training-quantization` -> `llm-inference-serving` -> `ai-chat-workspaces`
 
-## Complete Subdomain & Tool Capability Directory (All 623 Tools)
+## Complete Subdomain & Tool Capability Directory (All 639 Tools)
 
 ### `agent-orchestration-framework` (26 tools) — Multi-agent frameworks, agent runtimes, harnesses, and workflow engines
 
@@ -208,7 +208,7 @@
 - [Not Sandboxed (Prompt Injection Firewall)](docs/cybersecurity-projects.md) (`cybersecurity-projects` · `CarterPerez-dev/Cybersecurity-Projects` · interfaces: `cli,docker-service,http-api,python-sdk`): Python library, CLI, and experimental OpenAI-compatible proxy (`prompt-injection-firewall`) for untrusted-data provenance fencing, tool policies, and secret/URL egress checks.
 - [OpenCompass](docs/opencompass.md) (`opencompass` · `open-compass/opencompass` · interfaces: `cli,python-sdk`): Python LLM evaluation framework and CLI unifying dataset configuration, distributed local or API inference, custom evaluators, and comparative benchmark summaries.
 
-### `ai-chat-workspaces` (29 tools) — Desktop, web, and IM bot workspaces connecting models, tools, and channels
+### `ai-chat-workspaces` (31 tools) — Desktop, web, and IM bot workspaces connecting models, tools, and channels
 
 - [Open WebUI](docs/open-webui.md) (`open-webui` · `open-webui/open-webui` · interfaces: `cli,desktop-app,docker-service,web-ui` · entry: `open-webui serve`): Self-hosted AI web workspace (open-webui serve and Docker) connecting local Ollama runtimes and OpenAI-compatible APIs for multi-model chat, RAG, and tool extensions.
 - [LobeHub](docs/lobehub.md) (`lobehub` · `lobehub/lobehub` · interfaces: `docker-service,web-ui` · entry: `docker compose up -d`): Self-hostable web and Docker AI workspace supporting multi-provider model chat, custom agent roles, multi-agent collaboration, and MCP/Skills integrations.
@@ -237,8 +237,10 @@
 - [PilotDeck](docs/pilotdeck.md) (`pilotdeck` · `OpenBMB/PilotDeck` · interfaces: `cli,desktop-app,mcp-server,web-ui`): Cross-platform multi-workspace AI agent workbench (desktop, Web UI, CLI, IM, and MCP) with per-project file/memory isolation, editable memory, skills, and tasks.
 - [Agenta](docs/agenta.md) (`agenta` · `Agenta-AI/agenta` · interfaces: `docker-service,http-api,web-ui`): Self-hosted or cloud web workspace and chat-channel platform (Slack, Telegram, WhatsApp) for building shared team agents with app tools, permissions, and approvals.
 - [DeepSeek chat-demo](docs/deepseek-chat-demo.md) (`deepseek-chat-demo` · `deepseek-ai/chat-demo` · interfaces: `web-ui`): Static browser web chat UI for the DeepSeek API featuring streaming replies, conversation tree branching, file attachments, speech input, and IndexedDB history import/export.
+- [Llama Tutor](docs/llamatutor.md) (`llamatutor` · `Nutlope/llamatutor` · interfaces: `web-ui`): Next.js AI personal tutor web app powered by Meta Llama 3.1 70B on Together AI and Exa search with webpage Readability extraction and streaming Markdown conversational lessons.
 - [StarNet](docs/starnet.md) (`starnet` · `androoAGI/starnet` · interfaces: `desktop-app`): macOS and Windows desktop workspace representing local multi-agent teams as a pixel-art space station to organize workspaces, models, memory, and room-based handoffs.
 - [agentes.chat](docs/agentes-chat.md) (`agentes-chat` · `agentes-chat/agentes-chat` · interfaces: `desktop-app,docker-service,web-ui`): Self-hosted web and desktop team-chat workspace where humans and AI agents collaborate in channels/DMs with per-agent models, budgets, routines, approvals, and MCP.
+- [Companion-Space](docs/companion-space.md) (`companion-space` · `Johnson-Durui/Companion-Space` · interfaces: `desktop-app,docker-service,web-ui`): Apache-2.0 local 1-on-1 AI interactive whiteboard tutoring and FSRS spaced-review app supporting page/PDF/PPT sentence highlighting, misconception unpacking, double-checked practice problems, and local CLI or Ollama models.
 
 ### `coding-agents-ide` (23 tools) — Autonomous coding agents, terminal coding harnesses, and AI IDE/worktree orchestrators
 
@@ -297,7 +299,7 @@
 - [SkillEvaluator](docs/skill-evaluator.md) (`skill-evaluator` · `NVIDIA/SkillEvaluator` · interfaces: `agent-skill,cli` · entry: `skillevaluator quality-check`): NVIDIA three-tier skillevaluator CLI, CI templates, and agent skill assessing agent skills on static quality, security, overlap, host compatibility, and sandboxed impact.
 - [App Store Compliance Playbook](docs/app-store-compliance.md) (`app-store-compliance` · `mjmirza/app-store-compliance` · interfaces: `agent-skill,cli,documentation-book` · entry: `/app-store-audit`): Pre-submission Bash/Python compliance guard, coding-agent skill (`/app-store-audit`), and pre-submit hook scanning iOS/Android repos for App Store and Google Play rejection risks.
 
-### `ui-frontend-design` (37 tools) — UI/UX design systems, component libraries, website cloning, and frontend generation
+### `ui-frontend-design` (39 tools) — UI/UX design systems, component libraries, website cloning, and frontend generation
 
 - [Flutter](docs/flutter.md) (`flutter` · `flutter/flutter` · interfaces: `cli`): Dart UI SDK and toolchain for building, rendering, debugging, and testing native-compiled applications across Android, iOS, web, Windows, macOS, and Linux.
 - [UI UX Pro Max](docs/ui-ux-pro-max-skill.md) (`ui-ux-pro-max-skill` · `nextlevelbuilder/ui-ux-pro-max-skill` · interfaces: `agent-skill,cli` · entry: `uipro init`): An AI coding-agent skill providing UI/UX design intelligence, searchable style and palette data, and design-system generation for building interfaces.
@@ -333,11 +335,13 @@
 - [ThreeUI Community](docs/threeui.md) (`threeui` · `MengTo/threeui` · interfaces: `js-ts-sdk,web-ui` · entry: `import { AtTheHorizon } from "@designcodeio/threeui"`): Open-source ThreeUI Community interactive React component library (@designcodeio/threeui) and Vite browse catalog featuring 50 parent components (164 free variants/singletons) with live renderers, parameter controls, and subpath imports.
 - [Liquid Glass React](docs/liquid-glass-react.md) (`liquid-glass-react` · `rdev/liquid-glass-react` · interfaces: `js-ts-sdk` · entry: `import LiquidGlass from 'liquid-glass-react'`): MIT-licensed React component (`liquid-glass-react`) implementing Apple-style Liquid Glass refraction, chromatic aberration, frosted blur, and mouse-reactive elastic UI containers.
 - [Animate UI](docs/animate-ui.md) (`animate-ui` · `imskyleen/animate-ui` · interfaces: `agent-skill,cli,js-ts-sdk` · entry: `npx @animate-ui/cli@latest animate all`): Motion-powered animated UI primitives and components for Radix UI, Base UI, React Aria, and Vue with a one-command CLI (`npx @animate-ui/cli@latest animate all`) for shadcn/ui and an Agent Skill.
+- [Hanzi Writer](docs/hanzi-writer.md) (`hanzi-writer` · `chanind/hanzi-writer` · interfaces: `js-ts-sdk` · entry: `import HanziWriter from 'hanzi-writer'`): MIT-licensed JavaScript/TypeScript library for simplified and traditional Chinese character stroke-order animations and interactive stroke practice quizzes, shipping ESM/CJS builds and TypeScript types.
 - [Motion Design Skill](docs/motion-design-skill.md) (`motion-design-skill` · `LottieFiles/motion-design-skill` · interfaces: `agent-skill` · entry: `npx skills add LottieFiles/motion-design-skill`): LottieFiles' open-source Agent Skill guiding coding agents on easing curves, staggered entrances, pacing, and micro-interactions across CSS, GSAP, and Lottie.
 - [affectUI](docs/affectui.md) (`affectui` · `flohoeller/affectui` · interfaces: `agent-skill,js-ts-sdk,mcp-server`): MIT-licensed single-file React 19 UI components for AI agents—covering tool calls, runs, traces, handoffs, and approvals with zero external CSS/Tailwind setup—installable via shadcn registry, MCP, or Agent Skill.
+- [Perseus](docs/perseus.md) (`perseus` · `Khan/perseus` · interfaces: `js-ts-sdk,web-ui` · entry: `import * as Perseus from '@khanacademy/perseus'`): Khan Academy's MIT-licensed TypeScript/React exercise question editor, interactive widget renderer, content linter, and client-side grading monorepo (`@khanacademy/perseus`).
 - [islandcn](docs/islandcn.md) (`islandcn` · `polishedsh/islandcn` · interfaces: `agent-skill,js-ts-sdk,web-ui` · entry: `npx shadcn@latest add https://islandcn.dev/r/island-core.json`): A React component that shows upload progress, timers and playback status in one expandable Dynamic Island-style panel.
 
-### `api-sdk-protocols` (17 tools) — API reverse engineering, protocol tooling, compilers, and general software SDKs
+### `api-sdk-protocols` (20 tools) — API reverse engineering, protocol tooling, compilers, and general software SDKs
 
 - [Public APIs](docs/public-apis.md) (`public-apis` · `public-apis/public-apis` · interfaces: `dataset-corpus,documentation-book`): Curated Markdown reference catalog of public HTTP APIs and agent-callable MCP servers, annotated with domain categories, authentication, HTTPS, and CORS indicators.
 - [REA](docs/rea.md) (`rea` · `morluto/rea` · interfaces: `cli,mcp-server` · entry: `rea`): CLI and MCP reverse-engineering bridge connecting Ghidra/IDA/JADX and static analyzers to inspect native binaries, JavaScript, Electron, .NET, APKs, and HAR captures.
@@ -351,6 +355,9 @@
 - [Reverse API Engineer](docs/reverse-api-engineer.md) (`reverse-api-engineer` · `kalil0321/reverse-api-engineer` · interfaces: `agent-skill,cli,mcp-server` · entry: `reverse-api-engineer`): CLI and coding-agent skill that captures live website HAR traffic via manual or AI browser automation and generates typed multi-language API clients and MCP servers.
 - [Cordis](docs/cordis.md) (`cordis` · `cordiverse/cordis` · interfaces: `js-ts-sdk`): Modular TypeScript plugin-architecture and dependency-injection framework managing context-scoped service composition, lifecycle hooks, timers, module loaders, and hot reload.
 - [MacNativeGames](docs/macnativegames.md) (`macnativegames` · `ly05010419/MacNativeGames` · interfaces: `cli`): Build scripts, binary patches, and host/Metal translation layers for researching native ARM64 syscall and graphics-API porting of user-owned games to Apple Silicon.
+- [pinyin (hotoo/pinyin)](docs/hotoo-pinyin.md) (`hotoo-pinyin` · `hotoo/pinyin` · interfaces: `cli,js-ts-sdk` · entry: `import { pinyin } from 'pinyin'`): MIT-licensed JavaScript/TypeScript Chinese Hanzi-to-Pinyin conversion SDK (`pinyin`) and global CLI (`pinyin-cli`) supporting segmentation-aware transliteration and tone formatting.
+- [python-pinyin (pypinyin)](docs/python-pinyin.md) (`python-pinyin` · `mozillazg/python-pinyin` · interfaces: `cli,python-sdk` · entry: `from pypinyin import pinyin, lazy_pinyin`): MIT-licensed Python library and CLI (`pypinyin`) converting Chinese characters to Pinyin, Bopomofo, or Wade-Giles with phrase-based polyphonic disambiguation, tone sandhi, and custom dictionaries.
+- [pinyin-pro](docs/pinyin-pro.md) (`pinyin-pro` · `zh-lx/pinyin-pro` · interfaces: `js-ts-sdk` · entry: `import { pinyin } from "pinyin-pro"`): Annotate Chinese reading passages and flashcards in JavaScript or TypeScript. pinyin-pro converts Chinese text to tone-marked pinyin, syllable arrays or annotated HTML and matches pinyin queries to character positions.
 - [S2Arm](docs/s2arm.md) (`s2arm` · `jhaizhou-ops/S2Arm` · interfaces: `cli,desktop-app`): Translates supported, user-supplied Switch games into ARM64 programs for Apple devices, with graphical packaging and library management.
 - [LASRecomp](docs/lasrecomp.md) (`lasrecomp` · `peiikai/LASRecomp` · interfaces: `cli,desktop-app,mobile-app`): Static recompilation runtime translating user-supplied Switch Link's Awakening binaries into native Windows, Linux, Apple Silicon macOS, Android, and iOS executables.
 - [Henge](docs/henge.md) (`henge` · `Leviidev/Henge` · interfaces: `mobile-app`): Experimental JIT-backed virtual machine app for iOS 17+ (A14/M1+) that downloads and boots macOS restore images on iPhone or iPad with graphics, input, and file sharing.
@@ -617,15 +624,16 @@
 - [Many PPT Skills](docs/many-ppt-skills.md) (`many-ppt-skills` · `brycewang-stanford/many-ppt-skills` · interfaces: `cli,dataset-corpus` · entry: `python scripts/pick.py route`): Python query CLI (scripts/pick.py) and AI slide-tool registry helping agents filter HTML and PPTX presentation skills by editability, notes, templates, and styles.
 - [Claude PowerPoint Skill](docs/claude-powerpoint-skill.md) (`claude-powerpoint-skill` · `PeterKalmstrom/claude-powerpoint-skill` · interfaces: `agent-skill,cli`): An AI coding-agent skill for building, linting and visually reviewing PowerPoint decks, with cross-platform PPTX generation and live PowerPoint automation on Windows.
 
-### `diagrams-visualization` (5 tools) — Architecture diagrams, charts, mindmaps, and technical visualization
+### `diagrams-visualization` (6 tools) — Architecture diagrams, charts, mindmaps, and technical visualization
 
 - [Excalidraw](docs/excalidraw.md) (`excalidraw` · `excalidraw/excalidraw` · interfaces: `js-ts-sdk,web-ui`): Browser whiteboard and React editor component that turns text or agent-generated Mermaid into editable hand-drawn diagrams, .excalidraw scene files, PNG, and SVG.
 - [Archify](docs/archify.md) (`archify` · `tt-a1i/archify` · interfaces: `agent-skill,cli`): Coding-agent skill and Node.js CLI workflow turning repositories, plans, and questions into interactive standalone HTML architecture, sequence, ERD, and architecture-delta pages.
 - [Diagram Design](docs/diagram-design.md) (`diagram-design` · `cathrynlavery/diagram-design` · interfaces: `agent-skill,cli`): Coding-agent skill and Python/browser layout validator generating standalone themed HTML and SVG diagrams for system structures, process flows, and comparisons with format imports.
 - [Anatomy](docs/anatomy.md) (`anatomy` · `wheresryan22/anatomy` · interfaces: `agent-skill,cli`): Coding-agent skill and zero-API Node.js toolkit that maps technical mechanisms into interactive isometric SVG, WebGL shader, standalone HTML, or React explainer diagrams.
 - [Stack Diagram](docs/stack-diagram.md) (`stack-diagram` · `caru-ini/stack-diagram` · interfaces: `agent-skill,cli`): Coding-agent skill and Python diagram generator turning tech-stack descriptions into service-icon architecture diagrams exported as light or dark SVG, HTML, and PNG.
+- [JSXGraph](docs/jsxgraph.md) (`jsxgraph` · `jsxgraph/jsxgraph` · interfaces: `js-ts-sdk` · entry: `import JXG from 'jsxgraph'`): Zero-dependency cross-browser JavaScript/TypeScript library (`jsxgraph`, MIT/LGPL-3.0) for interactive dynamic geometry, function plotting, charting, and multi-touch SVG/Canvas math visualizations.
 
-### `personal-productivity-utilities` (21 tools) — Everyday desktop utilities, knowledge organization, and personal planning tools
+### `personal-productivity-utilities` (25 tools) — Everyday desktop utilities, knowledge organization, and personal planning tools
 
 - [HowToCook](docs/howtocook.md) (`howtocook` · `Anduin2017/HowToCook` · interfaces: `dataset-corpus,documentation-book`): Structured Chinese Markdown recipe corpus and kitchen handbook providing quantified ingredients, cookware prep notes, and deterministic step-by-step cooking procedures.
 - [HowToLiveBetter](docs/howtolivebetter.md) (`howtolivebetter` · `eternity4719/HowToLiveBetter` · interfaces: `agent-skill,dataset-corpus,documentation-book`): Chinese practical-life reference corpus (Markdown, PDF, EPUB, HTML, Anki) and life-decision-guide skill covering expenses, emergencies, health, social benefits, and law.
@@ -633,9 +641,12 @@
 - [HowToLiveLonger](docs/howtolivelonger.md) (`howtolivelonger` · `geekan/HowToLiveLonger` · interfaces: `agent-skill,dataset-corpus,documentation-book`): Longevity research digest (64 study summaries and data/evidence.json) paired with the howtolivelonger agent skill for source-cited diet, sleep, and exercise queries.
 - [Anki Desktop](docs/anki.md) (`anki` · `ankitects/anki` · interfaces: `desktop-app`): Cross-platform desktop flashcard application implementing spaced-repetition review scheduling, multimedia card templates, extensible add-ons, and optional AnkiWeb sync.
 - [OpenLogi](docs/openlogi.md) (`openlogi` · `AprilNEA/OpenLogi` · interfaces: `desktop-app`): Native Rust cross-platform desktop utility configuring Logitech mice, keyboards, and webcams over HID++/UVC, including buttons, DPI, scrolling, and cross-PC Flow.
+- [Qwerty Learner](docs/qwerty-learner.md) (`qwerty-learner` · `RealKai42/qwerty-learner` · interfaces: `web-ui`): Choose a textbook dictionary or import an English word list in the browser. Qwerty Learner plays pronunciations for dictation, records misspellings, schedules reviews and exports missed words.
 - [KISS Translator](docs/kiss-translator.md) (`kiss-translator` · `fishjar/kiss-translator` · interfaces: `browser-extension`): Browser extension and userscript for bilingual web reading, selection translation, and YouTube subtitle summaries via translation APIs, cloud LLMs, or local WebGPU AI.
+- [TypeWords](docs/typewords.md) (`typewords` · `zyronon/TypeWords` · interfaces: `web-ui`): Import an English passage into TypeWords to type along, take sentence-by-sentence dictation or study with a bilingual text. The web app tracks spelling errors during vocabulary drills and saves missed words for review.
 - [PlayCover](docs/playcover.md) (`playcover` · `PlayCover/PlayCover` · interfaces: `desktop-app`): Native Apple Silicon macOS 12+ desktop utility wrapping compatible ARM64 iOS applications to run on Mac with touch-to-keyboard, mouse, gamepad, and resolution controls.
 - [Aerial TV](docs/aerial-tv.md) (`aerial-tv` · `pengchujin/aerial-tv` · interfaces: `mobile-app,web-ui`): Android TV home-screen launcher APK providing customizable app grids, folders, HDMI input shortcuts, aerial video screensavers, and phone remote config.
+- [Earthworm](docs/earthworm.md) (`earthworm` · `cuixueshe/earthworm` · interfaces: `docker-service,http-api,web-ui`): AGPL-3.0 open-source English-learning web app built around active whole-sentence typing, translation drills, and recall, shipping a pnpm full-stack monorepo with sentence-pack upload scripts and Docker Compose self-hosting.
 - [Read Frog](docs/read-frog.md) (`read-frog` · `mengxi-ream/read-frog` · interfaces: `browser-extension`): Chrome, Edge, and Firefox language-learning browser extension combining webpage and video-subtitle translation, custom AI text actions, and FSRS spaced vocabulary review.
 - [Word Atlas](docs/word-atlas.md) (`word-atlas` · `designfuchen/word-atlas` · interfaces: `web-ui`): WebGL2 browser vocabulary-learning web app presenting word definitions, examples, British and American audio pronunciations, illustrations, and local FSRS spaced review.
 - [Echo Loop](docs/echo-loop.md) (`echo-loop` · `echo-loop/Echo-Loop` · interfaces: `mobile-app`): Mobile app for iOS and Android structuring English listening and speaking practice around sentence playback, shadowing, retelling, flashcards, and AI explanations.
@@ -647,6 +658,7 @@
 - [Nextpad++ for macOS](docs/nextpad-plus-plus-macos.md) (`nextpad-plus-plus-macos` · `nextpad-plus-plus/nextpad-plus-plus-macos` · interfaces: `desktop-app`): Native macOS Universal Binary text and code editor adapted from Notepad++, featuring multi-tab split views, syntax highlighting, cross-file regex search, and macros.
 - [HolyArrs](docs/holyarrs.md) (`holyarrs` · `HolyArrs/HolyArrs` · interfaces: `docker-service,web-ui`): Self-hosted Docker web app unifying media requests, approvals, quality selection rules, subtitle handling, and automated imports across downloaders and media servers.
 - [Mac Duo](docs/mac-duo.md) (`mac-duo` · `sumimakito/Mac-Duo` · interfaces: `desktop-app`): macOS 14+ menu-bar app using ScreenCaptureKit, Metal, and the MacBook lid-angle sensor to apply real-time perspective tilt, blur, and dimming to live desktop displays.
+- [PonyNote (wrong-notebook)](docs/wrong-notebook.md) (`wrong-notebook` · `margrop/wrong-notebook` · interfaces: `desktop-app,docker-service,mobile-app,web-ui`): MIT-licensed self-hosted AI wrong-question notebook (Web, Docker, NAS, desktop, and Android) supporting photo question recognition, narrated step-by-step SVG animations, variant drills, spaced repetition, and printable/Markdown worksheets.
 - [AirCursor](docs/aircursor.md) (`aircursor` · `m-afham/AirCursor` · interfaces: `desktop-app`): Local macOS menu-bar desktop utility converting head-tracking motion from AirPods or Beats headphones into hands-free pointer movement, dwell clicks, and nod gestures.
 
 ### `browser-web-automation` (11 tools) — Headless browsers, logged-in browser control, and web scraping for AI agents
@@ -757,15 +769,19 @@
 - [ccusage](docs/ccusage.md) (`ccusage` · `ccusage/ccusage` · interfaces: `cli` · entry: `bunx ccusage daily --by-agent --json`): Read local Claude Code, Codex and other agent logs from the CLI and summarize token usage and estimated costs by day, week, month or session in tables or JSON.
 - [ipatool](docs/ipatool.md) (`ipatool` · `majd/ipatool` · interfaces: `cli,mcp-server`): Cross-platform CLI and MCP server for searching the Apple App Store, listing account purchases and app versions, and downloading entitled iOS IPA or macOS PKG files.
 
-### `ai-books-courses-atlases` (10 tools) — Interactive textbooks, engineering courses, benchmarks, and technical atlases
+### `ai-books-courses-atlases` (14 tools) — Interactive textbooks, engineering courses, benchmarks, and technical atlases
 
 - [AI Engineering from Scratch](docs/ai-engineering-from-scratch.md) (`ai-engineering-from-scratch` · `rohitg00/ai-engineering-from-scratch` · interfaces: `agent-skill,cli,documentation-book,web-ui` · entry: `npx skills add rohitg00/ai-engineering-from-scratch`): 542-lesson open AI engineering curriculum across Python, TS, Rust, Julia, and Go with a web reader, coding-agent tutor skill (`npx skills add`), labs, and local graders.
 - [Up](docs/up.md) (`up` · `byoungd/up` · interfaces: `documentation-book`): Bilingual open-content handbook (Markdown, EPUB, PDF) with diagnostic worksheets and review templates for English mastery, AI-assisted study, and project-based learning.
 - [AI Agent Engineering Book](docs/ai-agent-book.md) (`ai-agent-book` · `bojieli/ai-agent-book` · interfaces: `agent-skill,documentation-book,web-ui`): Open online/e-book textbook, runnable Python chapter experiments, and 22 companion agent skills covering context, memory, tool use, evaluation, and continual learning.
 - [Claude Cookbooks](docs/claude-cookbooks.md) (`claude-cookbooks` · `anthropics/claude-cookbooks` · interfaces: `documentation-book,python-sdk`): Claude Cookbooks uses Python notebooks to show how Claude calls tools, classifies text, answers questions with retrieval-augmented generation (RAG), summarizes documents and interprets charts.
+- [Project NOMAD](docs/project-nomad.md) (`project-nomad` · `Crosstalk-Solutions/project-nomad` · interfaces: `cli,docker-service,http-api,web-ui`): Apache-2.0 offline-first knowledge, education, and local AI server orchestrating Ollama/OpenAI-compatible RAG chat (Qdrant), offline Wikipedia/e-books (Kiwix), Khan Academy courses (Kolibri), and offline maps (ProtoMaps) via Docker.
 - [micrograd](docs/micrograd.md) (`micrograd` · `karpathy/micrograd` · interfaces: `documentation-book,python-sdk`): Compact educational Python scalar reverse-mode autodiff engine (Value and backward()) with a minimal MLP neural-network module and Graphviz computation-graph demos.
 - [cn-math-taxonomy](docs/cn-math-taxonomy.md) (`cn-math-taxonomy` · `xiaoyang111222/cn-math-taxonomy` · interfaces: `dataset-corpus,web-ui`): Offline-capable static PWA and JSON knowledge graph mapping Chinese K-12 school subjects, hard/soft prerequisites, curriculum standards, question banks, and adaptive diagnostics.
 - [AI Infra Book](docs/ai-infra-book.md) (`ai-infra-book` · `bojieli/ai-infra-book` · interfaces: `cli,documentation-book,web-ui`): An AI infrastructure textbook and calculation toolkit covering hardware, model architecture, inference and training, with web, PDF/EPUB and capacity-planning scripts.
+- [Oppia](docs/oppia.md) (`oppia` · `oppia/oppia` · interfaces: `web-ui`): With Oppia’s web editor, teachers turn questions, answer rules and feedback into shareable interactive lessons. In math exercises such as fractions, learners submit answers and get feedback and a next step based on their response.
 - [Human Atlas](docs/human-atlas.md) (`human-atlas` · `ashemag/human-atlas` · interfaces: `web-ui`): Interactive browser 3D human anatomy atlas built on BodyParts3D meshes for searching, toggling, rotating, isolating, and exploding anatomical systems and structures.
 - [Game-Anything](docs/game-anything.md) (`game-anything` · `HKUDS/Game-Anything` · interfaces: `agent-skill,cli,js-ts-sdk,python-sdk,web-ui` · entry: `node harness/cli/ga.mjs --help`): Agent skill, ga CLI, and Python/JS SDK that builds rule-driven educational browser games from prompts and exposes JSONL training and arena evaluation environments.
+- [PageLM](docs/pagelm.md) (`pagelm` · `CaviraOSS/PageLM` · interfaces: `docker-service,http-api,web-ui`): NotebookLM-inspired open-source AI study platform (Node.js/React/LangChain) supporting local Ollama and cloud LLMs to transform PDFs, DOCX, Markdown, and YouTube transcripts into quizzes, flashcards, notes, debates, and TTS podcasts.
 - [Workout Guide](docs/workout-guide.md) (`workout-guide` · `bryllim/workout-guide` · interfaces: `dataset-corpus,js-ts-sdk,web-ui`): A visual exercise reference and npm dataset covering 302 movements, with illustrated frames, typed lookups, search and a static gallery for exercise-content interfaces.
+- [Kolibri](docs/kolibri.md) (`kolibri` · `learningequality/kolibri` · interfaces: `cli,docker-service,web-ui`): MIT-licensed offline-first teaching and learning platform (Python/PyPI, Docker, and standalone installers) providing local courseware hosting, classroom coaching, device content management, and EPUB viewing.

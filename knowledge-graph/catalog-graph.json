@@ -2,14 +2,14 @@
   "schema_version": "ai-station-knowledge-graph/v1",
   "ontology_version": "ai-station-ontology/v1",
   "stats": {
-    "tool_count": 623,
+    "tool_count": 639,
     "category_count": 9,
     "subdomain_count": 33,
     "interface_count": 20,
-    "capability_count": 2610,
-    "edge_count": 11324,
+    "capability_count": 2679,
+    "edge_count": 11605,
     "workflow_count": 6,
-    "intent_alias_count": 30
+    "intent_alias_count": 32
   },
   "query_expansion": {
     "query_stopwords": [
@@ -918,6 +918,93 @@
         "boost_subdomains": [
           "devops-containers-infra"
         ]
+      },
+      {
+        "id": "k12-tutoring-wrong-notebook",
+        "triggers": [
+          "错题本",
+          "拍照识题",
+          "拍照讲题",
+          "作业辅导",
+          "小学生辅导",
+          "私人家教",
+          "启发式教学",
+          "苏格拉底",
+          "组卷打印",
+          "一对一伴学",
+          "ai家教",
+          "数学可视化",
+          "交互习题",
+          "wrong question",
+          "socratic tutor",
+          "ai tutor",
+          "k12",
+          "interactive math"
+        ],
+        "expand_tokens": [
+          "tutor",
+          "wrong-notebook",
+          "socratic",
+          "companion-space",
+          "deeptutor",
+          "openmaic",
+          "perseus",
+          "jsxgraph",
+          "oppia",
+          "kolibri",
+          "cn-math-taxonomy",
+          "quiz"
+        ],
+        "boost_subdomains": [
+          "ai-books-courses-atlases",
+          "ai-chat-workspaces",
+          "personal-productivity-utilities",
+          "diagrams-visualization"
+        ]
+      },
+      {
+        "id": "hanzi-pinyin-english-dictation",
+        "triggers": [
+          "练字帖",
+          "字帖",
+          "笔顺",
+          "描红",
+          "汉字笔顺",
+          "生字听写",
+          "汉字听写",
+          "语文听写",
+          "生字默写",
+          "拼音注音",
+          "多音字",
+          "汉字转拼音",
+          "背单词",
+          "英语默写",
+          "单词默写",
+          "单词听写",
+          "英语听写",
+          "英语跟读",
+          "stroke order",
+          "pinyin",
+          "vocabulary dictation"
+        ],
+        "expand_tokens": [
+          "hanzi-writer",
+          "stroke",
+          "pinyin",
+          "pinyin-pro",
+          "python-pinyin",
+          "hotoo-pinyin",
+          "qwerty-learner",
+          "typewords",
+          "earthworm",
+          "vocabulary",
+          "dictation"
+        ],
+        "boost_subdomains": [
+          "personal-productivity-utilities",
+          "ui-frontend-design",
+          "api-sdk-protocols"
+        ]
       }
     ]
   },
@@ -929,7 +1016,7 @@
       },
       {
         "id": "development",
-        "tool_count": 170
+        "tool_count": 175
       },
       {
         "id": "media",
@@ -957,7 +1044,7 @@
       },
       {
         "id": "knowledge",
-        "tool_count": 7
+        "tool_count": 18
       }
     ],
     "subdomains": [
@@ -999,7 +1086,7 @@
       {
         "id": "ai-chat-workspaces",
         "description": "Desktop, web, and IM bot workspaces connecting models, tools, and channels",
-        "tool_count": 29
+        "tool_count": 31
       },
       {
         "id": "coding-agents-ide",
@@ -1019,12 +1106,12 @@
       {
         "id": "ui-frontend-design",
         "description": "UI/UX design systems, component libraries, website cloning, and frontend generation",
-        "tool_count": 37
+        "tool_count": 39
       },
       {
         "id": "api-sdk-protocols",
         "description": "API reverse engineering, protocol tooling, compilers, and general software SDKs",
-        "tool_count": 17
+        "tool_count": 20
       },
       {
         "id": "embedded-firmware-eda",
@@ -1069,12 +1156,12 @@
       {
         "id": "diagrams-visualization",
         "description": "Architecture diagrams, charts, mindmaps, and technical visualization",
-        "tool_count": 5
+        "tool_count": 6
       },
       {
         "id": "personal-productivity-utilities",
         "description": "Everyday desktop utilities, knowledge organization, and personal planning tools",
-        "tool_count": 21
+        "tool_count": 25
       },
       {
         "id": "browser-web-automation",
@@ -1124,13 +1211,13 @@
       {
         "id": "ai-books-courses-atlases",
         "description": "Interactive textbooks, engineering courses, benchmarks, and technical atlases",
-        "tool_count": 10
+        "tool_count": 14
       }
     ],
     "interfaces": [
       {
         "id": "cli",
-        "tool_count": 358
+        "tool_count": 362
       },
       {
         "id": "mcp-server",
@@ -1142,11 +1229,11 @@
       },
       {
         "id": "python-sdk",
-        "tool_count": 190
+        "tool_count": 191
       },
       {
         "id": "js-ts-sdk",
-        "tool_count": 69
+        "tool_count": 74
       },
       {
         "id": "c-cpp-sdk",
@@ -1162,7 +1249,7 @@
       },
       {
         "id": "http-api",
-        "tool_count": 108
+        "tool_count": 111
       },
       {
         "id": "grpc-api",
@@ -1170,15 +1257,15 @@
       },
       {
         "id": "web-ui",
-        "tool_count": 161
+        "tool_count": 172
       },
       {
         "id": "desktop-app",
-        "tool_count": 111
+        "tool_count": 113
       },
       {
         "id": "mobile-app",
-        "tool_count": 19
+        "tool_count": 20
       },
       {
         "id": "ide-plugin",
@@ -1198,7 +1285,7 @@
       },
       {
         "id": "docker-service",
-        "tool_count": 102
+        "tool_count": 108
       },
       {
         "id": "dataset-corpus",
@@ -7022,6 +7109,65 @@
         "alternatives": []
       },
       {
+        "id": "companion-space",
+        "name": "Companion-Space",
+        "aliases": {
+          "en": [
+            "Companion Space"
+          ],
+          "zh-CN": [
+            "伴学空间"
+          ]
+        },
+        "repository": "Johnson-Durui/Companion-Space",
+        "repo_node_id": "R_kgDOT8cP5Q",
+        "category": "knowledge",
+        "subdomain": "ai-chat-workspaces",
+        "stars": 1005,
+        "archived": false,
+        "doc_path": "docs/companion-space.md",
+        "summary": {
+          "en": "Apache-2.0 local 1-on-1 AI interactive whiteboard tutoring and FSRS spaced-review app supporting page/PDF/PPT sentence highlighting, misconception unpacking, double-checked practice problems, and local CLI or Ollama models.",
+          "zh-CN": "Apache-2.0 开源的本地一对一 AI 交互白板伴学与 FSRS 间隔复习软件（伴学空间），支持拖入书页图片/PDF/PPT 划句开讲、定位概念误解、出题双重核验及接入本地 CLI 订阅或 Ollama。"
+        },
+        "interfaces": [
+          "desktop-app",
+          "docker-service",
+          "web-ui"
+        ],
+        "capabilities": [
+          "interactive-whiteboard-ai-tutoring",
+          "misconception-detection-and-unpacking",
+          "fsrs-spaced-repetition-review-scheduling",
+          "local-cli-and-ollama-model-routing",
+          "verified-practice-question-generation"
+        ],
+        "inputs": [
+          "image",
+          "natural-language-prompt",
+          "office-doc-ppt-xlsx",
+          "pdf-document",
+          "text"
+        ],
+        "outputs": [
+          "audio",
+          "html-css",
+          "text"
+        ],
+        "platforms": [
+          "browser",
+          "docker",
+          "linux",
+          "macos",
+          "windows"
+        ],
+        "callable_entrypoint": null,
+        "constraints": [
+          "local-offline-capable"
+        ],
+        "alternatives": []
+      },
+      {
         "id": "composio",
         "name": "Composio",
         "aliases": {
@@ -8928,6 +9074,56 @@
         "callable_entrypoint": "earshot make \"a soft success sound\" -o success.wav",
         "constraints": [
           "local-offline-capable"
+        ],
+        "alternatives": []
+      },
+      {
+        "id": "earthworm",
+        "name": "Earthworm",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "cuixueshe/earthworm",
+        "repo_node_id": "R_kgDOLDZbdg",
+        "category": "knowledge",
+        "subdomain": "personal-productivity-utilities",
+        "stars": 11388,
+        "archived": false,
+        "doc_path": "docs/earthworm.md",
+        "summary": {
+          "en": "AGPL-3.0 open-source English-learning web app built around active whole-sentence typing, translation drills, and recall, shipping a pnpm full-stack monorepo with sentence-pack upload scripts and Docker Compose self-hosting.",
+          "zh-CN": "围绕整句打字、翻译默写与主动回忆设计的 AGPL-3.0 开源英语学习全栈 Web 应用，提供 pnpm 前后端单仓、句子课程包数据库导入脚本与基于 Docker Compose（PostgreSQL/Redis/Logto）的自托管部署。"
+        },
+        "interfaces": [
+          "docker-service",
+          "http-api",
+          "web-ui"
+        ],
+        "capabilities": [
+          "english-whole-sentence-typing-practice",
+          "translation-and-dictation-drills",
+          "active-recall-sentence-repetition",
+          "self-hosted-sentence-course-upload"
+        ],
+        "inputs": [
+          "sql-tabular-data",
+          "text"
+        ],
+        "outputs": [
+          "html-css",
+          "text"
+        ],
+        "platforms": [
+          "browser",
+          "cross-platform",
+          "docker"
+        ],
+        "callable_entrypoint": null,
+        "constraints": [
+          "local-offline-capable",
+          "requires-browser-runtime",
+          "requires-docker"
         ],
         "alternatives": []
       },
@@ -12656,6 +12852,52 @@
         "alternatives": []
       },
       {
+        "id": "hanzi-writer",
+        "name": "Hanzi Writer",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "chanind/hanzi-writer",
+        "repo_node_id": "MDEwOlJlcG9zaXRvcnkyNDAxNTY0Ng==",
+        "category": "knowledge",
+        "subdomain": "ui-frontend-design",
+        "stars": 5116,
+        "archived": false,
+        "doc_path": "docs/hanzi-writer.md",
+        "summary": {
+          "en": "MIT-licensed JavaScript/TypeScript library for simplified and traditional Chinese character stroke-order animations and interactive stroke practice quizzes, shipping ESM/CJS builds and TypeScript types.",
+          "zh-CN": "支持简体字与繁体字的 MIT 开源汉字笔顺动画与交互式描红测验 JavaScript/TypeScript 库，提供 ESM/CJS 模块与类型声明，便于在识字卡片与电子字帖网页中嵌入笔顺演示与练习。"
+        },
+        "interfaces": [
+          "js-ts-sdk"
+        ],
+        "capabilities": [
+          "chinese-character-stroke-order-animation",
+          "interactive-hanzi-stroke-quiz",
+          "simplified-and-traditional-hanzi-rendering",
+          "svg-and-canvas-character-practice"
+        ],
+        "inputs": [
+          "json-yaml",
+          "text"
+        ],
+        "outputs": [
+          "browser-dom",
+          "svg-diagram"
+        ],
+        "platforms": [
+          "browser",
+          "cross-platform"
+        ],
+        "callable_entrypoint": "import HanziWriter from 'hanzi-writer'",
+        "constraints": [
+          "local-offline-capable",
+          "requires-browser-runtime"
+        ],
+        "alternatives": []
+      },
+      {
         "id": "harness2",
         "name": "Harness²",
         "aliases": {
@@ -13150,6 +13392,61 @@
         "alternatives": [
           "agent-autoloop"
         ]
+      },
+      {
+        "id": "hotoo-pinyin",
+        "name": "pinyin (hotoo/pinyin)",
+        "aliases": {
+          "en": [
+            "pinyin",
+            "pinyin-cli",
+            "pinyin.js.org"
+          ],
+          "zh-CN": [
+            "汉字拼音转换工具",
+            "pinyin",
+            "pinyin-cli"
+          ]
+        },
+        "repository": "hotoo/pinyin",
+        "repo_node_id": "MDEwOlJlcG9zaXRvcnk4MDIyMjk=",
+        "category": "development",
+        "subdomain": "api-sdk-protocols",
+        "stars": 7837,
+        "archived": false,
+        "doc_path": "docs/hotoo-pinyin.md",
+        "summary": {
+          "en": "MIT-licensed JavaScript/TypeScript Chinese Hanzi-to-Pinyin conversion SDK (`pinyin`) and global CLI (`pinyin-cli`) supporting segmentation-aware transliteration and tone formatting.",
+          "zh-CN": "MIT 开源的 JavaScript/TypeScript 汉字转拼音工具库与命令行套件（`pinyin` 与 `pinyin-cli`），支持分词消歧、声调格式化及本地离线 CLI/SDK 调用。"
+        },
+        "interfaces": [
+          "cli",
+          "js-ts-sdk"
+        ],
+        "capabilities": [
+          "chinese-hanzi-to-pinyin-conversion",
+          "chinese-word-segmentation-pinyin",
+          "tone-mark-and-pinyin-formatting",
+          "command-line-pinyin-transliteration"
+        ],
+        "inputs": [
+          "text"
+        ],
+        "outputs": [
+          "text"
+        ],
+        "platforms": [
+          "browser",
+          "cross-platform",
+          "linux",
+          "macos",
+          "windows"
+        ],
+        "callable_entrypoint": "import { pinyin } from 'pinyin'",
+        "constraints": [
+          "local-offline-capable"
+        ],
+        "alternatives": []
       },
       {
         "id": "howtocook",
@@ -14553,6 +14850,52 @@
         "alternatives": []
       },
       {
+        "id": "jsxgraph",
+        "name": "JSXGraph",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "jsxgraph/jsxgraph",
+        "repo_node_id": "MDEwOlJlcG9zaXRvcnk0NTI4Nzcw",
+        "category": "development",
+        "subdomain": "diagrams-visualization",
+        "stars": 1540,
+        "archived": false,
+        "doc_path": "docs/jsxgraph.md",
+        "summary": {
+          "en": "Zero-dependency cross-browser JavaScript/TypeScript library (`jsxgraph`, MIT/LGPL-3.0) for interactive dynamic geometry, function plotting, charting, and multi-touch SVG/Canvas math visualizations.",
+          "zh-CN": "零外部依赖的跨浏览器交互式几何、函数绘图与数学数据可视化 JavaScript/TypeScript 库（MIT/LGPL-3.0 双许可），支持 SVG/Canvas 渲染与多点触控交互画板。"
+        },
+        "interfaces": [
+          "js-ts-sdk"
+        ],
+        "capabilities": [
+          "interactive-dynamic-geometry-board",
+          "browser-function-plotting-and-charting",
+          "svg-and-canvas-math-visualization",
+          "multi-touch-embeddable-stem-diagrams"
+        ],
+        "inputs": [
+          "source-code"
+        ],
+        "outputs": [
+          "browser-dom",
+          "html-css",
+          "svg-diagram"
+        ],
+        "platforms": [
+          "browser",
+          "cross-platform"
+        ],
+        "callable_entrypoint": "import JXG from 'jsxgraph'",
+        "constraints": [
+          "local-offline-capable",
+          "requires-browser-runtime"
+        ],
+        "alternatives": []
+      },
+      {
         "id": "jumpserver",
         "name": "JumpServer",
         "aliases": {
@@ -14929,6 +15272,54 @@
           "windows"
         ],
         "callable_entrypoint": "docker run -p 8880:8880 ghcr.io/remsky/kokoro-fastapi-cpu:latest",
+        "constraints": [
+          "local-offline-capable"
+        ],
+        "alternatives": []
+      },
+      {
+        "id": "kolibri",
+        "name": "Kolibri",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "learningequality/kolibri",
+        "repo_node_id": "MDEwOlJlcG9zaXRvcnk0OTk3NjkzOQ==",
+        "category": "knowledge",
+        "subdomain": "ai-books-courses-atlases",
+        "stars": 1226,
+        "archived": false,
+        "doc_path": "docs/kolibri.md",
+        "summary": {
+          "en": "MIT-licensed offline-first teaching and learning platform (Python/PyPI, Docker, and standalone installers) providing local courseware hosting, classroom coaching, device content management, and EPUB viewing.",
+          "zh-CN": "支持完全离线运行的开源教学与学习平台（PyPI/Docker/多平台安装包），内置课堂教练辅导、设备内容管理与 EPUB 电子读物阅读插件。"
+        },
+        "interfaces": [
+          "cli",
+          "docker-service",
+          "web-ui"
+        ],
+        "capabilities": [
+          "offline-first-learning-platform",
+          "classroom-coaching-workflow",
+          "device-and-plugin-management",
+          "offline-epub-viewing"
+        ],
+        "inputs": [
+          "html-css",
+          "text"
+        ],
+        "outputs": [
+          "browser-dom",
+          "html-css"
+        ],
+        "platforms": [
+          "browser",
+          "cross-platform",
+          "docker"
+        ],
+        "callable_entrypoint": null,
         "constraints": [
           "local-offline-capable"
         ],
@@ -16437,6 +16828,52 @@
         "constraints": [
           "local-offline-capable",
           "requires-gpu"
+        ],
+        "alternatives": []
+      },
+      {
+        "id": "llamatutor",
+        "name": "Llama Tutor",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "Nutlope/llamatutor",
+        "repo_node_id": "R_kgDOMYSMaw",
+        "category": "knowledge",
+        "subdomain": "ai-chat-workspaces",
+        "stars": 2056,
+        "archived": false,
+        "doc_path": "docs/llamatutor.md",
+        "summary": {
+          "en": "Next.js AI personal tutor web app powered by Meta Llama 3.1 70B on Together AI and Exa search with webpage Readability extraction and streaming Markdown conversational lessons.",
+          "zh-CN": "基于 Next.js、Together AI（Llama 3.1 70B）与 Exa 实时网页检索构建的 AI 私人导师 Web 应用，支持网页正文提取与流式 Markdown 个性化问答辅导。"
+        },
+        "interfaces": [
+          "web-ui"
+        ],
+        "capabilities": [
+          "personalized-topic-tutoring",
+          "web-search-grounded-explanations",
+          "webpage-readability-extraction",
+          "streaming-markdown-lesson-chat"
+        ],
+        "inputs": [
+          "natural-language-prompt",
+          "url-webpage"
+        ],
+        "outputs": [
+          "markdown",
+          "text"
+        ],
+        "platforms": [
+          "browser",
+          "cross-platform"
+        ],
+        "callable_entrypoint": null,
+        "constraints": [
+          "online-service-dependent",
+          "requires-api-key"
         ],
         "alternatives": []
       },
@@ -22921,6 +23358,48 @@
         "alternatives": []
       },
       {
+        "id": "oppia",
+        "name": "Oppia",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "oppia/oppia",
+        "repo_node_id": "MDEwOlJlcG9zaXRvcnk0MDY4NzU2Mw==",
+        "category": "knowledge",
+        "subdomain": "ai-books-courses-atlases",
+        "stars": 7090,
+        "archived": false,
+        "doc_path": "docs/oppia.md",
+        "summary": {
+          "en": "With Oppia’s web editor, teachers turn questions, answer rules and feedback into shareable interactive lessons. In math exercises such as fractions, learners submit answers and get feedback and a next step based on their response.",
+          "zh-CN": "Oppia 让教师在网页中把题目、答案规则和反馈编成可分享的互动课程。学生在分数等数学练习中提交答案，按回答获得提示并进入相应的下一步。"
+        },
+        "interfaces": [
+          "web-ui"
+        ],
+        "capabilities": [
+          "interactive-math-lessons",
+          "lesson-authoring",
+          "answer-based-feedback",
+          "branching-exercises"
+        ],
+        "inputs": [
+          "text"
+        ],
+        "outputs": [
+          "text"
+        ],
+        "platforms": [
+          "browser"
+        ],
+        "callable_entrypoint": null,
+        "constraints": [
+          "requires-browser-runtime"
+        ],
+        "alternatives": []
+      },
+      {
         "id": "orca",
         "name": "Orca",
         "aliases": {
@@ -23167,6 +23646,61 @@
         "callable_entrypoint": null,
         "constraints": [
           "local-offline-capable"
+        ],
+        "alternatives": []
+      },
+      {
+        "id": "pagelm",
+        "name": "PageLM",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "CaviraOSS/PageLM",
+        "repo_node_id": "R_kgDOPnawQQ",
+        "category": "knowledge",
+        "subdomain": "ai-books-courses-atlases",
+        "stars": 2098,
+        "archived": false,
+        "doc_path": "docs/pagelm.md",
+        "summary": {
+          "en": "NotebookLM-inspired open-source AI study platform (Node.js/React/LangChain) supporting local Ollama and cloud LLMs to transform PDFs, DOCX, Markdown, and YouTube transcripts into quizzes, flashcards, notes, debates, and TTS podcasts.",
+          "zh-CN": "受 NotebookLM 启发的开源 AI 学习与教育平台（Node.js/React/LangChain），支持接入本地 Ollama 或云端大模型将 PDF、Word、Markdown 与视频字幕转化为交互式测验、闪卡、笔记、辩论练习与语音播客。"
+        },
+        "interfaces": [
+          "docker-service",
+          "http-api",
+          "web-ui"
+        ],
+        "capabilities": [
+          "study-material-to-quiz-generation",
+          "flashcard-and-study-note-synthesis",
+          "ai-study-podcast-tts-generation",
+          "debate-and-exam-practice",
+          "ollama-and-cloud-llm-study-workspace"
+        ],
+        "inputs": [
+          "markdown",
+          "natural-language-prompt",
+          "office-doc-ppt-xlsx",
+          "pdf-document",
+          "url-webpage"
+        ],
+        "outputs": [
+          "audio",
+          "html-css",
+          "markdown",
+          "text"
+        ],
+        "platforms": [
+          "browser",
+          "cross-platform",
+          "docker"
+        ],
+        "callable_entrypoint": null,
+        "constraints": [
+          "local-offline-capable",
+          "requires-browser-runtime"
         ],
         "alternatives": []
       },
@@ -23423,6 +23957,59 @@
         "callable_entrypoint": null,
         "constraints": [
           "local-offline-capable"
+        ],
+        "alternatives": []
+      },
+      {
+        "id": "perseus",
+        "name": "Perseus",
+        "aliases": {
+          "en": [
+            "@khanacademy/perseus",
+            "Khan Academy Perseus"
+          ],
+          "zh-CN": [
+            "可汗学院练习渲染器"
+          ]
+        },
+        "repository": "Khan/perseus",
+        "repo_node_id": "MDEwOlJlcG9zaXRvcnk3ODI3MzEw",
+        "category": "development",
+        "subdomain": "ui-frontend-design",
+        "stars": 1609,
+        "archived": false,
+        "doc_path": "docs/perseus.md",
+        "summary": {
+          "en": "Khan Academy's MIT-licensed TypeScript/React exercise question editor, interactive widget renderer, content linter, and client-side grading monorepo (`@khanacademy/perseus`).",
+          "zh-CN": "Khan Academy 采用 MIT 许可开源的 TypeScript/React 交互式练习题编辑器、渲染器与自动判分套件（`@khanacademy/perseus` Monorepo），支持结构化题型交互作答、内容校验与即时评分。"
+        },
+        "interfaces": [
+          "js-ts-sdk",
+          "web-ui"
+        ],
+        "capabilities": [
+          "interactive-exercise-question-rendering",
+          "learner-response-grading-and-feedback",
+          "perseus-item-authoring-editor",
+          "exercise-content-linting-and-validation"
+        ],
+        "inputs": [
+          "json-yaml",
+          "source-code"
+        ],
+        "outputs": [
+          "browser-dom",
+          "html-css",
+          "json-yaml"
+        ],
+        "platforms": [
+          "browser",
+          "cross-platform"
+        ],
+        "callable_entrypoint": "import * as Perseus from '@khanacademy/perseus'",
+        "constraints": [
+          "local-offline-capable",
+          "requires-browser-runtime"
         ],
         "alternatives": []
       },
@@ -23686,6 +24273,51 @@
         "callable_entrypoint": null,
         "constraints": [
           "requires-api-key"
+        ],
+        "alternatives": []
+      },
+      {
+        "id": "pinyin-pro",
+        "name": "pinyin-pro",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "zh-lx/pinyin-pro",
+        "repo_node_id": "MDEwOlJlcG9zaXRvcnkzMDcwODkwMTA=",
+        "category": "development",
+        "subdomain": "api-sdk-protocols",
+        "stars": 4789,
+        "archived": false,
+        "doc_path": "docs/pinyin-pro.md",
+        "summary": {
+          "en": "Annotate Chinese reading passages and flashcards in JavaScript or TypeScript. pinyin-pro converts Chinese text to tone-marked pinyin, syllable arrays or annotated HTML and matches pinyin queries to character positions.",
+          "zh-CN": "用 JavaScript 或 TypeScript 给识字课文和生字卡注音。pinyin-pro 将汉字转成带声调的拼音字符串、音节数组或注音 HTML，还能按拼音查找对应汉字。"
+        },
+        "interfaces": [
+          "js-ts-sdk"
+        ],
+        "capabilities": [
+          "hanzi-to-pinyin",
+          "tone-conversion",
+          "polyphonic-character-disambiguation",
+          "pinyin-matching",
+          "ruby-annotation"
+        ],
+        "inputs": [
+          "text"
+        ],
+        "outputs": [
+          "html-css",
+          "text"
+        ],
+        "platforms": [
+          "browser",
+          "cross-platform"
+        ],
+        "callable_entrypoint": "import { pinyin } from \"pinyin-pro\"",
+        "constraints": [
+          "local-offline-capable"
         ],
         "alternatives": []
       },
@@ -24351,6 +24983,60 @@
         "alternatives": []
       },
       {
+        "id": "project-nomad",
+        "name": "Project NOMAD",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "Crosstalk-Solutions/project-nomad",
+        "repo_node_id": "R_kgDOPBI6Sw",
+        "category": "knowledge",
+        "subdomain": "ai-books-courses-atlases",
+        "stars": 46374,
+        "archived": false,
+        "doc_path": "docs/project-nomad.md",
+        "summary": {
+          "en": "Apache-2.0 offline-first knowledge, education, and local AI server orchestrating Ollama/OpenAI-compatible RAG chat (Qdrant), offline Wikipedia/e-books (Kiwix), Khan Academy courses (Kolibri), and offline maps (ProtoMaps) via Docker.",
+          "zh-CN": "基于 Docker 编排的离线优先知识、教育与本地 AI 服务器（Apache-2.0），在浏览器控制台中整合 Ollama/OpenAI 兼容本地大模型与 Qdrant RAG 文档问答、Kiwix 离线维基百科、Kolibri 可汗学院课程及 ProtoMaps 离线地图。"
+        },
+        "interfaces": [
+          "cli",
+          "docker-service",
+          "http-api",
+          "web-ui"
+        ],
+        "capabilities": [
+          "offline-knowledge-and-education-server",
+          "local-llm-rag-chat-with-qdrant",
+          "offline-wikipedia-kiwix-and-kolibri-courses",
+          "offline-regional-maps-and-notes",
+          "containerized-offline-app-orchestration"
+        ],
+        "inputs": [
+          "markdown",
+          "natural-language-prompt",
+          "pdf-document",
+          "text"
+        ],
+        "outputs": [
+          "html-css",
+          "text",
+          "vector-embedding"
+        ],
+        "platforms": [
+          "browser",
+          "docker",
+          "linux"
+        ],
+        "callable_entrypoint": null,
+        "constraints": [
+          "local-offline-capable",
+          "requires-docker"
+        ],
+        "alternatives": []
+      },
+      {
         "id": "promptfoo",
         "name": "Promptfoo",
         "aliases": {
@@ -24635,6 +25321,53 @@
         "alternatives": []
       },
       {
+        "id": "python-pinyin",
+        "name": "python-pinyin (pypinyin)",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "mozillazg/python-pinyin",
+        "repo_node_id": "MDEwOlJlcG9zaXRvcnkxMjgzMDEyNg==",
+        "category": "development",
+        "subdomain": "api-sdk-protocols",
+        "stars": 5414,
+        "archived": false,
+        "doc_path": "docs/python-pinyin.md",
+        "summary": {
+          "en": "MIT-licensed Python library and CLI (`pypinyin`) converting Chinese characters to Pinyin, Bopomofo, or Wade-Giles with phrase-based polyphonic disambiguation, tone sandhi, and custom dictionaries.",
+          "zh-CN": "支持词组多音字消歧、多拼音/注音/威妥玛风格、连读变调与自定义词库的 MIT 开源 Python 汉字转拼音库及 CLI 工具（`pypinyin`）。"
+        },
+        "interfaces": [
+          "cli",
+          "python-sdk"
+        ],
+        "capabilities": [
+          "hanzi-to-pinyin-conversion",
+          "polyphonic-phrase-disambiguation",
+          "bopomofo-and-wadegiles-styles",
+          "tone-sandhi-and-tone-conversion",
+          "custom-pinyin-dictionary-loading"
+        ],
+        "inputs": [
+          "text"
+        ],
+        "outputs": [
+          "text"
+        ],
+        "platforms": [
+          "cross-platform",
+          "linux",
+          "macos",
+          "windows"
+        ],
+        "callable_entrypoint": "from pypinyin import pinyin, lazy_pinyin",
+        "constraints": [
+          "local-offline-capable"
+        ],
+        "alternatives": []
+      },
+      {
         "id": "pytorch",
         "name": "PyTorch",
         "aliases": {
@@ -24882,6 +25615,54 @@
         "constraints": [
           "local-offline-capable",
           "requires-gpu"
+        ],
+        "alternatives": []
+      },
+      {
+        "id": "qwerty-learner",
+        "name": "Qwerty Learner",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "RealKai42/qwerty-learner",
+        "repo_node_id": "MDEwOlJlcG9zaXRvcnkzMzE2MDMzMzQ=",
+        "category": "knowledge",
+        "subdomain": "personal-productivity-utilities",
+        "stars": 24376,
+        "archived": false,
+        "doc_path": "docs/qwerty-learner.md",
+        "summary": {
+          "en": "Choose a textbook dictionary or import an English word list in the browser. Qwerty Learner plays pronunciations for dictation, records misspellings, schedules reviews and exports missed words.",
+          "zh-CN": "在浏览器中选择课本词典或导入英语词表，跟着发音练习单词听写和拼写。Qwerty Learner 会记录错词，按记忆情况安排复习，并支持导出错词表。"
+        },
+        "interfaces": [
+          "web-ui"
+        ],
+        "capabilities": [
+          "vocabulary-dictation",
+          "spelling-practice",
+          "spaced-repetition",
+          "vocabulary-import",
+          "error-review"
+        ],
+        "inputs": [
+          "markdown",
+          "office-doc-ppt-xlsx",
+          "sql-tabular-data",
+          "text"
+        ],
+        "outputs": [
+          "audio",
+          "text"
+        ],
+        "platforms": [
+          "browser",
+          "docker"
+        ],
+        "callable_entrypoint": null,
+        "constraints": [
+          "requires-browser-runtime"
         ],
         "alternatives": []
       },
@@ -29465,6 +30246,50 @@
         "alternatives": []
       },
       {
+        "id": "typewords",
+        "name": "TypeWords",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "zyronon/TypeWords",
+        "repo_node_id": "R_kgDOKC9FFA",
+        "category": "knowledge",
+        "subdomain": "personal-productivity-utilities",
+        "stars": 12852,
+        "archived": false,
+        "doc_path": "docs/typewords.md",
+        "summary": {
+          "en": "Import an English passage into TypeWords to type along, take sentence-by-sentence dictation or study with a bilingual text. The web app tracks spelling errors during vocabulary drills and saves missed words for review.",
+          "zh-CN": "在 TypeWords 网页端导入课文做逐句英语听写，也可跟打或对照双语译文背诵。单词练习会统计拼写错误，自动把错词收入错词本。"
+        },
+        "interfaces": [
+          "web-ui"
+        ],
+        "capabilities": [
+          "vocabulary-dictation",
+          "article-memorization",
+          "sentence-dictation",
+          "spelling-practice",
+          "error-review"
+        ],
+        "inputs": [
+          "text"
+        ],
+        "outputs": [
+          "audio",
+          "text"
+        ],
+        "platforms": [
+          "browser"
+        ],
+        "callable_entrypoint": null,
+        "constraints": [
+          "requires-browser-runtime"
+        ],
+        "alternatives": []
+      },
+      {
         "id": "ui-ux-pro-max-skill",
         "name": "UI UX Pro Max",
         "aliases": {
@@ -31932,6 +32757,62 @@
           "docker"
         ],
         "callable_entrypoint": "npx worldmonitor",
+        "constraints": [
+          "online-service-dependent"
+        ],
+        "alternatives": []
+      },
+      {
+        "id": "wrong-notebook",
+        "name": "PonyNote (wrong-notebook)",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "margrop/wrong-notebook",
+        "repo_node_id": "R_kgDOVOL_MA",
+        "category": "knowledge",
+        "subdomain": "personal-productivity-utilities",
+        "stars": 1145,
+        "archived": false,
+        "doc_path": "docs/wrong-notebook.md",
+        "summary": {
+          "en": "MIT-licensed self-hosted AI wrong-question notebook (Web, Docker, NAS, desktop, and Android) supporting photo question recognition, narrated step-by-step SVG animations, variant drills, spaced repetition, and printable/Markdown worksheets.",
+          "zh-CN": "支持 Docker、NAS、桌面与 Android 自托管的 MIT 开源 AI 错题本，提供拍照识题解析、有声分步 SVG 动画讲题、举一反三变式训练、艾宾浩斯复习与组卷打印导出。"
+        },
+        "interfaces": [
+          "desktop-app",
+          "docker-service",
+          "mobile-app",
+          "web-ui"
+        ],
+        "capabilities": [
+          "ocr-wrong-question-capture",
+          "narrated-svg-step-by-step-tutoring",
+          "spaced-repetition-mastery-tracking",
+          "variant-exercise-and-worksheet-printing",
+          "shared-question-bank-management"
+        ],
+        "inputs": [
+          "image",
+          "natural-language-prompt",
+          "text"
+        ],
+        "outputs": [
+          "audio",
+          "html-css",
+          "markdown",
+          "svg-diagram"
+        ],
+        "platforms": [
+          "android",
+          "browser",
+          "docker",
+          "linux",
+          "macos",
+          "windows"
+        ],
+        "callable_entrypoint": null,
         "constraints": [
           "online-service-dependent"
         ],
@@ -42521,6 +43402,126 @@
       "target": "platform:windows"
     },
     {
+      "source": "tool:companion-space",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:image"
+    },
+    {
+      "source": "tool:companion-space",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:natural-language-prompt"
+    },
+    {
+      "source": "tool:companion-space",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:office-doc-ppt-xlsx"
+    },
+    {
+      "source": "tool:companion-space",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:pdf-document"
+    },
+    {
+      "source": "tool:companion-space",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:text"
+    },
+    {
+      "source": "tool:companion-space",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:knowledge"
+    },
+    {
+      "source": "tool:companion-space",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:desktop-app"
+    },
+    {
+      "source": "tool:companion-space",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:docker-service"
+    },
+    {
+      "source": "tool:companion-space",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:web-ui"
+    },
+    {
+      "source": "tool:companion-space",
+      "relation": "HAS_CONSTRAINT",
+      "target": "constraint:local-offline-capable"
+    },
+    {
+      "source": "tool:companion-space",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:ai-chat-workspaces"
+    },
+    {
+      "source": "tool:companion-space",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:audio"
+    },
+    {
+      "source": "tool:companion-space",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:html-css"
+    },
+    {
+      "source": "tool:companion-space",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:text"
+    },
+    {
+      "source": "tool:companion-space",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:fsrs-spaced-repetition-review-scheduling"
+    },
+    {
+      "source": "tool:companion-space",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:interactive-whiteboard-ai-tutoring"
+    },
+    {
+      "source": "tool:companion-space",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:local-cli-and-ollama-model-routing"
+    },
+    {
+      "source": "tool:companion-space",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:misconception-detection-and-unpacking"
+    },
+    {
+      "source": "tool:companion-space",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:verified-practice-question-generation"
+    },
+    {
+      "source": "tool:companion-space",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:browser"
+    },
+    {
+      "source": "tool:companion-space",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:docker"
+    },
+    {
+      "source": "tool:companion-space",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:linux"
+    },
+    {
+      "source": "tool:companion-space",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:macos"
+    },
+    {
+      "source": "tool:companion-space",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:windows"
+    },
+    {
       "source": "tool:composio",
       "relation": "ACCEPTS_INPUT",
       "target": "modality:json-yaml"
@@ -46059,6 +47060,101 @@
       "source": "tool:earshot",
       "relation": "SUPPORTS_PLATFORM",
       "target": "platform:cross-platform"
+    },
+    {
+      "source": "tool:earthworm",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:sql-tabular-data"
+    },
+    {
+      "source": "tool:earthworm",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:text"
+    },
+    {
+      "source": "tool:earthworm",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:knowledge"
+    },
+    {
+      "source": "tool:earthworm",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:docker-service"
+    },
+    {
+      "source": "tool:earthworm",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:http-api"
+    },
+    {
+      "source": "tool:earthworm",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:web-ui"
+    },
+    {
+      "source": "tool:earthworm",
+      "relation": "HAS_CONSTRAINT",
+      "target": "constraint:local-offline-capable"
+    },
+    {
+      "source": "tool:earthworm",
+      "relation": "HAS_CONSTRAINT",
+      "target": "constraint:requires-browser-runtime"
+    },
+    {
+      "source": "tool:earthworm",
+      "relation": "HAS_CONSTRAINT",
+      "target": "constraint:requires-docker"
+    },
+    {
+      "source": "tool:earthworm",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:personal-productivity-utilities"
+    },
+    {
+      "source": "tool:earthworm",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:html-css"
+    },
+    {
+      "source": "tool:earthworm",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:text"
+    },
+    {
+      "source": "tool:earthworm",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:active-recall-sentence-repetition"
+    },
+    {
+      "source": "tool:earthworm",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:english-whole-sentence-typing-practice"
+    },
+    {
+      "source": "tool:earthworm",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:self-hosted-sentence-course-upload"
+    },
+    {
+      "source": "tool:earthworm",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:translation-and-dictation-drills"
+    },
+    {
+      "source": "tool:earthworm",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:browser"
+    },
+    {
+      "source": "tool:earthworm",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:cross-platform"
+    },
+    {
+      "source": "tool:earthworm",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:docker"
     },
     {
       "source": "tool:ecc",
@@ -52871,6 +53967,81 @@
       "target": "platform:windows"
     },
     {
+      "source": "tool:hanzi-writer",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:json-yaml"
+    },
+    {
+      "source": "tool:hanzi-writer",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:text"
+    },
+    {
+      "source": "tool:hanzi-writer",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:knowledge"
+    },
+    {
+      "source": "tool:hanzi-writer",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:js-ts-sdk"
+    },
+    {
+      "source": "tool:hanzi-writer",
+      "relation": "HAS_CONSTRAINT",
+      "target": "constraint:local-offline-capable"
+    },
+    {
+      "source": "tool:hanzi-writer",
+      "relation": "HAS_CONSTRAINT",
+      "target": "constraint:requires-browser-runtime"
+    },
+    {
+      "source": "tool:hanzi-writer",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:ui-frontend-design"
+    },
+    {
+      "source": "tool:hanzi-writer",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:browser-dom"
+    },
+    {
+      "source": "tool:hanzi-writer",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:svg-diagram"
+    },
+    {
+      "source": "tool:hanzi-writer",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:chinese-character-stroke-order-animation"
+    },
+    {
+      "source": "tool:hanzi-writer",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:interactive-hanzi-stroke-quiz"
+    },
+    {
+      "source": "tool:hanzi-writer",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:simplified-and-traditional-hanzi-rendering"
+    },
+    {
+      "source": "tool:hanzi-writer",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:svg-and-canvas-character-practice"
+    },
+    {
+      "source": "tool:hanzi-writer",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:browser"
+    },
+    {
+      "source": "tool:hanzi-writer",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:cross-platform"
+    },
+    {
       "source": "tool:harness2",
       "relation": "ACCEPTS_INPUT",
       "target": "modality:markdown"
@@ -53764,6 +54935,86 @@
       "source": "tool:horizon",
       "relation": "SUPPORTS_PLATFORM",
       "target": "platform:docker"
+    },
+    {
+      "source": "tool:hotoo-pinyin",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:text"
+    },
+    {
+      "source": "tool:hotoo-pinyin",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:development"
+    },
+    {
+      "source": "tool:hotoo-pinyin",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:cli"
+    },
+    {
+      "source": "tool:hotoo-pinyin",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:js-ts-sdk"
+    },
+    {
+      "source": "tool:hotoo-pinyin",
+      "relation": "HAS_CONSTRAINT",
+      "target": "constraint:local-offline-capable"
+    },
+    {
+      "source": "tool:hotoo-pinyin",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:api-sdk-protocols"
+    },
+    {
+      "source": "tool:hotoo-pinyin",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:text"
+    },
+    {
+      "source": "tool:hotoo-pinyin",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:chinese-hanzi-to-pinyin-conversion"
+    },
+    {
+      "source": "tool:hotoo-pinyin",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:chinese-word-segmentation-pinyin"
+    },
+    {
+      "source": "tool:hotoo-pinyin",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:command-line-pinyin-transliteration"
+    },
+    {
+      "source": "tool:hotoo-pinyin",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:tone-mark-and-pinyin-formatting"
+    },
+    {
+      "source": "tool:hotoo-pinyin",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:browser"
+    },
+    {
+      "source": "tool:hotoo-pinyin",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:cross-platform"
+    },
+    {
+      "source": "tool:hotoo-pinyin",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:linux"
+    },
+    {
+      "source": "tool:hotoo-pinyin",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:macos"
+    },
+    {
+      "source": "tool:hotoo-pinyin",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:windows"
     },
     {
       "source": "tool:howtocook",
@@ -56156,6 +57407,81 @@
       "target": "platform:windows"
     },
     {
+      "source": "tool:jsxgraph",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:source-code"
+    },
+    {
+      "source": "tool:jsxgraph",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:development"
+    },
+    {
+      "source": "tool:jsxgraph",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:js-ts-sdk"
+    },
+    {
+      "source": "tool:jsxgraph",
+      "relation": "HAS_CONSTRAINT",
+      "target": "constraint:local-offline-capable"
+    },
+    {
+      "source": "tool:jsxgraph",
+      "relation": "HAS_CONSTRAINT",
+      "target": "constraint:requires-browser-runtime"
+    },
+    {
+      "source": "tool:jsxgraph",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:diagrams-visualization"
+    },
+    {
+      "source": "tool:jsxgraph",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:browser-dom"
+    },
+    {
+      "source": "tool:jsxgraph",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:html-css"
+    },
+    {
+      "source": "tool:jsxgraph",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:svg-diagram"
+    },
+    {
+      "source": "tool:jsxgraph",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:browser-function-plotting-and-charting"
+    },
+    {
+      "source": "tool:jsxgraph",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:interactive-dynamic-geometry-board"
+    },
+    {
+      "source": "tool:jsxgraph",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:multi-touch-embeddable-stem-diagrams"
+    },
+    {
+      "source": "tool:jsxgraph",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:svg-and-canvas-math-visualization"
+    },
+    {
+      "source": "tool:jsxgraph",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:browser"
+    },
+    {
+      "source": "tool:jsxgraph",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:cross-platform"
+    },
+    {
       "source": "tool:jumpserver",
       "relation": "ACCEPTS_INPUT",
       "target": "modality:json-yaml"
@@ -56824,6 +58150,91 @@
       "source": "tool:kokoro-fastapi",
       "relation": "SUPPORTS_PLATFORM",
       "target": "platform:windows"
+    },
+    {
+      "source": "tool:kolibri",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:html-css"
+    },
+    {
+      "source": "tool:kolibri",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:text"
+    },
+    {
+      "source": "tool:kolibri",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:knowledge"
+    },
+    {
+      "source": "tool:kolibri",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:cli"
+    },
+    {
+      "source": "tool:kolibri",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:docker-service"
+    },
+    {
+      "source": "tool:kolibri",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:web-ui"
+    },
+    {
+      "source": "tool:kolibri",
+      "relation": "HAS_CONSTRAINT",
+      "target": "constraint:local-offline-capable"
+    },
+    {
+      "source": "tool:kolibri",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:ai-books-courses-atlases"
+    },
+    {
+      "source": "tool:kolibri",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:browser-dom"
+    },
+    {
+      "source": "tool:kolibri",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:html-css"
+    },
+    {
+      "source": "tool:kolibri",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:classroom-coaching-workflow"
+    },
+    {
+      "source": "tool:kolibri",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:device-and-plugin-management"
+    },
+    {
+      "source": "tool:kolibri",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:offline-epub-viewing"
+    },
+    {
+      "source": "tool:kolibri",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:offline-first-learning-platform"
+    },
+    {
+      "source": "tool:kolibri",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:browser"
+    },
+    {
+      "source": "tool:kolibri",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:cross-platform"
+    },
+    {
+      "source": "tool:kolibri",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:docker"
     },
     {
       "source": "tool:konva",
@@ -59639,6 +61050,81 @@
       "source": "tool:llamafactory",
       "relation": "SUPPORTS_PLATFORM",
       "target": "platform:windows"
+    },
+    {
+      "source": "tool:llamatutor",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:natural-language-prompt"
+    },
+    {
+      "source": "tool:llamatutor",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:url-webpage"
+    },
+    {
+      "source": "tool:llamatutor",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:knowledge"
+    },
+    {
+      "source": "tool:llamatutor",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:web-ui"
+    },
+    {
+      "source": "tool:llamatutor",
+      "relation": "HAS_CONSTRAINT",
+      "target": "constraint:online-service-dependent"
+    },
+    {
+      "source": "tool:llamatutor",
+      "relation": "HAS_CONSTRAINT",
+      "target": "constraint:requires-api-key"
+    },
+    {
+      "source": "tool:llamatutor",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:ai-chat-workspaces"
+    },
+    {
+      "source": "tool:llamatutor",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:markdown"
+    },
+    {
+      "source": "tool:llamatutor",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:text"
+    },
+    {
+      "source": "tool:llamatutor",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:personalized-topic-tutoring"
+    },
+    {
+      "source": "tool:llamatutor",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:streaming-markdown-lesson-chat"
+    },
+    {
+      "source": "tool:llamatutor",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:web-search-grounded-explanations"
+    },
+    {
+      "source": "tool:llamatutor",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:webpage-readability-extraction"
+    },
+    {
+      "source": "tool:llamatutor",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:browser"
+    },
+    {
+      "source": "tool:llamatutor",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:cross-platform"
     },
     {
       "source": "tool:llm-asm",
@@ -71851,6 +73337,61 @@
       "target": "platform:windows"
     },
     {
+      "source": "tool:oppia",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:text"
+    },
+    {
+      "source": "tool:oppia",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:knowledge"
+    },
+    {
+      "source": "tool:oppia",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:web-ui"
+    },
+    {
+      "source": "tool:oppia",
+      "relation": "HAS_CONSTRAINT",
+      "target": "constraint:requires-browser-runtime"
+    },
+    {
+      "source": "tool:oppia",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:ai-books-courses-atlases"
+    },
+    {
+      "source": "tool:oppia",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:text"
+    },
+    {
+      "source": "tool:oppia",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:answer-based-feedback"
+    },
+    {
+      "source": "tool:oppia",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:branching-exercises"
+    },
+    {
+      "source": "tool:oppia",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:interactive-math-lessons"
+    },
+    {
+      "source": "tool:oppia",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:lesson-authoring"
+    },
+    {
+      "source": "tool:oppia",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:browser"
+    },
+    {
       "source": "tool:orca",
       "relation": "ACCEPTS_INPUT",
       "target": "modality:browser-dom"
@@ -72299,6 +73840,126 @@
       "source": "tool:paddleocr",
       "relation": "SUPPORTS_PLATFORM",
       "target": "platform:windows"
+    },
+    {
+      "source": "tool:pagelm",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:markdown"
+    },
+    {
+      "source": "tool:pagelm",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:natural-language-prompt"
+    },
+    {
+      "source": "tool:pagelm",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:office-doc-ppt-xlsx"
+    },
+    {
+      "source": "tool:pagelm",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:pdf-document"
+    },
+    {
+      "source": "tool:pagelm",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:url-webpage"
+    },
+    {
+      "source": "tool:pagelm",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:knowledge"
+    },
+    {
+      "source": "tool:pagelm",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:docker-service"
+    },
+    {
+      "source": "tool:pagelm",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:http-api"
+    },
+    {
+      "source": "tool:pagelm",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:web-ui"
+    },
+    {
+      "source": "tool:pagelm",
+      "relation": "HAS_CONSTRAINT",
+      "target": "constraint:local-offline-capable"
+    },
+    {
+      "source": "tool:pagelm",
+      "relation": "HAS_CONSTRAINT",
+      "target": "constraint:requires-browser-runtime"
+    },
+    {
+      "source": "tool:pagelm",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:ai-books-courses-atlases"
+    },
+    {
+      "source": "tool:pagelm",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:audio"
+    },
+    {
+      "source": "tool:pagelm",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:html-css"
+    },
+    {
+      "source": "tool:pagelm",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:markdown"
+    },
+    {
+      "source": "tool:pagelm",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:text"
+    },
+    {
+      "source": "tool:pagelm",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:ai-study-podcast-tts-generation"
+    },
+    {
+      "source": "tool:pagelm",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:debate-and-exam-practice"
+    },
+    {
+      "source": "tool:pagelm",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:flashcard-and-study-note-synthesis"
+    },
+    {
+      "source": "tool:pagelm",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:ollama-and-cloud-llm-study-workspace"
+    },
+    {
+      "source": "tool:pagelm",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:study-material-to-quiz-generation"
+    },
+    {
+      "source": "tool:pagelm",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:browser"
+    },
+    {
+      "source": "tool:pagelm",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:cross-platform"
+    },
+    {
+      "source": "tool:pagelm",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:docker"
     },
     {
       "source": "tool:paper-orchestra",
@@ -72794,6 +74455,91 @@
       "source": "tool:peft",
       "relation": "SUPPORTS_PLATFORM",
       "target": "platform:windows"
+    },
+    {
+      "source": "tool:perseus",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:json-yaml"
+    },
+    {
+      "source": "tool:perseus",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:source-code"
+    },
+    {
+      "source": "tool:perseus",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:development"
+    },
+    {
+      "source": "tool:perseus",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:js-ts-sdk"
+    },
+    {
+      "source": "tool:perseus",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:web-ui"
+    },
+    {
+      "source": "tool:perseus",
+      "relation": "HAS_CONSTRAINT",
+      "target": "constraint:local-offline-capable"
+    },
+    {
+      "source": "tool:perseus",
+      "relation": "HAS_CONSTRAINT",
+      "target": "constraint:requires-browser-runtime"
+    },
+    {
+      "source": "tool:perseus",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:ui-frontend-design"
+    },
+    {
+      "source": "tool:perseus",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:browser-dom"
+    },
+    {
+      "source": "tool:perseus",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:html-css"
+    },
+    {
+      "source": "tool:perseus",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:json-yaml"
+    },
+    {
+      "source": "tool:perseus",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:exercise-content-linting-and-validation"
+    },
+    {
+      "source": "tool:perseus",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:interactive-exercise-question-rendering"
+    },
+    {
+      "source": "tool:perseus",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:learner-response-grading-and-feedback"
+    },
+    {
+      "source": "tool:perseus",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:perseus-item-authoring-editor"
+    },
+    {
+      "source": "tool:perseus",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:browser"
+    },
+    {
+      "source": "tool:perseus",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:cross-platform"
     },
     {
       "source": "tool:phoenix",
@@ -73314,6 +75060,76 @@
       "source": "tool:pilotdeck",
       "relation": "SUPPORTS_PLATFORM",
       "target": "platform:windows"
+    },
+    {
+      "source": "tool:pinyin-pro",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:text"
+    },
+    {
+      "source": "tool:pinyin-pro",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:development"
+    },
+    {
+      "source": "tool:pinyin-pro",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:js-ts-sdk"
+    },
+    {
+      "source": "tool:pinyin-pro",
+      "relation": "HAS_CONSTRAINT",
+      "target": "constraint:local-offline-capable"
+    },
+    {
+      "source": "tool:pinyin-pro",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:api-sdk-protocols"
+    },
+    {
+      "source": "tool:pinyin-pro",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:html-css"
+    },
+    {
+      "source": "tool:pinyin-pro",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:text"
+    },
+    {
+      "source": "tool:pinyin-pro",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:hanzi-to-pinyin"
+    },
+    {
+      "source": "tool:pinyin-pro",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:pinyin-matching"
+    },
+    {
+      "source": "tool:pinyin-pro",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:polyphonic-character-disambiguation"
+    },
+    {
+      "source": "tool:pinyin-pro",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:ruby-annotation"
+    },
+    {
+      "source": "tool:pinyin-pro",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:tone-conversion"
+    },
+    {
+      "source": "tool:pinyin-pro",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:browser"
+    },
+    {
+      "source": "tool:pinyin-pro",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:cross-platform"
     },
     {
       "source": "tool:pipecat",
@@ -74546,6 +76362,121 @@
       "target": "platform:cross-platform"
     },
     {
+      "source": "tool:project-nomad",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:markdown"
+    },
+    {
+      "source": "tool:project-nomad",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:natural-language-prompt"
+    },
+    {
+      "source": "tool:project-nomad",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:pdf-document"
+    },
+    {
+      "source": "tool:project-nomad",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:text"
+    },
+    {
+      "source": "tool:project-nomad",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:knowledge"
+    },
+    {
+      "source": "tool:project-nomad",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:cli"
+    },
+    {
+      "source": "tool:project-nomad",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:docker-service"
+    },
+    {
+      "source": "tool:project-nomad",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:http-api"
+    },
+    {
+      "source": "tool:project-nomad",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:web-ui"
+    },
+    {
+      "source": "tool:project-nomad",
+      "relation": "HAS_CONSTRAINT",
+      "target": "constraint:local-offline-capable"
+    },
+    {
+      "source": "tool:project-nomad",
+      "relation": "HAS_CONSTRAINT",
+      "target": "constraint:requires-docker"
+    },
+    {
+      "source": "tool:project-nomad",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:ai-books-courses-atlases"
+    },
+    {
+      "source": "tool:project-nomad",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:html-css"
+    },
+    {
+      "source": "tool:project-nomad",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:text"
+    },
+    {
+      "source": "tool:project-nomad",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:vector-embedding"
+    },
+    {
+      "source": "tool:project-nomad",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:containerized-offline-app-orchestration"
+    },
+    {
+      "source": "tool:project-nomad",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:local-llm-rag-chat-with-qdrant"
+    },
+    {
+      "source": "tool:project-nomad",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:offline-knowledge-and-education-server"
+    },
+    {
+      "source": "tool:project-nomad",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:offline-regional-maps-and-notes"
+    },
+    {
+      "source": "tool:project-nomad",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:offline-wikipedia-kiwix-and-kolibri-courses"
+    },
+    {
+      "source": "tool:project-nomad",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:browser"
+    },
+    {
+      "source": "tool:project-nomad",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:docker"
+    },
+    {
+      "source": "tool:project-nomad",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:linux"
+    },
+    {
       "source": "tool:promptfoo",
       "relation": "ACCEPTS_INPUT",
       "target": "modality:json-yaml"
@@ -75014,6 +76945,86 @@
       "source": "tool:pyscenedetect",
       "relation": "SUPPORTS_PLATFORM",
       "target": "platform:docker"
+    },
+    {
+      "source": "tool:python-pinyin",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:text"
+    },
+    {
+      "source": "tool:python-pinyin",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:development"
+    },
+    {
+      "source": "tool:python-pinyin",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:cli"
+    },
+    {
+      "source": "tool:python-pinyin",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:python-sdk"
+    },
+    {
+      "source": "tool:python-pinyin",
+      "relation": "HAS_CONSTRAINT",
+      "target": "constraint:local-offline-capable"
+    },
+    {
+      "source": "tool:python-pinyin",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:api-sdk-protocols"
+    },
+    {
+      "source": "tool:python-pinyin",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:text"
+    },
+    {
+      "source": "tool:python-pinyin",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:bopomofo-and-wadegiles-styles"
+    },
+    {
+      "source": "tool:python-pinyin",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:custom-pinyin-dictionary-loading"
+    },
+    {
+      "source": "tool:python-pinyin",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:hanzi-to-pinyin-conversion"
+    },
+    {
+      "source": "tool:python-pinyin",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:polyphonic-phrase-disambiguation"
+    },
+    {
+      "source": "tool:python-pinyin",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:tone-sandhi-and-tone-conversion"
+    },
+    {
+      "source": "tool:python-pinyin",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:cross-platform"
+    },
+    {
+      "source": "tool:python-pinyin",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:linux"
+    },
+    {
+      "source": "tool:python-pinyin",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:macos"
+    },
+    {
+      "source": "tool:python-pinyin",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:windows"
     },
     {
       "source": "tool:pytorch",
@@ -75494,6 +77505,91 @@
       "source": "tool:qwen3-tts",
       "relation": "SUPPORTS_PLATFORM",
       "target": "platform:cuda-gpu"
+    },
+    {
+      "source": "tool:qwerty-learner",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:markdown"
+    },
+    {
+      "source": "tool:qwerty-learner",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:office-doc-ppt-xlsx"
+    },
+    {
+      "source": "tool:qwerty-learner",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:sql-tabular-data"
+    },
+    {
+      "source": "tool:qwerty-learner",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:text"
+    },
+    {
+      "source": "tool:qwerty-learner",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:knowledge"
+    },
+    {
+      "source": "tool:qwerty-learner",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:web-ui"
+    },
+    {
+      "source": "tool:qwerty-learner",
+      "relation": "HAS_CONSTRAINT",
+      "target": "constraint:requires-browser-runtime"
+    },
+    {
+      "source": "tool:qwerty-learner",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:personal-productivity-utilities"
+    },
+    {
+      "source": "tool:qwerty-learner",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:audio"
+    },
+    {
+      "source": "tool:qwerty-learner",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:text"
+    },
+    {
+      "source": "tool:qwerty-learner",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:error-review"
+    },
+    {
+      "source": "tool:qwerty-learner",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:spaced-repetition"
+    },
+    {
+      "source": "tool:qwerty-learner",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:spelling-practice"
+    },
+    {
+      "source": "tool:qwerty-learner",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:vocabulary-dictation"
+    },
+    {
+      "source": "tool:qwerty-learner",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:vocabulary-import"
+    },
+    {
+      "source": "tool:qwerty-learner",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:browser"
+    },
+    {
+      "source": "tool:qwerty-learner",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:docker"
     },
     {
       "source": "tool:ragas",
@@ -83686,6 +85782,71 @@
       "target": "platform:cross-platform"
     },
     {
+      "source": "tool:typewords",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:text"
+    },
+    {
+      "source": "tool:typewords",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:knowledge"
+    },
+    {
+      "source": "tool:typewords",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:web-ui"
+    },
+    {
+      "source": "tool:typewords",
+      "relation": "HAS_CONSTRAINT",
+      "target": "constraint:requires-browser-runtime"
+    },
+    {
+      "source": "tool:typewords",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:personal-productivity-utilities"
+    },
+    {
+      "source": "tool:typewords",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:audio"
+    },
+    {
+      "source": "tool:typewords",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:text"
+    },
+    {
+      "source": "tool:typewords",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:article-memorization"
+    },
+    {
+      "source": "tool:typewords",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:error-review"
+    },
+    {
+      "source": "tool:typewords",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:sentence-dictation"
+    },
+    {
+      "source": "tool:typewords",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:spelling-practice"
+    },
+    {
+      "source": "tool:typewords",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:vocabulary-dictation"
+    },
+    {
+      "source": "tool:typewords",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:browser"
+    },
+    {
       "source": "tool:ui-ux-pro-max-skill",
       "relation": "ACCEPTS_INPUT",
       "target": "modality:natural-language-prompt"
@@ -88226,6 +90387,131 @@
       "target": "platform:docker"
     },
     {
+      "source": "tool:wrong-notebook",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:image"
+    },
+    {
+      "source": "tool:wrong-notebook",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:natural-language-prompt"
+    },
+    {
+      "source": "tool:wrong-notebook",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:text"
+    },
+    {
+      "source": "tool:wrong-notebook",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:knowledge"
+    },
+    {
+      "source": "tool:wrong-notebook",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:desktop-app"
+    },
+    {
+      "source": "tool:wrong-notebook",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:docker-service"
+    },
+    {
+      "source": "tool:wrong-notebook",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:mobile-app"
+    },
+    {
+      "source": "tool:wrong-notebook",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:web-ui"
+    },
+    {
+      "source": "tool:wrong-notebook",
+      "relation": "HAS_CONSTRAINT",
+      "target": "constraint:online-service-dependent"
+    },
+    {
+      "source": "tool:wrong-notebook",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:personal-productivity-utilities"
+    },
+    {
+      "source": "tool:wrong-notebook",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:audio"
+    },
+    {
+      "source": "tool:wrong-notebook",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:html-css"
+    },
+    {
+      "source": "tool:wrong-notebook",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:markdown"
+    },
+    {
+      "source": "tool:wrong-notebook",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:svg-diagram"
+    },
+    {
+      "source": "tool:wrong-notebook",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:narrated-svg-step-by-step-tutoring"
+    },
+    {
+      "source": "tool:wrong-notebook",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:ocr-wrong-question-capture"
+    },
+    {
+      "source": "tool:wrong-notebook",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:shared-question-bank-management"
+    },
+    {
+      "source": "tool:wrong-notebook",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:spaced-repetition-mastery-tracking"
+    },
+    {
+      "source": "tool:wrong-notebook",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:variant-exercise-and-worksheet-printing"
+    },
+    {
+      "source": "tool:wrong-notebook",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:android"
+    },
+    {
+      "source": "tool:wrong-notebook",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:browser"
+    },
+    {
+      "source": "tool:wrong-notebook",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:docker"
+    },
+    {
+      "source": "tool:wrong-notebook",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:linux"
+    },
+    {
+      "source": "tool:wrong-notebook",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:macos"
+    },
+    {
+      "source": "tool:wrong-notebook",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:windows"
+    },
+    {
       "source": "tool:wshobson-agents",
       "relation": "ACCEPTS_INPUT",
       "target": "modality:markdown"
@@ -89324,6 +91610,7 @@
         "threeui",
         "macnativegames",
         "ai-infra-book",
+        "hotoo-pinyin",
         "codex-with-chatgpt",
         "opencompass",
         "gemini-demolab",
@@ -89337,10 +91624,12 @@
         "amagine3d",
         "animate-ui",
         "cadam",
+        "python-pinyin",
         "opengame",
         "code-graph-rag",
         "openhack",
         "claude-plugins-community",
+        "pinyin-pro",
         "mcpo",
         "100x-engineer-skill",
         "expo-skills",
@@ -89358,6 +91647,8 @@
         "unreal-engine-skills",
         "app-store-compliance",
         "nanolize",
+        "perseus",
+        "jsxgraph",
         "nextpad-plus-plus-macos",
         "kittycad-modeling-app",
         "wall-x",
@@ -89375,8 +91666,19 @@
         "ai-agent-book",
         "scientific-agent-skills",
         "claude-cookbooks",
+        "project-nomad",
+        "qwerty-learner",
+        "typewords",
+        "earthworm",
+        "oppia",
+        "hanzi-writer",
         "human-atlas",
         "game-anything",
+        "pagelm",
+        "llamatutor",
+        "kolibri",
+        "wrong-notebook",
+        "companion-space",
         "many-ppt-skills"
       ],
       "media": [
@@ -89773,12 +92075,16 @@
         "up",
         "ai-agent-book",
         "claude-cookbooks",
+        "project-nomad",
         "micrograd",
         "cn-math-taxonomy",
         "ai-infra-book",
+        "oppia",
         "human-atlas",
         "game-anything",
-        "workout-guide"
+        "pagelm",
+        "workout-guide",
+        "kolibri"
       ],
       "ai-chat-workspaces": [
         "open-webui",
@@ -89808,8 +92114,10 @@
         "pilotdeck",
         "agenta",
         "deepseek-chat-demo",
+        "llamatutor",
         "starnet",
-        "agentes-chat"
+        "agentes-chat",
+        "companion-space"
       ],
       "api-sdk-protocols": [
         "public-apis",
@@ -89824,6 +92132,9 @@
         "reverse-api-engineer",
         "cordis",
         "macnativegames",
+        "hotoo-pinyin",
+        "python-pinyin",
+        "pinyin-pro",
         "s2arm",
         "lasrecomp",
         "henge",
@@ -89982,7 +92293,8 @@
         "archify",
         "diagram-design",
         "anatomy",
-        "stack-diagram"
+        "stack-diagram",
+        "jsxgraph"
       ],
       "documents-office-publishing": [
         "anthropic-skills",
@@ -90137,9 +92449,12 @@
         "howtolivelonger",
         "anki",
         "openlogi",
+        "qwerty-learner",
         "kiss-translator",
+        "typewords",
         "playcover",
         "aerial-tv",
+        "earthworm",
         "read-frog",
         "word-atlas",
         "echo-loop",
@@ -90151,6 +92466,7 @@
         "nextpad-plus-plus-macos",
         "holyarrs",
         "mac-duo",
+        "wrong-notebook",
         "aircursor"
       ],
       "rag-evaluation-safety": [
@@ -90254,8 +92570,10 @@
         "threeui",
         "liquid-glass-react",
         "animate-ui",
+        "hanzi-writer",
         "motion-design-skill",
         "affectui",
+        "perseus",
         "islandcn"
       ],
       "video-animation-engines": [
@@ -90638,6 +92956,7 @@
         "lossless-cut",
         "astrbot",
         "omarchy",
+        "project-nomad",
         "manim",
         "voxcpm",
         "wshobson-agents",
@@ -90796,6 +93115,7 @@
         "sam-3d-objects",
         "macnativegames",
         "ai-infra-book",
+        "hotoo-pinyin",
         "openusd",
         "infinigen",
         "noca",
@@ -90827,6 +93147,7 @@
         "editly",
         "animate-ui",
         "agent-autoloop",
+        "python-pinyin",
         "opengame",
         "code-graph-rag",
         "ace-step",
@@ -90903,6 +93224,7 @@
         "kittycad-modeling-app",
         "wall-x",
         "shorts-studio-skills",
+        "kolibri",
         "sweety-handdraw-video",
         "unreal-mcp",
         "multi-agent-cad",
@@ -91033,7 +93355,9 @@
         "kittycad-modeling-app",
         "colamd",
         "mac-duo",
+        "wrong-notebook",
         "genex-desktop",
+        "companion-space",
         "2010-rust-rewrite-mashup",
         "subvox",
         "scm",
@@ -91076,6 +93400,7 @@
         "librechat",
         "astrbot",
         "milvus",
+        "project-nomad",
         "manim",
         "openmaic",
         "agno",
@@ -91119,6 +93444,7 @@
         "copilotkit-openbot",
         "nerfstudio",
         "phoenix",
+        "earthworm",
         "server",
         "openrlhf",
         "cybersecurity-projects",
@@ -91142,8 +93468,12 @@
         "mcpo",
         "loopforge",
         "mast3r",
+        "pagelm",
         "agentes-chat",
-        "holyarrs"
+        "holyarrs",
+        "kolibri",
+        "wrong-notebook",
+        "companion-space"
       ],
       "documentation-book": [
         "public-apis",
@@ -91212,6 +93542,7 @@
         "lossless-cut",
         "librechat",
         "milvus",
+        "project-nomad",
         "voxcpm",
         "gradio",
         "agno",
@@ -91257,6 +93588,7 @@
         "phoenix",
         "octop",
         "fastapi-mcp",
+        "earthworm",
         "server",
         "pocket-tts",
         "cybersecurity-projects",
@@ -91285,6 +93617,7 @@
         "unitycatalog",
         "loopforge",
         "uzu",
+        "pagelm",
         "multi-agent-cad"
       ],
       "ide-plugin": [
@@ -91365,6 +93698,7 @@
         "getstream-agents",
         "number-flow",
         "threeui",
+        "hotoo-pinyin",
         "liquid-glass-react",
         "anthropic-sandbox-runtime",
         "hex",
@@ -91372,6 +93706,8 @@
         "bla",
         "editly",
         "animate-ui",
+        "hanzi-writer",
+        "pinyin-pro",
         "revideo",
         "game-anything",
         "minimax-code",
@@ -91381,6 +93717,8 @@
         "manifold",
         "bezier-easing",
         "line-art-animation",
+        "perseus",
+        "jsxgraph",
         "workout-guide",
         "ascii",
         "islandcn"
@@ -91490,6 +93828,7 @@
         "henge",
         "cicada",
         "phonebox",
+        "wrong-notebook",
         "telemetrycleaner"
       ],
       "python-sdk": [
@@ -91654,6 +93993,7 @@
         "earshot",
         "pyscenedetect",
         "amagine3d",
+        "python-pinyin",
         "ace-step",
         "vjepa2",
         "moss-tts-nano",
@@ -91745,6 +94085,7 @@
         "agentic-awesome-skills",
         "librechat",
         "astrbot",
+        "project-nomad",
         "gradio",
         "openmaic",
         "agno",
@@ -91776,6 +94117,7 @@
         "activepieces",
         "magicui",
         "cosyvoice",
+        "qwerty-learner",
         "dsh-superagent-prototype",
         "newsnow",
         "motion-canvas",
@@ -91796,6 +94138,7 @@
         "opencreator",
         "trellis-2",
         "popost",
+        "typewords",
         "plannotator",
         "copilotkit-openbot",
         "chainlit",
@@ -91805,6 +94148,7 @@
         "aerial-tv",
         "octop",
         "freehand",
+        "earthworm",
         "fiftyone",
         "effectcraft",
         "sellbird",
@@ -91817,6 +94161,7 @@
         "threeui",
         "ai-infra-book",
         "tinyasr",
+        "oppia",
         "opendots",
         "freebie-radar",
         "openfuse",
@@ -91853,15 +94198,21 @@
         "hy-motion-1-0",
         "mdldm-maitian",
         "dsh-image-gen",
+        "pagelm",
+        "llamatutor",
         "awesome-fable-5-2",
         "phonebox",
         "line-art-animation",
+        "perseus",
         "agentes-chat",
         "abyssal-garden",
         "workout-guide",
         "holyarrs",
+        "kolibri",
         "multi-agent-cad",
+        "wrong-notebook",
         "wakaru",
+        "companion-space",
         "islandcn",
         "deskworlds",
         "voxel-musou",
@@ -91971,6 +94322,9 @@
       ],
       "active-field-text-pasting": [
         "handy"
+      ],
+      "active-recall-sentence-repetition": [
+        "earthworm"
       ],
       "active-window-visual-highlighting": [
         "window-sweaters"
@@ -92149,6 +94503,9 @@
       "ai-search-accessibility-checking": [
         "claude-seo"
       ],
+      "ai-study-podcast-tts-generation": [
+        "pagelm"
+      ],
       "ai-synthesized-news-briefings": [
         "worldmonitor"
       ],
@@ -92211,6 +94568,9 @@
       ],
       "anime-asset-upscaling": [
         "real-esrgan"
+      ],
+      "answer-based-feedback": [
+        "oppia"
       ],
       "anti-ai-reverse-engineering-hardening": [
         "bla"
@@ -92292,6 +94652,9 @@
       ],
       "article-illustration-shot-planning": [
         "ian-xiaohei-illustrations"
+      ],
+      "article-memorization": [
+        "typewords"
       ],
       "articulated-rigid-body-dynamics": [
         "mujoco"
@@ -92657,6 +95020,9 @@
       "bootloader-partition-generation": [
         "esp-idf"
       ],
+      "bopomofo-and-wadegiles-styles": [
+        "python-pinyin"
+      ],
       "bot-free-device-audio-capture": [
         "anarlog"
       ],
@@ -92671,6 +95037,9 @@
       ],
       "branching-and-retry-control": [
         "activepieces"
+      ],
+      "branching-exercises": [
+        "oppia"
       ],
       "branching-looping-control-flow": [
         "haystack"
@@ -92692,6 +95061,9 @@
       ],
       "browser-frame-by-frame-video-rendering": [
         "lemo-opuscar"
+      ],
+      "browser-function-plotting-and-charting": [
+        "jsxgraph"
       ],
       "browser-game-and-3d-scene-examples": [
         "awesome-fable-5-2"
@@ -92867,11 +95239,20 @@
       "chinese-callout-annotation-qa": [
         "ian-xiaohei-illustrations"
       ],
+      "chinese-character-stroke-order-animation": [
+        "hanzi-writer"
+      ],
+      "chinese-hanzi-to-pinyin-conversion": [
+        "hotoo-pinyin"
+      ],
       "chinese-meeting-minutes-reports": [
         "yishu5-claude-skills"
       ],
       "chinese-pinyin-pronunciation-override": [
         "index-tts"
+      ],
+      "chinese-word-segmentation-pinyin": [
+        "hotoo-pinyin"
       ],
       "chip-target-configuration": [
         "esp-idf"
@@ -92929,6 +95310,9 @@
       ],
       "classification-and-regex-decoding": [
         "outlines"
+      ],
+      "classroom-coaching-workflow": [
+        "kolibri"
       ],
       "claude-code-animation-skill-pack": [
         "claude-animation-skills"
@@ -93113,6 +95497,9 @@
       "comfyui-node-workflow-gui": [
         "swarmui"
       ],
+      "command-line-pinyin-transliteration": [
+        "hotoo-pinyin"
+      ],
       "comment-sentiment-classification": [
         "bettafish"
       ],
@@ -93211,6 +95598,9 @@
       ],
       "container-stream-transcoding": [
         "pyav"
+      ],
+      "containerized-offline-app-orchestration": [
+        "project-nomad"
       ],
       "context-and-memory-architecture-labs": [
         "ai-agent-book"
@@ -93492,6 +95882,9 @@
       "custom-ncnn-model-loading": [
         "upscayl"
       ],
+      "custom-pinyin-dictionary-loading": [
+        "python-pinyin"
+      ],
       "custom-task-metric-plugins": [
         "lm-evaluation-harness"
       ],
@@ -93551,6 +95944,9 @@
       ],
       "dds-pubsub-robotics-messaging": [
         "ros2"
+      ],
+      "debate-and-exam-practice": [
+        "pagelm"
       ],
       "deck-import-export-management": [
         "anki"
@@ -93659,6 +96055,9 @@
       ],
       "deterministic-headless-chromium-rendering": [
         "hyperframes"
+      ],
+      "device-and-plugin-management": [
+        "kolibri"
       ],
       "device-kernel-compilation": [
         "ewokos"
@@ -93933,6 +96332,9 @@
       "english-proficiency-worksheets": [
         "up"
       ],
+      "english-whole-sentence-typing-practice": [
+        "earthworm"
+      ],
       "enterprise-code-assist-auth": [
         "gemini-cli"
       ],
@@ -93953,6 +96355,10 @@
       ],
       "environment-and-region-consistency-check": [
         "ccbaga"
+      ],
+      "error-review": [
+        "qwerty-learner",
+        "typewords"
       ],
       "esp32-firmware-compilation": [
         "esp-idf"
@@ -93989,6 +96395,9 @@
       ],
       "execution-trace-inspection": [
         "agno"
+      ],
+      "exercise-content-linting-and-validation": [
+        "perseus"
       ],
       "exercise-movement-dataset-lookup": [
         "workout-guide"
@@ -94158,6 +96567,9 @@
       "firmware-static-analysis-ci": [
         "platformio-core"
       ],
+      "flashcard-and-study-note-synthesis": [
+        "pagelm"
+      ],
       "flight-telemetry-logging": [
         "px4-autopilot"
       ],
@@ -94250,6 +96662,9 @@
       ],
       "fsdp-megatron-vllm-orchestration": [
         "verl"
+      ],
+      "fsrs-spaced-repetition-review-scheduling": [
+        "companion-space"
       ],
       "fsrs-spaced-repetition-scheduling": [
         "word-atlas"
@@ -94499,6 +96914,12 @@
       ],
       "handwriting-caption-rendering": [
         "sweety-handdraw-video"
+      ],
+      "hanzi-to-pinyin": [
+        "pinyin-pro"
+      ],
+      "hanzi-to-pinyin-conversion": [
+        "python-pinyin"
       ],
       "har-traffic-api-discovery": [
         "reverse-api-engineer"
@@ -94924,8 +97345,17 @@
       "interactive-code-diff-review": [
         "openhands"
       ],
+      "interactive-dynamic-geometry-board": [
+        "jsxgraph"
+      ],
+      "interactive-exercise-question-rendering": [
+        "perseus"
+      ],
       "interactive-flow-playground": [
         "langflow"
+      ],
+      "interactive-hanzi-stroke-quiz": [
+        "hanzi-writer"
       ],
       "interactive-hero-and-template-rendering": [
         "threeui"
@@ -94950,6 +97380,9 @@
       ],
       "interactive-mask-refinement": [
         "sam3"
+      ],
+      "interactive-math-lessons": [
+        "oppia"
       ],
       "interactive-model-demo-sharing": [
         "gradio"
@@ -94980,6 +97413,9 @@
       ],
       "interactive-web-3d-nerf-viewer": [
         "nerfstudio"
+      ],
+      "interactive-whiteboard-ai-tutoring": [
+        "companion-space"
       ],
       "interactive-whiteboard-and-design-editor": [
         "konva"
@@ -95197,6 +97633,9 @@
       "lean-code-repository-rewriting": [
         "nanolize"
       ],
+      "learner-response-grading-and-feedback": [
+        "perseus"
+      ],
       "learning-notebook-and-material-indexing": [
         "deeptutor"
       ],
@@ -95217,6 +97656,9 @@
       ],
       "lerobot-format-demonstration-finetuning": [
         "isaac-gr00t"
+      ],
+      "lesson-authoring": [
+        "oppia"
       ],
       "level-actor-inspection": [
         "unreal-mcp"
@@ -95362,6 +97804,9 @@
       "local-authenticated-asr-api": [
         "hex"
       ],
+      "local-cli-and-ollama-model-routing": [
+        "companion-space"
+      ],
       "local-codebase-search-for-chatgpt-web": [
         "codex-with-chatgpt"
       ],
@@ -95403,6 +97848,9 @@
       ],
       "local-llm-fit-estimation": [
         "llmfit"
+      ],
+      "local-llm-rag-chat-with-qdrant": [
+        "project-nomad"
       ],
       "local-markdown-monaco-editing": [
         "yank-note"
@@ -95930,6 +98378,9 @@
       "minimal-bash-agent-harness": [
         "freehand"
       ],
+      "misconception-detection-and-unpacking": [
+        "companion-space"
+      ],
       "mitm-http-evidence-binding": [
         "artex"
       ],
@@ -96392,6 +98843,9 @@
       "multi-tenant-vector-storage": [
         "weaviate"
       ],
+      "multi-touch-embeddable-stem-diagrams": [
+        "jsxgraph"
+      ],
       "multi-track-video-timeline-editing": [
         "mlt"
       ],
@@ -96539,6 +98993,9 @@
       "narrated-explainer-and-video-export": [
         "answer-me-with-html"
       ],
+      "narrated-svg-step-by-step-tutoring": [
+        "wrong-notebook"
+      ],
       "narration-synced-landscape-portrait-layout": [
         "bang-motion"
       ],
@@ -96671,6 +99128,9 @@
       "ocr-scan-structure-extraction": [
         "mineru"
       ],
+      "ocr-wrong-question-capture": [
+        "wrong-notebook"
+      ],
       "office-addin-deployment": [
         "financial-services"
       ],
@@ -96701,11 +99161,20 @@
       "offline-500-prompt-style-template-library": [
         "dsh-image-gen"
       ],
+      "offline-epub-viewing": [
+        "kolibri"
+      ],
+      "offline-first-learning-platform": [
+        "kolibri"
+      ],
       "offline-game-packaging": [
         "game-anything"
       ],
       "offline-html-code-diff-browsing": [
         "code2video-nano"
+      ],
+      "offline-knowledge-and-education-server": [
+        "project-nomad"
       ],
       "offline-mock-grammar-validation": [
         "guidance"
@@ -96716,6 +99185,9 @@
       "offline-pwa-learning-path-export": [
         "cn-math-taxonomy"
       ],
+      "offline-regional-maps-and-notes": [
+        "project-nomad"
+      ],
       "offline-streaming-speech-recognition": [
         "funasr"
       ],
@@ -96724,6 +99196,12 @@
       ],
       "offline-wake-word-opus-streaming": [
         "xiaozhi-esp32"
+      ],
+      "offline-wikipedia-kiwix-and-kolibri-courses": [
+        "project-nomad"
+      ],
+      "ollama-and-cloud-llm-study-workspace": [
+        "pagelm"
       ],
       "ollama-and-openai-api-connection": [
         "open-webui"
@@ -97042,6 +99520,9 @@
       "permission-gated-shell-execution": [
         "opencode"
       ],
+      "perseus-item-authoring-editor": [
+        "perseus"
+      ],
       "persistent-agent-memory": [
         "rakazo"
       ],
@@ -97087,6 +99568,9 @@
       "personalized-cold-email-sequences": [
         "sellbird"
       ],
+      "personalized-topic-tutoring": [
+        "llamatutor"
+      ],
       "phone-remote-launcher-management": [
         "aerial-tv"
       ],
@@ -97110,6 +99594,9 @@
       ],
       "pinyin-ipa-pronunciation-control": [
         "moss-tts"
+      ],
+      "pinyin-matching": [
+        "pinyin-pro"
       ],
       "pixel-depth-distance-measurement": [
         "librealsense"
@@ -97203,6 +99690,12 @@
       ],
       "policy-authorized-proactive-agent-dispatch": [
         "dsh-superagent-prototype"
+      ],
+      "polyphonic-character-disambiguation": [
+        "pinyin-pro"
+      ],
+      "polyphonic-phrase-disambiguation": [
+        "python-pinyin"
       ],
       "polystrata-moe-local-llm-offloading": [
         "linger"
@@ -97889,6 +100382,9 @@
       "rrf-hybrid-knowledge-retrieval": [
         "weknora"
       ],
+      "ruby-annotation": [
+        "pinyin-pro"
+      ],
       "runtime-benchmarking": [
         "llmfit"
       ],
@@ -98137,6 +100633,9 @@
       "self-hosted-photo-video-indexing": [
         "photoprism"
       ],
+      "self-hosted-sentence-course-upload": [
+        "earthworm"
+      ],
       "self-hosted-team-portal": [
         "lobehub"
       ],
@@ -98160,6 +100659,9 @@
       ],
       "semantic-skill-deduplication": [
         "skill-evaluator"
+      ],
+      "sentence-dictation": [
+        "typewords"
       ],
       "sentence-level-shadowing": [
         "echo-loop"
@@ -98224,6 +100726,9 @@
       "shardtensor-multi-gpu-parallelism": [
         "nvidia-physicsnemo"
       ],
+      "shared-question-bank-management": [
+        "wrong-notebook"
+      ],
       "shared-state-json-patch-sync": [
         "ag-ui"
       ],
@@ -98262,6 +100767,9 @@
       ],
       "simd-and-multithreaded-constraint-solving": [
         "rapier"
+      ],
+      "simplified-and-traditional-hanzi-rendering": [
+        "hanzi-writer"
       ],
       "simulated-camera-imu-contact-sensors": [
         "isaac-lab"
@@ -98380,6 +100888,12 @@
       "source-to-cli-harness-generation": [
         "cli-anything"
       ],
+      "spaced-repetition": [
+        "qwerty-learner"
+      ],
+      "spaced-repetition-mastery-tracking": [
+        "wrong-notebook"
+      ],
       "spaced-repetition-review-scheduling": [
         "anki"
       ],
@@ -98438,6 +100952,10 @@
       ],
       "speech-to-text-and-sts": [
         "mlx-audio"
+      ],
+      "spelling-practice": [
+        "qwerty-learner",
+        "typewords"
       ],
       "spine-after-effects-and-opentoonz-integration": [
         "rhubarb-lip-sync"
@@ -98568,6 +101086,9 @@
       "streaming-markdown-and-attachment-input": [
         "assistant-ui"
       ],
+      "streaming-markdown-lesson-chat": [
+        "llamatutor"
+      ],
       "streaming-partial-nested-objects": [
         "instructor"
       ],
@@ -98630,6 +101151,9 @@
       ],
       "stt-llm-tts-stream-orchestration": [
         "agents"
+      ],
+      "study-material-to-quiz-generation": [
+        "pagelm"
       ],
       "style-prompt-and-film-examples": [
         "lemo-opuscar"
@@ -98695,6 +101219,12 @@
       ],
       "surrogate-model-benchmarking": [
         "the-well"
+      ],
+      "svg-and-canvas-character-practice": [
+        "hanzi-writer"
+      ],
+      "svg-and-canvas-math-visualization": [
+        "jsxgraph"
       ],
       "svg-canvas-html-rendering": [
         "lottie-web"
@@ -98994,6 +101524,15 @@
       "token-usage-reporting": [
         "ccusage"
       ],
+      "tone-conversion": [
+        "pinyin-pro"
+      ],
+      "tone-mark-and-pinyin-formatting": [
+        "hotoo-pinyin"
+      ],
+      "tone-sandhi-and-tone-conversion": [
+        "python-pinyin"
+      ],
       "tool-approval-audit-logging": [
         "noca"
       ],
@@ -99077,6 +101616,9 @@
       ],
       "transformers-diffusers-integration": [
         "peft"
+      ],
+      "translation-and-dictation-drills": [
+        "earthworm"
       ],
       "transpiled-syntax-restoration": [
         "wakaru"
@@ -99264,6 +101806,9 @@
       "valuation-modeling-workflows": [
         "financial-services"
       ],
+      "variant-exercise-and-worksheet-printing": [
+        "wrong-notebook"
+      ],
       "vault-cli-and-template-automation": [
         "obsidian-skills"
       ],
@@ -99294,6 +101839,9 @@
       ],
       "verification-ledger-tracking": [
         "100x-engineer-skill"
+      ],
+      "verified-practice-question-generation": [
+        "companion-space"
       ],
       "version-specific-documentation-search": [
         "context7"
@@ -99454,6 +102002,13 @@
       "vm-snapshot-and-cloning": [
         "vphone-cli"
       ],
+      "vocabulary-dictation": [
+        "qwerty-learner",
+        "typewords"
+      ],
+      "vocabulary-import": [
+        "qwerty-learner"
+      ],
       "vocal-accompaniment-separation": [
         "gpt-sovits"
       ],
@@ -99542,6 +102097,9 @@
       "web-scraping-to-markdown": [
         "firecrawl"
       ],
+      "web-search-grounded-explanations": [
+        "llamatutor"
+      ],
       "web-search-ingestion": [
         "firecrawl"
       ],
@@ -99586,6 +102144,9 @@
       ],
       "webpage-bilingual-translation": [
         "read-frog"
+      ],
+      "webpage-readability-extraction": [
+        "llamatutor"
       ],
       "webpage-screenshot-and-download": [
         "agent-browser"
@@ -99969,7 +102530,8 @@
         "animate-ui",
         "motion-design-skill",
         "claude-animation-skills",
-        "mg-styles-15"
+        "mg-styles-15",
+        "kolibri"
       ],
       "image": [
         "markitdown",
@@ -100119,6 +102681,8 @@
         "openvla-oft",
         "wall-x",
         "sweety-handdraw-video",
+        "wrong-notebook",
+        "companion-space",
         "scm"
       ],
       "json-yaml": [
@@ -100258,6 +102822,7 @@
         "agent-autoloop",
         "nav2",
         "vjepa2",
+        "hanzi-writer",
         "langwatch",
         "claude-plugins-community",
         "diffusion-policy",
@@ -100286,6 +102851,7 @@
         "app-store-compliance",
         "roboticsdiffusiontransformer",
         "reason-network",
+        "perseus",
         "agentes-chat",
         "wall-x",
         "holyarrs",
@@ -100330,6 +102896,7 @@
         "agentic-awesome-skills",
         "llama-index",
         "claude-plugins-official",
+        "project-nomad",
         "wshobson-agents",
         "openviking",
         "lightrag",
@@ -100341,6 +102908,7 @@
         "filee",
         "haystack",
         "skillspector",
+        "qwerty-learner",
         "superclaude-framework",
         "openworker",
         "tolaria",
@@ -100375,6 +102943,7 @@
         "skill-evaluator",
         "tendedero",
         "memorax-code",
+        "pagelm",
         "agentes-chat",
         "colamd",
         "shorts-studio-skills",
@@ -100545,6 +103114,7 @@
         "heretic",
         "librechat",
         "astrbot",
+        "project-nomad",
         "langgraph",
         "voxcpm",
         "openmaic",
@@ -100725,6 +103295,8 @@
         "mdldm-maitian",
         "bang-motion",
         "dsh-image-gen",
+        "pagelm",
+        "llamatutor",
         "howtogetalong",
         "awesome-fable-5-2",
         "unreal-engine-skills",
@@ -100743,7 +103315,9 @@
         "shorts-studio-skills",
         "unreal-mcp",
         "multi-agent-cad",
+        "wrong-notebook",
         "genex-desktop",
+        "companion-space",
         "scm",
         "yishu5-claude-skills",
         "gtm-skill",
@@ -100762,6 +103336,7 @@
         "frontend-slides",
         "filee",
         "univer",
+        "qwerty-learner",
         "openworker",
         "dsh-desktop",
         "ai-memory",
@@ -100771,6 +103346,8 @@
         "monkeycode",
         "vibe-research",
         "best-skills",
+        "pagelm",
+        "companion-space",
         "claude-powerpoint-skill"
       ],
       "pdf-document": [
@@ -100791,6 +103368,7 @@
         "llama-index",
         "librechat",
         "astrbot",
+        "project-nomad",
         "openmaic",
         "openviking",
         "financial-services",
@@ -100810,7 +103388,9 @@
         "basalt",
         "deepseek-chat-demo",
         "vibe-research",
-        "best-skills"
+        "best-skills",
+        "pagelm",
+        "companion-space"
       ],
       "point-cloud": [
         "open3d",
@@ -101042,6 +103622,8 @@
         "bezier-easing",
         "line-art-animation",
         "anidoodle",
+        "perseus",
+        "jsxgraph",
         "nextpad-plus-plus-macos",
         "abyssal-garden",
         "kittycad-modeling-app",
@@ -101073,10 +103655,12 @@
         "lerobot",
         "tanstack-table",
         "univer",
+        "qwerty-learner",
         "datasets",
         "ai-berkshire",
         "semantica",
         "lancedb",
+        "earthworm",
         "unitycatalog",
         "huashu-motion",
         "paper-orchestra",
@@ -101155,6 +103739,7 @@
         "freellmapi",
         "llama-index",
         "colibri",
+        "project-nomad",
         "manim",
         "voxcpm",
         "gradio",
@@ -101190,6 +103775,7 @@
         "deepinfer",
         "index-tts",
         "cosyvoice",
+        "qwerty-learner",
         "verl",
         "audiocraft",
         "openshell",
@@ -101232,6 +103818,7 @@
         "ian-xiaohei-illustrations",
         "vnote",
         "edge-tts",
+        "typewords",
         "axolotl",
         "garak",
         "ipatool",
@@ -101239,6 +103826,7 @@
         "minicpm",
         "octop",
         "lancedb",
+        "earthworm",
         "fiftyone",
         "server",
         "kokoro",
@@ -101254,12 +103842,14 @@
         "jev-chat-jarvis",
         "ace-music-v1-flash",
         "getstream-agents",
+        "hotoo-pinyin",
         "openusd",
         "codex-with-chatgpt",
         "opencompass",
         "token-economizer",
         "anthropic-sandbox-runtime",
         "laya-mlx",
+        "oppia",
         "suparagent",
         "huashu-art-motion",
         "yank-note",
@@ -101271,10 +103861,13 @@
         "kokoro-fastapi",
         "gathered-scenes-zine-skill",
         "monkeycode",
+        "python-pinyin",
         "ace-step",
+        "hanzi-writer",
         "langwatch",
         "word-atlas",
         "moss-tts-nano",
+        "pinyin-pro",
         "echo-loop",
         "basalt",
         "human-atlas",
@@ -101300,7 +103893,10 @@
         "workout-guide",
         "holyarrs",
         "ascii",
+        "kolibri",
         "sweety-handdraw-video",
+        "wrong-notebook",
+        "companion-space",
         "islandcn",
         "yishu5-claude-skills",
         "many-ppt-skills",
@@ -101364,6 +103960,8 @@
         "agenta",
         "huashu-motion",
         "tendedero",
+        "pagelm",
+        "llamatutor",
         "awesome-fable-5-2"
       ],
       "vector-embedding": [
@@ -101515,6 +104113,7 @@
         "openai-agents-python",
         "index-tts",
         "cosyvoice",
+        "qwerty-learner",
         "audiocraft",
         "audacity",
         "kittentts",
@@ -101529,6 +104128,7 @@
         "tone-js",
         "yue",
         "edge-tts",
+        "typewords",
         "kokoro",
         "pocket-tts",
         "ffmpeg-skill",
@@ -101555,12 +104155,15 @@
         "cpp-3d-styles",
         "mmaudio",
         "cicada",
+        "pagelm",
         "gif-factory",
         "mlt",
         "voicemode",
         "abyssal-garden",
         "mygo-music",
+        "wrong-notebook",
         "genex-desktop",
+        "companion-space",
         "turbo-kart-rally"
       ],
       "browser-dom": [
@@ -101589,7 +104192,11 @@
         "liquid-glass-react",
         "openfuse",
         "animate-ui",
+        "hanzi-writer",
         "affectui",
+        "perseus",
+        "jsxgraph",
+        "kolibri",
         "islandcn"
       ],
       "cad-step-pcb": [
@@ -101690,6 +104297,7 @@
         "marktext",
         "hallmark",
         "react-bits",
+        "project-nomad",
         "gradio",
         "openmaic",
         "bettafish",
@@ -101730,6 +104338,7 @@
         "genoffice",
         "scroll-world",
         "freehand",
+        "earthworm",
         "ffmpeg-skill",
         "icm-architect",
         "stitch-skills",
@@ -101748,6 +104357,7 @@
         "opengame",
         "papercraft",
         "motion-design-skill",
+        "pinyin-pro",
         "game-anything",
         "huashu-motion",
         "loopforge",
@@ -101760,13 +104370,19 @@
         "cinecode",
         "stack-diagram",
         "bang-motion",
+        "pagelm",
         "animate",
         "line-art-animation",
         "anidoodle",
+        "perseus",
+        "jsxgraph",
         "abyssal-garden",
         "workout-guide",
         "colamd",
         "ascii",
+        "kolibri",
+        "wrong-notebook",
+        "companion-space",
         "voxel-musou",
         "yishu5-claude-skills",
         "turbo-kart-rally"
@@ -102119,6 +104735,7 @@
         "memorax-code",
         "phonebox",
         "reason-network",
+        "perseus",
         "agentes-chat",
         "workout-guide",
         "holyarrs",
@@ -102274,12 +104891,15 @@
         "best-skills",
         "cicada",
         "memorax-code",
+        "pagelm",
+        "llamatutor",
         "howtogetalong",
         "app-store-compliance",
         "starnet",
         "yogurt",
         "agentes-chat",
         "colamd",
+        "wrong-notebook",
         "yishu5-claude-skills",
         "many-ppt-skills",
         "gtm-skill"
@@ -102601,12 +105221,15 @@
         "patent-disclosure-skill",
         "two-js",
         "miaoyan",
+        "hanzi-writer",
         "loopforge",
         "best-skills",
         "stack-diagram",
         "dsh-image-gen",
         "line-art-animation",
-        "ascii"
+        "jsxgraph",
+        "ascii",
+        "wrong-notebook"
       ],
       "system-metrics": [
         "ponytail",
@@ -102694,6 +105317,7 @@
         "heretic",
         "librechat",
         "astrbot",
+        "project-nomad",
         "langgraph",
         "wshobson-agents",
         "openmaic",
@@ -102729,6 +105353,7 @@
         "stagehand",
         "activepieces",
         "whisperx",
+        "qwerty-learner",
         "rattle",
         "freefall",
         "oxc",
@@ -102775,6 +105400,7 @@
         "magnitude",
         "anarlog",
         "vnote",
+        "typewords",
         "plannotator",
         "copilotkit-openbot",
         "garak",
@@ -102783,6 +105409,7 @@
         "minicpm",
         "octop",
         "openwhispr",
+        "earthworm",
         "server",
         "read-frog",
         "sellbird",
@@ -102797,6 +105424,7 @@
         "jev-chat-jarvis",
         "getstream-agents",
         "lmdeploy",
+        "hotoo-pinyin",
         "openusd",
         "noca",
         "codex-with-chatgpt",
@@ -102805,6 +105433,7 @@
         "token-economizer",
         "anthropic-sandbox-runtime",
         "geo-sleuth",
+        "oppia",
         "suparagent",
         "hex",
         "yank-note",
@@ -102818,11 +105447,13 @@
         "pyscenedetect",
         "llm-asm",
         "monkeycode",
+        "python-pinyin",
         "linger",
         "pilotdeck",
         "agenta",
         "word-atlas",
         "claude-plugins-community",
+        "pinyin-pro",
         "echo-loop",
         "basalt",
         "ewokos",
@@ -102840,6 +105471,8 @@
         "mdldm-maitian",
         "cicada",
         "memorax-code",
+        "pagelm",
+        "llamatutor",
         "howtogetalong",
         "app-store-compliance",
         "starnet",
@@ -102854,6 +105487,7 @@
         "shorts-studio-skills",
         "unreal-mcp",
         "multi-agent-cad",
+        "companion-space",
         "subvox",
         "telemetrycleaner",
         "scm",
@@ -102873,6 +105507,7 @@
         "ruflo",
         "mem0",
         "llama-index",
+        "project-nomad",
         "openviking",
         "faiss",
         "lightrag",
@@ -103015,6 +105650,7 @@
         "lasrecomp",
         "cicada",
         "phonebox",
+        "wrong-notebook",
         "telemetrycleaner"
       ],
       "apple-silicon": [
@@ -103118,6 +105754,7 @@
         "whisper-cpp",
         "react-bits",
         "agentic-awesome-skills",
+        "project-nomad",
         "gradio",
         "openmaic",
         "photoprism",
@@ -103147,6 +105784,7 @@
         "activepieces",
         "magicui",
         "p5-js",
+        "qwerty-learner",
         "newsnow",
         "openui",
         "motion-canvas",
@@ -103163,10 +105801,12 @@
         "popost",
         "assistant-ui",
         "mengto-skills",
+        "typewords",
         "plannotator",
         "copilotkit-openbot",
         "chainlit",
         "scroll-world",
+        "earthworm",
         "read-frog",
         "effectcraft",
         "cordis",
@@ -103180,8 +105820,10 @@
         "cn-math-taxonomy",
         "threeui",
         "ai-infra-book",
+        "hotoo-pinyin",
         "tinyasr",
         "liquid-glass-react",
+        "oppia",
         "rapier",
         "opendots",
         "freebie-radar",
@@ -103193,9 +105835,11 @@
         "cadam",
         "opengame",
         "papercraft",
+        "hanzi-writer",
         "motion-design-skill",
         "agenta",
         "word-atlas",
+        "pinyin-pro",
         "human-atlas",
         "revideo",
         "game-anything",
@@ -103211,15 +105855,22 @@
         "mdldm-maitian",
         "bang-motion",
         "dsh-image-gen",
+        "pagelm",
+        "llamatutor",
         "awesome-fable-5-2",
         "bezier-easing",
         "line-art-animation",
         "anidoodle",
+        "perseus",
         "agentes-chat",
+        "jsxgraph",
         "abyssal-garden",
         "workout-guide",
         "ascii",
+        "kolibri",
+        "wrong-notebook",
         "wakaru",
+        "companion-space",
         "islandcn",
         "deskworlds",
         "voxel-musou",
@@ -103494,6 +106145,7 @@
         "fastapi-mcp",
         "lancedb",
         "clash",
+        "earthworm",
         "fiftyone",
         "freemocap",
         "claude-red",
@@ -103528,6 +106180,7 @@
         "cn-math-taxonomy",
         "threeui",
         "ai-infra-book",
+        "hotoo-pinyin",
         "openusd",
         "infinigen",
         "codex-with-chatgpt",
@@ -103562,12 +106215,15 @@
         "animate-ui",
         "gathered-scenes-zine-skill",
         "cadam",
+        "python-pinyin",
         "opengame",
         "papercraft",
+        "hanzi-writer",
         "motion-design-skill",
         "word-atlas",
         "claude-plugins-community",
         "moss-tts-nano",
+        "pinyin-pro",
         "the-well",
         "human-atlas",
         "investing-for-beginners",
@@ -103610,6 +106266,8 @@
         "memorax-code",
         "bang-motion",
         "dsh-image-gen",
+        "pagelm",
+        "llamatutor",
         "howtogetalong",
         "awesome-fable-5-2",
         "animate",
@@ -103620,11 +106278,14 @@
         "line-art-animation",
         "reason-network",
         "anidoodle",
+        "perseus",
         "voicemode",
+        "jsxgraph",
         "workout-guide",
         "mygo-music",
         "camera-shakify",
         "ascii",
+        "kolibri",
         "wakaru",
         "mpfb2",
         "yishu5-claude-skills",
@@ -103780,6 +106441,7 @@
         "librechat",
         "astrbot",
         "milvus",
+        "project-nomad",
         "manim",
         "openmaic",
         "agno",
@@ -103806,6 +106468,7 @@
         "open-seo",
         "skillspector",
         "activepieces",
+        "qwerty-learner",
         "openshell",
         "newsnow",
         "vhs",
@@ -103831,6 +106494,7 @@
         "phoenix",
         "3fs",
         "octop",
+        "earthworm",
         "server",
         "openrlhf",
         "sellbird",
@@ -103865,8 +106529,12 @@
         "mast3r",
         "librepcb",
         "moveit2",
+        "pagelm",
         "agentes-chat",
-        "holyarrs"
+        "holyarrs",
+        "kolibri",
+        "wrong-notebook",
+        "companion-space"
       ],
       "embedded-mcu": [
         "xiaozhi-esp32",
@@ -103995,6 +106663,7 @@
         "astrbot",
         "omarchy",
         "milvus",
+        "project-nomad",
         "manim",
         "openmaic",
         "deepspeed",
@@ -104166,6 +106835,7 @@
         "getstream-agents",
         "lmdeploy",
         "sam-3d-objects",
+        "hotoo-pinyin",
         "openusd",
         "infinigen",
         "noca",
@@ -104192,6 +106862,7 @@
         "editly",
         "monkeycode",
         "agent-autoloop",
+        "python-pinyin",
         "opengame",
         "linger",
         "code-graph-rag",
@@ -104268,9 +106939,11 @@
         "sweety-handdraw-video",
         "unreal-mcp",
         "multi-agent-cad",
+        "wrong-notebook",
         "ros2-control",
         "genex-desktop",
         "mpfb2",
+        "companion-space",
         "2010-rust-rewrite-mashup",
         "opensmash-ultimate",
         "many-ppt-skills",
@@ -104499,6 +107172,7 @@
         "ace-music-v1-flash",
         "getstream-agents",
         "macnativegames",
+        "hotoo-pinyin",
         "openusd",
         "infinigen",
         "noca",
@@ -104521,6 +107195,7 @@
         "kokoro-fastapi",
         "editly",
         "agent-autoloop",
+        "python-pinyin",
         "opengame",
         "linger",
         "code-graph-rag",
@@ -104590,8 +107265,10 @@
         "sweety-handdraw-video",
         "unreal-mcp",
         "multi-agent-cad",
+        "wrong-notebook",
         "genex-desktop",
         "mpfb2",
+        "companion-space",
         "2010-rust-rewrite-mashup",
         "subvox",
         "scm",
@@ -104811,6 +107488,7 @@
         "bitsandbytes",
         "gnm",
         "ace-music-v1-flash",
+        "hotoo-pinyin",
         "openusd",
         "infinigen",
         "codex-with-chatgpt",
@@ -104829,6 +107507,7 @@
         "amagine3d",
         "kokoro-fastapi",
         "editly",
+        "python-pinyin",
         "opengame",
         "linger",
         "code-graph-rag",
@@ -104885,8 +107564,10 @@
         "shorts-studio-skills",
         "unreal-mcp",
         "multi-agent-cad",
+        "wrong-notebook",
         "genex-desktop",
         "mpfb2",
+        "companion-space",
         "2010-rust-rewrite-mashup",
         "opensmash-ultimate",
         "many-ppt-skills",
