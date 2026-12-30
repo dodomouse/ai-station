@@ -9,7 +9,7 @@
 <p align="center">AI 时代开源工程双语字典。按任务查找，先看入口、环境与限制。</p>
 
 <p align="center">
-  <a href="#included"><img src="https://img.shields.io/badge/included-523-2563eb?style=flat-square" alt="523 included projects" /></a>
+  <a href="#included"><img src="https://img.shields.io/badge/included-623-2563eb?style=flat-square" alt="623 included projects" /></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-9-0f766e?style=flat-square" alt="9 categories" /></a>
   <img src="https://img.shields.io/badge/languages-English%20%2F%20%E4%B8%AD%E6%96%87-7c3aed?style=flat-square" alt="English and Chinese" />
 </p>
@@ -22,7 +22,7 @@
   <img src="assets/readme/hero.zh-CN.svg" alt="AI 时代开源工程字典：覆盖 AI 工具、开发、音视频、文档、数据、自动化与运维" width="960" />
 </p>
 
-现有 **523 个已收录项目**，覆盖九类用途。每个项目用一份双语字典词条说明用途、可调用入口、功能、环境要求、使用限制、入门方式和可核验来源。
+现有 **623 个已收录项目**，覆盖九类用途。每个项目用一份双语字典词条说明用途、可调用入口、功能、环境要求、使用限制、入门方式和可核验来源。
 
 可将其作为 AI 时代的开源工程速查字典：既覆盖 AI 原生项目，也涵盖 Codex、Claude Code、Gemini 可直接调用的 CLI/MCP/SDK 与基础工程工具。先在词条中确认环境与限制，再按上游官方说明开始使用。
 
@@ -98,30 +98,30 @@ python3 scripts/query_catalog.py --tool hindsight --json
 
 ## 分类导航
 
-选择分类后展开列表。523 个项目按主要用途各列一次。
+选择分类后展开列表。623 个项目按主要用途各列一次。
 
 | 分类 | 可以找到 | 数量 |
 | --- | --- | ---: |
-| [AI 工具](#included-ai) | 模型、智能体、记忆与知识库 | [125](#included-ai) |
-| [开发辅助](#included-development) | 编码、审查、界面与工程工具 | [130](#included-development) |
-| [图像与音视频](#included-media) | 图像、动画、音频与视频制作 | [125](#included-media) |
-| [文档与效率](#included-productivity) | 写作、笔记、办公与日常工具 | [58](#included-productivity) |
-| [自动化](#included-automation) | 任务调度、设备与应用控制 | [27](#included-automation) |
+| [AI 工具](#included-ai) | 模型、智能体、记忆与知识库 | [137](#included-ai) |
+| [开发辅助](#included-development) | 编码、审查、界面与工程工具 | [170](#included-development) |
+| [图像与音视频](#included-media) | 图像、动画、音频与视频制作 | [168](#included-media) |
+| [文档与效率](#included-productivity) | 写作、笔记、办公与日常工具 | [59](#included-productivity) |
+| [自动化](#included-automation) | 任务调度、设备与应用控制 | [29](#included-automation) |
 | [部署与运维](#included-operations) | 部署、监控、系统与服务管理 | [21](#included-operations) |
 | [数据处理](#included-data) | 数据查询、研究与分析流程 | [28](#included-data) |
-| [终端与 Shell](#included-terminal) | 终端环境与命令行工具 | [3](#included-terminal) |
-| [知识与学习](#included-knowledge) | 教材、图谱与交互学习材料 | [6](#included-knowledge) |
+| [终端与 Shell](#included-terminal) | 终端环境与命令行工具 | [4](#included-terminal) |
+| [知识与学习](#included-knowledge) | 教材、图谱与交互学习材料 | [7](#included-knowledge) |
 
 <a id="included"></a>
 
-## 已收录（523）
+## 已收录（623）
 
 点击名称查看双语介绍。下表 Star 为某一时点的快照，不作实时排名。
 
 <a id="included-ai"></a>
 
 <details>
-<summary><strong>AI 工具</strong> · 125 项</summary>
+<summary><strong>AI 工具</strong> · 137 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
@@ -135,6 +135,7 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [AirLLM](docs/airllm.md#中文) | 基于 PyTorch 与 Apple Silicon MLX 的 Python 推理库（AutoModel），逐层流式加载权重以降低显存占用，含流式 LoRA 示例。 | AI 工具 | 42524 |
 | [ARTEX](docs/artex.md#中文) | 基于 Docker/Go 自托管的 LLM 自主渗透测试平台，通过规划器/工作器、MITM 流量录制代理、资产图与范围审批闸门产出绑定证据的安全发现。 | AI 工具 | 39386 |
 | [AstrBot](docs/astrbot.md#中文) | 支持 uv 或 Docker 部署的多平台即时通讯大模型机器人与 Web 管理面板，连接 Telegram、飞书、企业微信，集成知识库、插件、MCP、Skills 与沙箱。 | AI 工具 | 47065 |
+| [autoresearch](docs/autoresearch.md#中文) | autoresearch 让智能体按 Markdown 指令修改单卡 GPT 预训练脚本，用每轮五分钟的训练预算比较验证集指标和显存占用，并将实验记录写入 TSV。 | AI 工具 | 103363 |
 | [Axolotl](docs/axolotl.md#中文) | 基于 YAML 配置的 Python 语言与多模态模型微调框架，支持全参数微调、LoRA、量化微调与偏好对齐，串联数据预处理、多机多卡训练与评测导出。 | AI 工具 | 12735 |
 | [Basalt](docs/basalt.md#中文) | 面向 NVIDIA Blackwell 显卡的本地推理服务端（basalt serve），支持 MoE 系统内存卸载、低比特量化与 OpenAI/Anthropic 兼容 API。 | AI 工具 | 4666 |
 | [BettaFish](docs/bettafish.md#中文) | 基于 Python/Flask 与 Docker 的多智能体舆情研究系统，协同网页社媒检索、情感分析与数据库查询，生成 HTML/PDF/Markdown 报告。 | AI 工具 | 42701 |
@@ -151,6 +152,7 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [DeepSpeed](docs/deepspeed.md#中文) | 面向 PyTorch 大模型训练与推理的分布式系统优化库与启动器，提供 ZeRO/ZeRO-Infinity 状态分片、CPU/NVMe 内存卸载以及数据、流水线与序列并行。 | AI 工具 | 43332 |
 | [DeepTutor](docs/deeptutor.md#中文) | 支持 PyPI、Docker 与桌面预览部署的 AI 学习工作区，整合基于知识库来源引用的 RAG 辅导对话、测验练习、学习路径与笔记，并提供 CLI、技能与 MCP 扩展。 | AI 工具 | 59827 |
 | [DeerFlow](docs/deer-flow.md#中文) | 支持 Docker 或本地部署的多智能体工作台与 Gateway 服务（DeerFlow 2.0），组合子智能体分工、记忆、技能与沙箱命令/文件处理以执行长流程任务。 | AI 工具 | 85439 |
+| [Diffusion Policy](docs/diffusion-policy.md#中文) | 基于条件动作扩散的视觉运动机器人策略学习库（diffusion_policy），支持状态与图像输入的模仿学习训练、MuJoCo 仿真评测及 UR5 实机控制。 | AI 工具 | 4796 |
 | [Dify](docs/dify.md#中文) | 支持 Docker 自托管的大模型应用可视化开发平台，集成工作流编排、RAG 知识库检索管线、沙箱工具调用 Agent、应用发布 HTTP API 与运行日志管理。 | AI 工具 | 161353 |
 | [DSH Desktop](docs/dsh-desktop.md#中文) | DeepSeek Harness 桌面工作台，组织模型、Office 模板、技能和插件，可生成或处理文档、表格与演示文稿。 | AI 工具 | 19341 |
 | [dsh-superagent Prototype](docs/dsh-superagent-prototype.md#中文) | 基于 DeepSeek Harness 的单 GitHub 仓库主动编码智能体研究原型与 Web 人工面板，监听 GitHub/飞书请求并在隔离会话目录中执行授权工作项。 | AI 工具 | 23202 |
@@ -164,6 +166,7 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [Genesis World](docs/genesis.md#中文) | 基于 Python 的具身智能与多物理求解器仿真引擎，支持刚体、布料与流体交互、批量并行环境，以及深度相机、激光雷达与触觉传感器模拟。 | AI 工具 | 30578 |
 | [Geo Sleuth](docs/geo-sleuth.md#中文) | 面向智能体的照片地理定位工具流，综合地形、天际线、道路特征、反向识图与行政边界检索，输出可复核的候选坐标、观察朝向与证据。 | AI 工具 | 7109 |
 | [Graphiti](docs/graphiti.md#中文) | 面向智能体记忆的 Python 时序知识图谱框架，在 Neo4j/FalkorDB 等上保留事实有效期与来源，支持语义、关键词与图遍历混合检索。 | AI 工具 | 32877 |
+| [Harness²](docs/harness2.md#中文) | Harness² 是递归优化智能体运行配置的 Python 框架。命令行工具比较同一任务的多次执行轨迹，改进提示词、工具指引与脚本，同时保持模型权重不变。 | AI 工具 | 34014 |
 | [Haystack](docs/haystack.md#中文) | 模块化大模型应用 Python 框架（haystack-ai），支持以分支与循环流水线组合文档索引、向量检索、路由记忆、工具调用智能体与评测组件。 | AI 工具 | 27027 |
 | [Heretic](docs/heretic.md#中文) | Heretic 无需重新训练即可修改语言模型权重，评估回答长度、迎合和拒答行为。上游仓库已归档，只读。 | AI 工具 | 50399 |
 | [Hermes Agent](docs/hermes-agent.md#中文) | 内置学习闭环的自改进智能体（hermes），支持从经验生成技能、FTS5 跨会话记忆、定时调度、多平台 IM 网关及本地/容器/云沙箱多后端执行。 | AI 工具 | 270331 |
@@ -202,8 +205,10 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [MLX LM](docs/mlx-lm.md#中文) | 基于 Apple MLX 统一内存的 Python CLI 与开发包，支持在 Apple Silicon 上本地加载、量化、流式推理及微调语言模型。 | AI 工具 | 7671 |
 | [MuJoCo](docs/mujoco.md#中文) | 支持 C 与 Python 接口（mujoco.mj_step）及交互查看器的多关节接触动力学物理仿真引擎，用于机器人建模、控制策略测试与强化学习轨迹生成。 | AI 工具 | 19383 |
 | [Not Sandboxed (Prompt Injection Firewall)](docs/cybersecurity-projects.md#中文) | Cybersecurity Projects 中的提示注入防火墙子项目（Python 库、CLI 与实验代理），提供不可信数据边界标记、工具调用策略与密钥输出拦截。 | AI 工具 | 9554 |
+| [NVIDIA Isaac GR00T](docs/isaac-gr00t.md#中文) | NVIDIA 开源通用人形与双臂机器人视觉-语言-动作（VLA）基础模型栈（GR00T N1.7），结合 VLM 骨干与扩散动作头，提供 LeRobot 格式微调、零样本推理、基准评测及 TensorRT/Jetson Thor 部署。 | AI 工具 | 8549 |
 | [NVIDIA PhysicsNeMo](docs/nvidia-physicsnemo.md#中文) | NVIDIA 开源的 PyTorch 物理 AI 与科学机器学习框架，提供 FNO、MeshGraphNet 等神经算子、多卡域并行与训练配方。 | AI 工具 | 3857 |
 | [Obsidian Skills](docs/obsidian-skills.md#中文) | Obsidian 官方 Agent Skills 技能集，教 AI 智能体按专属语法读写双向链接笔记、Bases 视图、JSON Canvas 画布与知识库。 | AI 工具 | 56363 |
+| [Octo](docs/octo.md#中文) | 基于 80 万条轨迹预训练的 JAX Transformer 扩散通用机器人策略库（Octo-Base/Small），支持语言与目标图像条件推理、新动作空间微调及 OpenX 数据加载。 | AI 工具 | 1884 |
 | [Octop](docs/octop.md#中文) | 可自托管的多用户、多智能体协作助手平台，提供专家角色库、Web/CLI/消息渠道接入、定时任务、知识图谱与 MCP/ACP 接口。 | AI 工具 | 12113 |
 | [Ollama](docs/ollama.md#中文) | 跨平台本地大模型运行时，提供 ollama 命令行、本地 REST API、桌面应用与 Docker 镜像，用于拉取、管理和服务化运行开源模型。 | AI 工具 | 187285 |
 | [oMLX](docs/omlx.md#中文) | 面向 Apple Silicon（macOS 15+）的本地大模型推理服务与菜单栏管理工具，支持连续批处理、内存/SSD 分层 KV 缓存与按需加载。 | AI 工具 | 23663 |
@@ -217,8 +222,11 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [OpenHands](docs/openhands.md#中文) | 可自托管的软件工程智能体开发平台（提供 Web 界面、CLI 与隔离执行环境），支持多模型仓库代码修改、命令行工具执行与变更审查。 | AI 工具 | 93582 |
 | [OpenMAIC](docs/openmaic.md#中文) | 支持 Docker 自托管的多智能体交互式课堂 Web 平台，可将主题或文档转化为含 AI 教师与同学互动的课件、白板、测验、语音讲解与项目活动。 | AI 工具 | 43722 |
 | [OpenMausBot](docs/openmausbot.md#中文) | 跨平台桌面多智能体协作客户端，以联系人和群聊组织 Claude、Codex 等编码助手，集成独立工作区、审批卡片、定时任务与 MCP 控制。 | AI 工具 | 23982 |
+| [openpi](docs/openpi.md#中文) | Physical Intelligence 开源的具身机器人视觉-语言-动作（VLA）模型库（含 π₀、π₀-FAST 与 π₀.₅），支持 JAX/PyTorch 策略推理、openpi-client 客户端及 DROID/LeRobot 数据集的 LoRA 与全量微调。 | AI 工具 | 15123 |
 | [OpenRLHF](docs/openrlhf.md#中文) | 基于 Ray、vLLM 与 DeepSpeed 的分布式大模型后训练 Python 框架，支持 SFT、奖励建模、PPO/GRPO 强化学习与多轮智能体训练。 | AI 工具 | 10162 |
 | [OpenViking](docs/openviking.md#中文) | 支持自托管的智能体虚拟文件系统上下文库（提供 SDK、API、CLI 与 Studio），支持目录分层摘要、子树检索、会话记忆与快照版本管理。 | AI 工具 | 42305 |
+| [OpenVLA](docs/openvla.md#中文) | 开源通用机器人操作视觉-语言-动作（VLA）模型与 PyTorch FSDP 训练微调框架，支持通过 Hugging Face transformers 加载 openvla-7b 推理，以及在 RLDS / Open X-Embodiment 数据集上进行 LoRA 与全参数微调。 | AI 工具 | 7455 |
+| [OpenVLA-OFT](docs/openvla-oft.md#中文) | 面向 OpenVLA 视觉-语言-动作模型的高速微调与连续动作块推理框架，支持多视角图像与本体状态输入、L1/扩散动作头、LoRA 微调及 LIBERO/ALOHA 部署。 | AI 工具 | 1459 |
 | [OpenWorker](docs/openworker.md#中文) | 本地优先的桌面 AI 办公助手与 TypeScript/Rust 智能体 SDK，支持本地或云模型、MCP 连接器、分级人工审批治理与命令沙箱。 | AI 工具 | 22258 |
 | [Paperclip](docs/paperclip.md#中文) | 自托管的 AI 团队协作控制平面，通过组织架构、目标拆解、权限边界、原生 Runner 与成本预算统一调度已有智能体并跟踪执行开销。 | AI 工具 | 114265 |
 | [PEFT](docs/peft.md#中文) | Hugging Face 参数高效微调 Python 库，提供 LoRA、提示学习与量化适配器训练，无缝集成 Transformers 与 Diffusers。 | AI 工具 | 21899 |
@@ -229,12 +237,15 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [Qwen Code](docs/qwen-code.md#中文) | 跨 qwen 命令行、编辑器与桌面的 AI 编程智能体，支持多模型接口、子智能体、Skills、MCP 工具及无界面模式。 | AI 工具 | 30668 |
 | [RAGFlow](docs/ragflow.md#中文) | 支持 Docker 部署的 RAG 引擎与问答服务，整合深度文档解析分块、知识图谱组织、重排序及带引用溯源的智能体检索。 | AI 工具 | 94306 |
 | [Rakazo](docs/rakazo.md#中文) | 基于 Docker 自托管的 AI 团队协作工作台，支持多智能体群聊委派、长期记忆、定时例行任务、浏览器操作与沙箱电脑。 | AI 工具 | 8776 |
+| [RoboticsDiffusionTransformer (RDT-1B)](docs/roboticsdiffusiontransformer.md#中文) | 面向双臂与移动操作机器人的十亿参数扩散 Transformer 基座模型（RDT-1B/170M），从语言指令与多视角 RGB 图像预测 64 步动作序列并支持 ManiSkill 与 ALOHA 部署。 | AI 工具 | 1831 |
 | [Ruflo](docs/ruflo.md#中文) | 面向编码智能体的任务编排工具，提供 CLI、控制台、Claude Code 插件与 MCP 接口，支持多角色协作与持久向量记忆检索。 | AI 工具 | 81892 |
 | [Sellbird](docs/sellbird.md#中文) | 运行在 Claude/Codex 智能体内的开源外拓平台，完成客户发现、邮箱核验、邮件撰写发送与回复处理。 | AI 工具 | 9913 |
 | [SGLang](docs/sglang.md#中文) | 面向大语言模型、视觉语言模型与 SGLang Diffusion 图像音视频生成的高性能 Python/Docker 推理服务框架及强化学习采样后端。 | AI 工具 | 38977 |
 | [smolagents](docs/smolagents.md#中文) | Hugging Face 轻量 Python 智能体库，提供代码驱动的 CodeAgent、MCP/Hub 工具接入及 Docker/E2B/Modal 沙箱执行。 | AI 工具 | 30404 |
 | [StarNet](docs/starnet.md#中文) | 支持 macOS 与 Windows 的多智能体桌面工作台，以像素空间站房间与通道管理本机智能体的工作区、模型、记忆与任务交接。 | AI 工具 | 1854 |
+| [StarVLA](docs/starvla.md#中文) | 模块化视觉-语言-动作（VLA）具身机器人模型开发与微调框架，集成 MoE/λ0 扩展及 LIBERO、SIMPLE、HUMANO、RoboCasa365 仿真评测。 | AI 工具 | 4059 |
 | [Strata](docs/strata.md#中文) | 免费开源的本地大模型推理工具，提供 OpenAI 与 Anthropic 兼容接口，可把 Claude Code、Codex 等编程工具接到本地模型。 | AI 工具 | 66223 |
+| [Stream Agents](docs/getstream-agents.md#中文) | 基于 Go 的多模态文本、实时语音与视频 AI 智能体后端与多语言 SDK 平台，采用目录+YAML 编排模型路由、知识库、按需技能、电话语音、沙箱护栏与会话持久化。 | AI 工具 | 8277 |
 | [Suparagent](docs/suparagent.md#中文) | 连接本地 CLI 或 API 模型引擎与可选 Docker 隔离电脑的多智能体桌面工作台，提供工作区、记忆、例行任务与人工审批控制。 | AI 工具 | 7087 |
 | [Supermemory](docs/supermemory.md#中文) | 可自托管的长期记忆与上下文引擎，提供 HTTP API、助手插件与 MCP 接口以提取对话事实、构建画像并跨会话检索历史。 | AI 工具 | 31641 |
 | [SuperMimic](docs/supermimic.md#中文) | 面向宇树 G1 人形机器人的 Python 动作跟踪研究代码库，使用可微世界模型训练与回放全身运动控制策略。 | AI 工具 | 1646 |
@@ -245,6 +256,7 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [Ultralytics YOLO](docs/ultralytics.md#中文) | 基于 PyTorch 的计算机视觉框架，提供 yolo CLI 与 Python SDK，支持目标检测、实例分割、姿态估计、跟踪、训练与 ONNX 导出。 | AI 工具 | 64619 |
 | [Unsloth](docs/unsloth.md#中文) | 面向语言、扩散、语音与嵌入模型的 Python 高效运行与微调工具库，并附带本地桌面/Studio 可视化工作流。 | AI 工具 | 79601 |
 | [uzu](docs/uzu.md#中文) | 可嵌入应用的 Rust 本地推理引擎，提供 Swift、Python 与 TypeScript 绑定，支持结构化输出、工具调用及 OpenAI 兼容服务。 | AI 工具 | 3358 |
+| [V-JEPA 2](docs/vjepa2.md#中文) | Meta FAIR 视频自监督编码器与动作条件世界模型 PyTorch 库（V-JEPA 2 / 2-AC / 2.1），支持稠密时空特征提取、动作预测及单目图像目标机械臂规划。 | AI 工具 | 5117 |
 | [verl](docs/verl.md#中文) | 组合 FSDP/Megatron-LM 训练后端与 vLLM/SGLang 采样引擎的大模型强化学习后训练库，支持 PPO、GRPO 及多轮工具任务。 | AI 工具 | 24264 |
 | [vLLM](docs/vllm.md#中文) | 面向语言和多模态模型的推理与服务框架，提供请求批处理、分布式推理及兼容常见客户端的 API。 | AI 工具 | 97064 |
 | [Weave Router](docs/weave-router.md#中文) | 兼容 Anthropic、OpenAI 与 Gemini 接口的模型路由代理与 CLI，通过 HMM 分类器按请求动态选模以降低智能体调用成本。 | AI 工具 | 6339 |
@@ -256,25 +268,32 @@ python3 scripts/query_catalog.py --tool hindsight --json
 <a id="included-development"></a>
 
 <details>
-<summary><strong>开发辅助</strong> · 130 项</summary>
+<summary><strong>开发辅助</strong> · 170 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
 | [100x Engineer Skill](docs/100x-engineer-skill.md#中文) | 面向 Claude Code、Cursor 与 Codex 的编码技能及 100x 验证 CLI，通过属性建模检查与二次模型复审交付可上线代码。 | 开发辅助 | 4195 |
 | [2010 Rust Rewrite Mashup](docs/2010-rust-rewrite-mashup.md#中文) | 基于 Rust 的桌面游戏重实现与混搭实验项目，读取用户自有 MW2/Skate 3 资源与体素地图，用于研究引擎物理与资源兼容。 | 开发辅助 | 951 |
+| [affectUI](docs/affectui.md#中文) | 面向 AI 智能体交互界面的 MIT 开源单文件 React 19 组件库，覆盖工具调用、运行追踪、交接与审批视图，无需 Tailwind/CSS 配置并支持 shadcn、MCP 与 Agent Skill 安装。 | 开发辅助 | 3056 |
 | [agent-browser](docs/agent-browser.md#中文) | 面向 AI 智能体的浏览器控制 CLI 与 MCP 服务，将网页无障碍树转为带引用编号的文本快照，并执行导航、点击、输入、截图与 CDP 会话管理。 | 开发辅助 | 52076 |
 | [Agentic Awesome Skills](docs/agentic-awesome-skills.md#中文) | 面向 AI 编码代理的可安装技能库，包含 3,913 余个 SKILL.md 技能及 AAS Core 本地目录发现、技能组合校验与安装预览。 | 开发辅助 | 54274 |
 | [AI Infra Book](docs/ai-infra-book.md#中文) | AI 基础设施教材与计算工具，覆盖硬件、模型架构、推理和训练，并提供在线版、PDF/EPUB 及容量估算脚本。 | 开发辅助 | 7897 |
 | [AI Website Cloner Template](docs/ai-website-cloner-template.md#中文) | 基于 Next.js 16 与 `/clone-website` 编码智能体技能的网站复刻模板，采集目标网页结构与交互状态并通过浏览器视觉对照重建前端代码。 | 开发辅助 | 39159 |
+| [Amagine3D](docs/amagine3d.md#中文) | 基于 build123d 与 OCP 的 3D 硬件外壳智能体与 Web 工作台，从自然语言、参考图和关键尺寸生成可编辑 Python CAD 源码并导出 STEP/STL/3MF。 | 开发辅助 | 5901 |
+| [Animate UI](docs/animate-ui.md#中文) | 基于 Motion 的开源动画 UI 原语与组件库，支持 Radix UI、Base UI、React Aria 与 Vue，可通过 CLI 一键动画化 shadcn/ui 组件并提供智能体技能。 | 开发辅助 | 5678 |
 | [AnyPS5](docs/anyps5.md#中文) | 实验性主机可执行文件桌面兼容重链接工具，提供二进制重链接器、系统库替代实现、着色器转换及按游戏/接口统计的兼容性清单。 | 开发辅助 | 54377 |
 | [App Store Compliance Playbook](docs/app-store-compliance.md#中文) | 面向 AI 编码工具的 iOS/Android 上架合规手册、静态扫描 guard 脚本与 `/app-store-audit` 技能钩子，在提交前审计并阻断高风险拒绝项。 | 开发辅助 | 1965 |
 | [Archify](docs/archify.md#中文) | 面向编码智能体的架构可视化技能与 Node.js CLI，将代码仓、方案或问题生成带提交源码引用的交互式单文件 HTML 架构图、时序图与变更对比页。 | 开发辅助 | 96538 |
 | [assistant-ui](docs/assistant-ui.md#中文) | 面向 React 的 TypeScript AI 对话界面组件库与 CLI 脚手架，支持流式消息、附件、工具结果渲染与 Vercel AI SDK 接入。 | 开发辅助 | 13288 |
+| [ast-grep](docs/ast-grep.md#中文) | 通过命令行用代码样式匹配抽象语法树，定位跨文件的同构代码，按重写模板生成修改或用 YAML 规则检查源码。 | 开发辅助 | 17272 |
 | [Astryx](docs/astryx.md#中文) | 面向人与智能体的开源设计系统，CLI 写入 AGENTS.md/CLAUDE.md 指南帮助智能体按统一组件构建界面。 | 开发辅助 | 32787 |
+| [Awesome GameDev Agent Skills](docs/awesome-gamedev-agent-skills.md#中文) | 覆盖 Godot、Unity、Unreal、Bevy、Phaser、three.js 与 Roblox 等 12 款引擎的 82 项开源游戏开发 Agent Skills，内置自动路由技能与 Game Loop 试玩迭代工作流。 | 开发辅助 | 19318 |
 | [BLA (Blind LLM Agents)](docs/bla.md#中文) | 以 MCP 服务与 CLI 形式供 AI 编程智能体调用，加固软件发布产物以抵御 REA 等 AI 逆向工程 Agent。 | 开发辅助 | 6188 |
+| [CADAM](docs/cadam.md#中文) | 基于 OpenSCAD WebAssembly 与 Three.js 的开源文本/参考图转参数化 CAD Web 应用，支持自动提取尺寸滑块并导出 STL/SCAD/DXF。 | 开发辅助 | 5565 |
 | [Chainlit](docs/chainlit.md#中文) | 用于构建对话式 AI 网页界面的 Python 框架与 CLI（chainlit run），支持消息回调、热重载与工具执行步骤可视化（上游仓库已归档）。 | 开发辅助 | 12503 |
 | [Claude Code Best Practice](docs/shanraisshan-claude-code-best-practice.md#中文) | 汇集 Claude Code 最佳实践与可直接复用的子智能体、斜杠命令、技能、钩子及 MCP 工程工作流配置。 | 开发辅助 | 73675 |
 | [Claude Code Game Studios](docs/claude-code-game-studios.md#中文) | 为 Claude Code 提供游戏开发模板和技能。可从玩法描述生成简要设计、浏览器原型，并逐步修改和扩展。 | 开发辅助 | 39708 |
+| [Claude Code Router](docs/claude-code-router.md#中文) | Claude Code Router（CCR）为 Claude Code、Codex 等提供本地模型网关，可按规则转发 API 请求、切换备用模型并记录响应延迟与用量。 | 开发辅助 | 38758 |
 | [Claude Code Templates](docs/claude-code-templates.md#中文) | 提供 Claude Code 组件目录和命令行安装工具，用于选择技能、子智能体、命令、Hooks、MCP 配置及插件。 | 开发辅助 | 33885 |
 | [Claude Community Plugins](docs/claude-plugins-community.md#中文) | 只读同步的 Claude 社区插件市场目录，附带可复用的 GitHub Action CI 校验器，用于静态检查插件清单结构、固定提交哈希与外部来源漂移。 | 开发辅助 | 4903 |
 | [Claude Plugins Official](docs/claude-plugins-official.md#中文) | Anthropic 官方维护的 Claude 插件市场目录仓库，按插件分发可安装的技能、斜杠命令、生命周期钩子与外部工具连接。 | 开发辅助 | 47430 |
@@ -287,30 +306,39 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [Codex CLI](docs/codex.md#中文) | OpenAI 在本机工程中运行的终端编码智能体 CLI（codex）及编辑器/桌面入口，支持代码阅读修改、工程命令执行以及 ChatGPT 登录或 API 认证。 | 开发辅助 | 135635 |
 | [Codex with ChatGPT](docs/codex-with-chatgpt.md#中文) | 基于 Node.js 与 cloudflared 的只读 MCP 桥接服务，向 ChatGPT 网页端开放本地 Codex 工作区文件读取、代码搜索与执行记录。 | 开发辅助 | 7718 |
 | [Context Mode](docs/context-mode.md#中文) | 面向编码智能体的本地插件，把工具输出留在本地 SQLite 索引中，只回传智能体需要的部分，从而减少上下文窗口占用。 | 开发辅助 | 35935 |
+| [Context7](docs/context7.md#中文) | Context7 通过 MCP 或 ctx7 CLI 按库名、版本和开发问题查找 API 文档，把相关说明和代码示例交给编程智能体。 | 开发辅助 | 67138 |
 | [CopilotKit](docs/copilotkit.md#中文) | 将 AG-UI 智能体接入 Web 应用的前端与运行时开发框架（npx copilotkit@latest），提供对话组件、智能体生成式界面、前后端状态同步与人工确认流程。 | 开发辅助 | 38763 |
 | [Cordis](docs/cordis.md#中文) | 面向 TypeScript 应用的模块化插件架构与服务依赖注入框架，按上下文组合组件并管理生命周期，配套提供计时器、动态加载器与热重载模块。 | 开发辅助 | 9915 |
 | [Craft Anything](docs/craft-anything.md#中文) | 集桌面工作台、CLI（craft-anything-cli）与 MCP 服务于一体的应用研究与重建工具，支持界面或二进制分析并驱动编码智能体重建与视觉对比。 | 开发辅助 | 33239 |
 | [Cursor Plugins](docs/cursor-plugins.md#中文) | Cursor 官方 `.cursor-plugin/plugin.json` 插件规范、脚手架与插件目录，面向编码智能体提供代码审查、CI 流程及外部 SaaS 集成插件。 | 开发辅助 | 17282 |
 | [DeepEval](docs/deepeval.md#中文) | 面向大语言模型应用的 Python 评测框架与 CLI，用自动化与模型评分指标测试 RAG 检索质量、完整智能体轨迹、工具调用与子智能体交接，并可接入 CI/CD。 | 开发辅助 | 19527 |
+| [dnd-kit](docs/dnd-kit.md#中文) | MIT 开源分层式 Web 拖拽与排序交互工具包，提供框架无关核心、DOM 层及 React/Vue/Svelte/Solid 适配包，内置多输入传感器、碰撞检测与 ARIA 无障碍支持。 | 开发辅助 | 18227 |
 | [E2B](docs/e2b.md#中文) | 通过 Python 与 JS/TS SDK（e2b）为 AI 智能体提供云端或自托管隔离沙箱运行时，支持终端命令执行、Code Interpreter 与 GUI 桌面操控。 | 开发辅助 | 14906 |
 | [ECC](docs/ecc.md#中文) | 面向 Claude Code、Codex 等编码智能体的工程套件，组合技能、角色、Hooks、上下文预算管理、会话记忆与 AgentShield 检查。 | 开发辅助 | 304243 |
 | [ego-browser for ego lite](docs/ego-lite.md#中文) | 连接编码智能体与 ego lite 浏览器的开源技能与工具层，支持页面快照、点击填表、截图、独立任务 Space 及人工接管。 | 开发辅助 | 23215 |
+| [Embla Carousel](docs/embla-carousel.md#中文) | 零依赖、无预设样式的前端轮播交互 TypeScript 组件库，提供高精度触控滑动引擎、React/Vue/Svelte/Solid 官方封装包及自动播放、淡入淡出、无障碍与 SSR 插件。 | 开发辅助 | 8727 |
+| [Emil Kowalski’s Skills for Designers and Engineers](docs/emilkowalski-skills.md#中文) | Emil Kowalski 的 UI 设计技能让编程智能体审查组件和代码差异中的动效，判断是否通过、定位掉帧或中断跳变，并为全站动画编写修复计划。 | 开发辅助 | 69241 |
+| [EngineWire (Unreal MCP)](docs/unreal-mcp.md#中文) | EngineWire 通过 MCP 服务器和 Unreal Editor 插件把自然语言请求转成关卡操作，支持查询 Actor、布置灯光、编辑蓝图与材质并截取视口画面。 | 开发辅助 | 1192 |
 | [ESP-IDF](docs/esp-idf.md#中文) | 乐鑫官方 ESP32 系列嵌入式开发框架与 idf.py CLI，基于 FreeRTOS 支持芯片目标配置、menuconfig 及固件与引导程序编译。 | 开发辅助 | 19871 |
 | [Expo Skills](docs/expo-skills.md#中文) | 面向 AI 编程智能体的 Expo 技能包，覆盖路由、原生界面、模块开发、版本升级、模拟器调试及 EAS 构建与发布流程。 | 开发辅助 | 4177 |
 | [FastAPI-MCP](docs/fastapi-mcp.md#中文) | 通过 FastApiMCP(app) 将现有 FastAPI 路由直接暴露为 MCP 工具的 Python 库，自动复用请求响应模型、接口文档与认证依赖。 | 开发辅助 | 12029 |
 | [FastMCP (Python)](docs/fastmcp.md#中文) | 用于构建 MCP 服务端、客户端与对话交互应用的 Python 框架，可从装饰器函数自动生成工具定义与参数校验，并提供认证与协议生命周期组件。 | 开发辅助 | 28617 |
+| [Floating UI](docs/floating-ui.md#中文) | Floating UI 是用于工具提示、弹出层和下拉菜单的 JavaScript 定位库。DOM 接口按锚点和浮层尺寸计算坐标，React 包还提供交互组件。 | 开发辅助 | 33173 |
 | [Flutter](docs/flutter.md#中文) | 基于 Dart 的跨平台 UI 开发 SDK，提供组件布局、渲染引擎、调试与测试工具，支持构建 Android、iOS、Web 与桌面端应用。 | 开发辅助 | 181237 |
 | [FreeCAD](docs/freecad.md#中文) | 通用开源参数化三维 CAD 建模工具，提供桌面端与 Python 脚本接口（Part API），支持草图约束建模、机械零件与外壳设计及二维工程图生成。 | 开发辅助 | 37122 |
 | [garak](docs/garak.md#中文) | NVIDIA 开源的 LLM 漏洞扫描与红队评估 CLI，内置 190 余个探针与插件化检测器，覆盖提示注入、越狱与幻觉测试并输出 JSONL 报告。 | 开发辅助 | 12595 |
 | [Garden Skills](docs/garden-skills.md#中文) | 面向 AI 编程智能体的可复用技能、脚本与模板集，覆盖网页与文章排版、演示文稿、代码短片、图像生成及带出处的 kb-retriever 本地知识检索。 | 开发辅助 | 15316 |
 | [Gemini API Skills](docs/google-gemini-skills.md#中文) | 面向编程智能体的 Gemini API 技能库（含 gemini-api CLI 指引），辅助编写最新 SDK、向量 RAG 与实时音视频交互代码。 | 开发辅助 | 6634 |
 | [Gemini DemoLab](docs/gemini-demolab.md#中文) | Gemini 团队开源的编码智能体技能库，包含多子代理深度研究、前端界面设计以及带 Playwright 对比度校验的 4K 2.5D 视差网站构建流程。 | 开发辅助 | 7458 |
+| [Genex Desktop](docs/genex-desktop.md#中文) | Genex 是游戏开发桌面应用，智能体可根据玩法描述在 Unreal Engine、Unity、Godot、Roblox Studio 或 Three.js 中构建并试玩原型，输出可运行的游戏和网页或桌面发行包。 | 开发辅助 | 1030 |
 | [Ghidra](docs/ghidra.md#中文) | 跨平台编译二进制逆向工程框架（ghidraRun），支持多指令集反汇编、反编译、图形交互与自动化无头分析，并提供 Java 与 Python 脚本扩展。 | 开发辅助 | 100277 |
 | [GitHub MCP Server](docs/github-mcp-server.md#中文) | GitHub 官方远程 HTTP 与本地 Docker MCP 服务，按工具集向智能体开放仓库代码检索、提交分析、Issue/PR 管理与 CI 检查。 | 开发辅助 | 34544 |
 | [Godogen](docs/godogen.md#中文) | 面向编码智能体的独立游戏生成工作流与素材脚本，支持构建并运行验证 Godot 4、Bevy、Babylon.js 与 Three.js 游戏工程。 | 开发辅助 | 7354 |
+| [Godot Engine](docs/godot.md#中文) | MIT 开源跨平台 2D 与 3D 游戏及交互图形引擎，提供统一场景编辑器、着色器与物理渲染管线、模块化 C++ 源码以及面向 Linux、macOS、Windows、Android、iOS 与 Web 的多平台构建导出能力。 | 开发辅助 | 123187 |
 | [GPUI Kit](docs/gpui-kit.md#中文) | 跨平台 Rust GPUI 桌面界面组件库（含可选 JavaScript 宿主），提供表格、编辑器、导航布局、RTL 与无障碍访问组件。 | 开发辅助 | 20833 |
 | [Gradio](docs/gradio.md#中文) | 基于 Python 的交互式模型演示与应用界面库，通过 Interface、Blocks 与 ChatInterface 快速封装模型、API 与对话网页。 | 开发辅助 | 44073 |
 | [Graphify](docs/graphify.md#中文) | 集成 graphify CLI、技能与 MCP 接口的知识图谱工具，对源码 AST、文档与多媒体建图，支持路径追踪、节点解释与交互式 HTML 报告。 | 开发辅助 | 148039 |
+| [gstack](docs/gstack.md#中文) | gstack 为 Claude Code 和 Codex CLI 提供开发技能，可从需求生成设计文档、审查分支差异并准备附带测试记录的拉取请求。 | 开发辅助 | 146436 |
 | [Guidance](docs/guidance.md#中文) | 受约束大模型编程 Python 库，融合条件循环控制流与正则或上下文无关文法约束，支持 Transformers、llama.cpp 与 OpenAI。 | 开发辅助 | 21825 |
 | [Hallmark](docs/hallmark.md#中文) | 面向编码智能体的前端视觉设计技能，提供多套风格主题、新建与改版审查流程，以及基于 Node.js 与 Chrome 的静态检查和页面截图脚本。 | 开发辅助 | 55872 |
 | [Henge](docs/henge.md#中文) | 面向 iOS 17+（A14/M1+）的实验性 JIT 模拟器应用，支持在 iPhone 上下载安装并运行 macOS，提供图形显示、键鼠触控与文件交换。 | 开发辅助 | 2357 |
@@ -320,23 +348,34 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [islandcn](docs/islandcn.md#中文) | React 灵动岛组件，把上传进度、计时和播放状态集中显示在一个可展开的面板中。 | 开发辅助 | 760 |
 | [JADX](docs/jadx.md#中文) | 跨平台 Android APK、DEX 与 Java 字节码反编译器，提供 CLI 与桌面界面，支持资源解码、代码搜索跳转、反混淆、smali 调试及插件扩展。 | 开发辅助 | 51846 |
 | [KiCad](docs/kicad.md#中文) | 通用跨平台开源 EDA 套件与 kicad-cli 命令行工具，支持原理图绘制、PCB 布局、DRC JSON 规则检查与 Gerber 制造文件导出。 | 开发辅助 | 3380 |
+| [Konva.js](docs/konva.md#中文) | 面向在线设计编辑器、交互白板与流程图的 HTML5 2D Canvas JS/TS 场景图框架，提供图形事件、拖拽变换、动画导出、React/Vue/Svelte/Angular 生态绑定及 Node Skia/Canvas 后端。 | 开发辅助 | 15598 |
 | [LASRecomp](docs/lasrecomp.md#中文) | 静态重编译工具与跨平台运行层，将自备《塞尔达传说：织梦岛》Switch 版重编译为 Windows、Linux、Apple Silicon 与移动端原生应用。 | 开发辅助 | 2451 |
 | [Letta Code](docs/letta-code.md#中文) | 带跨会话持久记忆的终端编程智能体（letta CLI，支持本地或云端后端），使用 Git 跟踪上下文记忆，并支持多层级技能加载、子智能体调用与定时任务。 | 开发辅助 | 3862 |
+| [LibrePCB](docs/librepcb.md#中文) | 跨平台开源电子设计自动化（EDA）套件，支持 Windows、Linux 与 macOS 上的原理图绘制、元件库管理与版本化 PCB 电路板设计。 | 开发辅助 | 3114 |
 | [Lightpanda Browser](docs/lightpanda.md#中文) | 面向智能体的轻量无头浏览器，支持执行网页 JS 并通过 CDP、WebDriver BiDi、CLI 与 MCP 提取 HTML 或 Markdown。 | 开发辅助 | 42129 |
+| [Liquid Glass React](docs/liquid-glass-react.md#中文) | MIT 开源 React 液态玻璃视觉组件（liquid-glass-react），提供多模式边缘折射、磨砂模糊、色差强度与鼠标弹性跟随容器配置。 | 开发辅助 | 7204 |
 | [LiveKit Agents](docs/agents.md#中文) | LiveKit 的 Python 实时音视频与电话智能体框架（livekit-agents），支持编排 STT、LLM、TTS 与实时模型，并提供工具调用与多智能体交接。 | 开发辅助 | 15259 |
 | [LM Evaluation Harness](docs/lm-evaluation-harness.md#中文) | 面向本地（Hugging Face、vLLM）与 API 语言模型的 Python 基准评测框架与 CLI，支持统一任务配置、插件化指标与可复现评分。 | 开发辅助 | 14492 |
+| [Lucide](docs/lucide.md#中文) | 收录 2,000+ 矢量 SVG 图标与分类元数据的开源图标工具库，提供原生 JS、React（lucide-react）、Vue、Svelte、Solid、React Native 与 Angular 按需导入组件包。 | 开发辅助 | 26858 |
+| [MAC (Multi-Agent CAD)](docs/multi-agent-cad.md#中文) | MAC 用多智能体把自然语言尺寸和运动要求转成可编辑的 build123d 零件与装配体，提供命令行和单件网页预览，可导出 STEP、STL、GLB 及装配体 URDF。 | 开发辅助 | 1146 |
 | [MacNativeGames](docs/macnativegames.md#中文) | 提供构建脚本、补丁与宿主/Metal 图形转换层的技术探索工具链，用于研究将自备 ARM64 游戏移植至 Apple Silicon 与 iOS。 | 开发辅助 | 7913 |
+| [Magic UI](docs/magicui.md#中文) | MIT 开源前端动效 UI 组件库，提供可复制的动画组件与视觉特效注册表（registry.json），内置 MCP Server、skills/magic-ui 选型技能与 llms.txt。 | 开发辅助 | 24853 |
+| [Manifold](docs/manifold.md#中文) | 保证拓扑水密性的三维流形三角网格与布尔 CSG 实体几何内核，提供 C++/C、Python（manifold3d）与 JS/TS/WASM（manifold-3d）接口。 | 开发辅助 | 2591 |
+| [Matter.js](docs/matter-js.md#中文) | 面向 Web 与 HTML5 Canvas 的 MIT 开源 JavaScript 2D 刚体物理引擎，支持凹凸多边形、复合刚体、约束、碰撞过滤、射线检测与软体模拟。 | 开发辅助 | 18900 |
 | [MCP Reference Servers](docs/servers.md#中文) | MCP 官方 TypeScript/Python 参考服务器集合，涵盖 Filesystem、Git、Fetch、Memory 等 stdio 与 HTTP 工具接入示例。 | 开发辅助 | 92065 |
 | [mcpo](docs/mcpo.md#中文) | 将 stdio、SSE 与 Streamable HTTP MCP 服务代理为标准 OpenAPI HTTP 接口的 Python CLI 与容器工具。 | 开发辅助 | 4429 |
 | [MengTo Skills](docs/mengto-skills.md#中文) | 面向 Codex、Claude Code 与 Cursor 的 Markdown 技能库，覆盖 3D 场景、Web 交互、游戏与程序化视频。 | 开发辅助 | 13236 |
+| [meshoptimizer](docs/meshoptimizer.md#中文) | 三维三角网格 GPU 渲染优化与压缩库（C/C++、JS）及 gltfpack 命令行工具，支持网格简化、LOD、顶点缓存优化、量化与 glTF 自动压缩。 | 开发辅助 | 9768 |
 | [MiniMax Skills](docs/minimax-skills.md#中文) | 面向编程智能体的前端、全栈与移动开发技能集，配套演示文稿/Word/PDF/表格工作流及 MiniMax API 多模态音视频图像生成脚本。 | 开发辅助 | 13846 |
 | [MLX](docs/mlx.md#中文) | 针对 Apple Silicon 统一内存优化（亦支持 Linux CUDA/CPU）的 Python/C++ 机器学习数组与自动微分框架。 | 开发辅助 | 29192 |
 | [Modern Web Guidance (Source)](docs/modern-web-guidance-src.md#中文) | 将 262 项现代 Web 平台特性与浏览器兼容指南以 Skill 和 npx CLI（支持检索与遗留写法扫描）注入 AI 编码智能体。 | 开发辅助 | 9681 |
 | [Moli](docs/moli.md#中文) | Rust 编写的独立无头浏览器 CLI、CDP/WebDriver 服务与技能包，支持 JS 网页执行、Markdown/语义树提取及按需截图与 PDF。 | 开发辅助 | 23783 |
 | [nanolize](docs/nanolize.md#中文) | 面向 AI 编码智能体的精简代码技能包（nano-coding / nano-code2video）与 CLI/MCP 仓库重写工具链，支持行为与视频渲染验收。 | 开发辅助 | 1953 |
 | [Nextpad++ for macOS](docs/nextpad-plus-plus-macos.md#中文) | 基于 Notepad++ 代码库移植的原生 macOS 文本与代码编辑器，支持多标签分屏、语法高亮、跨文件正则查找替换、宏录制与插件管理。 | 开发辅助 | 1445 |
+| [NumberFlow](docs/number-flow.md#中文) | 面向 React、Vue、Svelte 与原生 TS/JS 的 MIT 开源数字滚动过渡动画组件，适合仪表盘指标、实时计数与定价看板开发。 | 开发辅助 | 8224 |
 | [nxnative](docs/nxnative.md#中文) | 面向静态重编译研究的转换工具链，通过 Horizon 系统调用与着色器图形兼容层将用户自备的 Switch 游戏程序转为原生 Apple Silicon 应用。 | 开发辅助 | 15844 |
 | [Obscura](docs/obscura.md#中文) | 内置 V8 引擎的 Rust 无头浏览器，提供 CLI、MCP 与 CDP 服务接口，支持动态网页提取、表单交互与可选截图及 PDF 渲染。 | 开发辅助 | 36016 |
+| [opcode](docs/opcode.md#中文) | 在桌面应用中管理 Claude Code 会话，恢复项目上下文，按系统提示和权限配置后台智能体，查看运行日志并导出按项目、模型和日期统计的用量。 | 开发辅助 | 22496 |
 | [Open Code Review](docs/open-code-review.md#中文) | 阿里巴巴开源的跨平台智能体代码审查 CLI，可结合仓库上下文检索对 Git 提交差异或整仓代码做深度审计，支持会话恢复与行级结构化报告。 | 开发辅助 | 52711 |
 | [OpenAI Codex Plugins](docs/openai-plugins.md#中文) | OpenAI Codex 插件示例合集，打包可复用技能、MCP 配置、命令与钩子，辅助编码智能体完成设计转代码、规划调研与跨端应用构建。 | 开发辅助 | 9299 |
 | [OpenCompass](docs/opencompass.md#中文) | Python 大模型基准评测框架与 CLI，通过统一流程管理评测数据集、本地或 API 并行推理、自定义评分器以及多模型能力对比汇总。 | 开发辅助 | 7599 |
@@ -347,6 +386,7 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [OpenUI](docs/openui.md#中文) | 跨框架生成式 UI 开发套件、CLI 与编码智能体技能，通过紧凑的 OpenUI Lang 让模型流式渲染前端组件与聊天平台交互卡片。 | 开发辅助 | 21675 |
 | [Orca](docs/orca.md#中文) | 跨平台桌面编程智能体工作台及移动端伴侣应用，集成并行 Git worktree、分屏终端、行级差异批注回传、网页元素定位与 SSH 远程环境。 | 开发辅助 | 125338 |
 | [Outlines](docs/outlines.md#中文) | 面向本地与 API 大模型的 Python 结构化约束生成库，基于类型声明、Pydantic 模型与函数签名强制输出合法的 JSON 与工具调用结构。 | 开发辅助 | 16013 |
+| [Oxc](docs/oxc.md#中文) | 用 Oxlint 在命令行检查 JS/TS 源码并输出诊断，用 Oxfmt 格式化文件。Rust 工具库还提供语法解析、JSX 转换、模块解析与代码压缩。 | 开发辅助 | 24088 |
 | [Pipecat](docs/pipecat.md#中文) | 用于构建实时语音与多模态交互智能体的 Python 流水线框架与 CLI（pipecat init），可串联多家语音识别、大模型、语音合成及网页/电话传输通道。 | 开发辅助 | 17304 |
 | [Plannotator](docs/plannotator.md#中文) | 面向 AI 编码智能体的本地浏览器审阅 CLI 与界面，支持批注计划、文档、HTML 产物与代码差异并将行级反馈送回会话。 | 开发辅助 | 12679 |
 | [PlatformIO Core](docs/platformio-core.md#中文) | 跨平台嵌入式开发命令行工具（pio），通过 platformio.ini 统一管理工具链与依赖，支持多开发板固件编译、单元测试、静态分析与持续集成。 | 开发辅助 | 9747 |
@@ -356,16 +396,21 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [Public APIs](docs/public-apis.md#中文) | 按领域分类整理的公开 HTTP API 与智能体 MCP 服务参考目录，标注认证方式、HTTPS 与 CORS 支持情况。 | 开发辅助 | 499152 |
 | [PyTorch](docs/pytorch.md#中文) | 提供 CPU/GPU 张量计算、自动微分、torch.nn 神经网络组件及 C++ 算子扩展接口的 Python 深度学习框架。 | 开发辅助 | 105706 |
 | [Ragas](docs/ragas.md#中文) | 面向 RAG 与大模型智能体流程的 Python 评测库，结合模型评分与传统指标，并支持合成面向任务的测试数据集。 | 开发辅助 | 16354 |
+| [Rapier](docs/rapier.md#中文) | 基于 Rust 的高性能 2D/3D 刚体物理引擎（含双精度与 URDF/MJCF 机器人模型加载），提供 Rust、C/C++、Python、JS/TS 与 Bevy 绑定。 | 开发辅助 | 6636 |
 | [Rattle](docs/rattle.md#中文) | 类 Rust 依赖类型语言与端到端形式化验证工具链，面向 LLM 生成代码，提供证明助手、x86 模型与 Agent Skills。 | 开发辅助 | 24366 |
 | [REA](docs/rea.md#中文) | 通过 MCP 与 CLI 连接多种逆向分析后端，支持检查原生二进制、JavaScript、Electron、.NET、Android APK 及网络抓包记录。 | 开发辅助 | 460761 |
+| [React Bits](docs/react-bits.md#中文) | 包含 220+ 动效组件与 Shader/粒子背景的开源 React/Next.js UI 库，提供 JS/TS 与 CSS/Tailwind 四种源码变体及 jsrepo 注册表、MCP 指南与智能体技能支持。 | 开发辅助 | 55481 |
+| [React Doctor](docs/react-doctor.md#中文) | 从 CLI 或智能体技能扫描 React 源码和变更，报告状态管理、副作用、性能与无障碍问题。可在 CI 中识别拉取请求引入的新问题。 | 开发辅助 | 15382 |
 | [Reverse API Engineer](docs/reverse-api-engineer.md#中文) | 通过人工或 AI 浏览器捕获网站 HAR 流量并生成多语言类型化 API 客户端与只读 MCP 服务器的 CLI 工具及编码助手技能。 | 开发辅助 | 10262 |
 | [ROS 2](docs/ros2.md#中文) | ROS 2 机器人中间件源码清单与分布式运行时，通过 DDS 话题、服务和动作接口连接 C++ 与 Python 的感知、规划和控制节点。 | 开发辅助 | 6559 |
 | [rust-anything](docs/rust-anything.md#中文) | 提供 CLI、MCP 服务与智能体技能的渐进式 Rust 迁移工具，结合 FFI 桥接、原版录制回放比对与门禁验证行为一致性。 | 开发辅助 | 9104 |
 | [S2Arm](docs/s2arm.md#中文) | 将用户自备的部分 Switch 游戏代码转换为苹果设备的 ARM64 程序，并提供图形化打包与游戏库管理。 | 开发辅助 | 3346 |
 | [Screenshot to Code](docs/screenshot-to-code.md#中文) | 基于 React 与 FastAPI 的网页界面生成应用，根据截图、设计稿或录屏生成 HTML、React、Vue 代码并支持浏览器实时预览迭代。 | 开发辅助 | 81243 |
+| [scroll-world](docs/scroll-world.md#中文) | 面向 Claude Code 与 Codex 的沉浸式 3D 滚动穿越品牌落地页生成 Agent Skill，自动串联微缩场景生图、首尾帧锁定过渡视频链与无框架原生 JS 滚动引擎。 | 开发辅助 | 12066 |
 | [Security Audit Skill](docs/security-audit-skill.md#中文) | Cloudflare 开源的源码安全审计智能体技能与 Node.js 校验脚本，组织分阶段入口与边界审查，并验证覆盖台账与结构化发现。 | 开发辅助 | 73608 |
 | [Semantica](docs/semantica.md#中文) | 把多来源数据构建为知识图谱与上下文图的 Python 库，提供实体关系提取、本体规则分析、图查询及数据来源与推理过程记录。 | 开发辅助 | 14627 |
 | [Serena](docs/serena.md#中文) | 为编程智能体提供符号级检索、编辑、重构和调试工具。通过 MCP 接入助手，使用语言服务器或 JetBrains 后端。 | 开发辅助 | 31391 |
+| [shadcn/ui](docs/shadcn-ui.md#中文) | shadcn/ui 的 CLI 根据项目配置和组件名，把按钮、卡片、对话框等可编辑源码加入前端项目，支持搜索组件注册表和预览文件差异。 | 开发辅助 | 132002 |
 | [Shannon](docs/shannon.md#中文) | 自主 AI 渗透测试代理，分析源代码并对运行中的 Web 应用与 API 执行真实利用，仅报告有可复现 PoC 的漏洞。 | 开发辅助 | 53527 |
 | [SkillEvaluator](docs/skill-evaluator.md#中文) | NVIDIA 推出的三层智能体技能评估 CLI 与 CI 框架，覆盖静态质量规则、安全扫描、语义重叠去重、宿主兼容性及沙箱实测效果。 | 开发辅助 | 3513 |
 | [Skills For Real Engineers](docs/skills.md#中文) | 面向编程智能体的工程技能集合，覆盖需求访谈、领域架构建模、规格拆解、测试驱动开发、故障诊断与代码审查。 | 开发辅助 | 324716 |
@@ -373,13 +418,17 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [Spec Kit](docs/spec-kit.md#中文) | 提供规格驱动开发的 CLI、技能和模板。把需求规格转换为计划、任务和代码，并支持检查与缺陷修复流程。 | 开发辅助 | 149841 |
 | [Stack Diagram](docs/stack-diagram.md#中文) | 面向编码助手的架构图生成技能与 Python 工具，将技术栈描述转换为带服务图标和连线的明暗主题 SVG、HTML 与 PNG 架构图。 | 开发辅助 | 2537 |
 | [Stitch Design Skills](docs/stitch-skills.md#中文) | 通过 Google Stitch 的 MCP 接口，为智能体提供界面设计、设计系统提取和前端实现技能。 | 开发辅助 | 9786 |
+| [SuperClaude Framework](docs/superclaude-framework.md#中文) | 给 Claude Code 安装斜杠命令，把需求文档拆成实施计划，或按质量、性能和架构检查指定源码并生成报告。 | 开发辅助 | 24035 |
 | [Superpowers](docs/superpowers.md#中文) | 面向编码智能体的可组合技能套件，将需求澄清、实施计划、子智能体协作、系统化调试与代码审查串联成规范流程。 | 开发辅助 | 318748 |
 | [T3 Code](docs/t3code.md#中文) | 统一管理多个编码 Agent 的会话、变更差异和远程连接，可从桌面、网页或手机继续开发任务。 | 开发辅助 | 62317 |
+| [TanStack Table](docs/tanstack-table.md#中文) | 用 React、Vue 等框架的 JS/TS 适配器把数据和列定义转换为可筛选、排序、分组和选择的行模型，供应用渲染自定义表格。 | 开发辅助 | 28924 |
 | [Taste Skill](docs/taste-skill.md#中文) | 面向编码智能体的前端网页设计技能（design-taste-frontend）与 Node.js 真实浏览器校验脚本，涵盖配色版式、素材工具与交付检查。 | 开发辅助 | 116605 |
 | [Text to CAD](docs/text-to-cad.md#中文) | 基于 build123d 与 OpenCASCADE 的编码智能体 CAD 技能与工具链，把自然语言设计需求转为参数化脚本、STEP/STL、图纸及制造检查。 | 开发辅助 | 26417 |
 | [ThinkRail](docs/thinkrail.md#中文) | 在独立 Git 工作区并行运行 pi 编码任务，对照 SPEC.md 和代码差异审查智能体的改动。 | 开发辅助 | 8661 |
+| [ThreeUI Community](docs/threeui.md#中文) | ThreeUI 免登录开源社区版交互式 React 组件库与可视化组件目录（@designcodeio/threeui），内置 50 个父级组件与 164 个可预览变体，支持子路径按需导入与本地 Vite 实时调试。 | 开发辅助 | 7959 |
 | [TokenEconomizer](docs/token-economizer.md#中文) | 为编程智能体复用仓库经验、裁剪少用工具并识别失败循环，记录包含插件自身模型调用的会话成本。 | 开发辅助 | 7272 |
 | [UI UX Pro Max](docs/ui-ux-pro-max-skill.md#中文) | 面向 AI 编程助手的 UI/UX 设计技能，提供风格、配色、字体与行业规则检索及设计系统生成，指导助手完成界面设计与实现。 | 开发辅助 | 170348 |
+| [Unity MCP](docs/unity-mcp.md#中文) | 连接 AI 编码助手与 Unity Editor 的 MCP 服务端与编辑器插件，提供 50 个工具入口操控 3D 场景与 GameObject、编辑并 Roslyn 校验 C# 脚本、管理资源及运行测试构建。 | 开发辅助 | 17194 |
 | [Univer](docs/univer.md#中文) | 用于浏览器嵌入与 Node.js 无界面处理的 Apache-2.0 电子表格和文档 JS/TS SDK，提供公式计算、渲染与程序化编辑接口。 | 开发辅助 | 27511 |
 | [Universal Modder](docs/universal-modder.md#中文) | 提供游戏模组制作的 Agent 技能、um 命令行工具和知识库，覆盖引擎识别、资源处理与游戏内验证。 | 开发辅助 | 9725 |
 | [Unreal Engine Skills for Claude Code](docs/unreal-engine-skills.md#中文) | Epic Games 官方 Claude Code 插件与技能钩子，指导智能体通过 MCP 操作 Unreal Editor 的场景、蓝图、材质、动画与测试。 | 开发辅助 | 1980 |
@@ -388,20 +437,26 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [Voxel Musou](docs/voxel-musou.md#中文) | 浏览器 Three.js 体素动作游戏示例，包含多角色、章节与试炼，适合研究轻量游戏逻辑、渲染和本地进度管理。 | 开发辅助 | 178 |
 | [vphone-cli](docs/vphone-cli.md#中文) | 基于 Apple Virtualization 与 PCC 研究虚拟机的 Apple Silicon 虚拟 iPhone 工具，提供固件准备、快照克隆与自动化接口。 | 开发辅助 | 16695 |
 | [Wakaru](docs/wakaru.md#中文) | JavaScript 反编译工具，可拆分打包文件、展开压缩代码并恢复部分转译结构，提供 CLI 和网页试用。 | 开发辅助 | 1090 |
+| [Wall-X](docs/wall-x.md#中文) | Wall-X 提供 WALL 系列视觉语言动作模型（VLA）的训练与推理脚本，可用 LeRobot 数据微调模型，根据相机图像、机器人状态和语言指令预测一段动作，并在 LIBERO 中评估。 | 开发辅助 | 1385 |
 | [Worktrunk](docs/worktrunk.md#中文) | 提供 wt / git-wt 命令与 Shell 集成的并行 Git worktree 管理工具，支持列表状态查看、目录切换、生命周期钩子与强删前恢复备份。 | 开发辅助 | 12565 |
+| [wshobson/agents](docs/wshobson-agents.md#中文) | 面向 Claude Code、Codex CLI 和 OpenCode 等编程工具的插件集，可将 Markdown 角色、技能与命令转换为各工具可加载的文件，并用 plugin-eval 检查技能。 | 开发辅助 | 44267 |
 | [Zephyr](docs/zephyr.md#中文) | 面向微控制器的可扩展嵌入式实时操作系统（RTOS）与 west 构建测试 CLI，支持 Arm、RISC-V、x86 板卡及 QEMU 仿真验证。 | 开发辅助 | 17451 |
+| [Zoo Design Studio](docs/kittycad-modeling-app.md#中文) | Zoo Design Studio 是 KittyCAD 的桌面 CAD 应用。用鼠标绘制零件或直接编辑 KCL 源码，都能更新同一份三维模型并用版本控制追踪尺寸改动。 | 开发辅助 | 1390 |
 
 </details>
 
 <a id="included-media"></a>
 
 <details>
-<summary><strong>图像与音视频</strong> · 125 项</summary>
+<summary><strong>图像与音视频</strong> · 168 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
 | [3D Model Anything](docs/3d-model-anything.md#中文) | 结合 Node.js 网页场景编辑器与智能体技能的工作流工具，将 iPhone LiDAR 房间扫描与照片转为可交互编辑的 Three.js 三维场景。 | 图像与音视频 | 3031 |
 | [Abyssal Garden](docs/abyssal-garden.md#中文) | 封装为单文件 HTML 的 WebGPU 程序化海底 3D 交互场景（附可读源码构建工程），支持地形生物着色器渲染、画质分档与实时音频合成。 | 图像与音视频 | 1440 |
+| [ACE Music V1 Flash](docs/ace-music-v1-flash.md#中文) | 基于循环 2B 语言模型与 DiT 的开源本地流式全曲音乐生成系统，支持 30 语种人声或器乐 48 kHz 歌曲合成，跨 MLX/PyTorch/vLLM/C++ 并提供桌面端、CLI、Python 库与 Agent Skill。 | 图像与音视频 | 8356 |
+| [ACE-Step](docs/ace-step.md#中文) | 开源音乐生成基座模型与 CLI/API 工具链（acestep、infer-api.py），支持文本歌词生曲、Audio2Audio 重混、音色克隆、歌词编辑与 LoRA 微调。 | 图像与音视频 | 5356 |
+| [ACE-Step 1.5](docs/ace-step-1-5.md#中文) | 开源本地音乐生成与编辑模型（LM 规划器 + DiT 架构），支持提示词与 50+ 语种歌词生成最长 10 分钟歌曲、翻唱重绘、人声转伴奏及 LoRA 微调，提供 CLI、HTTP API、Gradio 与 Docker。 | 图像与音视频 | 16973 |
 | [Anatomy](docs/anatomy.md#中文) | 面向编码智能体的机械隐喻原理图技能与 Node.js 工具包，生成带交互与因果读数的等轴测 SVG、WebGL 着色器层、独立 HTML 或 React 组件。 | 图像与音视频 | 27394 |
 | [Anidoodle](docs/anidoodle.md#中文) | 面向 Claude Code/Codex 的代码手绘插画与逐笔动画技能及 Node.js/FFmpeg 工具集，内置 32 种画风、角色连续性控制与代码配乐。 | 图像与音视频 | 1693 |
 | [Animate](docs/animate.md#中文) | 面向 Claude Code 的程序化动画技能，通过分镜确认与单 Canvas 绘制剪纸、像素、数学等风格画面及配乐，经 Playwright 与 FFmpeg 导出 MP4。 | 图像与音视频 | 1967 |
@@ -409,22 +464,29 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [Arnis](docs/arnis.md#中文) | 跨平台桌面应用与 CLI 地图生成工具，读取 OpenStreetMap 地理与高程数据生成 Minecraft、Luanti 与 Hytale 方块世界。 | 图像与音视频 | 18642 |
 | [ArtCraft](docs/artcraft.md#中文) | 桌面 AI 创作工作台，结合二维画面编排、三维场景和图像/视频模型，组织生成素材与创作流程。 | 图像与音视频 | 41207 |
 | [ASCII](docs/ascii.md#中文) | 可嵌入网页的 TypeScript ASCII 动画组件库，支持 React、Next.js、Astro、Web Components 与 HTML，并可导出 SVG 动画。 | 图像与音视频 | 1232 |
+| [Audacity](docs/audacity.md#中文) | 跨 Windows、macOS 与 Linux 的 GPLv3 开源多轨桌面数字音频编辑器与录音工具，支持波形精修、内置效果器与 VST3 插件后期混音。 | 图像与音视频 | 19506 |
+| [AudioCraft](docs/audiocraft.md#中文) | Meta 开源的 PyTorch 深度学习音频生成与编解码库，集成 MusicGen、JASCO、AudioGen、MAGNeT、EnCodec 与 AudioSeal 的推理及训练代码（代码 MIT，权重 CC-BY-NC 4.0）。 | 图像与音视频 | 24127 |
 | [Auto-Editor](docs/auto-editor.md#中文) | 高速 Nim 命令行自动视频剪辑工具，自带官方 Agent Skill，支持静音/运动裁剪、变速与 NLE 时间轴 XML 导出。 | 图像与音视频 | 6592 |
 | [AutoClip](docs/autoclip.md#中文) | 本地优先的桌面应用、Web 服务、CLI 与 MCP 工具（autoclip-mcp），将播客、访谈和直播回放自动剪成带说话人跟踪、烧录字幕与封面的多平台短视频。 | 图像与音视频 | 15521 |
 | [Awesome DESIGN.md](docs/awesome-design-md.md#中文) | 面向编程与设计智能体的知名网站 DESIGN.md 规范文集，以纯文本 Markdown 提炼配色、字体排版、设计变量、布局与组件规则供生成界面时复用。 | 图像与音视频 | 127606 |
 | [Awesome Fable 5.2](docs/awesome-fable-5-2.md#中文) | 汇总 286 个 Claude Fable 5.2 浏览器游戏、3D 场景、动画与网页工具的参考目录及可搜索网页索引，附提示词与源码链接供 AI 生成任务借鉴。 | 图像与音视频 | 2041 |
 | [Bang Motion](docs/bang-motion.md#中文) | 面向编码智能体的动态网页动画技能，以连续镜头将图文编排为单个 index.html，并支持通过 Puppeteer 与 FFmpeg 导出横竖屏 MP4。 | 图像与音视频 | 2201 |
+| [bezier-easing](docs/bezier-easing.md#中文) | 零依赖 MIT 开源 JavaScript/TypeScript 三次贝塞尔缓动函数库（BezierEasing），以采样与牛顿迭代法实现与 CSS cubic-bezier 一致的动画插值计算。 | 图像与音视频 | 1855 |
 | [Blender](docs/blender.md#中文) | 免费开源 3D/2D 动画、建模与视频剪辑套件，支持无头 CLI（blender -b -P）与 bpy Python API 脚本自动化渲染。 | 图像与音视频 | 24283 |
 | [BlenderGIS](docs/blendergis.md#中文) | Blender 地理空间插件与 bpy 接口（importgis.osm_file），导入 OSM、Shapefile 与 GeoTIFF 高程数据构建三维地形街区场景。 | 图像与音视频 | 10008 |
+| [C++ 3D Styles](docs/cpp-3d-styles.md#中文) | 包含 630 种程序化 C++ 三维动画风格、16 部多镜头短片源码及 Code-to-Video 智能体技能，支持按视觉配方改编 C++ 场景并渲染有声 MP4。 | 图像与音视频 | 3298 |
 | [Camera Shakify](docs/camera-shakify.md#中文) | Blender 相机抖动插件与 bpy 接口（camera_shake_add），支持在三维镜头上叠加多组可调强度、速度与时间偏移的手持运镜抖动。 | 图像与音视频 | 1370 |
 | [cinecode](docs/cinecode.md#中文) | 面向编码智能体的影片制作技能。用网页画布或 Three.js 编排画面与声音，通过浏览器和 FFmpeg 输出 MP4。 | 图像与音视频 | 2593 |
 | [Cinetic](docs/leonxlnx-cinetic.md#中文) | 面向编码智能体的动效设计技能（$cinetic-studio）与插件，从简报覆盖脚本节奏、字形合成、配乐剪辑及带可编辑源码的 1080p60 影片导出。 | 图像与音视频 | 4175 |
 | [Claude Animated Shorts](docs/claude-animated-shorts.md#中文) | 面向 Claude Code 的竖屏动画短片技能。用 Three.js 与 Remotion 渲染角色、场景和声音，附带桥梁故事示例。 | 图像与音视频 | 3658 |
 | [Claude Animation Base](docs/claudeanimationbase.md#中文) | 基于 Node.js、p5.js 与 p5.brush 的手绘角色动画起始工程，提供 Clawd 角色、时间线、接触表检查及无头 Chrome/FFmpeg MP4 渲染。 | 图像与音视频 | 2995 |
+| [Claude Animation Skills](docs/claude-animation-skills.md#中文) | 包含 16 种视觉风格的 Claude Code 本地动画技能集，基于 GSAP/Three.js、HyperFrames 与 FFmpeg 将创意渲染为 1080x1920 竖屏 MP4 短片。 | 图像与音视频 | 4504 |
 | [code2video-nano](docs/code2video-nano.md#中文) | 收录 21 个 Code2Video 创作简报、离线对比页与 23 组基线/技能版程序化视频渲染源码（含 render.sh），覆盖 Blender、GLSL、Three.js 与 C++17。 | 图像与音视频 | 26 |
 | [ComfyUI](docs/comfyui.md#中文) | 基于可视化节点图的桌面/网页应用与本地 HTTP API 工作流引擎，用于组合、排队执行和复用图像、视频、音频等生成式 AI 推理管线。 | 图像与音视频 | 147310 |
 | [CosyVoice](docs/cosyvoice.md#中文) | 提供 Python 接口与 WebUI 的开源语音生成工具库，支持跨语言零样本声音克隆、自然语言指令控制情感语速、发音修正及双向流式语音合成。 | 图像与音视频 | 24432 |
 | [Deep-Live-Cam](docs/deep-live-cam.md#中文) | 使用本地 ONNX 模型的 Python 桌面图形应用（python run.py），凭单张源人脸图即可进行实时摄像头换脸、多脸映射及图片与视频导出。 | 图像与音视频 | 102039 |
+| [Demucs](docs/demucs.md#中文) | 基于混合频谱/波形跨域 Transformer（htdemucs v4）的开源音乐音源与人声伴奏分离 Python 库与命令行工具，支持人声、鼓、贝斯、伴奏四轨分离及双轨卡拉 OK 提取。 | 图像与音视频 | 3779 |
+| [Depth Anything V2](docs/depth-anything-v2.md#中文) | 单目图像与视频深度估计基座模型与 PyTorch 工具链（Small/Base/Large 及度量深度扩展），提供 Python API、run.py/run_video.py 脚本与 Gradio 界面。 | 图像与音视频 | 9446 |
 | [Deskworlds](docs/deskworlds.md#中文) | 本地运行的 macOS 菜单栏动态壁纸桌面应用（亦支持 WebGL2 浏览器模式），渲染可投喂互动的程序化水景与自然 3D 场景，并按桌面可见性与电源状态自动降载。 | 图像与音视频 | 468 |
 | [Diagram Design](docs/diagram-design.md#中文) | 面向智能体的独立图表设计技能与布局几何校验器，支持导入常见图表格式并按主题与品牌配色输出无外部依赖的 HTML 与 SVG 结构、流程和对比图。 | 图像与音视频 | 67558 |
 | [Diffusers](docs/diffusers.md#中文) | Hugging Face 基于 PyTorch 的扩散模型 Python 库（diffusers），提供预训练图像、视频、音频生成流水线、可替换采样调度器与微调示例。 | 图像与音视频 | 34932 |
@@ -440,6 +502,7 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [FFmpeg](docs/ffmpeg.md#中文) | 开源多媒体命令行引擎（ffmpeg/ffprobe/ffplay）与底层 C 音视频库，支持转码、滤镜图合成、序列帧编码、字幕烧录与配音混流。 | 图像与音视频 | 70393 |
 | [ffmpeg-skill](docs/ffmpeg-skill.md#中文) | 面向编程智能体的本地视频编辑技能、CLI 与 42 工具 MCP 服务，基于 FFmpeg 完成剪辑、去静音、字幕、响度处理与成片自检及 HTML 复核。 | 图像与音视频 | 10542 |
 | [Fish Speech](docs/fish-speech.md#中文) | 支持多角色配音、跨语种声音克隆、情感标签控制与 Drama 3 多轮局部语音编辑的模型推理套件，提供 CLI、API、Docker 与 WebUI。 | 图像与音视频 | 33764 |
+| [FramePack](docs/framepack.md#中文) | 本地 Gradio 图生视频工具，用参考图和动作提示词逐段生成 30 fps MP4，支持固定种子、时长设置和中途预览。 | 图像与音视频 | 17622 |
 | [FreeMoCap](docs/freemocap.md#中文) | 无标记三维动作捕捉界面与 Python 工具（freemocap），支持多机位标定、MediaPipe 关键点三角测量、骨架重建与 Blender 导出。 | 图像与音视频 | 11218 |
 | [FunASR](docs/funasr.md#中文) | 集成离线与流式语音识别、VAD 语音检测、标点恢复及说话人处理的音频工具集，提供 Python AutoModel 接口与导出 JSON/SRT 的 CLI。 | 图像与音视频 | 21058 |
 | [Gathered Scenes Zine Skill](docs/gathered-scenes-zine-skill.md#中文) | 面向智能体的撕纸拼贴纸刊技能（scenes-gathered-zine-v1-3），保留照片片段并延展插画、色块与双语短文案，默认输出 3:5 竖版画面。 | 图像与音视频 | 5660 |
@@ -447,6 +510,7 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [GNM](docs/gnm.md#中文) | Google 开源的参数化 3D 人体与头部统计模型（支持 NumPy/JAX/PyTorch/TF）及单目图像/视频到带表情 3D 头部网格的推理拟合套件。 | 图像与音视频 | 8367 |
 | [God's Eye View](docs/gods-eye-view.md#中文) | 支持 Node.js 与 Docker 部署的交互式三维地球 Web 应用，叠加卫星、航班、船舶、地理与环境公开图层，支持地图导入与街景联动。 | 图像与音视频 | 65241 |
 | [GPT-SoVITS](docs/gpt-sovits.md#中文) | 支持零样本推理与少样本微调的声音克隆及跨语种语音合成套件（python webui.py），集成人声分离、音频切片、ASR 转写与标注工具。 | 图像与音视频 | 65252 |
+| [GSAP](docs/gsap.md#中文) | 零依赖框架无关的 JavaScript 动画与时间轴编排引擎，支持 CSS、SVG、Canvas 与 WebGL，内置 ScrollTrigger、Flip、SplitText 与 MorphSVG 等插件。 | 图像与音视频 | 33385 |
 | [Handy](docs/handy.md#中文) | 跨平台快捷键本地语音听写桌面应用（含 CLI 控制与后处理钩子），支持 Whisper、Parakeet 等离线模型与 VAD，识别后自动粘贴到当前输入框。 | 图像与音视频 | 38948 |
 | [Hex](docs/hex.md#中文) | 跨平台本地语音听写与录音文件转写工具，提供桌面端、CLI、本地认证 API 与 TypeScript SDK，支持自定义词表、转写历史与文本处理管道。 | 图像与音视频 | 7045 |
 | [HolyArrs](docs/holyarrs.md#中文) | 通过 Docker 自托管的媒体库请求与入库管理 Web 应用，整合来源配置、请求审批、筛选规则与字幕处理，并连接现有下载器与媒体服务器。 | 图像与音视频 | 1325 |
@@ -454,6 +518,7 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [Huashu Design](docs/huashu-design.md#中文) | 面向编码智能体的 HTML 原生设计技能，支持多方向视觉探索、交互式网页与 App 原型、导出可编辑 PPTX 的幻灯片、信息图及 MP4/GIF 动效。 | 图像与音视频 | 29538 |
 | [huashu-motion](docs/huashu-motion.md#中文) | 面向产品发布片与节奏编排的动效技能及 om CLI 工具链，支持配乐卡点、om studio 点帧批注、自动质检与多 Chrome 并行渲染 MP4/MOV。 | 图像与音视频 | 3858 |
 | [Hunyuan3D 2](docs/hunyuan3d-2.md#中文) | 两阶段图像转带纹理 3D 资产系统（DiT 形状生成与 Paint 纹理合成），提供 Python 接口、Gradio、API 服务与 Blender 插件。 | 图像与音视频 | 15462 |
+| [HY-Motion 1.0](docs/hy-motion-1-0.md#中文) | 腾讯混元十亿参数级 DiT 流匹配文本转 3D 人体骨骼动作生成模型（1.0B/0.46B），提供 local_infer.py、Gradio 界面与 FBX 动画管线支持。 | 图像与音视频 | 2931 |
 | [Hyperframes](docs/hyperframes.md#中文) | 基于 HTML/CSS 可定位动画的程序化视频引擎，提供 CLI、Agent 技能与桌面工作台，经无头 Chromium 与 FFmpeg 渲染 MP4。 | 图像与音视频 | 85034 |
 | [Ian Xiaohei Illustrations](docs/ian-xiaohei-illustrations.md#中文) | 面向 Codex 的中文文章配图技能，先提炼核心概念规划分镜清单，再生成并校验 16:9 白底手绘“小黑”风格隐喻 PNG 插图。 | 图像与音视频 | 13217 |
 | [Immich](docs/immich.md#中文) | 基于 Docker Compose 自托管的照片与视频图库（含 Web 与手机自动备份端），支持 RAW/实况照片、人脸识别聚类与本地 CLIP 语义检索。 | 图像与音视频 | 119440 |
@@ -463,14 +528,21 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [KittenTTS](docs/kittentts.md#中文) | 轻量多语种 Python 语音合成库（KittenTTS），支持在本地 CPU 上通过 ONNX Runtime 流式合成、调节语速并导出 WAV 旁白。 | 图像与音视频 | 17336 |
 | [Kokoro](docs/kokoro.md#中文) | Kokoro-82M 轻量语音模型的 Python 推理库（KPipeline），支持在本地 CPU 上分段合成普通话、英语等多语种 24 kHz WAV。 | 图像与音视频 | 11014 |
 | [Kokoro-FastAPI](docs/kokoro-fastapi.md#中文) | 面向 Kokoro-82M 的本地与 Docker TTS 服务，提供 OpenAI 兼容接口、词级时间戳字幕与音色混合，支持 CPU/GPU/MPS。 | 图像与音视频 | 5836 |
+| [LatentSync](docs/latentsync.md#中文) | 用命令行或 Gradio 输入人像视频和配音音轨，LatentSync 通过音频条件潜扩散模型调整嘴部动作，输出与新语音同步的 MP4。 | 图像与音视频 | 6478 |
 | [Lemo-Opuscar](docs/lemo-opuscar.md#中文) | 面向编程智能体的代码动画短片模板库与技能，收录 99 种视觉风格指南、提示词与示例源码，通过浏览器逐帧渲染与 FFmpeg 合成可逐镜头修改的影片。 | 图像与音视频 | 16446 |
+| [line-art-animation](docs/line-art-animation.md#中文) | 面向编码智能体的手绘墨线 SVG 动画技能、本地 MCP 服务与零依赖 TypeScript 库，内置步态求解、昼夜循环与确定性逐帧视频导出。 | 图像与音视频 | 1820 |
 | [LivePortrait](docs/liveportrait.md#中文) | 基于驱动视频或可复用运动模板的人物与动物肖像动画生成工具，提供命令行推理（python inference.py）与 Gradio 交互界面。 | 图像与音视频 | 19514 |
+| [LosslessCut](docs/lossless-cut.md#中文) | LosslessCut 是基于 FFmpeg 的桌面音视频剪辑器，支持无损裁剪、合并片段和无转码换封装，可通过 CLI 打开剪辑工程并用本机 HTTP API 导出片段。 | 图像与音视频 | 47770 |
 | [Lottie Web](docs/lottie-web.md#中文) | 在浏览器中以 SVG、Canvas 或 HTML 渲染 Lottie JSON 动画的 JS 库，支持按帧精确定位与分段播放以辅助视频合成检查。 | 图像与音视频 | 33391 |
 | [LTX-2](docs/ltx-2.md#中文) | 面向同步音视频生成的 Python 流水线与 LoRA 训练工具库，支持文/图/音生视频、IC-LoRA 视频转换、关键帧插值与局部片段重生成。 | 图像与音视频 | 10280 |
+| [LTX-Video](docs/ltx-video.md#中文) | LTX-Video v0.9.x 的命令行和 Python 推理工具，支持文生视频、图生视频、多关键帧动画和双向视频续写，输出 MP4。 | 图像与音视频 | 11905 |
 | [Mac Duo](docs/mac-duo.md#中文) | 基于 ScreenCaptureKit 与 Metal 的 macOS 菜单栏工具，按 MacBook 屏幕开合角为实时画面施加透视倾斜、模糊与渐暗。 | 图像与音视频 | 1236 |
 | [Manim Community](docs/manim.md#中文) | 社区维护的开源 Python 程序化数学与讲解动画引擎，可通过 manim CLI 与 Scene 脚本在本地免费渲染视频或静帧。 | 图像与音视频 | 44864 |
 | [ManimGL (3b1b/manim)](docs/manimgl.md#中文) | 3Blue1Brown 创建的开源 OpenGL 加速 Python 程序化动画引擎，通过 manimgl CLI 支持实时交互预览与本地数学讲解视频渲染。 | 图像与音视频 | 98147 |
+| [MASt3R](docs/mast3r.md#中文) | 基于三维空间锚定的稠密图像匹配、多视图度量三维重建（MASt3R-SfM）与视觉定位 PyTorch 框架，提供 demo.py、visloc.py 与 Docker 交互演示。 | 图像与音视频 | 3208 |
+| [Material Maker](docs/material-maker.md#中文) | 基于 Godot Engine 的开源节点图程序化纹理制作与 3D 模型表面绘制桌面工具，通过互联程序化节点编排材质贴图与自定义画笔，服务于游戏与 3D 资产制作管线。 | 图像与音视频 | 6860 |
 | [MCP for Blender](docs/mcp-for-blender.md#中文) | 包含 Blender 插件与本地 Python MCP 服务的桥接工具，让 AI 智能体用自然语言编排三维场景、网格材质、脚本执行与场景渲染。 | 图像与音视频 | 34616 |
+| [MediaPipe](docs/mediapipe.md#中文) | MediaPipe 提供跨平台端侧机器学习 SDK。Python 的 ObjectDetector 可在图片、视频帧和摄像头画面中检测目标，返回边界框、类别和置信度。 | 图像与音视频 | 38442 |
 | [MG Styles 15](docs/mg-styles-15.md#中文) | 15 支 10 秒程序化动态设计样片集，公开提示词、SVG/Three.js/Blender 源码、Python 声音脚本与 FFmpeg 流程。 | 图像与音视频 | 3540 |
 | [MLT Framework](docs/mlt.md#中文) | 开源多媒体时间轴框架与 melt 命令行工具，支持脚本化多轨音视频拼接、转场、滤镜及可复现的 XML/CLI 渲染导出。 | 图像与音视频 | 1905 |
 | [MLX Audio](docs/mlx-audio.md#中文) | 面向 Apple Silicon 的 MLX 本地语音库，提供 TTS/STT/STS 命令行与 OpenAI 兼容服务运行 Kokoro 等模型。 | 图像与音视频 | 8512 |
@@ -479,50 +551,73 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [MoneyPrinterTurbo](docs/moneyprinterturbo.md#中文) | 提供 WebUI、API、CLI 与 Docker 部署的短视频自动化生成系统，可将主题或自定义文稿转化为脚本、TTS 配音、字幕与多画幅成片。 | 图像与音视频 | 144052 |
 | [MOSS-TTS](docs/moss-tts.md#中文) | 覆盖中粤英等 31 种语言的长篇语音合成工具，支持拼音/IPA 发音与时长控制，并可通过 llama.cpp（GGUF）与 ONNX 在本地离线推理。 | 图像与音视频 | 4495 |
 | [MOSS-TTS-Nano](docs/moss-tts-nano.md#中文) | 支持中文等 20 种语言的轻量级本地语音合成 CLI 与服务，可通过 ONNX 在 CPU 上免费合成多镜头 WAV 旁白与授权音色克隆。 | 图像与音视频 | 4823 |
+| [Motion](docs/motion.md#中文) | 面向 JavaScript、React（motion/react）与 Vue（motion-v）的 MIT 开源混合动画引擎，支持弹簧、手势、布局过渡、滚动时间轴及官方 motion-ai 技能与 MCP 服务。 | 图像与音视频 | 37804 |
 | [Motion Canvas](docs/motion-canvas.md#中文) | 开源 TypeScript 生成器驱动的 2D 矢量程序化动画库与实时可视化编辑器，支持配音同步动态图形制作与视频导出。 | 图像与音视频 | 21637 |
 | [Motion Design Skill](docs/motion-design-skill.md#中文) | LottieFiles 开源的编程智能体动效设计技能，提供缓动曲线、错落入场与微交互规范，适配 CSS、GSAP 与 Lottie。 | 图像与音视频 | 5009 |
 | [motion-skills](docs/motion-skills.md#中文) | 开源编程智能体动态图形技能集，内置 10 项带抽帧自检脚本的核心技能与 npx iart-motion 本地预览工作台，覆盖讲解短片、动态排版与数据图表动画。 | 图像与音视频 | 3685 |
 | [MoviePy](docs/moviepy.md#中文) | 基于 FFmpeg 的开源 Python 视频编辑与合成库，支持智能体通过 v2 API 编写脚本完成剪辑、字幕标题与音视频配音合成导出。 | 图像与音视频 | 15417 |
 | [MPFB](docs/mpfb2.md#中文) | 面向 Blender 4.2+ 的角色建模插件与 Python 算子，可按体型、肌肉量与场景比例生成可编辑的人体基础三维网格模型。 | 图像与音视频 | 1030 |
 | [MyGo Music](docs/mygo-music.md#中文) | 面向 macOS、Windows 与 Linux 的原生桌面音乐播放器，支持本地无损音频、歌词、播客插件扩展，并可调用本地 Qwen3-ASR 生成字幕。 | 图像与音视频 | 1408 |
+| [Nerfstudio](docs/nerfstudio.md#中文) | 模块化神经辐射场（NeRF）端到端三维场景重建与新视角合成 Python 框架，集成 COLMAP 多视角数据解析、Open3D/PyMeshLab 几何处理、实时 Web 3D 查看器及 Docker/Pixi 环境。 | 图像与音视频 | 12426 |
 | [Open Generative AI](docs/open-generative-ai.md#中文) | 可自托管的 AI 图像与视频创作 Web/桌面工作台，支持文生图、图生视频、口型同步与节点工作流，可接 MuAPI 云端或本地 sd.cpp 推理。 | 图像与音视频 | 35058 |
 | [OpenCreator](docs/opencreator.md#中文) | 以 Codex CLI 为执行引擎的桌面与 Web 多模态创作工作台，结合对话、技能、MCP、独立转录字幕编辑器与版本历史管理图片和视频制作。 | 图像与音视频 | 14380 |
 | [OpenDesign](docs/open-design.md#中文) | 支持桌面端、Web 与 MCP 接入的智能体设计工作台，从参考截图提取 DESIGN.md 规范并生成可预览的 HTML/CSS 原型、演示稿与视频。 | 图像与音视频 | 113471 |
+| [OpenMontage](docs/openmontage.md#中文) | OpenMontage 让编程智能体按自然语言要求编写脚本、制作动画、配音和剪辑视频，也提供将 JSON 分镜渲染为 H.264 MP4 的 Remotion 命令行示例。 | 图像与音视频 | 91919 |
 | [OpenMotion](docs/openmotion.md#中文) | 开源智能体视频工作台、技能与 MCP 服务，用 HTML 与 Motion.md 编写可编辑视频工程，支持拆解复刻参考视频并在时间轴渲染 MP4。 | 图像与音视频 | 16254 |
 | [OpenUSD](docs/openusd.md#中文) | 皮克斯开源的通用场景描述（OpenUSD）C++/Python SDK 与 CLI 工具（usdcat），用于三维场景分层合成、动画交换与格式转换。 | 图像与音视频 | 7837 |
+| [OpenVoice](docs/openvoice.md#中文) | MIT 与 MyShell 开源的即时音色克隆与跨语种语音合成 Python 库（V1/V2），支持细粒度情绪、口音、节奏控制及英西法中日韩原生多语种生成。 | 图像与音视频 | 38515 |
 | [p5.js](docs/p5-js.md#中文) | 开源 JavaScript 创意编程库，通过 setup()/draw() 编写 2D、WebGL 与 WebGPU 生成式动画，支持导出 GIF 与视频。 | 图像与音视频 | 24609 |
 | [Papercraft](docs/papercraft.md#中文) | 面向编程智能体的立体纸艺动画技能与截帧导出脚本，用 Three.js 或 Canvas 模拟纸片沿折痕立起并导出静帧或 MP4 视频。 | 图像与音视频 | 5244 |
 | [PhotoPrism](docs/photoprism.md#中文) | 基于 Docker 自托管的照片与视频管理服务，提供 Web、WebDAV 与只读 MCP 图库检索，支持自动打标、人脸识别及 RAW/EXIF 筛选。 | 图像与音视频 | 40456 |
 | [Piper](docs/piper1-gpl.md#中文) | 基于 ONNX 的高速本地离线语音合成 CLI 与 Python 库（PiperVoice），支持中英文等多语种及按解说稿逐行批量导出 WAV。 | 图像与音视频 | 6747 |
 | [pixelfx](docs/pixelfx.md#中文) | 内置 244 种代码化像素风动画特效的 JS 库，提供 Node 透明 PNG 精灵表导出脚本（兼容主流游戏引擎）与 Claude Code 特效技能。 | 图像与音视频 | 9876 |
 | [Pocket TTS](docs/pocket-tts.md#中文) | Kyutai 开源的本地 CPU 语音合成 CLI 与 Python 库，官方模型支持 7 种语言离线生成 WAV 旁白、HTTP 复用与授权音色克隆。 | 图像与音视频 | 10737 |
+| [Popost](docs/popost.md#中文) | 支持 Codex、Claude Code 等 20+ 智能体的热门社交视频与图文轮播复刻工具（Agent Skill、CLI 与本地画布编辑器），可将 TikTok、小红书、YouTube 等 10+ 平台链接结合 200+ 模板转为可编辑项目。 | 图像与音视频 | 13326 |
 | [PyAV](docs/pyav.md#中文) | FFmpeg 底层 C 库的 Python 绑定，支持通过 av.open 与 add_stream 从 NumPy/Pillow 逐帧编码视频并混流音频。 | 图像与音视频 | 3363 |
+| [PySceneDetect](docs/pyscenedetect.md#中文) | 通过 Python API 检测视频切镜并返回各段起止时间码，或用 scenedetect 命令行按镜头切分视频、保存代表帧。 | 图像与音视频 | 5942 |
 | [Qwen-Image](docs/qwen-image.md#中文) | 接入 Diffusers 的文生图与图像编辑模型及 Gradio/API 服务示例，支持画面内文字渲染与多参考图指令编辑。 | 图像与音视频 | 8487 |
 | [Qwen3-TTS](docs/qwen3-tts.md#中文) | 基于 qwen-tts Python 库的本地十语种语音合成模型，支持预设音色、自然语言语气控制、音色设计、参考音频克隆与批量 WAV 生成。 | 图像与音视频 | 15474 |
+| [rea-video](docs/rea-video.md#中文) | 面向 AI 智能体的开源视频逐镜头逆向拆解 CLI 与 Agent Skill，鉴定实拍/AI 生成/代码渲染制作方式并输出分层 VIDEO.md 包与 HTML/PDF 复刻报告。 | 图像与音视频 | 22865 |
 | [React Three Fiber](docs/react-three-fiber.md#中文) | Three.js 的声明式 React 渲染器，支持编程智能体在 React 或 Remotion 中以 JSX 构建帧级确定性 3D 场景与动画。 | 图像与音视频 | 34649 |
 | [Real-ESRGAN](docs/real-esrgan.md#中文) | 提供 Python 推理脚本与跨平台 NCNN Vulkan 便携 CLI 的图像超分辨率工具，用预训练模型批量修复放大照片与动漫素材。 | 图像与音视频 | 38382 |
 | [rembg](docs/rembg.md#中文) | 提供 CLI、Python 库与 HTTP 服务的图像抠图工具，基于分割模型批量移除背景、监控目录并导出透明图或前景蒙版。 | 图像与音视频 | 26376 |
 | [Remotion](docs/remotion.md#中文) | 基于 React 与 TypeScript 的程序化视频引擎，提供 Studio 交互预览、CLI/服务端批量渲染及编码智能体 Agent Skills。 | 图像与音视频 | 73840 |
+| [Remotion Agent Skills](docs/remotion-skills.md#中文) | 在编程智能体中用 /remotion-create 把文字描述或视频素材编排成 React 合成，添加字幕后可用 /remotion-render 导出视频、静帧或可编辑时间线。 | 图像与音视频 | 10594 |
 | [Revideo](docs/revideo.md#中文) | 基于 TypeScript 生成器的无头程序化视频渲染引擎，支持 Claude / Codex 生成场景并经 renderVideo() 导出 MP4。 | 图像与音视频 | 4313 |
+| [Rhubarb Lip Sync](docs/rhubarb-lip-sync.md#中文) | 从语音录音离线自动生成 2D 角色口型同步时间轴的开源 C++ 命令行工具，支持 6–9 种标准音素口型映射，可导出 JSON、TSV、XML 与 Moho/OpenToonz .dat 文件并集成 After Effects 与 Spine。 | 图像与音视频 | 2977 |
+| [SAM 2 (Segment Anything Model 2)](docs/sam2.md#中文) | 通过 Python 在图像或视频帧上用点或框指定目标，生成分割掩码。SAM 2 支持自动图像分割、多目标跟踪和逐帧掩码传播。 | 图像与音视频 | 20448 |
 | [SAM 3](docs/sam3.md#中文) | Meta 图像与视频分割 Python 库，支持按文字概念、点、框或掩码提示生成目标掩码与边界框，并跨帧跟踪视频目标。 | 图像与音视频 | 12319 |
 | [SAM 3D Objects](docs/sam-3d-objects.md#中文) | 基于 PyTorch 的单图三维物体重建工具，从照片与目标掩码估计形状、纹理、姿态与场景布局，并导出 PLY 三维高斯文件。 | 图像与音视频 | 7991 |
 | [SCM](docs/scm.md#中文) | 面向 Apple Silicon Mac 的本地素材检索桌面应用，支持按画面语义、OCR 文字和 Whisper 对白搜索图片与视频并定位镜头时间。 | 图像与音视频 | 529 |
 | [sherpa-onnx](docs/sherpa-onnx.md#中文) | 基于本地 ONNX 模型的跨平台语音工具包，提供 Python/C++ 接口与离线脚本，支持中英文语音合成、语音识别、说话人分离与强制对齐。 | 图像与音视频 | 16874 |
+| [Shorts Studio Skills](docs/shorts-studio-skills.md#中文) | Shorts Studio Skills 为 Claude Code、Codex 和 Gemini CLI 提供四个短视频制作技能，涵盖竖屏故事脚本、Remotion 与 three.js 三维动画、逐词同步字幕和独立字幕视频导出。 | 图像与音视频 | 1272 |
+| [Stickman Video Director](docs/stickman-video-director.md#中文) | 面向 Claude Code 与 Codex 的开源火柴人动画短视频制作 Agent Skill，支持 20+ 视觉风格，将文本脚本或主题自动编排为含配音、字幕与音效的成品动画视频。 | 图像与音视频 | 15487 |
 | [Subvox](docs/subvox.md#中文) | 基于动态时间规整与统计评估的 macOS 实验原型应用，研究 AirPods 头部运动传感数据能否识别小词汇量无声口型。 | 图像与音视频 | 838 |
 | [SwarmUI](docs/swarmui.md#中文) | 集成生成面板与 ComfyUI 节点工作流的本地可扩展网页界面，支持运行图像、视频与音频生成模型、图像编辑及参数网格对比。 | 图像与音视频 | 4791 |
 | [Sweety Handdraw Video](docs/sweety-handdraw-video.md#中文) | 面向 Claude Code 与 Codex 的手绘口播视频技能及 Python/FFmpeg 本地渲染管线，执行描线、填色、手写文字与旁白时间轴对齐。 | 图像与音视频 | 1218 |
 | [Synfig Studio](docs/synfig.md#中文) | 开源 2D 矢量与补间动画引擎，支持以 XML 场景文件（.sif/.sifz）配合 synfig 无头 CLI 批量渲染动画。 | 图像与音视频 | 2582 |
 | [Teardown](docs/teardown.md#中文) | 面向 Claude Code 的 3D 机械原理演示技能。支持部件拆解、剖视、联动、自动演示与人工交互，可构建离线 HTML 并录制 MP4。 | 图像与音视频 | 3534 |
 | [Three.js](docs/three-js.md#中文) | 基于 WebGL/WebGPU 的 JavaScript 3D 图形库，支持程序化场景、GLTF 模型、相机动画与着色器演示或无头抓帧渲染视频。 | 图像与音视频 | 122594 |
+| [tinyasr](docs/tinyasr.md#中文) | 零依赖端侧多语言语音识别 Rust 库与 C API（含 WebAssembly 支持），采用约 30–38 MiB 的 INT4 量化 Zipformer 模型离线识别 75 种语言，内置流式与二次精修解码、Silero VAD、标点时间戳与 78 语种识别。 | 图像与音视频 | 7360 |
+| [Tone.js](docs/tone-js.md#中文) | 基于浏览器 Web Audio API 的 MIT 开源 TypeScript 交互音乐与程序化合成框架，内置合成器、效果器、音符/节拍时间记法与全局 DAW Transport 调度器。 | 图像与音视频 | 15209 |
+| [TRELLIS.2](docs/trellis-2.md#中文) | 微软开源的 4B 参数图像转 3D 与网格纹理生成模型，基于 O-Voxel 稀疏体素表示生成支持任意复杂拓扑与完整 PBR 材质（颜色/粗糙度/金属度/透明度）的高分辨率 3D 资产。 | 图像与音视频 | 14204 |
 | [Turbo Kart Rally](docs/turbo-kart-rally.md#中文) | 无需构建步骤的浏览器 WebGL2 Three.js 卡丁车竞速示例，展示纯代码程序化生成三维几何、纹理、音效及 AI 对手控制。 | 图像与音视频 | 50 |
+| [Two.js](docs/two-js.md#中文) | 渲染器无关的浏览器 2D 矢量绘图与帧循环动画 JS/TS 库，统一支持 WebGL、Canvas2D 与 SVG 场景图渲染、安全 SVG 导入及面向编程智能体的动画生成工作流。 | 图像与音视频 | 9251 |
+| [UniRig](docs/unirig.md#中文) | 统一三维网格自动绑骨与蒙皮框架（SIGGRAPH 2025），通过自回归骨骼树生成与骨骼-顶点交叉注意力为人物、动物及通用 3D 资产预测骨骼与蒙皮权重。 | 图像与音视频 | 3056 |
 | [Upscayl](docs/upscayl.md#中文) | 使用 AI 超分辨率模型放大低分辨率图像的桌面工具，支持批量处理和模型选择。 | 图像与音视频 | 52784 |
+| [VGGT](docs/vggt.md#中文) | 前馈式多视图三维视觉几何 Transformer（CVPR 2025），可在数秒内从单张至数百张图像联合推理相机内外参、深度图、三维点云图与 3D 点轨迹，并支持导出 COLMAP 格式对接 3DGS/NeRF 及 Gradio/Viser 可视化。 | 图像与音视频 | 14873 |
 | [VHS](docs/vhs.md#中文) | 声明式终端录屏 CLI 工具，通过纯文本 .tape 脚本在本地或 Docker 无头渲染 GIF、MP4 与 WebM 演示视频。 | 图像与音视频 | 21669 |
 | [Video Shotcraft](docs/video-shotcraft.md#中文) | 面向产品宣传片与功能演示的智能体技能与 Remotion 制作管线，采集真实网页素材编排镜头，导出 MP4 与剪映可编辑草稿。 | 图像与音视频 | 19790 |
+| [video-use](docs/video-use.md#中文) | 面向 Claude Code 和 Codex 的视频剪辑技能，按逐词转写去掉口头禅、重录和停顿，用 Python 与 FFmpeg 将剪辑清单渲染为带字幕的 MP4。 | 图像与音视频 | 32896 |
+| [Video2X](docs/video2x.md#中文) | 在 Windows 或 Linux 上用 Video2X 命令行和 Vulkan GPU 做视频超分辨率或补帧，用 Real-ESRGAN、Real-CUGAN 放大画面，或用 RIFE 输出高帧率视频。 | 图像与音视频 | 23341 |
+| [VideoLingo](docs/videolingo.md#中文) | 通过 Streamlit 或本地 HTTP API 转写视频和音频，按词对齐、分段并翻译 SRT 字幕，还可为视频合成配音。 | 图像与音视频 | 19876 |
+| [Voicebox](docs/voicebox.md#中文) | MIT 开源本地 AI 语音工作室，集成声音克隆、自然语言音色设计、跨应用听写、分章 M4B/MP3 导出及兼容 OpenAI 的本地 TTS 接口（POST /v1/audio/speech）。 | 图像与音视频 | 64079 |
 | [VoiceMode](docs/voicemode.md#中文) | 面向编程智能体的开源 MCP 服务器与命令行工具，结合本地离线 Kokoro TTS 与 Whisper.cpp STT，实现双向自然语音对话交互。 | 图像与音视频 | 1545 |
 | [VoiceStudio](docs/voicestudio.md#中文) | 在本地运行语音克隆、声音设计、转录和视频配音。另提供听写、有声书、批量任务及本地 API 与 MCP 接口。 | 图像与音视频 | 110994 |
 | [VoxCPM](docs/voxcpm.md#中文) | 提供 voxcpm CLI 与 Python 接口的 30 语种 48 kHz 语音合成模型，支持文字设计音色、声音克隆及带时间戳的批量旁白生成。 | 图像与音视频 | 44623 |
 | [Wan2.2](docs/wan2-2.md#中文) | 支持单卡/多卡 PyTorch 推理及 Diffusers/ComfyUI 集成的开源视频生成模型套件，涵盖文生视频、图生视频、音频驱动与角色动作动画。 | 图像与音视频 | 18725 |
 | [Whisper](docs/whisper.md#中文) | OpenAI 开源的多语言语音识别模型，提供 whisper CLI 与 Python 接口及 MIT 权重，支持本地音频转写、语种识别与译成英文。 | 图像与音视频 | 112864 |
+| [whisper.cpp](docs/whisper-cpp.md#中文) | 基于 ggml 的零依赖纯 C/C++ OpenAI Whisper 语音识别引擎，提供 whisper-cli 与 C API，支持整数量化、VAD 及 CPU/Apple Silicon/CUDA/Vulkan/Wasm 离线转写。 | 图像与音视频 | 56579 |
 | [WhisperX](docs/whisperx.md#中文) | 提供 whisperx CLI 与 Python 接口的增强语音转写工具，在 Whisper 基础上增加 VAD 批量切分、逐词强制对齐、说话人分离与字幕导出。 | 图像与音视频 | 25405 |
 | [YuE](docs/yue.md#中文) | 通过可编辑旋律与和弦计划生成人声与伴奏歌曲的 YuE2 分阶段 Python 推理库及编排技能（Apache-2.0 代码，权重采用 CC BY-NC）。 | 图像与音视频 | 13534 |
 
@@ -531,7 +626,7 @@ python3 scripts/query_catalog.py --tool hindsight --json
 <a id="included-productivity"></a>
 
 <details>
-<summary><strong>文档与效率</strong> · 58 项</summary>
+<summary><strong>文档与效率</strong> · 59 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
@@ -553,6 +648,7 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [Docling](docs/docling.md#中文) | 跨平台 Python 库与 CLI 文档解析工具，提取 PDF 版面顺序、表格、公式、Office 文档、扫描件 OCR 与音频转写，导出 Markdown、HTML 与 JSON。 | 文档与效率 | 70696 |
 | [Echo Loop](docs/echo-loop.md#中文) | 面向 iOS 与 Android 的英语听说训练移动应用，围绕逐句精听、跟读、复述、语境卡片与可选 AI 讲解组织复习流程。 | 文档与效率 | 4772 |
 | [Filee](docs/filee.md#中文) | 支持桌面端与 CLI 的本地文件批量转换工具，集成 Ollama 文档与电子书翻译、Whisper 音视频转字幕及 Vulkan 本地图像放大模块。 | 文档与效率 | 28180 |
+| [Frontend Slides](docs/frontend-slides.md#中文) | Frontend Slides 是编程智能体技能，可将演讲提纲或 PowerPoint 文件转成固定 16:9 的 HTML 幻灯片，内嵌 CSS 和 JavaScript。 | 文档与效率 | 35286 |
 | [GenOffice](docs/genoffice.md#中文) | 集成桌面端、genoffice CLI、技能与 MCP 的办公工作台，支持 Office、PDF、Markdown 与 HTML 的编辑、本地转换与检索。 | 文档与效率 | 12376 |
 | [Goutoujunshi](docs/goutoujunshi.md#中文) | 面向 AI 助手的人际沟通分析技能，结合用户叙述、聊天截图与导出记录，按关系阶段、互惠与风险给出事实梳理、回复草案与行动选项。 | 文档与效率 | 9693 |
 | [Guizang PPT Skill](docs/guizang-ppt-skill.md#中文) | 指导智能体生成单文件 HTML 演示文稿的技能与 Node.js 版式/对比度校验脚本，内置电子杂志与瑞士网格风格及本地浏览器双窗演讲者视图。 | 文档与效率 | 29911 |
@@ -599,7 +695,7 @@ python3 scripts/query_catalog.py --tool hindsight --json
 <a id="included-automation"></a>
 
 <details>
-<summary><strong>自动化</strong> · 27 项</summary>
+<summary><strong>自动化</strong> · 29 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
@@ -611,6 +707,7 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [Browser Use](docs/browser-use.md#中文) | 通过持久 Python REPL 与 CDP 驱动本地或云端浏览器的网页自动化智能体工具，提供 Python SDK、CLI 与托管 Agent API。 | 自动化 | 121292 |
 | [cc-connect](docs/cc-connect.md#中文) | 基于 Go 的本地桥接 CLI（cc-connect）与 Web 配置服务，将本机编码智能体接入飞书、钉钉、Slack、Telegram，支持会话管理、定时任务与文件收发。 | 自动化 | 16376 |
 | [Chrome DevTools MCP](docs/chrome-devtools-mcp.md#中文) | 面向编码智能体的官方 Chrome DevTools MCP 服务、独立 CLI 与配套技能，支持自动操控 Chrome、读取调试状态以及录制分析页面性能追踪。 | 自动化 | 57952 |
+| [Composio](docs/composio.md#中文) | Composio 通过 Python、TypeScript SDK、CLI 和托管 MCP 接口连接智能体与外部应用，按用户建立会话，查找工具并执行已授权的操作。 | 自动化 | 31823 |
 | [Cua (MIT Desktop Automation Components)](docs/cua-mit-components.md#中文) | Cua 仓库中 MIT 许可的 Python SDK、CLI、跨平台系统 Driver 与 Apple Silicon Lume 虚拟机工具，供智能体截图与键鼠自动化。 | 自动化 | 32442 |
 | [ESP32 iPhone Agent](docs/esp32-iphone-agent.md#中文) | 结合 ESP32-S3 固件、iOS 应用与屏幕视觉的真机自动化方案，使 AI 智能体可通过 USB 硬件输入操控真实 iPhone。 | 自动化 | 5022 |
 | [Freefall](docs/freefall.md#中文) | 面向 Apple Silicon macOS 的语音与屏幕操控智能体，提供菜单栏应用、CLI 与 freefall mcp 服务供编码智能体观察并验证界面。 | 自动化 | 24111 |
@@ -628,6 +725,7 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [PX4 Autopilot](docs/px4-autopilot.md#中文) | 开源无人机与无人车飞控系统，具备 uORB 通信、DDS/ROS 2 桥接、飞行日志分析及 make px4_sitl Gazebo 软件在环仿真。 | 自动化 | 13361 |
 | [Reason Network](docs/reason-network.md#中文) | 跨电脑运行后台守护进程与 MCP 通信工具，在团队成员的 Claude Code、Codex 与 Cursor 会话间共享分支状态并直接传话。 | 自动化 | 1748 |
 | [ros2_control](docs/ros2-control.md#中文) | ROS 2 实时机器人控制框架，提供 C++ 硬件抽象插件与 ros2 control 命令行，统一加载切换控制器并管理关节状态与指令接口。 | 自动化 | 1111 |
+| [RTAB-Map](docs/rtabmap.md#中文) | 面向移动机器人与三维重建的实时外观回环检测与 SLAM 建图 C++ 库、独立桌面应用与 CLI 工具集，支持跨平台桌面/移动端、Docker 及 ROS 2 生态集成。 | 自动化 | 4190 |
 | [Stagehand](docs/stagehand.md#中文) | 提供 TS、Python、Go SDK 与本地 browse CLI 的浏览器智能体框架，通过 act/observe/extract 操控页面并提取结构化数据。 | 自动化 | 26077 |
 | [XiaoZhi ESP32](docs/xiaozhi-esp32.md#中文) | 基于 ESP-IDF 的 ESP32 语音交互固件，支持离线唤醒、Opus 音频流传输、摄像头输入以及通过 MCP 控制扬声器、灯光与 GPIO。 | 自动化 | 33330 |
 
@@ -705,10 +803,11 @@ python3 scripts/query_catalog.py --tool hindsight --json
 <a id="included-terminal"></a>
 
 <details>
-<summary><strong>终端与 Shell</strong> · 3 项</summary>
+<summary><strong>终端与 Shell</strong> · 4 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
+| [ccusage](docs/ccusage.md#中文) | 命令行读取 Claude Code、Codex 等智能体的本地使用记录，按天、周、月或会话汇总令牌用量与估算费用，输出表格或 JSON。 | 终端与 Shell | 20100 |
 | [Ghostty](docs/ghostty.md#中文) | 采用原生界面与 GPU 渲染的 macOS/Linux 终端模拟器，支持标签分屏、现代终端协议、AppleScript 及 libghostty 嵌入库。 | 终端与 Shell | 64125 |
 | [ipatool](docs/ipatool.md#中文) | 跨平台命令行工具与 MCP 服务，支持搜索 App Store、查询已购应用与历史版本，并下载账号有权获取的 iOS IPA 或 macOS PKG 包。 | 终端与 Shell | 12352 |
 | [terminal-mac](docs/terminal-mac.md#中文) | 为电脑操作 Agent 启动独立 macOS 虚拟机，把画面流式显示在终端，并提供输入控制接口。 | 终端与 Shell | 2795 |
@@ -718,12 +817,13 @@ python3 scripts/query_catalog.py --tool hindsight --json
 <a id="included-knowledge"></a>
 
 <details>
-<summary><strong>知识与学习</strong> · 6 项</summary>
+<summary><strong>知识与学习</strong> · 7 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
 | [AI Agent Engineering Book](docs/ai-agent-book.md#中文) | 开源《AI Agent 工程实践书》在线教材、电子书、分章 Python 实验与 22 个配套技能包，系统覆盖上下文、记忆、工具调用、评测与持续改进。 | 知识与学习 | 58306 |
 | [AI Engineering from Scratch](docs/ai-engineering-from-scratch.md#中文) | 包含 542 节课与 20 个阶段的开源 AI 工程课程，提供在线阅读站、编码代理导师技能（npx skills add）、交互实验及带本地评分器的实战项目。 | 知识与学习 | 82505 |
+| [Claude Cookbooks](docs/claude-cookbooks.md#中文) | Claude Cookbooks 用 Python 和 Jupyter 笔记本演示 Claude API 的工具调用、分类、检索增强生成（RAG）、摘要和图表解读，提供从输入样本到模型回答的代码示例。 | 知识与学习 | 57013 |
 | [Game-Anything](docs/game-anything.md#中文) | 面向编程智能体的教育游戏开发技能与 ga CLI，将领域知识编码为可游玩的浏览器游戏，并提供 Python/JS 智能体训练与竞技评测环境。 | 知识与学习 | 4276 |
 | [Human Atlas](docs/human-atlas.md#中文) | 基于 BodyParts3D 数据的浏览器交互式三维人体解剖图谱（支持 Node.js 本地运行），可按解剖系统检索、旋转、单项隔离与展开查看人体结构。 | 知识与学习 | 4571 |
 | [Many PPT Skills](docs/many-ppt-skills.md#中文) | 面向智能体的 AI 幻灯片技能登记册与 Python 查询脚本，按可编辑性、讲稿备注、模板与交付格式对比筛选 HTML/PPTX 演示工具。 | 知识与学习 | 81 |
