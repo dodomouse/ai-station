@@ -9,7 +9,7 @@
 <p align="center">AI 时代开源工程双语字典。按任务查找，先看入口、环境与限制。</p>
 
 <p align="center">
-  <a href="#included"><img src="https://img.shields.io/badge/included-1238-2563eb?style=flat-square" alt="1238 included projects" /></a>
+  <a href="#included"><img src="https://img.shields.io/badge/included-1267-2563eb?style=flat-square" alt="1267 included projects" /></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-9-0f766e?style=flat-square" alt="9 categories" /></a>
   <img src="https://img.shields.io/badge/languages-English%20%2F%20%E4%B8%AD%E6%96%87-7c3aed?style=flat-square" alt="English and Chinese" />
 </p>
@@ -22,7 +22,7 @@
   <img src="assets/readme/hero.zh-CN.svg" alt="AI 时代开源工程字典：覆盖 AI 工具、开发、音视频、文档、数据、自动化与运维" width="960" />
 </p>
 
-现有 **1238 个已收录项目**，覆盖九类用途。每个项目用一份双语字典词条说明用途、可调用入口、功能、环境要求、使用限制、入门方式和可核验来源。
+现有 **1267 个已收录项目**，覆盖九类用途。每个项目用一份双语字典词条说明用途、可调用入口、功能、环境要求、使用限制、入门方式和可核验来源。
 
 可将其作为 AI 时代的开源工程速查字典：既覆盖 AI 原生项目，也涵盖 Codex、Claude Code、Gemini 可直接调用的 CLI/MCP/SDK 与基础工程工具。先在词条中确认环境与限制，再按上游官方说明开始使用。
 
@@ -84,6 +84,8 @@ python3 scripts/query_catalog.py --tool hindsight --json
 
 [收录策略](catalog-policy.json)中，2026-11-17 迁移保留的历史词条（`legacy_admissions`）与用户明确授权的豁免项（`explicit_admissions`）均保留原评估时点的快照，重新评估时按现行标准核验。
 
+经用户授权，专业音效库 [SFX Kit](docs/sfx-kit.md#中文) 收录及后续复核时免除活动时限。该豁免只适用于此仓库，仍须提供带日期的活动链接并满足 AI 任务用途和 Star 条件。
+
 ### 常见端到端任务链路
 
 | 任务链路 | 推荐浏览顺序 |
@@ -98,23 +100,23 @@ python3 scripts/query_catalog.py --tool hindsight --json
 
 ## 分类导航
 
-选择分类后展开列表。1238 个项目按主要用途各列一次。
+选择分类后展开列表。1267 个项目按主要用途各列一次。
 
 | 分类 | 可以找到 | 数量 |
 | --- | --- | ---: |
 | [AI 工具](#included-ai) | 模型、智能体、记忆与知识库 | [314](#included-ai) |
-| [开发辅助](#included-development) | 编码、审查、界面与工程工具 | [371](#included-development) |
-| [图像与音视频](#included-media) | 图像、动画、音频与视频制作 | [232](#included-media) |
+| [开发辅助](#included-development) | 编码、审查、界面与工程工具 | [389](#included-development) |
+| [图像与音视频](#included-media) | 图像、动画、音频与视频制作 | [240](#included-media) |
 | [文档与效率](#included-productivity) | 写作、笔记、办公与日常工具 | [65](#included-productivity) |
 | [自动化](#included-automation) | 任务调度、设备与应用控制 | [50](#included-automation) |
-| [部署与运维](#included-operations) | 部署、监控、系统与服务管理 | [42](#included-operations) |
-| [数据处理](#included-data) | 数据查询、研究与分析流程 | [100](#included-data) |
+| [部署与运维](#included-operations) | 部署、监控、系统与服务管理 | [43](#included-operations) |
+| [数据处理](#included-data) | 数据查询、研究与分析流程 | [102](#included-data) |
 | [终端与 Shell](#included-terminal) | 终端环境与命令行工具 | [9](#included-terminal) |
 | [知识与学习](#included-knowledge) | 教材、图谱与交互学习材料 | [55](#included-knowledge) |
 
 <a id="included"></a>
 
-## 已收录（1238）
+## 已收录（1267）
 
 点击名称查看双语介绍。下表 Star 为某一时点的快照，不作实时排名。
 
@@ -445,7 +447,7 @@ python3 scripts/query_catalog.py --tool hindsight --json
 <a id="included-development"></a>
 
 <details>
-<summary><strong>开发辅助</strong> · 371 项</summary>
+<summary><strong>开发辅助</strong> · 389 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
@@ -470,6 +472,7 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [Archify](docs/archify.md#中文) | 面向编码智能体的架构可视化技能与 Node.js CLI，将代码仓、方案或问题生成带提交源码引用的交互式单文件 HTML 架构图、时序图与变更对比页。 | 开发辅助 | 96538 |
 | [assistant-ui](docs/assistant-ui.md#中文) | 面向 React 的 TypeScript AI 对话界面组件库与 CLI 脚手架，支持流式消息、附件、工具结果渲染与 Vercel AI SDK 接入。 | 开发辅助 | 13288 |
 | [ast-grep](docs/ast-grep.md#中文) | 通过命令行用代码样式匹配抽象语法树，定位跨文件的同构代码，按重写模板生成修改或用 YAML 规则检查源码。 | 开发辅助 | 17272 |
+| [Astro](docs/astro.md#中文) | 把 Astro 模板和 Markdown 内容构建成网站，按文件路径生成页面路由。 | 开发辅助 | 65063 |
 | [Astryx](docs/astryx.md#中文) | 面向人与智能体的开源设计系统，CLI 写入 AGENTS.md/CLAUDE.md 指南帮助智能体按统一组件构建界面。 | 开发辅助 | 32787 |
 | [async_simple](docs/async-simple.md#中文) | 将文件读取和统计写成协程，用同步等待接口取得异步字符计数结果。 | 开发辅助 | 2222 |
 | [auto](docs/auto.md#中文) | 通过注解处理器生成 Java 代码，自动登记服务提供者。 | 开发辅助 | 10561 |
@@ -496,6 +499,7 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [breakpad](docs/breakpad.md#中文) | 捕获程序崩溃转储，解析调用栈辅助定位故障。 | 开发辅助 | 2908 |
 | [BuildXL](docs/buildxl.md#中文) | 分析工程构建依赖，调度任务并复用已缓存的构建产物。 | 开发辅助 | 1037 |
 | [CADAM](docs/cadam.md#中文) | 基于 OpenSCAD WebAssembly 与 Three.js 的开源文本/参考图转参数化 CAD Web 应用，支持自动提取尺寸滑块并导出 STL/SCAD/DXF。 | 开发辅助 | 5565 |
+| [Canvas UI](docs/canvas-ui.md#中文) | 为可操作的网页内容添加液体、玻璃等 WebGL 或 WebGPU 效果。 | 开发辅助 | 6206 |
 | [capslock](docs/capslock.md#中文) | 分析 Go 依赖的调用能力，帮助审阅第三方代码的系统访问范围。 | 开发辅助 | 1203 |
 | [cccl](docs/cccl.md#中文) | 用块级归约和设备容器并行求和，对照 Thrust 验证自定义 CUDA 内核。 | 开发辅助 | 2625 |
 | [Chainlit](docs/chainlit.md#中文) | 用于构建对话式 AI 网页界面的 Python 框架与 CLI（chainlit run），支持消息回调、热重载与工具执行步骤可视化（上游仓库已归档）。 | 开发辅助 | 12503 |
@@ -538,6 +542,7 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [debug-adapter-protocol](docs/debug-adapter-protocol.md#中文) | 在编辑器与调试器间交换标准消息，统一断点与执行控制。 | 开发辅助 | 1803 |
 | [debugpy](docs/debugpy.md#中文) | 将 Python 进程接入调试适配器，检查断点处的变量与调用栈。 | 开发辅助 | 2496 |
 | [DeepEval](docs/deepeval.md#中文) | 面向大语言模型应用的 Python 评测框架与 CLI，用自动化与模型评分指标测试 RAG 检索质量、完整智能体轨迹、工具调用与子智能体交接，并可接入 CI/CD。 | 开发辅助 | 19527 |
+| [Departure Mono](docs/departure-mono.md#中文) | 用像素等宽字体制作复古终端界面、状态栏和代码示例。 | 开发辅助 | 3775 |
 | [DevSkim](docs/devskim.md#中文) | 在编辑器或构建流程检查安全编码规则，标注需要复核的代码。 | 开发辅助 | 1021 |
 | [DirectXMath](docs/directxmath.md#中文) | 调用 SIMD 向量与矩阵运算，为三维场景计算空间变换。 | 开发辅助 | 1832 |
 | [DirectXShaderCompiler](docs/directxshadercompiler.md#中文) | 编译 HLSL 着色器，为 DirectX 或 Vulkan 生成二进制程序。 | 开发辅助 | 3730 |
@@ -559,7 +564,9 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [FastMCP (Python)](docs/fastmcp.md#中文) | 用于构建 MCP 服务端、客户端与对话交互应用的 Python 框架，可从装饰器函数自动生成工具定义与参数校验，并提供认证与协议生命周期组件。 | 开发辅助 | 28617 |
 | [FeatureManagement-Dotnet](docs/featuremanagement-dotnet.md#中文) | 在 .NET 应用中注册功能开关，按配置决定是否启用代码路径。 | 开发辅助 | 1187 |
 | [feflow](docs/feflow.md#中文) | 从命令行查看前端开发环境，管理扩展工具和工程配置。 | 开发辅助 | 1388 |
+| [Figma to Code](docs/figmatocode.md#中文) | 将 Figma 图层转换为可编辑的 HTML、React、Tailwind CSS、Flutter、SwiftUI 或 Jetpack Compose 代码。 | 开发辅助 | 5341 |
 | [flatbuffers](docs/flatbuffers.md#中文) | 从模式定义生成读写代码，直接访问序列化缓冲区。 | 开发辅助 | 26718 |
+| [Flexoki](docs/flexoki.md#中文) | 将纸张与油墨配色用于网页正文、代码高亮和编辑器主题。 | 开发辅助 | 3982 |
 | [Floating UI](docs/floating-ui.md#中文) | Floating UI 是用于工具提示、弹出层和下拉菜单的 JavaScript 定位库。DOM 接口按锚点和浮层尺寸计算坐标，React 包还提供交互组件。 | 开发辅助 | 33173 |
 | [flogger](docs/flogger.md#中文) | 用链式 API 写入 Java 日志，控制日志级别和记录频率。 | 开发辅助 | 1477 |
 | [fluentui](docs/fluentui.md#中文) | 组合 Fluent UI 的 React 控件，生成样式一致的交互界面。 | 开发辅助 | 20497 |
@@ -586,6 +593,7 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [go-winio](docs/go-winio.md#中文) | 在 Go 服务中访问命名管道和文件句柄，实现 Windows 进程通信。 | 开发辅助 | 1094 |
 | [Godogen](docs/godogen.md#中文) | 面向编码智能体的独立游戏生成工作流与素材脚本，支持构建并运行验证 Godot 4、Bevy、Babylon.js 与 Three.js 游戏工程。 | 开发辅助 | 7354 |
 | [Godot Engine](docs/godot.md#中文) | MIT 开源跨平台 2D 与 3D 游戏及交互图形引擎，提供统一场景编辑器、着色器与物理渲染管线、模块化 C++ 源码以及面向 Linux、macOS、Windows、Android、iOS 与 Web 的多平台构建导出能力。 | 开发辅助 | 123187 |
+| [Google Fonts](docs/google-fonts.md#中文) | 按字体家族、字重和样式查找 TTF 文件，为网页选配并自行托管字体。 | 开发辅助 | 20999 |
 | [google-java-format](docs/google-java-format.md#中文) | 按 Google Java 风格重排源代码，统一项目格式。 | 开发辅助 | 6250 |
 | [googletest](docs/googletest.md#中文) | 编写 C++ 测试断言，通过 CMake 构建并批量执行测试。 | 开发辅助 | 39954 |
 | [gopkg](docs/gopkg.md#中文) | 为 Go 工具缓存重复查询的结果，定期刷新数据并淘汰长期未用的键。 | 开发辅助 | 2053 |
@@ -623,9 +631,11 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [ksp](docs/ksp.md#中文) | 在编译阶段读取 Kotlin 符号，通过处理器生成源文件。 | 开发辅助 | 3485 |
 | [language-server-protocol](docs/language-server-protocol.md#中文) | 统一编辑器与语言服务之间的请求，按源码位置取得悬浮信息。 | 开发辅助 | 13122 |
 | [LASRecomp](docs/lasrecomp.md#中文) | 静态重编译工具与跨平台运行层，将自备《塞尔达传说：织梦岛》Switch 版重编译为 Windows、Linux、Apple Silicon 与移动端原生应用。 | 开发辅助 | 2451 |
+| [Lenis](docs/lenis.md#中文) | 为网页添加平滑滚动，让视差动画和 WebGL 场景随滚动位置同步变化。 | 开发辅助 | 18110 |
 | [Letta Code](docs/letta-code.md#中文) | 带跨会话持久记忆的终端编程智能体（letta CLI，支持本地或云端后端），使用 Git 跟踪上下文记忆，并支持多层级技能加载、子智能体调用与定时任务。 | 开发辅助 | 3862 |
 | [libphonenumber](docs/libphonenumber.md#中文) | 按地区规则解析和验证电话号码，转换成统一显示格式。 | 开发辅助 | 18442 |
 | [LibrePCB](docs/librepcb.md#中文) | 跨平台开源电子设计自动化（EDA）套件，支持 Windows、Linux 与 macOS 上的原理图绘制、元件库管理与版本化 PCB 电路板设计。 | 开发辅助 | 3114 |
+| [Lighthouse](docs/lighthouse.md#中文) | 在 Chrome 中审计网页性能、无障碍、最佳实践和搜索引擎优化，导出 HTML 或 JSON 报告。 | 开发辅助 | 31472 |
 | [Lightpanda Browser](docs/lightpanda.md#中文) | 面向智能体的轻量无头浏览器，支持执行网页 JS 并通过 CDP、WebDriver BiDi、CLI 与 MCP 提取 HTML 或 Markdown。 | 开发辅助 | 42129 |
 | [Liquid Glass React](docs/liquid-glass-react.md#中文) | MIT 开源 React 液态玻璃视觉组件（liquid-glass-react），提供多模式边缘折射、磨砂模糊、色差强度与鼠标弹性跟随容器配置。 | 开发辅助 | 7204 |
 | [LiveKit Agents](docs/agents.md#中文) | LiveKit 的 Python 实时音视频与电话智能体框架（livekit-agents），支持编排 STT、LLM、TTS 与实时模型，并提供工具调用与多智能体交接。 | 开发辅助 | 15259 |
@@ -636,6 +646,7 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [MacNativeGames](docs/macnativegames.md#中文) | 提供构建脚本、补丁与宿主/Metal 图形转换层的技术探索工具链，用于研究将自备 ARM64 游戏移植至 Apple Silicon 与 iOS。 | 开发辅助 | 7913 |
 | [Magic UI](docs/magicui.md#中文) | MIT 开源前端动效 UI 组件库，提供可复制的动画组件与视觉特效注册表（registry.json），内置 MCP Server、skills/magic-ui 选型技能与 llms.txt。 | 开发辅助 | 24853 |
 | [Manifold](docs/manifold.md#中文) | 保证拓扑水密性的三维流形三角网格与布尔 CSG 实体几何内核，提供 C++/C、Python（manifold3d）与 JS/TS/WASM（manifold-3d）接口。 | 开发辅助 | 2591 |
+| [Maple Mono](docs/maple-font.md#中文) | 为代码编辑器、终端和网页定制等宽字体，控制连字、字形与中英文对齐。 | 开发辅助 | 30538 |
 | [Matter.js](docs/matter-js.md#中文) | 面向 Web 与 HTML5 Canvas 的 MIT 开源 JavaScript 2D 刚体物理引擎，支持凹凸多边形、复合刚体、约束、碰撞过滤、射线检测与软体模拟。 | 开发辅助 | 18900 |
 | [MatX](docs/matx.md#中文) | 用 C++ 张量表达式组合数值计算，在不同执行后端测试批量傅里叶变换性能。 | 开发辅助 | 1457 |
 | [MCP Reference Servers](docs/servers.md#中文) | MCP 官方 TypeScript/Python 参考服务器集合，涵盖 Filesystem、Git、Fetch、Memory 等 stdio 与 HTTP 工具接入示例。 | 开发辅助 | 92065 |
@@ -650,7 +661,9 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [MLX](docs/mlx.md#中文) | 针对 Apple Silicon 统一内存优化（亦支持 Linux CUDA/CPU）的 Python/C++ 机器学习数组与自动微分框架。 | 开发辅助 | 29192 |
 | [Modern Web Guidance (Source)](docs/modern-web-guidance-src.md#中文) | 将 262 项现代 Web 平台特性与浏览器兼容指南以 Skill 和 npx CLI（支持检索与遗留写法扫描）注入 AI 编码智能体。 | 开发辅助 | 9681 |
 | [Moli](docs/moli.md#中文) | Rust 编写的独立无头浏览器 CLI、CDP/WebDriver 服务与技能包，支持 JS 网页执行、Markdown/语义树提取及按需截图与 PDF。 | 开发辅助 | 23783 |
+| [Mona Sans](docs/mona-sans.md#中文) | 用一套可变字体为网页标题和正文分别调整字重、宽度和光学尺寸。 | 开发辅助 | 4263 |
 | [monaco-editor](docs/monaco-editor.md#中文) | 在网页中嵌入代码编辑器，提供语法高亮和语言补全。 | 开发辅助 | 47103 |
+| [Morphicons](docs/morphicons.md#中文) | 用弹簧动画在两个 SVG 图标之间过渡，也可手动控制变形进度。 | 开发辅助 | 3351 |
 | [msquic](docs/msquic.md#中文) | 在客户端和服务端建立 QUIC 连接，通过独立数据流传输消息。 | 开发辅助 | 4823 |
 | [mxc](docs/mxc.md#中文) | 为模型生成的程序配置隔离策略，在指定容器后端执行任务。 | 开发辅助 | 3321 |
 | [nanolize](docs/nanolize.md#中文) | 面向 AI 编码智能体的精简代码技能包（nano-coding / nano-code2video）与 CLI/MCP 仓库重写工具链，支持行为与视频渲染验收。 | 开发辅助 | 1953 |
@@ -673,6 +686,8 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [osv-scanner](docs/osv-scanner.md#中文) | 核对项目依赖与已公开的安全公告，列出需要升级的组件。 | 开发辅助 | 11911 |
 | [Outlines](docs/outlines.md#中文) | 面向本地与 API 大模型的 Python 结构化约束生成库，基于类型声明、Pydantic 模型与函数签名强制输出合法的 JSON 与工具调用结构。 | 开发辅助 | 16013 |
 | [Oxc](docs/oxc.md#中文) | 用 Oxlint 在命令行检查 JS/TS 源码并输出诊断，用 Oxfmt 格式化文件。Rust 工具库还提供语法解析、JSX 转换、模块解析与代码压缩。 | 开发辅助 | 24088 |
+| [Pattern Craft](docs/pattern-craft.md#中文) | 预览背景图案与渐变，复制适用于 React 和 Tailwind CSS 的代码片段。 | 开发辅助 | 3140 |
+| [Penpot](docs/penpot.md#中文) | 在浏览器中协作设计响应式界面和交互原型，复用组件、变体与设计令牌。 | 开发辅助 | 63972 |
 | [perfetto](docs/perfetto.md#中文) | 采集系统跟踪，用查询分析调度、耗时与性能瓶颈。 | 开发辅助 | 7023 |
 | [perfview](docs/perfview.md#中文) | 采集并分析性能跟踪，定位 CPU 热点和内存分配来源。 | 开发辅助 | 4800 |
 | [Perseus](docs/perseus.md#中文) | Khan Academy 采用 MIT 许可开源的 TypeScript/React 交互式练习题编辑器、渲染器与自动判分套件（`@khanacademy/perseus` Monorepo），支持结构化题型交互作答、内容校验与即时评分。 | 开发辅助 | 1609 |
@@ -726,6 +741,7 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [sbom-tool](docs/sbom-tool.md#中文) | 扫描构建产物和依赖，生成可机器读取的软件物料清单。 | 开发辅助 | 2107 |
 | [schema-dts](docs/schema-dts.md#中文) | 用 Schema.org 类型约束 JSON-LD，检查网页结构化数据。 | 开发辅助 | 1280 |
 | [Screenshot to Code](docs/screenshot-to-code.md#中文) | 基于 React 与 FastAPI 的网页界面生成应用，根据截图、设计稿或录屏生成 HTML、React、Vue 代码并支持浏览器实时预览迭代。 | 开发辅助 | 81243 |
+| [scroll-craft](docs/scroll-craft.md#中文) | 用现有照片和视频制作随滚动播放的网页，并检查移动端和减少动态效果模式。 | 开发辅助 | 6828 |
 | [scroll-world](docs/scroll-world.md#中文) | 面向 Claude Code 与 Codex 的沉浸式 3D 滚动穿越品牌落地页生成 Agent Skill，自动串联微缩场景生图、首尾帧锁定过渡视频链与无框架原生 JS 滚动引擎。 | 开发辅助 | 12066 |
 | [SEAL](docs/seal.md#中文) | 用同态加密库的教学样例演示加密整数运算，对照计算结果。 | 开发辅助 | 4077 |
 | [secrets-gradle-plugin](docs/secrets-gradle-plugin.md#中文) | 从本地配置读取 Android 工程参数，生成可被构建代码引用的字段。 | 开发辅助 | 1282 |
@@ -743,6 +759,7 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [Skills For Real Engineers](docs/skills.md#中文) | 面向编程智能体的工程技能集合，覆盖需求访谈、领域架构建模、规格拆解、测试驱动开发、故障诊断与代码审查。 | 开发辅助 | 324716 |
 | [SkillSpector](docs/skillspector.md#中文) | 提供 CLI、Docker 与可选 MCP 的智能体技能安全扫描工具，解析技能包与嵌套制品以检查可疑指令、代码风险及覆盖诊断。 | 开发辅助 | 26363 |
 | [skywater-pdk](docs/skywater-pdk.md#中文) | 为开源芯片设计流程准备 SKY130 工艺数据，生成时序库。 | 开发辅助 | 3867 |
+| [SmoothUI](docs/smoothui.md#中文) | 用命令行将带动效的输入框、浮层和交互组件加入 React 项目。 | 开发辅助 | 1208 |
 | [snmalloc](docs/snmalloc.md#中文) | 为多线程程序接入消息传递分配器，管理跨线程内存回收。 | 开发辅助 | 1998 |
 | [sonic](docs/sonic.md#中文) | 在 Go 工具中把模型返回的 JSON 解码到结构体，也能序列化请求和读取指定字段。 | 开发辅助 | 9689 |
 | [Spec Kit](docs/spec-kit.md#中文) | 提供规格驱动开发的 CLI、技能和模板。把需求规格转换为计划、任务和代码，并支持检查与缺陷修复流程。 | 开发辅助 | 149841 |
@@ -751,9 +768,11 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [stdexec](docs/stdexec.md#中文) | 用发送器组合多个异步任务，在调度器上并发执行并等待全部结果。 | 开发辅助 | 2524 |
 | [Stitch Design Skills](docs/stitch-skills.md#中文) | 通过 Google Stitch 的 MCP 接口，为智能体提供界面设计、设计系统提取和前端实现技能。 | 开发辅助 | 9786 |
 | [SuperClaude Framework](docs/superclaude-framework.md#中文) | 给 Claude Code 安装斜杠命令，把需求文档拆成实施计划，或按质量、性能和架构检查指定源码并生成报告。 | 开发辅助 | 24035 |
+| [SuperDesign](docs/superdesign.md#中文) | 在 VS Code 或 Cursor 中用自然语言生成界面原型、线框图和可复用组件。 | 开发辅助 | 7764 |
 | [Superpowers](docs/superpowers.md#中文) | 面向编码智能体的可组合技能套件，将需求澄清、实施计划、子智能体协作、系统化调试与代码审查串联成规范流程。 | 开发辅助 | 318748 |
 | [swift-aws-lambda-runtime](docs/swift-aws-lambda-runtime.md#中文) | 在 Swift 中注册 Lambda 事件处理器，解析请求并编码响应。 | 开发辅助 | 1239 |
 | [T3 Code](docs/t3code.md#中文) | 统一管理多个编码 Agent 的会话、变更差异和远程连接，可从桌面、网页或手机继续开发任务。 | 开发辅助 | 62317 |
+| [Tailwind CSS](docs/tailwindcss.md#中文) | 扫描网页和组件源码中的工具类，生成布局、颜色和响应式样式所需的 CSS。 | 开发辅助 | 99376 |
 | [TanStack Table](docs/tanstack-table.md#中文) | 用 React、Vue 等框架的 JS/TS 适配器把数据和列定义转换为可筛选、排序、分组和选择的行模型，供应用渲染自定义表格。 | 开发辅助 | 28924 |
 | [Taste Skill](docs/taste-skill.md#中文) | 面向编码智能体的前端网页设计技能（design-taste-frontend）与 Node.js 真实浏览器校验脚本，涵盖配色版式、素材工具与交付检查。 | 开发辅助 | 116605 |
 | [tcmalloc](docs/tcmalloc.md#中文) | 给原生服务接入线程缓存分配器，管理高并发内存分配。 | 开发辅助 | 5432 |
@@ -774,6 +793,7 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [TypeScript](docs/typescript.md#中文) | 检查 TypeScript 类型，将源码编译成 JavaScript。 | 开发辅助 | 112276 |
 | [typespec](docs/typespec.md#中文) | 声明服务接口与数据模型，编译生成 OpenAPI 规范。 | 开发辅助 | 5993 |
 | [uf2](docs/uf2.md#中文) | 识别 UF2 固件块结构，在工具链与引导程序之间交换固件。 | 开发辅助 | 1047 |
+| [UI Layouts](docs/uilayouts.md#中文) | 为 React 页面添加动画数字、时间线、轮播和图片交互效果。 | 开发辅助 | 4020 |
 | [UI UX Pro Max](docs/ui-ux-pro-max-skill.md#中文) | 面向 AI 编程助手的 UI/UX 设计技能，提供风格、配色、字体与行业规则检索及设计系统生成，指导助手完成界面设计与实现。 | 开发辅助 | 170348 |
 | [Unity MCP](docs/unity-mcp.md#中文) | 连接 AI 编码助手与 Unity Editor 的 MCP 服务端与编辑器插件，提供 50 个工具入口操控 3D 场景与 GameObject、编辑并 Roslyn 校验 C# 脚本、管理资源及运行测试构建。 | 开发辅助 | 17194 |
 | [Univer](docs/univer.md#中文) | 用于浏览器嵌入与 Node.js 无界面处理的 Apache-2.0 电子表格和文档 JS/TS SDK，提供公式计算、渲染与程序化编辑接口。 | 开发辅助 | 27511 |
@@ -826,11 +846,12 @@ python3 scripts/query_catalog.py --tool hindsight --json
 <a id="included-media"></a>
 
 <details>
-<summary><strong>图像与音视频</strong> · 232 项</summary>
+<summary><strong>图像与音视频</strong> · 240 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
 | [3D Model Anything](docs/3d-model-anything.md#中文) | 结合 Node.js 网页场景编辑器与智能体技能的工作流工具，将 iPhone LiDAR 房间扫描与照片转为可交互编辑的 Three.js 三维场景。 | 图像与音视频 | 3031 |
+| [3dviz-pro-max](docs/3dviz-pro-max.md#中文) | 用 Three.js 模板制作交互式三维演示，通过浏览器截图检查模型、光照和视角。 | 图像与音视频 | 1958 |
 | [Abyssal Garden](docs/abyssal-garden.md#中文) | 封装为单文件 HTML 的 WebGPU 程序化海底 3D 交互场景（附可读源码构建工程），支持地形生物着色器渲染、画质分档与实时音频合成。 | 图像与音视频 | 1440 |
 | [ACE Music V1 Flash](docs/ace-music-v1-flash.md#中文) | 基于循环 2B 语言模型与 DiT 的开源本地流式全曲音乐生成系统，支持 30 语种人声或器乐 48 kHz 歌曲合成，跨 MLX/PyTorch/vLLM/C++ 并提供桌面端、CLI、Python 库与 Agent Skill。 | 图像与音视频 | 8356 |
 | [ACE-Step](docs/ace-step.md#中文) | 开源音乐生成基座模型与 CLI/API 工具链（acestep、infer-api.py），支持文本歌词生曲、Audio2Audio 重混、音色克隆、歌词编辑与 LoRA 微调。 | 图像与音视频 | 5356 |
@@ -842,6 +863,7 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [Anidoodle](docs/anidoodle.md#中文) | 面向 Claude Code/Codex 的代码手绘插画与逐笔动画技能及 Node.js/FFmpeg 工具集，内置 32 种画风、角色连续性控制与代码配乐。 | 图像与音视频 | 1693 |
 | [Animate](docs/animate.md#中文) | 面向 Claude Code 的程序化动画技能，通过分镜确认与单 Canvas 绘制剪纸、像素、数学等风格画面及配乐，经 Playwright 与 FFmpeg 导出 MP4。 | 图像与音视频 | 1967 |
 | [Anime.js](docs/anime.md#中文) | MIT 开源 JS/TS 动画引擎（v5），统一驱动 CSS、SVG、DOM、Canvas2D、WebGL 与 WebGPU 动画，可结合无头浏览器导出视频。 | 图像与音视频 | 76477 |
+| [App Store Screenshots](docs/app-store-screenshots.md#中文) | 将应用截图排版为 App Store 和 Google Play 宣传图，按设备、尺寸和语言批量导出 PNG。 | 图像与音视频 | 8457 |
 | [Arnis](docs/arnis.md#中文) | 跨平台桌面应用与 CLI 地图生成工具，读取 OpenStreetMap 地理与高程数据生成 Minecraft、Luanti 与 Hytale 方块世界。 | 图像与音视频 | 18642 |
 | [ArtCraft](docs/artcraft.md#中文) | 桌面 AI 创作工作台，结合二维画面编排、三维场景和图像/视频模型，组织生成素材与创作流程。 | 图像与音视频 | 41207 |
 | [ASCII](docs/ascii.md#中文) | 可嵌入网页的 TypeScript ASCII 动画组件库，支持 React、Next.js、Astro、Web Components 与 HTML，并可导出 SVG 动画。 | 图像与音视频 | 1232 |
@@ -868,6 +890,7 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [ComfyUI](docs/comfyui.md#中文) | 基于可视化节点图的桌面/网页应用与本地 HTTP API 工作流引擎，用于组合、排队执行和复用图像、视频、音频等生成式 AI 推理管线。 | 图像与音视频 | 147310 |
 | [cosmos](docs/cosmos.md#中文) | 根据物理场景描述生成视频，例如机器人穿过仓库通道的运动序列。 | 图像与音视频 | 12746 |
 | [CosyVoice](docs/cosyvoice.md#中文) | 提供 Python 接口与 WebUI 的开源语音生成工具库，支持跨语言零样本声音克隆、自然语言指令控制情感语速、发音修正及双向流式语音合成。 | 图像与音视频 | 24432 |
+| [CozyClay](docs/cozyclay.md#中文) | 在浏览器中搭建 Three.js 场景，摆放角色、规划镜头并导出 MP4 参考视频。 | 图像与音视频 | 1845 |
 | [dawn](docs/dawn.md#中文) | 在原生应用调用 WebGPU 接口，跨图形后端执行渲染任务。 | 图像与音视频 | 1265 |
 | [Deep-Live-Cam](docs/deep-live-cam.md#中文) | 使用本地 ONNX 模型的 Python 桌面图形应用（python run.py），凭单张源人脸图即可进行实时摄像头换脸、多脸映射及图片与视频导出。 | 图像与音视频 | 102039 |
 | [Demucs](docs/demucs.md#中文) | 基于混合频谱/波形跨域 Transformer（htdemucs v4）的开源音乐音源与人声伴奏分离 Python 库与命令行工具，支持人声、鼓、贝斯、伴奏四轨分离及双轨卡拉 OK 提取。 | 图像与音视频 | 3779 |
@@ -897,6 +920,7 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [FFmpegInterop](docs/ffmpeginterop.md#中文) | 为 Windows 应用构建 FFmpeg 桥接组件，接入媒体解码和播放。 | 图像与音视频 | 1365 |
 | [filament](docs/filament.md#中文) | 加载三维场景并编译材质，实时渲染基于物理的光照效果。 | 图像与音视频 | 21494 |
 | [Fish Speech](docs/fish-speech.md#中文) | 支持多角色配音、跨语种声音克隆、情感标签控制与 Drama 3 多轮局部语音编辑的模型推理套件，提供 CLI、API、Docker 与 WebUI。 | 图像与音视频 | 33764 |
+| [Fluent Emoji](docs/fluentui-emoji.md#中文) | 按关键词或 Unicode 码位查找微软表情素材，在界面和文档中使用扁平 SVG 或立体 PNG。 | 图像与音视频 | 10351 |
 | [FramePack](docs/framepack.md#中文) | 本地 Gradio 图生视频工具，用参考图和动作提示词逐段生成 30 fps MP4，支持固定种子、时长设置和中途预览。 | 图像与音视频 | 17622 |
 | [FreeMoCap](docs/freemocap.md#中文) | 无标记三维动作捕捉界面与 Python 工具（freemocap），支持多机位标定、MediaPipe 关键点三角测量、骨架重建与 Blender 导出。 | 图像与音视频 | 11218 |
 | [FunASR](docs/funasr.md#中文) | 集成离线与流式语音识别、VAD 语音检测、标点恢复及说话人处理的音频工具集，提供 Python AutoModel 接口与导出 JSON/SRT 的 CLI。 | 图像与音视频 | 21058 |
@@ -973,6 +997,7 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [MovieRoll](docs/movieroll.md#中文) | 通过分段滚动推理生成长视频，按显存预算选择量化与解码方式。 | 图像与音视频 | 1134 |
 | [MPFB](docs/mpfb2.md#中文) | 面向 Blender 4.2+ 的角色建模插件与 Python 算子，可按体型、肌肉量与场景比例生成可编辑的人体基础三维网格模型。 | 图像与音视频 | 1030 |
 | [MyGo Music](docs/mygo-music.md#中文) | 面向 macOS、Windows 与 Linux 的原生桌面音乐播放器，支持本地无损音频、歌词、播客插件扩展，并可调用本地 Qwen3-ASR 生成字幕。 | 图像与音视频 | 1408 |
+| [NeonClipping](docs/neonclipping.md#中文) | 从长视频或直播回放中挑选高光切片，按语句调整起止点，批量导出带字幕的竖屏短视频。 | 图像与音视频 | 3911 |
 | [Nerfstudio](docs/nerfstudio.md#中文) | 模块化神经辐射场（NeRF）端到端三维场景重建与新视角合成 Python 框架，集成 COLMAP 多视角数据解析、Open3D/PyMeshLab 几何处理、实时 Web 3D 查看器及 Docker/Pixi 环境。 | 图像与音视频 | 12426 |
 | [neuroglancer](docs/neuroglancer.md#中文) | 在浏览器查看大型体数据，通过 Python 集成控制切片与标注。 | 图像与音视频 | 1604 |
 | [oboe](docs/oboe.md#中文) | 在 Android 中创建低延迟音频流，统一不同系统版本的音频接口。 | 图像与音视频 | 4154 |
@@ -1016,10 +1041,13 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [SAM 3](docs/sam3.md#中文) | Meta 图像与视频分割 Python 库，支持按文字概念、点、框或掩码提示生成目标掩码与边界框，并跨帧跟踪视频目标。 | 图像与音视频 | 12319 |
 | [SAM 3D Objects](docs/sam-3d-objects.md#中文) | 基于 PyTorch 的单图三维物体重建工具，从照片与目标掩码估计形状、纹理、姿态与场景布局，并导出 PLY 三维高斯文件。 | 图像与音视频 | 7991 |
 | [Sana](docs/sana.md#中文) | 用 SANA 扩散模型从文本生成图片，调整引导强度和随机种子比较构图。 | 图像与音视频 | 10101 |
+| [Scarlet](docs/scarlet.md#中文) | 用 AI 剪辑访谈和口播，剪掉停顿、口误和重复录制的片段，逐处对照原片后导出视频或字幕。 | 图像与音视频 | 2259 |
 | [SCM](docs/scm.md#中文) | 面向 Apple Silicon Mac 的本地素材检索桌面应用，支持按画面语义、OCR 文字和 Whisper 对白搜索图片与视频并定位镜头时间。 | 图像与音视频 | 529 |
+| [SFX Kit](docs/sfx-kit.md#中文) | 从 28 类、320 个 CC0 音效中为视频转场、动画和界面交互选音，按同步点对齐画面并调整旁白下的音量。 | 图像与音视频 | 1098 |
 | [sherpa-onnx](docs/sherpa-onnx.md#中文) | 基于本地 ONNX 模型的跨平台语音工具包，提供 Python/C++ 接口与离线脚本，支持中英文语音合成、语音识别、说话人分离与强制对齐。 | 图像与音视频 | 16874 |
 | [Shorts Studio Skills](docs/shorts-studio-skills.md#中文) | Shorts Studio Skills 为 Claude Code、Codex 和 Gemini CLI 提供四个短视频制作技能，涵盖竖屏故事脚本、Remotion 与 three.js 三维动画、逐词同步字幕和独立字幕视频导出。 | 图像与音视频 | 1272 |
 | [skia](docs/skia.md#中文) | 在二维画布绘制图元，设置画笔样式并生成图像。 | 图像与音视频 | 11130 |
+| [Spectral.js](docs/spectral-js.md#中文) | 模拟颜料混色，为绘画工具生成混合色、调色板和渐变。 | 图像与音视频 | 1394 |
 | [Speech](docs/speech.md#中文) | 用预训练语音模型批量转写录音，也提供语音合成和训练组件。 | 图像与音视频 | 18887 |
 | [Stickman Video Director](docs/stickman-video-director.md#中文) | 面向 Claude Code 与 Codex 的开源火柴人动画短视频制作 Agent Skill，支持 20+ 视觉风格，将文本脚本或主题自动编排为含配音、字幕与音效的成品动画视频。 | 图像与音视频 | 15487 |
 | [Subvox](docs/subvox.md#中文) | 基于动态时间规整与统计评估的 macOS 实验原型应用，研究 AirPods 头部运动传感数据能否识别小词汇量无声口型。 | 图像与音视频 | 838 |
@@ -1203,7 +1231,7 @@ python3 scripts/query_catalog.py --tool hindsight --json
 <a id="included-operations"></a>
 
 <details>
-<summary><strong>部署与运维</strong> · 42 项</summary>
+<summary><strong>部署与运维</strong> · 43 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
@@ -1221,6 +1249,7 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [Clash Verge Rev](docs/clash-verge-rev.md#中文) | 基于 Tauri 与 Mihomo 内核的跨平台桌面图形代理客户端，支持配置 Merge/Script 编辑、分流规则、系统代理、TUN 模式与 WebDAV 同步。 | 部署与运维 | 158520 |
 | [Claude Cage](docs/claude-cage.md#中文) | 用于运行 Claude Code 与开发工具的桌面虚拟机及远程 SSH 工作台，集中管理客机终端/浏览器、按需项目目录共享、独立代理出口巡检与手机配对审批。 | 部署与运维 | 6137 |
 | [CleanYourTV](docs/cleanyourtv.md#中文) | 面向 Android TV/Google TV 的 ADB 备份恢复脚本与轻量原生桌面启动器，支持先备份包列表与设置，再可逆停用预装软件并切换主题。 | 部署与运维 | 58509 |
+| [Cloudflare Workers SDK](docs/workers-sdk.md#中文) | 用 Wrangler 启动本地 Cloudflare Workers 开发服务，用 Miniflare 模拟请求并测试响应。 | 部署与运维 | 4868 |
 | [dcgm-exporter](docs/dcgm-exporter.md#中文) | 将 GPU 利用率和显存等遥测数据公开为 Prometheus 指标，用于跟踪训练负载。 | 部署与运维 | 1972 |
 | [deepops](docs/deepops.md#中文) | 用 Ansible 为多机 GPU 训练准备 Kubernetes 或 Slurm 集群，复用部署角色和配置。 | 部署与运维 | 1504 |
 | [enroot](docs/enroot.md#中文) | 导入容器镜像并启动用户态运行环境，复用训练依赖和计算工具。 | 部署与运维 | 1136 |
@@ -1255,7 +1284,7 @@ python3 scripts/query_catalog.py --tool hindsight --json
 <a id="included-data"></a>
 
 <details>
-<summary><strong>数据处理</strong> · 100 项</summary>
+<summary><strong>数据处理</strong> · 102 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
@@ -1341,6 +1370,7 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [snappy](docs/snappy.md#中文) | 在原生程序中快速压缩和还原字节块，降低数据流传输开销。 | 数据处理 | 6639 |
 | [SPTAG](docs/sptag.md#中文) | 为高维向量构建近似最近邻索引，查询相似记录。 | 数据处理 | 5025 |
 | [sql-server-samples](docs/sql-server-samples.md#中文) | 加载示例业务数据库，练习关系查询和分析报表。 | 数据处理 | 11343 |
+| [Supabase](docs/supabase.md#中文) | 用 PostgreSQL 搭建应用后端，为网站提供登录、文件存储、实时订阅和自动生成的 API。 | 数据处理 | 116668 |
 | [tensorstore](docs/tensorstore.md#中文) | 读写分块多维数组，按切片加载大规模模型和科学数据。 | 数据处理 | 1557 |
 | [textfsm](docs/textfsm.md#中文) | 通过状态机模板解析半结构化命令输出，生成表格记录。 | 数据处理 | 1263 |
 | [tf-quant-finance](docs/tf-quant-finance.md#中文) | 用张量计算模拟金融过程，批量计算衍生品定价结果。 | 数据处理 | 5725 |
@@ -1348,6 +1378,7 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [timesketch](docs/timesketch.md#中文) | 导入事件记录并建立共享时间线，在笔记本中核对时间顺序。 | 数据处理 | 3499 |
 | [TradingAgents](docs/tradingagents.md#中文) | 提供 CLI 与 Python 接口的多智能体金融投研框架，组合基本面、情绪与技术分析师、多空辩论、风控评估及按日期回测。 | 数据处理 | 122872 |
 | [TradingAgents-CN](docs/tradingagents-cn.md#中文) | 面向 A 股的多智能体研究辅助系统，社区版提供研究、筛选、课程和模拟交易；应用层采用专有许可。 | 数据处理 | 32957 |
+| [Umami](docs/umami.md#中文) | 统计网站访问来源、页面浏览和自定义事件，分析用户从访问到转化的路径。 | 数据处理 | 41149 |
 | [Unity Catalog](docs/unitycatalog.md#中文) | 开放的多模态数据与 AI 治理目录，兼容 Hive/Iceberg 接口并提供 bin/uc CLI 与 MCP 端点，供智能体检索受权限治理的业务上下文。 | 数据处理 | 4075 |
 | [Vibe Research](docs/vibe-research.md#中文) | 提供本地网页、CLI 与 MCP 接口的 A 股/美股/港股投研工作台，整合自选持仓、公司与产业研究、PDF/Word 研报问答和历史回测。 | 数据处理 | 3720 |
 | [Vibe-Trading](docs/vibe-trading.md#中文) | 提供网页对话、CLI、REST API 与 MCP 的个人交易智能体，驱动行情图表、因子与滑点回测、模拟盘/影子账户及多智能体投研。 | 数据处理 | 42541 |

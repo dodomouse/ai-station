@@ -2,12 +2,12 @@
   "schema_version": "ai-station-knowledge-graph/v1",
   "ontology_version": "ai-station-ontology/v1",
   "stats": {
-    "tool_count": 1238,
+    "tool_count": 1267,
     "category_count": 9,
     "subdomain_count": 33,
     "interface_count": 20,
-    "capability_count": 3470,
-    "edge_count": 16829,
+    "capability_count": 3554,
+    "edge_count": 17180,
     "workflow_count": 6,
     "intent_alias_count": 32
   },
@@ -1016,11 +1016,11 @@
       },
       {
         "id": "development",
-        "tool_count": 371
+        "tool_count": 389
       },
       {
         "id": "media",
-        "tool_count": 232
+        "tool_count": 240
       },
       {
         "id": "productivity",
@@ -1032,11 +1032,11 @@
       },
       {
         "id": "operations",
-        "tool_count": 42
+        "tool_count": 43
       },
       {
         "id": "data",
-        "tool_count": 100
+        "tool_count": 102
       },
       {
         "id": "terminal",
@@ -1101,12 +1101,12 @@
       {
         "id": "code-review-testing-security",
         "description": "Automated code review, bug hunting, fuzzing, pentesting, and QA verification",
-        "tool_count": 40
+        "tool_count": 41
       },
       {
         "id": "ui-frontend-design",
         "description": "UI/UX design systems, component libraries, website cloning, and frontend generation",
-        "tool_count": 54
+        "tool_count": 71
       },
       {
         "id": "api-sdk-protocols",
@@ -1131,22 +1131,22 @@
       {
         "id": "asr-audio-music",
         "description": "Speech recognition, speaker diarization, sound effects, and music generation",
-        "tool_count": 29
+        "tool_count": 30
       },
       {
         "id": "video-animation-engines",
         "description": "Programmatic video rendering, motion graphics, timeline editing, and Manim/HTML5 engines",
-        "tool_count": 79
+        "tool_count": 81
       },
       {
         "id": "image-generation-vision",
         "description": "Image generation, upscaling, OCR, computer vision, and visual editing",
-        "tool_count": 51
+        "tool_count": 54
       },
       {
         "id": "3d-graphics-spatial",
         "description": "3D reconstruction, meshes, point clouds, Blender addons, shaders, and game worlds",
-        "tool_count": 70
+        "tool_count": 72
       },
       {
         "id": "documents-office-publishing",
@@ -1181,7 +1181,7 @@
       {
         "id": "devops-containers-infra",
         "description": "Server panels, container orchestration, deployment, networking, and proxies",
-        "tool_count": 27
+        "tool_count": 28
       },
       {
         "id": "observability-storage-systems",
@@ -1196,7 +1196,7 @@
       {
         "id": "databases-search-analytics",
         "description": "Analytical SQL/vector/search engines, data catalogs, and BI querying",
-        "tool_count": 39
+        "tool_count": 41
       },
       {
         "id": "finance-quant-research",
@@ -1217,15 +1217,15 @@
     "interfaces": [
       {
         "id": "cli",
-        "tool_count": 555
+        "tool_count": 568
       },
       {
         "id": "mcp-server",
-        "tool_count": 96
+        "tool_count": 100
       },
       {
         "id": "agent-skill",
-        "tool_count": 192
+        "tool_count": 197
       },
       {
         "id": "python-sdk",
@@ -1233,7 +1233,7 @@
       },
       {
         "id": "js-ts-sdk",
-        "tool_count": 127
+        "tool_count": 134
       },
       {
         "id": "c-cpp-sdk",
@@ -1249,7 +1249,7 @@
       },
       {
         "id": "http-api",
-        "tool_count": 123
+        "tool_count": 127
       },
       {
         "id": "grpc-api",
@@ -1257,11 +1257,11 @@
       },
       {
         "id": "web-ui",
-        "tool_count": 201
+        "tool_count": 212
       },
       {
         "id": "desktop-app",
-        "tool_count": 123
+        "tool_count": 124
       },
       {
         "id": "mobile-app",
@@ -1269,7 +1269,7 @@
       },
       {
         "id": "ide-plugin",
-        "tool_count": 39
+        "tool_count": 40
       },
       {
         "id": "browser-extension",
@@ -1289,7 +1289,7 @@
       },
       {
         "id": "dataset-corpus",
-        "tool_count": 26
+        "tool_count": 32
       },
       {
         "id": "documentation-book",
@@ -1560,6 +1560,47 @@
         "constraints": [
           "requires-browser-runtime"
         ],
+        "alternatives": []
+      },
+      {
+        "id": "3dviz-pro-max",
+        "name": "3dviz-pro-max",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "viettranx/3dviz-pro-max",
+        "repo_node_id": "R_kgDOUUPVHA",
+        "category": "media",
+        "subdomain": "3d-graphics-spatial",
+        "stars": 1958,
+        "archived": false,
+        "doc_path": "docs/3dviz-pro-max.md",
+        "summary": {
+          "en": "Build interactive 3D demonstrations from Three.js templates and inspect models, lighting and camera angles in browser captures.",
+          "zh-CN": "用 Three.js 模板制作交互式三维演示，通过浏览器截图检查模型、光照和视角。"
+        },
+        "interfaces": [
+          "agent-skill"
+        ],
+        "capabilities": [
+          "threejs-visualization",
+          "interactive-3d",
+          "scene-inspection"
+        ],
+        "inputs": [
+          "natural-language-prompt"
+        ],
+        "outputs": [
+          "3d-mesh-scene",
+          "image",
+          "source-code"
+        ],
+        "platforms": [
+          "cross-platform"
+        ],
+        "callable_entrypoint": "skills/3dviz-pro-max/SKILL.md",
+        "constraints": [],
         "alternatives": []
       },
       {
@@ -5637,6 +5678,49 @@
         "alternatives": []
       },
       {
+        "id": "app-store-screenshots",
+        "name": "App Store Screenshots",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "ParthJadhav/app-store-screenshots",
+        "repo_node_id": "R_kgDORg1tPA",
+        "category": "media",
+        "subdomain": "image-generation-vision",
+        "stars": 8457,
+        "archived": false,
+        "doc_path": "docs/app-store-screenshots.md",
+        "summary": {
+          "en": "Design App Store and Google Play graphics from app screenshots and export PNGs by device, size and language.",
+          "zh-CN": "将应用截图排版为 App Store 和 Google Play 宣传图，按设备、尺寸和语言批量导出 PNG。"
+        },
+        "interfaces": [
+          "agent-skill",
+          "web-ui"
+        ],
+        "capabilities": [
+          "store-screenshot-generation",
+          "device-mockups",
+          "screenshot-localization"
+        ],
+        "inputs": [
+          "image",
+          "natural-language-prompt",
+          "text"
+        ],
+        "outputs": [
+          "image",
+          "source-code"
+        ],
+        "platforms": [
+          "cross-platform"
+        ],
+        "callable_entrypoint": "npx skills add ParthJadhav/app-store-screenshots",
+        "constraints": [],
+        "alternatives": []
+      },
+      {
         "id": "applicationinspector",
         "name": "ApplicationInspector",
         "aliases": {
@@ -6250,6 +6334,46 @@
           "windows"
         ],
         "callable_entrypoint": null,
+        "constraints": [],
+        "alternatives": []
+      },
+      {
+        "id": "astro",
+        "name": "Astro",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "withastro/astro",
+        "repo_node_id": "MDEwOlJlcG9zaXRvcnkzNDgwNjAyMjc=",
+        "category": "development",
+        "subdomain": "ui-frontend-design",
+        "stars": 65063,
+        "archived": false,
+        "doc_path": "docs/astro.md",
+        "summary": {
+          "en": "Build websites from Astro templates and Markdown content, with routes derived from file paths.",
+          "zh-CN": "把 Astro 模板和 Markdown 内容构建成网站，按文件路径生成页面路由。"
+        },
+        "interfaces": [
+          "cli"
+        ],
+        "capabilities": [
+          "static-site-generation",
+          "file-based-routing",
+          "markdown-rendering"
+        ],
+        "inputs": [
+          "markdown",
+          "source-code"
+        ],
+        "outputs": [
+          "html-css"
+        ],
+        "platforms": [
+          "cross-platform"
+        ],
+        "callable_entrypoint": "npm create astro@latest -- --template minimal",
         "constraints": [],
         "alternatives": []
       },
@@ -9124,6 +9248,48 @@
         "constraints": [
           "local-offline-capable"
         ],
+        "alternatives": []
+      },
+      {
+        "id": "canvas-ui",
+        "name": "Canvas UI",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "DavidHDev/canvas-ui",
+        "repo_node_id": "R_kgDOTaeOGg",
+        "category": "development",
+        "subdomain": "ui-frontend-design",
+        "stars": 6206,
+        "archived": false,
+        "doc_path": "docs/canvas-ui.md",
+        "summary": {
+          "en": "Apply WebGL or WebGPU liquid and glass effects to interactive web content.",
+          "zh-CN": "为可操作的网页内容添加液体、玻璃等 WebGL 或 WebGPU 效果。"
+        },
+        "interfaces": [
+          "cli",
+          "web-ui"
+        ],
+        "capabilities": [
+          "webgl-effects",
+          "webgpu-effects",
+          "react-components"
+        ],
+        "inputs": [
+          "html-css",
+          "source-code"
+        ],
+        "outputs": [
+          "html-css",
+          "source-code"
+        ],
+        "platforms": [
+          "browser"
+        ],
+        "callable_entrypoint": "npx shadcn@latest add @canvas-ui/liquid-react",
+        "constraints": [],
         "alternatives": []
       },
       {
@@ -12445,6 +12611,50 @@
         "alternatives": []
       },
       {
+        "id": "cozyclay",
+        "name": "CozyClay",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "HaD0Yun/CozyClay",
+        "repo_node_id": "R_kgDOTmctAg",
+        "category": "media",
+        "subdomain": "3d-graphics-spatial",
+        "stars": 1845,
+        "archived": false,
+        "doc_path": "docs/cozyclay.md",
+        "summary": {
+          "en": "Stage Three.js scenes in a browser, pose characters, plan camera moves and export MP4 reference videos.",
+          "zh-CN": "在浏览器中搭建 Three.js 场景，摆放角色、规划镜头并导出 MP4 参考视频。"
+        },
+        "interfaces": [
+          "cli",
+          "mcp-server",
+          "web-ui"
+        ],
+        "capabilities": [
+          "threejs-scene-editing",
+          "camera-animation",
+          "video-export"
+        ],
+        "inputs": [
+          "natural-language-prompt",
+          "source-code"
+        ],
+        "outputs": [
+          "3d-mesh-scene",
+          "source-code",
+          "video"
+        ],
+        "platforms": [
+          "cross-platform"
+        ],
+        "callable_entrypoint": "npx cozyclay@4",
+        "constraints": [],
+        "alternatives": []
+      },
+      {
         "id": "cpp-3d-styles",
         "name": "C++ 3D Styles",
         "aliases": {
@@ -14643,6 +14853,46 @@
         "constraints": [
           "local-offline-capable"
         ],
+        "alternatives": []
+      },
+      {
+        "id": "departure-mono",
+        "name": "Departure Mono",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "rektdeckard/departure-mono",
+        "repo_node_id": "R_kgDOMbNmoA",
+        "category": "development",
+        "subdomain": "ui-frontend-design",
+        "stars": 3775,
+        "archived": false,
+        "doc_path": "docs/departure-mono.md",
+        "summary": {
+          "en": "Style retro terminals, status bars and code samples with a monospaced pixel font.",
+          "zh-CN": "用像素等宽字体制作复古终端界面、状态栏和代码示例。"
+        },
+        "interfaces": [
+          "cli",
+          "dataset-corpus"
+        ],
+        "capabilities": [
+          "pixel-typography",
+          "monospace-fonts"
+        ],
+        "inputs": [
+          "html-css",
+          "text"
+        ],
+        "outputs": [
+          "html-css"
+        ],
+        "platforms": [
+          "cross-platform"
+        ],
+        "callable_entrypoint": "brew install font-departure-mono",
+        "constraints": [],
         "alternatives": []
       },
       {
@@ -18000,6 +18250,52 @@
         "alternatives": []
       },
       {
+        "id": "figmatocode",
+        "name": "Figma to Code",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "bernaferrari/FigmaToCode",
+        "repo_node_id": "MDEwOlJlcG9zaXRvcnkyNzM1ODU5NjA=",
+        "category": "development",
+        "subdomain": "ui-frontend-design",
+        "stars": 5341,
+        "archived": false,
+        "doc_path": "docs/figmatocode.md",
+        "summary": {
+          "en": "Convert Figma layers into editable HTML, React, Tailwind CSS, Flutter, SwiftUI or Jetpack Compose code.",
+          "zh-CN": "将 Figma 图层转换为可编辑的 HTML、React、Tailwind CSS、Flutter、SwiftUI 或 Jetpack Compose 代码。"
+        },
+        "interfaces": [
+          "agent-skill",
+          "cli",
+          "http-api",
+          "js-ts-sdk",
+          "mcp-server"
+        ],
+        "capabilities": [
+          "figma-to-code",
+          "design-token-extraction",
+          "react-code-generation"
+        ],
+        "inputs": [
+          "json-yaml",
+          "url-webpage"
+        ],
+        "outputs": [
+          "html-css",
+          "json-yaml",
+          "source-code"
+        ],
+        "platforms": [
+          "cross-platform"
+        ],
+        "callable_entrypoint": "node packages/cli/src/cli.js convert apps/web/public/agents/sample.json --target react-tailwind --json",
+        "constraints": [],
+        "alternatives": []
+      },
+      {
         "id": "filament",
         "name": "filament",
         "aliases": {
@@ -18363,6 +18659,46 @@
         "alternatives": []
       },
       {
+        "id": "flexoki",
+        "name": "Flexoki",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "kepano/flexoki",
+        "repo_node_id": "R_kgDOKdYavw",
+        "category": "development",
+        "subdomain": "ui-frontend-design",
+        "stars": 3982,
+        "archived": false,
+        "doc_path": "docs/flexoki.md",
+        "summary": {
+          "en": "Apply paper and ink colors to prose, syntax highlighting and editor themes.",
+          "zh-CN": "将纸张与油墨配色用于网页正文、代码高亮和编辑器主题。"
+        },
+        "interfaces": [
+          "dataset-corpus"
+        ],
+        "capabilities": [
+          "color-palettes",
+          "syntax-highlighting",
+          "theme-design"
+        ],
+        "inputs": [
+          "html-css",
+          "source-code"
+        ],
+        "outputs": [
+          "html-css"
+        ],
+        "platforms": [
+          "browser"
+        ],
+        "callable_entrypoint": "css/flexoki.css",
+        "constraints": [],
+        "alternatives": []
+      },
+      {
         "id": "flint-chart",
         "name": "flint-chart",
         "aliases": {
@@ -18596,6 +18932,47 @@
           "browser"
         ],
         "callable_entrypoint": "dotnet new install Microsoft.FluentUI.AspNetCore.Templates",
+        "constraints": [],
+        "alternatives": []
+      },
+      {
+        "id": "fluentui-emoji",
+        "name": "Fluent Emoji",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "microsoft/fluentui-emoji",
+        "repo_node_id": "MDEwOlJlcG9zaXRvcnkzOTA4OTY0MjY=",
+        "category": "media",
+        "subdomain": "image-generation-vision",
+        "stars": 10351,
+        "archived": false,
+        "doc_path": "docs/fluentui-emoji.md",
+        "summary": {
+          "en": "Find Microsoft emoji by keyword or Unicode code point and use flat SVG or 3D PNG artwork in interfaces and documents.",
+          "zh-CN": "按关键词或 Unicode 码位查找微软表情素材，在界面和文档中使用扁平 SVG 或立体 PNG。"
+        },
+        "interfaces": [
+          "dataset-corpus"
+        ],
+        "capabilities": [
+          "emoji-lookup",
+          "icon-assets",
+          "svg-icons"
+        ],
+        "inputs": [
+          "json-yaml",
+          "text"
+        ],
+        "outputs": [
+          "image",
+          "svg-diagram"
+        ],
+        "platforms": [
+          "cross-platform"
+        ],
+        "callable_entrypoint": "assets/Chart increasing/metadata.json",
         "constraints": [],
         "alternatives": []
       },
@@ -21352,6 +21729,46 @@
         "constraints": [
           "requires-docker"
         ],
+        "alternatives": []
+      },
+      {
+        "id": "google-fonts",
+        "name": "Google Fonts",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "google/fonts",
+        "repo_node_id": "MDEwOlJlcG9zaXRvcnkzMDY3NTUzMw==",
+        "category": "development",
+        "subdomain": "ui-frontend-design",
+        "stars": 20999,
+        "archived": false,
+        "doc_path": "docs/google-fonts.md",
+        "summary": {
+          "en": "Find TTF files by family, weight and style and self-host the selected fonts for a website.",
+          "zh-CN": "按字体家族、字重和样式查找 TTF 文件，为网页选配并自行托管字体。"
+        },
+        "interfaces": [
+          "dataset-corpus"
+        ],
+        "capabilities": [
+          "font-selection",
+          "typography",
+          "font-metadata"
+        ],
+        "inputs": [
+          "text"
+        ],
+        "outputs": [
+          "html-css",
+          "text"
+        ],
+        "platforms": [
+          "cross-platform"
+        ],
+        "callable_entrypoint": "ofl/lato/METADATA.pb",
+        "constraints": [],
         "alternatives": []
       },
       {
@@ -27427,6 +27844,49 @@
         ]
       },
       {
+        "id": "lenis",
+        "name": "Lenis",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "darkroomengineering/lenis",
+        "repo_node_id": "R_kgDOG4govA",
+        "category": "development",
+        "subdomain": "ui-frontend-design",
+        "stars": 18110,
+        "archived": false,
+        "doc_path": "docs/lenis.md",
+        "summary": {
+          "en": "Add smooth scrolling to a website and synchronize parallax effects and WebGL scenes with scroll position.",
+          "zh-CN": "为网页添加平滑滚动，让视差动画和 WebGL 场景随滚动位置同步变化。"
+        },
+        "interfaces": [
+          "js-ts-sdk"
+        ],
+        "capabilities": [
+          "smooth-scrolling",
+          "scroll-animation",
+          "parallax"
+        ],
+        "inputs": [
+          "html-css",
+          "source-code"
+        ],
+        "outputs": [
+          "html-css",
+          "source-code"
+        ],
+        "platforms": [
+          "browser"
+        ],
+        "callable_entrypoint": "new Lenis({ autoRaf: true })",
+        "constraints": [
+          "requires-browser-runtime"
+        ],
+        "alternatives": []
+      },
+      {
         "id": "leonxlnx-cinetic",
         "name": "Cinetic",
         "aliases": {
@@ -27880,6 +28340,49 @@
         "callable_entrypoint": null,
         "constraints": [
           "local-offline-capable"
+        ],
+        "alternatives": []
+      },
+      {
+        "id": "lighthouse",
+        "name": "Lighthouse",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "GoogleChrome/lighthouse",
+        "repo_node_id": "MDEwOlJlcG9zaXRvcnk1MzM3MDk4OA==",
+        "category": "development",
+        "subdomain": "code-review-testing-security",
+        "stars": 31472,
+        "archived": false,
+        "doc_path": "docs/lighthouse.md",
+        "summary": {
+          "en": "Audit web pages in Chrome for performance, accessibility, best practices and SEO and export HTML or JSON reports.",
+          "zh-CN": "在 Chrome 中审计网页性能、无障碍、最佳实践和搜索引擎优化，导出 HTML 或 JSON 报告。"
+        },
+        "interfaces": [
+          "cli",
+          "js-ts-sdk"
+        ],
+        "capabilities": [
+          "web-performance",
+          "accessibility-audit",
+          "seo-audit"
+        ],
+        "inputs": [
+          "url-webpage"
+        ],
+        "outputs": [
+          "html-css",
+          "json-yaml"
+        ],
+        "platforms": [
+          "cross-platform"
+        ],
+        "callable_entrypoint": "npx lighthouse http://127.0.0.1:3000/ --output=json --output-path=./report.json",
+        "constraints": [
+          "requires-browser-runtime"
         ],
         "alternatives": []
       },
@@ -29883,6 +30386,47 @@
         "constraints": [
           "local-offline-capable"
         ],
+        "alternatives": []
+      },
+      {
+        "id": "maple-font",
+        "name": "Maple Mono",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "subframe7536/maple-font",
+        "repo_node_id": "R_kgDOHJPY_Q",
+        "category": "development",
+        "subdomain": "ui-frontend-design",
+        "stars": 30538,
+        "archived": false,
+        "doc_path": "docs/maple-font.md",
+        "summary": {
+          "en": "Customize a monospaced font for code, terminals and the web, including ligatures, glyphs and CJK alignment.",
+          "zh-CN": "为代码编辑器、终端和网页定制等宽字体，控制连字、字形与中英文对齐。"
+        },
+        "interfaces": [
+          "cli",
+          "web-ui"
+        ],
+        "capabilities": [
+          "font-building",
+          "typography",
+          "cjk-alignment"
+        ],
+        "inputs": [
+          "json-yaml",
+          "text"
+        ],
+        "outputs": [
+          "html-css"
+        ],
+        "platforms": [
+          "cross-platform"
+        ],
+        "callable_entrypoint": "uv run build.py --format woff2",
+        "constraints": [],
         "alternatives": []
       },
       {
@@ -32599,6 +33143,45 @@
         ]
       },
       {
+        "id": "mona-sans",
+        "name": "Mona Sans",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "github/mona-sans",
+        "repo_node_id": "R_kgDOH0yDZA",
+        "category": "development",
+        "subdomain": "ui-frontend-design",
+        "stars": 4263,
+        "archived": false,
+        "doc_path": "docs/mona-sans.md",
+        "summary": {
+          "en": "Set weight, width and optical size separately for headings and body copy with one variable font family.",
+          "zh-CN": "用一套可变字体为网页标题和正文分别调整字重、宽度和光学尺寸。"
+        },
+        "interfaces": [
+          "dataset-corpus"
+        ],
+        "capabilities": [
+          "variable-fonts",
+          "web-typography"
+        ],
+        "inputs": [
+          "html-css",
+          "text"
+        ],
+        "outputs": [
+          "html-css"
+        ],
+        "platforms": [
+          "browser"
+        ],
+        "callable_entrypoint": "@font-face",
+        "constraints": [],
+        "alternatives": []
+      },
+      {
         "id": "monaco-editor",
         "name": "monaco-editor",
         "aliases": {
@@ -32818,6 +33401,47 @@
           "linux"
         ],
         "callable_entrypoint": "from morph_net.network_regularizers import flop_regularizer",
+        "constraints": [],
+        "alternatives": []
+      },
+      {
+        "id": "morphicons",
+        "name": "Morphicons",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "guillermolg00/morphicons",
+        "repo_node_id": "R_kgDOTp_r_A",
+        "category": "development",
+        "subdomain": "ui-frontend-design",
+        "stars": 3351,
+        "archived": false,
+        "doc_path": "docs/morphicons.md",
+        "summary": {
+          "en": "Animate transitions between SVG icons with spring motion or control the morph progress directly.",
+          "zh-CN": "用弹簧动画在两个 SVG 图标之间过渡，也可手动控制变形进度。"
+        },
+        "interfaces": [
+          "js-ts-sdk"
+        ],
+        "capabilities": [
+          "svg-morphing",
+          "icon-animation",
+          "react-components"
+        ],
+        "inputs": [
+          "source-code",
+          "svg-diagram"
+        ],
+        "outputs": [
+          "source-code",
+          "svg-diagram"
+        ],
+        "platforms": [
+          "cross-platform"
+        ],
+        "callable_entrypoint": "morphicons/react",
         "constraints": [],
         "alternatives": []
       },
@@ -34422,6 +35046,56 @@
           "cross-platform"
         ],
         "callable_entrypoint": "/nemotron-customize",
+        "constraints": [],
+        "alternatives": []
+      },
+      {
+        "id": "neonclipping",
+        "name": "NeonClipping",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "iamajmeena/neonclipping",
+        "repo_node_id": "R_kgDOV0JOrQ",
+        "category": "media",
+        "subdomain": "video-animation-engines",
+        "stars": 3911,
+        "archived": false,
+        "doc_path": "docs/neonclipping.md",
+        "summary": {
+          "en": "Find highlight clips in long videos or stream recordings, trim at sentence boundaries and export captioned vertical videos in batches.",
+          "zh-CN": "从长视频或直播回放中挑选高光切片，按语句调整起止点，批量导出带字幕的竖屏短视频。"
+        },
+        "interfaces": [
+          "http-api",
+          "mcp-server",
+          "web-ui"
+        ],
+        "capabilities": [
+          "video-clipping",
+          "highlight-detection",
+          "video-editing",
+          "transcription",
+          "auto-captioning",
+          "vertical-video-export"
+        ],
+        "inputs": [
+          "natural-language-prompt",
+          "subtitle-srt",
+          "url-webpage",
+          "video"
+        ],
+        "outputs": [
+          "subtitle-srt",
+          "video"
+        ],
+        "platforms": [
+          "linux",
+          "macos",
+          "windows"
+        ],
+        "callable_entrypoint": "uv run --script neon_mcp.py",
         "constraints": [],
         "alternatives": []
       },
@@ -38895,6 +39569,46 @@
         "alternatives": []
       },
       {
+        "id": "pattern-craft",
+        "name": "Pattern Craft",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "megh-bari/pattern-craft",
+        "repo_node_id": "R_kgDOO3BMeA",
+        "category": "development",
+        "subdomain": "ui-frontend-design",
+        "stars": 3140,
+        "archived": false,
+        "doc_path": "docs/pattern-craft.md",
+        "summary": {
+          "en": "Preview background patterns and gradients and copy snippets for React and Tailwind CSS.",
+          "zh-CN": "预览背景图案与渐变，复制适用于 React 和 Tailwind CSS 的代码片段。"
+        },
+        "interfaces": [
+          "web-ui"
+        ],
+        "capabilities": [
+          "background-patterns",
+          "gradient-design",
+          "react-components"
+        ],
+        "inputs": [
+          "text"
+        ],
+        "outputs": [
+          "html-css",
+          "source-code"
+        ],
+        "platforms": [
+          "browser"
+        ],
+        "callable_entrypoint": "https://patterncraft.store",
+        "constraints": [],
+        "alternatives": []
+      },
+      {
         "id": "peft",
         "name": "PEFT",
         "aliases": {
@@ -38941,6 +39655,49 @@
         "constraints": [
           "local-offline-capable"
         ],
+        "alternatives": []
+      },
+      {
+        "id": "penpot",
+        "name": "Penpot",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "penpot/penpot",
+        "repo_node_id": "MDEwOlJlcG9zaXRvcnk0ODc2OTI0MQ==",
+        "category": "development",
+        "subdomain": "ui-frontend-design",
+        "stars": 63972,
+        "archived": false,
+        "doc_path": "docs/penpot.md",
+        "summary": {
+          "en": "Collaborate on responsive layouts and interactive prototypes in the browser using shared components, variants and design tokens.",
+          "zh-CN": "在浏览器中协作设计响应式界面和交互原型，复用组件、变体与设计令牌。"
+        },
+        "interfaces": [
+          "mcp-server",
+          "web-ui"
+        ],
+        "capabilities": [
+          "ui-design",
+          "prototyping",
+          "design-tokens",
+          "design-to-code"
+        ],
+        "inputs": [
+          "svg-diagram",
+          "text"
+        ],
+        "outputs": [
+          "html-css",
+          "svg-diagram"
+        ],
+        "platforms": [
+          "browser"
+        ],
+        "callable_entrypoint": "https://design.penpot.app",
+        "constraints": [],
         "alternatives": []
       },
       {
@@ -44958,6 +45715,57 @@
         "alternatives": []
       },
       {
+        "id": "scarlet",
+        "name": "Scarlet",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "Forward-Future/scarlet",
+        "repo_node_id": "R_kgDOVtYWtg",
+        "category": "media",
+        "subdomain": "video-animation-engines",
+        "stars": 2259,
+        "archived": false,
+        "doc_path": "docs/scarlet.md",
+        "summary": {
+          "en": "Edit interviews and talking-head videos with AI, trim pauses and retakes, then compare each cut with the original before exporting video or captions.",
+          "zh-CN": "用 AI 剪辑访谈和口播，剪掉停顿、口误和重复录制的片段，逐处对照原片后导出视频或字幕。"
+        },
+        "interfaces": [
+          "agent-skill",
+          "cli",
+          "desktop-app"
+        ],
+        "capabilities": [
+          "video-editing",
+          "dialogue-editing",
+          "retake-removal",
+          "silence-trimming",
+          "timeline-editing",
+          "caption-export"
+        ],
+        "inputs": [
+          "audio",
+          "image",
+          "natural-language-prompt",
+          "subtitle-srt",
+          "video"
+        ],
+        "outputs": [
+          "subtitle-srt",
+          "video"
+        ],
+        "platforms": [
+          "linux",
+          "macos",
+          "windows"
+        ],
+        "callable_entrypoint": "/dialogue-pass",
+        "constraints": [],
+        "alternatives": []
+      },
+      {
         "id": "scenic",
         "name": "scenic",
         "aliases": {
@@ -45214,6 +46022,49 @@
         "constraints": [
           "requires-api-key"
         ],
+        "alternatives": []
+      },
+      {
+        "id": "scroll-craft",
+        "name": "scroll-craft",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "nateherkai/scroll-craft",
+        "repo_node_id": "R_kgDOUAt_Bw",
+        "category": "development",
+        "subdomain": "ui-frontend-design",
+        "stars": 6828,
+        "archived": false,
+        "doc_path": "docs/scroll-craft.md",
+        "summary": {
+          "en": "Build scroll-driven pages from photos and video and check mobile and reduced-motion layouts.",
+          "zh-CN": "用现有照片和视频制作随滚动播放的网页，并检查移动端和减少动态效果模式。"
+        },
+        "interfaces": [
+          "agent-skill",
+          "cli"
+        ],
+        "capabilities": [
+          "scroll-animation",
+          "landing-page-generation",
+          "responsive-layout"
+        ],
+        "inputs": [
+          "image",
+          "natural-language-prompt",
+          "video"
+        ],
+        "outputs": [
+          "html-css",
+          "source-code"
+        ],
+        "platforms": [
+          "cross-platform"
+        ],
+        "callable_entrypoint": "node plugins/nateherk-design/skills/scroll-craft/scripts/doctor.mjs",
+        "constraints": [],
         "alternatives": []
       },
       {
@@ -45911,6 +46762,57 @@
           "cross-platform"
         ],
         "callable_entrypoint": null,
+        "constraints": [
+          "local-offline-capable"
+        ],
+        "alternatives": []
+      },
+      {
+        "id": "sfx-kit",
+        "name": "SFX Kit",
+        "aliases": {
+          "en": [
+            "Wyzowl SFX Kit",
+            "sfx-kit"
+          ],
+          "zh-CN": [
+            "音效库",
+            "视频音效库"
+          ]
+        },
+        "repository": "wyzowl/sfx-kit",
+        "repo_node_id": "R_kgDOVPt-AQ",
+        "category": "media",
+        "subdomain": "asr-audio-music",
+        "stars": 1098,
+        "archived": false,
+        "doc_path": "docs/sfx-kit.md",
+        "summary": {
+          "en": "Choose from 320 CC0 sound effects in 28 categories for transitions, animation and UI feedback. Use sync points and gain guidance to align effects with motion and narration.",
+          "zh-CN": "从 28 类、320 个 CC0 音效中为视频转场、动画和界面交互选音，按同步点对齐画面并调整旁白下的音量。"
+        },
+        "interfaces": [
+          "dataset-corpus"
+        ],
+        "capabilities": [
+          "sound-effects",
+          "foley",
+          "ui-sounds",
+          "audio-synchronization",
+          "sound-effect-selection"
+        ],
+        "inputs": [
+          "json-yaml",
+          "text"
+        ],
+        "outputs": [
+          "audio",
+          "json-yaml"
+        ],
+        "platforms": [
+          "cross-platform"
+        ],
+        "callable_entrypoint": "sounds.json",
         "constraints": [
           "local-offline-capable"
         ],
@@ -46798,6 +47700,46 @@
         "alternatives": []
       },
       {
+        "id": "smoothui",
+        "name": "SmoothUI",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "educlopez/smoothui",
+        "repo_node_id": "R_kgDOMRkYPA",
+        "category": "development",
+        "subdomain": "ui-frontend-design",
+        "stars": 1208,
+        "archived": false,
+        "doc_path": "docs/smoothui.md",
+        "summary": {
+          "en": "Install animated inputs, popovers and other interactive components in a React project from the command line.",
+          "zh-CN": "用命令行将带动效的输入框、浮层和交互组件加入 React 项目。"
+        },
+        "interfaces": [
+          "cli",
+          "web-ui"
+        ],
+        "capabilities": [
+          "react-components",
+          "motion-animation",
+          "component-installation"
+        ],
+        "inputs": [
+          "text"
+        ],
+        "outputs": [
+          "source-code"
+        ],
+        "platforms": [
+          "browser"
+        ],
+        "callable_entrypoint": "npx smoothui-cli add siri-orb",
+        "constraints": [],
+        "alternatives": []
+      },
+      {
         "id": "snappy",
         "name": "snappy",
         "aliases": {
@@ -47044,6 +47986,46 @@
         "alternatives": [
           "skills"
         ]
+      },
+      {
+        "id": "spectral-js",
+        "name": "Spectral.js",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "rvanwijnen/spectral.js",
+        "repo_node_id": "R_kgDOJSTTWw",
+        "category": "media",
+        "subdomain": "image-generation-vision",
+        "stars": 1394,
+        "archived": false,
+        "doc_path": "docs/spectral-js.md",
+        "summary": {
+          "en": "Simulate pigment mixing for paint tools, palettes and gradients.",
+          "zh-CN": "模拟颜料混色，为绘画工具生成混合色、调色板和渐变。"
+        },
+        "interfaces": [
+          "js-ts-sdk"
+        ],
+        "capabilities": [
+          "pigment-mixing",
+          "color-palettes",
+          "gradients"
+        ],
+        "inputs": [
+          "source-code",
+          "text"
+        ],
+        "outputs": [
+          "text"
+        ],
+        "platforms": [
+          "cross-platform"
+        ],
+        "callable_entrypoint": "spectral.mix",
+        "constraints": [],
+        "alternatives": []
       },
       {
         "id": "speech",
@@ -47658,6 +48640,50 @@
         "alternatives": []
       },
       {
+        "id": "supabase",
+        "name": "Supabase",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "supabase/supabase",
+        "repo_node_id": "MDEwOlJlcG9zaXRvcnkyMTQ1ODcxOTM=",
+        "category": "data",
+        "subdomain": "databases-search-analytics",
+        "stars": 116668,
+        "archived": false,
+        "doc_path": "docs/supabase.md",
+        "summary": {
+          "en": "Build a PostgreSQL backend with authentication, file storage, realtime subscriptions and generated APIs for web apps.",
+          "zh-CN": "用 PostgreSQL 搭建应用后端，为网站提供登录、文件存储、实时订阅和自动生成的 API。"
+        },
+        "interfaces": [
+          "cli",
+          "http-api",
+          "web-ui"
+        ],
+        "capabilities": [
+          "postgres-database",
+          "authentication",
+          "realtime-subscriptions",
+          "vector-search"
+        ],
+        "inputs": [
+          "json-yaml",
+          "sql-tabular-data"
+        ],
+        "outputs": [
+          "json-yaml",
+          "sql-tabular-data"
+        ],
+        "platforms": [
+          "cross-platform"
+        ],
+        "callable_entrypoint": "npx supabase start",
+        "constraints": [],
+        "alternatives": []
+      },
+      {
         "id": "suparagent",
         "name": "Suparagent",
         "aliases": {
@@ -47746,6 +48772,45 @@
           "cross-platform"
         ],
         "callable_entrypoint": "superclaude install --list",
+        "constraints": [],
+        "alternatives": []
+      },
+      {
+        "id": "superdesign",
+        "name": "SuperDesign",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "superdesigndev/superdesign",
+        "repo_node_id": "R_kgDOO-ySGg",
+        "category": "development",
+        "subdomain": "ui-frontend-design",
+        "stars": 7764,
+        "archived": false,
+        "doc_path": "docs/superdesign.md",
+        "summary": {
+          "en": "Generate UI mockups, wireframes and reusable components from prompts in VS Code or Cursor.",
+          "zh-CN": "在 VS Code 或 Cursor 中用自然语言生成界面原型、线框图和可复用组件。"
+        },
+        "interfaces": [
+          "ide-plugin"
+        ],
+        "capabilities": [
+          "ui-prototyping",
+          "wireframing",
+          "component-generation"
+        ],
+        "inputs": [
+          "natural-language-prompt"
+        ],
+        "outputs": [
+          "source-code"
+        ],
+        "platforms": [
+          "cross-platform"
+        ],
+        "callable_entrypoint": "SuperDesign sidebar",
         "constraints": [],
         "alternatives": []
       },
@@ -48363,6 +49428,46 @@
           "linux"
         ],
         "callable_entrypoint": null,
+        "constraints": [],
+        "alternatives": []
+      },
+      {
+        "id": "tailwindcss",
+        "name": "Tailwind CSS",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "tailwindlabs/tailwindcss",
+        "repo_node_id": "MDEwOlJlcG9zaXRvcnkxMDYwMTczNDM=",
+        "category": "development",
+        "subdomain": "ui-frontend-design",
+        "stars": 99376,
+        "archived": false,
+        "doc_path": "docs/tailwindcss.md",
+        "summary": {
+          "en": "Scan page and component source for utility classes and generate CSS for layout, colors and responsive styles.",
+          "zh-CN": "扫描网页和组件源码中的工具类，生成布局、颜色和响应式样式所需的 CSS。"
+        },
+        "interfaces": [
+          "cli"
+        ],
+        "capabilities": [
+          "css-generation",
+          "responsive-design",
+          "utility-first-css"
+        ],
+        "inputs": [
+          "html-css",
+          "source-code"
+        ],
+        "outputs": [
+          "html-css"
+        ],
+        "platforms": [
+          "cross-platform"
+        ],
+        "callable_entrypoint": "npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch",
         "constraints": [],
         "alternatives": []
       },
@@ -51101,6 +52206,46 @@
         "alternatives": []
       },
       {
+        "id": "uilayouts",
+        "name": "UI Layouts",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "ui-layouts/uilayouts",
+        "repo_node_id": "R_kgDOMiBTuA",
+        "category": "development",
+        "subdomain": "ui-frontend-design",
+        "stars": 4020,
+        "archived": false,
+        "doc_path": "docs/uilayouts.md",
+        "summary": {
+          "en": "Add animated counters, timelines, carousels and image interactions to React pages.",
+          "zh-CN": "为 React 页面添加动画数字、时间线、轮播和图片交互效果。"
+        },
+        "interfaces": [
+          "web-ui"
+        ],
+        "capabilities": [
+          "react-components",
+          "motion-animation",
+          "responsive-layout"
+        ],
+        "inputs": [
+          "source-code"
+        ],
+        "outputs": [
+          "html-css",
+          "source-code"
+        ],
+        "platforms": [
+          "browser"
+        ],
+        "callable_entrypoint": "https://www.ui-layouts.com/components",
+        "constraints": [],
+        "alternatives": []
+      },
+      {
         "id": "ultralytics",
         "name": "Ultralytics YOLO",
         "aliases": {
@@ -51153,6 +52298,49 @@
         "constraints": [
           "local-offline-capable"
         ],
+        "alternatives": []
+      },
+      {
+        "id": "umami",
+        "name": "Umami",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "umami-software/umami",
+        "repo_node_id": "MDEwOlJlcG9zaXRvcnkyODAzNjM5NTI=",
+        "category": "data",
+        "subdomain": "databases-search-analytics",
+        "stars": 41149,
+        "archived": false,
+        "doc_path": "docs/umami.md",
+        "summary": {
+          "en": "Measure traffic sources, page views and custom events to analyze the path from a visit to a conversion.",
+          "zh-CN": "统计网站访问来源、页面浏览和自定义事件，分析用户从访问到转化的路径。"
+        },
+        "interfaces": [
+          "http-api",
+          "js-ts-sdk",
+          "web-ui"
+        ],
+        "capabilities": [
+          "web-analytics",
+          "event-tracking",
+          "conversion-analysis"
+        ],
+        "inputs": [
+          "json-yaml",
+          "url-webpage"
+        ],
+        "outputs": [
+          "json-yaml",
+          "sql-tabular-data"
+        ],
+        "platforms": [
+          "cross-platform"
+        ],
+        "callable_entrypoint": "umami.track('signup_click')",
+        "constraints": [],
         "alternatives": []
       },
       {
@@ -55322,6 +56510,48 @@
         "alternatives": []
       },
       {
+        "id": "workers-sdk",
+        "name": "Cloudflare Workers SDK",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "cloudflare/workers-sdk",
+        "repo_node_id": "R_kgDOGW5OAQ",
+        "category": "operations",
+        "subdomain": "devops-containers-infra",
+        "stars": 4868,
+        "archived": false,
+        "doc_path": "docs/workers-sdk.md",
+        "summary": {
+          "en": "Run a local Cloudflare Workers development server with Wrangler and test request handlers with Miniflare.",
+          "zh-CN": "用 Wrangler 启动本地 Cloudflare Workers 开发服务，用 Miniflare 模拟请求并测试响应。"
+        },
+        "interfaces": [
+          "cli",
+          "js-ts-sdk"
+        ],
+        "capabilities": [
+          "workers-development",
+          "local-runtime-simulation",
+          "integration-testing"
+        ],
+        "inputs": [
+          "json-yaml",
+          "source-code"
+        ],
+        "outputs": [
+          "json-yaml",
+          "text"
+        ],
+        "platforms": [
+          "cross-platform"
+        ],
+        "callable_entrypoint": "npx wrangler dev",
+        "constraints": [],
+        "alternatives": []
+      },
+      {
         "id": "workout-guide",
         "name": "Workout Guide",
         "aliases": {
@@ -57011,6 +58241,61 @@
       "source": "tool:3d-model-anything",
       "relation": "SUPPORTS_PLATFORM",
       "target": "platform:ios"
+    },
+    {
+      "source": "tool:3dviz-pro-max",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:natural-language-prompt"
+    },
+    {
+      "source": "tool:3dviz-pro-max",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:media"
+    },
+    {
+      "source": "tool:3dviz-pro-max",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:agent-skill"
+    },
+    {
+      "source": "tool:3dviz-pro-max",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:3d-graphics-spatial"
+    },
+    {
+      "source": "tool:3dviz-pro-max",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:3d-mesh-scene"
+    },
+    {
+      "source": "tool:3dviz-pro-max",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:image"
+    },
+    {
+      "source": "tool:3dviz-pro-max",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:source-code"
+    },
+    {
+      "source": "tool:3dviz-pro-max",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:interactive-3d"
+    },
+    {
+      "source": "tool:3dviz-pro-max",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:scene-inspection"
+    },
+    {
+      "source": "tool:3dviz-pro-max",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:threejs-visualization"
+    },
+    {
+      "source": "tool:3dviz-pro-max",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:cross-platform"
     },
     {
       "source": "tool:3fs",
@@ -63058,6 +64343,71 @@
       "target": "platform:windows"
     },
     {
+      "source": "tool:app-store-screenshots",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:image"
+    },
+    {
+      "source": "tool:app-store-screenshots",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:natural-language-prompt"
+    },
+    {
+      "source": "tool:app-store-screenshots",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:text"
+    },
+    {
+      "source": "tool:app-store-screenshots",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:media"
+    },
+    {
+      "source": "tool:app-store-screenshots",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:agent-skill"
+    },
+    {
+      "source": "tool:app-store-screenshots",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:web-ui"
+    },
+    {
+      "source": "tool:app-store-screenshots",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:image-generation-vision"
+    },
+    {
+      "source": "tool:app-store-screenshots",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:image"
+    },
+    {
+      "source": "tool:app-store-screenshots",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:source-code"
+    },
+    {
+      "source": "tool:app-store-screenshots",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:device-mockups"
+    },
+    {
+      "source": "tool:app-store-screenshots",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:screenshot-localization"
+    },
+    {
+      "source": "tool:app-store-screenshots",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:store-screenshot-generation"
+    },
+    {
+      "source": "tool:app-store-screenshots",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:cross-platform"
+    },
+    {
       "source": "tool:applicationinspector",
       "relation": "ACCEPTS_INPUT",
       "target": "modality:source-code"
@@ -63966,6 +65316,56 @@
       "source": "tool:astrbot",
       "relation": "SUPPORTS_PLATFORM",
       "target": "platform:windows"
+    },
+    {
+      "source": "tool:astro",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:markdown"
+    },
+    {
+      "source": "tool:astro",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:source-code"
+    },
+    {
+      "source": "tool:astro",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:development"
+    },
+    {
+      "source": "tool:astro",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:cli"
+    },
+    {
+      "source": "tool:astro",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:ui-frontend-design"
+    },
+    {
+      "source": "tool:astro",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:html-css"
+    },
+    {
+      "source": "tool:astro",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:file-based-routing"
+    },
+    {
+      "source": "tool:astro",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:markdown-rendering"
+    },
+    {
+      "source": "tool:astro",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:static-site-generation"
+    },
+    {
+      "source": "tool:astro",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:cross-platform"
     },
     {
       "source": "tool:astryx",
@@ -67921,6 +69321,66 @@
       "source": "tool:camera-shakify",
       "relation": "SUPPORTS_PLATFORM",
       "target": "platform:windows"
+    },
+    {
+      "source": "tool:canvas-ui",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:html-css"
+    },
+    {
+      "source": "tool:canvas-ui",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:source-code"
+    },
+    {
+      "source": "tool:canvas-ui",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:development"
+    },
+    {
+      "source": "tool:canvas-ui",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:cli"
+    },
+    {
+      "source": "tool:canvas-ui",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:web-ui"
+    },
+    {
+      "source": "tool:canvas-ui",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:ui-frontend-design"
+    },
+    {
+      "source": "tool:canvas-ui",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:html-css"
+    },
+    {
+      "source": "tool:canvas-ui",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:source-code"
+    },
+    {
+      "source": "tool:canvas-ui",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:react-components"
+    },
+    {
+      "source": "tool:canvas-ui",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:webgl-effects"
+    },
+    {
+      "source": "tool:canvas-ui",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:webgpu-effects"
+    },
+    {
+      "source": "tool:canvas-ui",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:browser"
     },
     {
       "source": "tool:capslock",
@@ -72998,6 +74458,76 @@
       "target": "platform:cross-platform"
     },
     {
+      "source": "tool:cozyclay",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:natural-language-prompt"
+    },
+    {
+      "source": "tool:cozyclay",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:source-code"
+    },
+    {
+      "source": "tool:cozyclay",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:media"
+    },
+    {
+      "source": "tool:cozyclay",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:cli"
+    },
+    {
+      "source": "tool:cozyclay",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:mcp-server"
+    },
+    {
+      "source": "tool:cozyclay",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:web-ui"
+    },
+    {
+      "source": "tool:cozyclay",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:3d-graphics-spatial"
+    },
+    {
+      "source": "tool:cozyclay",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:3d-mesh-scene"
+    },
+    {
+      "source": "tool:cozyclay",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:source-code"
+    },
+    {
+      "source": "tool:cozyclay",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:video"
+    },
+    {
+      "source": "tool:cozyclay",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:camera-animation"
+    },
+    {
+      "source": "tool:cozyclay",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:threejs-scene-editing"
+    },
+    {
+      "source": "tool:cozyclay",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:video-export"
+    },
+    {
+      "source": "tool:cozyclay",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:cross-platform"
+    },
+    {
       "source": "tool:cpp-3d-styles",
       "relation": "ACCEPTS_INPUT",
       "target": "modality:natural-language-prompt"
@@ -76161,6 +77691,56 @@
       "source": "tool:demucs",
       "relation": "SUPPORTS_PLATFORM",
       "target": "platform:windows"
+    },
+    {
+      "source": "tool:departure-mono",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:html-css"
+    },
+    {
+      "source": "tool:departure-mono",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:text"
+    },
+    {
+      "source": "tool:departure-mono",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:development"
+    },
+    {
+      "source": "tool:departure-mono",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:cli"
+    },
+    {
+      "source": "tool:departure-mono",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:dataset-corpus"
+    },
+    {
+      "source": "tool:departure-mono",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:ui-frontend-design"
+    },
+    {
+      "source": "tool:departure-mono",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:html-css"
+    },
+    {
+      "source": "tool:departure-mono",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:monospace-fonts"
+    },
+    {
+      "source": "tool:departure-mono",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:pixel-typography"
+    },
+    {
+      "source": "tool:departure-mono",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:cross-platform"
     },
     {
       "source": "tool:depth-anything-v2",
@@ -81258,6 +82838,86 @@
       "target": "platform:windows"
     },
     {
+      "source": "tool:figmatocode",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:json-yaml"
+    },
+    {
+      "source": "tool:figmatocode",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:url-webpage"
+    },
+    {
+      "source": "tool:figmatocode",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:development"
+    },
+    {
+      "source": "tool:figmatocode",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:agent-skill"
+    },
+    {
+      "source": "tool:figmatocode",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:cli"
+    },
+    {
+      "source": "tool:figmatocode",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:http-api"
+    },
+    {
+      "source": "tool:figmatocode",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:js-ts-sdk"
+    },
+    {
+      "source": "tool:figmatocode",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:mcp-server"
+    },
+    {
+      "source": "tool:figmatocode",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:ui-frontend-design"
+    },
+    {
+      "source": "tool:figmatocode",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:html-css"
+    },
+    {
+      "source": "tool:figmatocode",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:json-yaml"
+    },
+    {
+      "source": "tool:figmatocode",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:source-code"
+    },
+    {
+      "source": "tool:figmatocode",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:design-token-extraction"
+    },
+    {
+      "source": "tool:figmatocode",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:figma-to-code"
+    },
+    {
+      "source": "tool:figmatocode",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:react-code-generation"
+    },
+    {
+      "source": "tool:figmatocode",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:cross-platform"
+    },
+    {
       "source": "tool:filament",
       "relation": "ACCEPTS_INPUT",
       "target": "modality:3d-mesh-scene"
@@ -81833,6 +83493,56 @@
       "target": "platform:linux"
     },
     {
+      "source": "tool:flexoki",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:html-css"
+    },
+    {
+      "source": "tool:flexoki",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:source-code"
+    },
+    {
+      "source": "tool:flexoki",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:development"
+    },
+    {
+      "source": "tool:flexoki",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:dataset-corpus"
+    },
+    {
+      "source": "tool:flexoki",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:ui-frontend-design"
+    },
+    {
+      "source": "tool:flexoki",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:html-css"
+    },
+    {
+      "source": "tool:flexoki",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:color-palettes"
+    },
+    {
+      "source": "tool:flexoki",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:syntax-highlighting"
+    },
+    {
+      "source": "tool:flexoki",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:theme-design"
+    },
+    {
+      "source": "tool:flexoki",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:browser"
+    },
+    {
       "source": "tool:flint-chart",
       "relation": "ACCEPTS_INPUT",
       "target": "modality:json-yaml"
@@ -82116,6 +83826,61 @@
       "source": "tool:fluentui-blazor",
       "relation": "SUPPORTS_PLATFORM",
       "target": "platform:browser"
+    },
+    {
+      "source": "tool:fluentui-emoji",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:json-yaml"
+    },
+    {
+      "source": "tool:fluentui-emoji",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:text"
+    },
+    {
+      "source": "tool:fluentui-emoji",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:media"
+    },
+    {
+      "source": "tool:fluentui-emoji",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:dataset-corpus"
+    },
+    {
+      "source": "tool:fluentui-emoji",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:image-generation-vision"
+    },
+    {
+      "source": "tool:fluentui-emoji",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:image"
+    },
+    {
+      "source": "tool:fluentui-emoji",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:svg-diagram"
+    },
+    {
+      "source": "tool:fluentui-emoji",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:emoji-lookup"
+    },
+    {
+      "source": "tool:fluentui-emoji",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:icon-assets"
+    },
+    {
+      "source": "tool:fluentui-emoji",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:svg-icons"
+    },
+    {
+      "source": "tool:fluentui-emoji",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:cross-platform"
     },
     {
       "source": "tool:fluentui-react-native",
@@ -86431,6 +88196,56 @@
       "source": "tool:google-ax",
       "relation": "SUPPORTS_PLATFORM",
       "target": "platform:linux"
+    },
+    {
+      "source": "tool:google-fonts",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:text"
+    },
+    {
+      "source": "tool:google-fonts",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:development"
+    },
+    {
+      "source": "tool:google-fonts",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:dataset-corpus"
+    },
+    {
+      "source": "tool:google-fonts",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:ui-frontend-design"
+    },
+    {
+      "source": "tool:google-fonts",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:html-css"
+    },
+    {
+      "source": "tool:google-fonts",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:text"
+    },
+    {
+      "source": "tool:google-fonts",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:font-metadata"
+    },
+    {
+      "source": "tool:google-fonts",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:font-selection"
+    },
+    {
+      "source": "tool:google-fonts",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:typography"
+    },
+    {
+      "source": "tool:google-fonts",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:cross-platform"
     },
     {
       "source": "tool:google-gemini-skills",
@@ -95618,6 +97433,66 @@
       "target": "platform:cross-platform"
     },
     {
+      "source": "tool:lenis",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:html-css"
+    },
+    {
+      "source": "tool:lenis",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:source-code"
+    },
+    {
+      "source": "tool:lenis",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:development"
+    },
+    {
+      "source": "tool:lenis",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:js-ts-sdk"
+    },
+    {
+      "source": "tool:lenis",
+      "relation": "HAS_CONSTRAINT",
+      "target": "constraint:requires-browser-runtime"
+    },
+    {
+      "source": "tool:lenis",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:ui-frontend-design"
+    },
+    {
+      "source": "tool:lenis",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:html-css"
+    },
+    {
+      "source": "tool:lenis",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:source-code"
+    },
+    {
+      "source": "tool:lenis",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:parallax"
+    },
+    {
+      "source": "tool:lenis",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:scroll-animation"
+    },
+    {
+      "source": "tool:lenis",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:smooth-scrolling"
+    },
+    {
+      "source": "tool:lenis",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:browser"
+    },
+    {
       "source": "tool:leonxlnx-cinetic",
       "relation": "ACCEPTS_INPUT",
       "target": "modality:audio"
@@ -96361,6 +98236,66 @@
       "source": "tool:librepcb",
       "relation": "SUPPORTS_PLATFORM",
       "target": "platform:windows"
+    },
+    {
+      "source": "tool:lighthouse",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:url-webpage"
+    },
+    {
+      "source": "tool:lighthouse",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:development"
+    },
+    {
+      "source": "tool:lighthouse",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:cli"
+    },
+    {
+      "source": "tool:lighthouse",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:js-ts-sdk"
+    },
+    {
+      "source": "tool:lighthouse",
+      "relation": "HAS_CONSTRAINT",
+      "target": "constraint:requires-browser-runtime"
+    },
+    {
+      "source": "tool:lighthouse",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:code-review-testing-security"
+    },
+    {
+      "source": "tool:lighthouse",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:html-css"
+    },
+    {
+      "source": "tool:lighthouse",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:json-yaml"
+    },
+    {
+      "source": "tool:lighthouse",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:accessibility-audit"
+    },
+    {
+      "source": "tool:lighthouse",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:seo-audit"
+    },
+    {
+      "source": "tool:lighthouse",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:web-performance"
+    },
+    {
+      "source": "tool:lighthouse",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:cross-platform"
     },
     {
       "source": "tool:lightpanda",
@@ -99856,6 +101791,61 @@
       "source": "tool:many-ppt-skills",
       "relation": "SUPPORTS_PLATFORM",
       "target": "platform:windows"
+    },
+    {
+      "source": "tool:maple-font",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:json-yaml"
+    },
+    {
+      "source": "tool:maple-font",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:text"
+    },
+    {
+      "source": "tool:maple-font",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:development"
+    },
+    {
+      "source": "tool:maple-font",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:cli"
+    },
+    {
+      "source": "tool:maple-font",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:web-ui"
+    },
+    {
+      "source": "tool:maple-font",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:ui-frontend-design"
+    },
+    {
+      "source": "tool:maple-font",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:html-css"
+    },
+    {
+      "source": "tool:maple-font",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:cjk-alignment"
+    },
+    {
+      "source": "tool:maple-font",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:font-building"
+    },
+    {
+      "source": "tool:maple-font",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:typography"
+    },
+    {
+      "source": "tool:maple-font",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:cross-platform"
     },
     {
       "source": "tool:marketingskills",
@@ -104118,6 +106108,51 @@
       "target": "platform:windows"
     },
     {
+      "source": "tool:mona-sans",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:html-css"
+    },
+    {
+      "source": "tool:mona-sans",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:text"
+    },
+    {
+      "source": "tool:mona-sans",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:development"
+    },
+    {
+      "source": "tool:mona-sans",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:dataset-corpus"
+    },
+    {
+      "source": "tool:mona-sans",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:ui-frontend-design"
+    },
+    {
+      "source": "tool:mona-sans",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:html-css"
+    },
+    {
+      "source": "tool:mona-sans",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:variable-fonts"
+    },
+    {
+      "source": "tool:mona-sans",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:web-typography"
+    },
+    {
+      "source": "tool:mona-sans",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:browser"
+    },
+    {
       "source": "tool:monaco-editor",
       "relation": "ACCEPTS_INPUT",
       "target": "modality:source-code"
@@ -104476,6 +106511,61 @@
       "source": "tool:morph-net",
       "relation": "SUPPORTS_PLATFORM",
       "target": "platform:linux"
+    },
+    {
+      "source": "tool:morphicons",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:source-code"
+    },
+    {
+      "source": "tool:morphicons",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:svg-diagram"
+    },
+    {
+      "source": "tool:morphicons",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:development"
+    },
+    {
+      "source": "tool:morphicons",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:js-ts-sdk"
+    },
+    {
+      "source": "tool:morphicons",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:ui-frontend-design"
+    },
+    {
+      "source": "tool:morphicons",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:source-code"
+    },
+    {
+      "source": "tool:morphicons",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:svg-diagram"
+    },
+    {
+      "source": "tool:morphicons",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:icon-animation"
+    },
+    {
+      "source": "tool:morphicons",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:react-components"
+    },
+    {
+      "source": "tool:morphicons",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:svg-morphing"
+    },
+    {
+      "source": "tool:morphicons",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:cross-platform"
     },
     {
       "source": "tool:moss-tts",
@@ -106826,6 +108916,106 @@
       "source": "tool:nemotron",
       "relation": "SUPPORTS_PLATFORM",
       "target": "platform:cross-platform"
+    },
+    {
+      "source": "tool:neonclipping",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:natural-language-prompt"
+    },
+    {
+      "source": "tool:neonclipping",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:subtitle-srt"
+    },
+    {
+      "source": "tool:neonclipping",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:url-webpage"
+    },
+    {
+      "source": "tool:neonclipping",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:video"
+    },
+    {
+      "source": "tool:neonclipping",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:media"
+    },
+    {
+      "source": "tool:neonclipping",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:http-api"
+    },
+    {
+      "source": "tool:neonclipping",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:mcp-server"
+    },
+    {
+      "source": "tool:neonclipping",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:web-ui"
+    },
+    {
+      "source": "tool:neonclipping",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:video-animation-engines"
+    },
+    {
+      "source": "tool:neonclipping",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:subtitle-srt"
+    },
+    {
+      "source": "tool:neonclipping",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:video"
+    },
+    {
+      "source": "tool:neonclipping",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:auto-captioning"
+    },
+    {
+      "source": "tool:neonclipping",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:highlight-detection"
+    },
+    {
+      "source": "tool:neonclipping",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:transcription"
+    },
+    {
+      "source": "tool:neonclipping",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:vertical-video-export"
+    },
+    {
+      "source": "tool:neonclipping",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:video-clipping"
+    },
+    {
+      "source": "tool:neonclipping",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:video-editing"
+    },
+    {
+      "source": "tool:neonclipping",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:linux"
+    },
+    {
+      "source": "tool:neonclipping",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:macos"
+    },
+    {
+      "source": "tool:neonclipping",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:windows"
     },
     {
       "source": "tool:nerfstudio",
@@ -114453,6 +116643,56 @@
       "target": "platform:windows"
     },
     {
+      "source": "tool:pattern-craft",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:text"
+    },
+    {
+      "source": "tool:pattern-craft",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:development"
+    },
+    {
+      "source": "tool:pattern-craft",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:web-ui"
+    },
+    {
+      "source": "tool:pattern-craft",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:ui-frontend-design"
+    },
+    {
+      "source": "tool:pattern-craft",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:html-css"
+    },
+    {
+      "source": "tool:pattern-craft",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:source-code"
+    },
+    {
+      "source": "tool:pattern-craft",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:background-patterns"
+    },
+    {
+      "source": "tool:pattern-craft",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:gradient-design"
+    },
+    {
+      "source": "tool:pattern-craft",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:react-components"
+    },
+    {
+      "source": "tool:pattern-craft",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:browser"
+    },
+    {
       "source": "tool:peft",
       "relation": "ACCEPTS_INPUT",
       "target": "modality:image"
@@ -114541,6 +116781,71 @@
       "source": "tool:peft",
       "relation": "SUPPORTS_PLATFORM",
       "target": "platform:windows"
+    },
+    {
+      "source": "tool:penpot",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:svg-diagram"
+    },
+    {
+      "source": "tool:penpot",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:text"
+    },
+    {
+      "source": "tool:penpot",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:development"
+    },
+    {
+      "source": "tool:penpot",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:mcp-server"
+    },
+    {
+      "source": "tool:penpot",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:web-ui"
+    },
+    {
+      "source": "tool:penpot",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:ui-frontend-design"
+    },
+    {
+      "source": "tool:penpot",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:html-css"
+    },
+    {
+      "source": "tool:penpot",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:svg-diagram"
+    },
+    {
+      "source": "tool:penpot",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:design-to-code"
+    },
+    {
+      "source": "tool:penpot",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:design-tokens"
+    },
+    {
+      "source": "tool:penpot",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:prototyping"
+    },
+    {
+      "source": "tool:penpot",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:ui-design"
+    },
+    {
+      "source": "tool:penpot",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:browser"
     },
     {
       "source": "tool:perfetto",
@@ -123503,6 +125808,111 @@
       "target": "platform:cross-platform"
     },
     {
+      "source": "tool:scarlet",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:audio"
+    },
+    {
+      "source": "tool:scarlet",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:image"
+    },
+    {
+      "source": "tool:scarlet",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:natural-language-prompt"
+    },
+    {
+      "source": "tool:scarlet",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:subtitle-srt"
+    },
+    {
+      "source": "tool:scarlet",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:video"
+    },
+    {
+      "source": "tool:scarlet",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:media"
+    },
+    {
+      "source": "tool:scarlet",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:agent-skill"
+    },
+    {
+      "source": "tool:scarlet",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:cli"
+    },
+    {
+      "source": "tool:scarlet",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:desktop-app"
+    },
+    {
+      "source": "tool:scarlet",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:video-animation-engines"
+    },
+    {
+      "source": "tool:scarlet",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:subtitle-srt"
+    },
+    {
+      "source": "tool:scarlet",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:video"
+    },
+    {
+      "source": "tool:scarlet",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:caption-export"
+    },
+    {
+      "source": "tool:scarlet",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:dialogue-editing"
+    },
+    {
+      "source": "tool:scarlet",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:retake-removal"
+    },
+    {
+      "source": "tool:scarlet",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:silence-trimming"
+    },
+    {
+      "source": "tool:scarlet",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:timeline-editing"
+    },
+    {
+      "source": "tool:scarlet",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:video-editing"
+    },
+    {
+      "source": "tool:scarlet",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:linux"
+    },
+    {
+      "source": "tool:scarlet",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:macos"
+    },
+    {
+      "source": "tool:scarlet",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:windows"
+    },
+    {
       "source": "tool:scenic",
       "relation": "ACCEPTS_INPUT",
       "target": "modality:image"
@@ -123886,6 +126296,71 @@
       "source": "tool:screenshot-to-code",
       "relation": "SUPPORTS_PLATFORM",
       "target": "platform:docker"
+    },
+    {
+      "source": "tool:scroll-craft",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:image"
+    },
+    {
+      "source": "tool:scroll-craft",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:natural-language-prompt"
+    },
+    {
+      "source": "tool:scroll-craft",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:video"
+    },
+    {
+      "source": "tool:scroll-craft",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:development"
+    },
+    {
+      "source": "tool:scroll-craft",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:agent-skill"
+    },
+    {
+      "source": "tool:scroll-craft",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:cli"
+    },
+    {
+      "source": "tool:scroll-craft",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:ui-frontend-design"
+    },
+    {
+      "source": "tool:scroll-craft",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:html-css"
+    },
+    {
+      "source": "tool:scroll-craft",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:source-code"
+    },
+    {
+      "source": "tool:scroll-craft",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:landing-page-generation"
+    },
+    {
+      "source": "tool:scroll-craft",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:responsive-layout"
+    },
+    {
+      "source": "tool:scroll-craft",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:scroll-animation"
+    },
+    {
+      "source": "tool:scroll-craft",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:cross-platform"
     },
     {
       "source": "tool:scroll-world",
@@ -124914,6 +127389,76 @@
     },
     {
       "source": "tool:servers",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:cross-platform"
+    },
+    {
+      "source": "tool:sfx-kit",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:json-yaml"
+    },
+    {
+      "source": "tool:sfx-kit",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:text"
+    },
+    {
+      "source": "tool:sfx-kit",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:media"
+    },
+    {
+      "source": "tool:sfx-kit",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:dataset-corpus"
+    },
+    {
+      "source": "tool:sfx-kit",
+      "relation": "HAS_CONSTRAINT",
+      "target": "constraint:local-offline-capable"
+    },
+    {
+      "source": "tool:sfx-kit",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:asr-audio-music"
+    },
+    {
+      "source": "tool:sfx-kit",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:audio"
+    },
+    {
+      "source": "tool:sfx-kit",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:json-yaml"
+    },
+    {
+      "source": "tool:sfx-kit",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:audio-synchronization"
+    },
+    {
+      "source": "tool:sfx-kit",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:foley"
+    },
+    {
+      "source": "tool:sfx-kit",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:sound-effect-selection"
+    },
+    {
+      "source": "tool:sfx-kit",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:sound-effects"
+    },
+    {
+      "source": "tool:sfx-kit",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:ui-sounds"
+    },
+    {
+      "source": "tool:sfx-kit",
       "relation": "SUPPORTS_PLATFORM",
       "target": "platform:cross-platform"
     },
@@ -126238,6 +128783,56 @@
       "target": "platform:docker"
     },
     {
+      "source": "tool:smoothui",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:text"
+    },
+    {
+      "source": "tool:smoothui",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:development"
+    },
+    {
+      "source": "tool:smoothui",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:cli"
+    },
+    {
+      "source": "tool:smoothui",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:web-ui"
+    },
+    {
+      "source": "tool:smoothui",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:ui-frontend-design"
+    },
+    {
+      "source": "tool:smoothui",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:source-code"
+    },
+    {
+      "source": "tool:smoothui",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:component-installation"
+    },
+    {
+      "source": "tool:smoothui",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:motion-animation"
+    },
+    {
+      "source": "tool:smoothui",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:react-components"
+    },
+    {
+      "source": "tool:smoothui",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:browser"
+    },
+    {
       "source": "tool:snappy",
       "relation": "ACCEPTS_INPUT",
       "target": "modality:firmware-binary"
@@ -126546,6 +129141,56 @@
       "source": "tool:spec-kit",
       "relation": "SUPPORTS_PLATFORM",
       "target": "platform:windows"
+    },
+    {
+      "source": "tool:spectral-js",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:source-code"
+    },
+    {
+      "source": "tool:spectral-js",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:text"
+    },
+    {
+      "source": "tool:spectral-js",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:media"
+    },
+    {
+      "source": "tool:spectral-js",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:js-ts-sdk"
+    },
+    {
+      "source": "tool:spectral-js",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:image-generation-vision"
+    },
+    {
+      "source": "tool:spectral-js",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:text"
+    },
+    {
+      "source": "tool:spectral-js",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:color-palettes"
+    },
+    {
+      "source": "tool:spectral-js",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:gradients"
+    },
+    {
+      "source": "tool:spectral-js",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:pigment-mixing"
+    },
+    {
+      "source": "tool:spectral-js",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:cross-platform"
     },
     {
       "source": "tool:speech",
@@ -127468,6 +130113,76 @@
       "target": "platform:macos"
     },
     {
+      "source": "tool:supabase",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:json-yaml"
+    },
+    {
+      "source": "tool:supabase",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:sql-tabular-data"
+    },
+    {
+      "source": "tool:supabase",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:data"
+    },
+    {
+      "source": "tool:supabase",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:cli"
+    },
+    {
+      "source": "tool:supabase",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:http-api"
+    },
+    {
+      "source": "tool:supabase",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:web-ui"
+    },
+    {
+      "source": "tool:supabase",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:databases-search-analytics"
+    },
+    {
+      "source": "tool:supabase",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:json-yaml"
+    },
+    {
+      "source": "tool:supabase",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:sql-tabular-data"
+    },
+    {
+      "source": "tool:supabase",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:authentication"
+    },
+    {
+      "source": "tool:supabase",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:postgres-database"
+    },
+    {
+      "source": "tool:supabase",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:realtime-subscriptions"
+    },
+    {
+      "source": "tool:supabase",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:vector-search"
+    },
+    {
+      "source": "tool:supabase",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:cross-platform"
+    },
+    {
       "source": "tool:suparagent",
       "relation": "ACCEPTS_INPUT",
       "target": "modality:natural-language-prompt"
@@ -127619,6 +130334,51 @@
     },
     {
       "source": "tool:superclaude-framework",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:cross-platform"
+    },
+    {
+      "source": "tool:superdesign",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:natural-language-prompt"
+    },
+    {
+      "source": "tool:superdesign",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:development"
+    },
+    {
+      "source": "tool:superdesign",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:ide-plugin"
+    },
+    {
+      "source": "tool:superdesign",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:ui-frontend-design"
+    },
+    {
+      "source": "tool:superdesign",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:source-code"
+    },
+    {
+      "source": "tool:superdesign",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:component-generation"
+    },
+    {
+      "source": "tool:superdesign",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:ui-prototyping"
+    },
+    {
+      "source": "tool:superdesign",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:wireframing"
+    },
+    {
+      "source": "tool:superdesign",
       "relation": "SUPPORTS_PLATFORM",
       "target": "platform:cross-platform"
     },
@@ -128551,6 +131311,56 @@
       "source": "tool:tabfm",
       "relation": "SUPPORTS_PLATFORM",
       "target": "platform:linux"
+    },
+    {
+      "source": "tool:tailwindcss",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:html-css"
+    },
+    {
+      "source": "tool:tailwindcss",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:source-code"
+    },
+    {
+      "source": "tool:tailwindcss",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:development"
+    },
+    {
+      "source": "tool:tailwindcss",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:cli"
+    },
+    {
+      "source": "tool:tailwindcss",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:ui-frontend-design"
+    },
+    {
+      "source": "tool:tailwindcss",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:html-css"
+    },
+    {
+      "source": "tool:tailwindcss",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:css-generation"
+    },
+    {
+      "source": "tool:tailwindcss",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:responsive-design"
+    },
+    {
+      "source": "tool:tailwindcss",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:utility-first-css"
+    },
+    {
+      "source": "tool:tailwindcss",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:cross-platform"
     },
     {
       "source": "tool:tanstack-table",
@@ -132458,6 +135268,56 @@
       "target": "platform:cross-platform"
     },
     {
+      "source": "tool:uilayouts",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:source-code"
+    },
+    {
+      "source": "tool:uilayouts",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:development"
+    },
+    {
+      "source": "tool:uilayouts",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:web-ui"
+    },
+    {
+      "source": "tool:uilayouts",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:ui-frontend-design"
+    },
+    {
+      "source": "tool:uilayouts",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:html-css"
+    },
+    {
+      "source": "tool:uilayouts",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:source-code"
+    },
+    {
+      "source": "tool:uilayouts",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:motion-animation"
+    },
+    {
+      "source": "tool:uilayouts",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:react-components"
+    },
+    {
+      "source": "tool:uilayouts",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:responsive-layout"
+    },
+    {
+      "source": "tool:uilayouts",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:browser"
+    },
+    {
       "source": "tool:ultralytics",
       "relation": "ACCEPTS_INPUT",
       "target": "modality:image"
@@ -132576,6 +135436,71 @@
       "source": "tool:ultralytics",
       "relation": "SUPPORTS_PLATFORM",
       "target": "platform:windows"
+    },
+    {
+      "source": "tool:umami",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:json-yaml"
+    },
+    {
+      "source": "tool:umami",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:url-webpage"
+    },
+    {
+      "source": "tool:umami",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:data"
+    },
+    {
+      "source": "tool:umami",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:http-api"
+    },
+    {
+      "source": "tool:umami",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:js-ts-sdk"
+    },
+    {
+      "source": "tool:umami",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:web-ui"
+    },
+    {
+      "source": "tool:umami",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:databases-search-analytics"
+    },
+    {
+      "source": "tool:umami",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:json-yaml"
+    },
+    {
+      "source": "tool:umami",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:sql-tabular-data"
+    },
+    {
+      "source": "tool:umami",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:conversion-analysis"
+    },
+    {
+      "source": "tool:umami",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:event-tracking"
+    },
+    {
+      "source": "tool:umami",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:web-analytics"
+    },
+    {
+      "source": "tool:umami",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:cross-platform"
     },
     {
       "source": "tool:uncertainty-baselines",
@@ -138808,6 +141733,66 @@
       "target": "platform:cross-platform"
     },
     {
+      "source": "tool:workers-sdk",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:json-yaml"
+    },
+    {
+      "source": "tool:workers-sdk",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:source-code"
+    },
+    {
+      "source": "tool:workers-sdk",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:operations"
+    },
+    {
+      "source": "tool:workers-sdk",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:cli"
+    },
+    {
+      "source": "tool:workers-sdk",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:js-ts-sdk"
+    },
+    {
+      "source": "tool:workers-sdk",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:devops-containers-infra"
+    },
+    {
+      "source": "tool:workers-sdk",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:json-yaml"
+    },
+    {
+      "source": "tool:workers-sdk",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:text"
+    },
+    {
+      "source": "tool:workers-sdk",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:integration-testing"
+    },
+    {
+      "source": "tool:workers-sdk",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:local-runtime-simulation"
+    },
+    {
+      "source": "tool:workers-sdk",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:workers-development"
+    },
+    {
+      "source": "tool:workers-sdk",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:cross-platform"
+    },
+    {
       "source": "tool:workout-guide",
       "relation": "ACCEPTS_INPUT",
       "target": "modality:text"
@@ -141136,6 +144121,7 @@
       "data": [
         "firecrawl",
         "tradingagents",
+        "supabase",
         "worldmonitor",
         "opencv",
         "crawl4ai",
@@ -141145,6 +144131,7 @@
         "vibe-trading",
         "faiss",
         "financial-services",
+        "umami",
         "langextract",
         "google-research",
         "leveldb",
@@ -141257,6 +144244,7 @@
         "impeccable",
         "pytorch",
         "ghidra",
+        "tailwindcss",
         "archify",
         "servers",
         "screenshot-to-code",
@@ -141264,6 +144252,8 @@
         "security-audit-skill",
         "emilkowalski-skills",
         "context7",
+        "astro",
+        "penpot",
         "t3code",
         "cli-anything",
         "hallmark",
@@ -141296,7 +144286,9 @@
         "floating-ui",
         "astryx",
         "code-review-graph",
+        "lighthouse",
         "serena",
+        "maple-font",
         "mlx",
         "tanstack-table",
         "fastmcp",
@@ -141317,6 +144309,7 @@
         "opcode",
         "guidance",
         "openui",
+        "google-fonts",
         "gpui-kit",
         "fluentui",
         "esp-idf",
@@ -141326,6 +144319,7 @@
         "amis",
         "libphonenumber",
         "dnd-kit",
+        "lenis",
         "zephyr",
         "react-native-windows",
         "pipecat",
@@ -141396,6 +144390,7 @@
         "macnativegames",
         "ai-infra-book",
         "hotoo-pinyin",
+        "superdesign",
         "codex-with-chatgpt",
         "closure-compiler",
         "opencompass",
@@ -141405,6 +144400,7 @@
         "token-economizer",
         "liquid-glass-react",
         "perfetto",
+        "scroll-craft",
         "gsl",
         "rapier",
         "google-gemini-skills",
@@ -141415,6 +144411,7 @@
         "google-java-format",
         "ios-webkit-debug-proxy",
         "aws-sdk-php",
+        "canvas-ui",
         "vscode-cpptools",
         "bla",
         "highway",
@@ -141432,6 +144429,7 @@
         "python-pinyin",
         "opengame",
         "code-graph-rag",
+        "figmatocode",
         "openhack",
         "tsdoc",
         "fluidframework",
@@ -141452,14 +144450,18 @@
         "mcpo",
         "applicationinspector",
         "rulesengine",
+        "mona-sans",
         "100x-engineer-skill",
         "expo-skills",
         "seal",
+        "uilayouts",
         "copybara",
+        "flexoki",
         "skywater-pdk",
         "kiota",
         "letta-code",
         "aws-lambda-go",
+        "departure-mono",
         "directxshadercompiler",
         "aws-sdk-go-v2",
         "aws-sdk-js-v3",
@@ -141475,8 +144477,10 @@
         "claude-tap",
         "aws-sdk-rust",
         "power-fx",
+        "morphicons",
         "s2arm",
         "mxc",
+        "pattern-craft",
         "librepcb",
         "procdump-linux",
         "affectui",
@@ -141574,6 +144578,7 @@
         "photonlibos",
         "cuda-quantum",
         "swift-aws-lambda-runtime",
+        "smoothui",
         "capslock",
         "double-conversion",
         "unreal-mcp",
@@ -141769,6 +144774,7 @@
         "pocket-tts",
         "remotion-skills",
         "ffmpeg-skill",
+        "fluentui-emoji",
         "ltx-2",
         "effectcraft",
         "sana",
@@ -141781,6 +144787,7 @@
         "mlx-audio",
         "model-viewer",
         "qwen-image",
+        "app-store-screenshots",
         "gnm",
         "ace-music-v1-flash",
         "sam-3d-objects",
@@ -141822,6 +144829,7 @@
         "leonxlnx-cinetic",
         "angle",
         "oboe",
+        "neonclipping",
         "eagle",
         "huashu-motion",
         "demucs",
@@ -141848,6 +144856,7 @@
         "qwen-image-2-1",
         "tapnet",
         "qwen-image-layered",
+        "scarlet",
         "directxtex",
         "bang-motion",
         "dsh-image-gen",
@@ -141856,9 +144865,11 @@
         "awesome-fable-5-2",
         "radio",
         "animate",
+        "3dviz-pro-max",
         "gif-factory",
         "mlt",
         "bezier-easing",
+        "cozyclay",
         "mage",
         "line-art-animation",
         "directxtk12",
@@ -141876,6 +144887,7 @@
         "wevisone-vl",
         "abyssal-garden",
         "mygo-music",
+        "spectral-js",
         "camera-shakify",
         "ffmpeginterop",
         "monster-mash",
@@ -141889,6 +144901,7 @@
         "sweety-handdraw-video",
         "amazon-kinesis-video-streams-webrtc-sdk-c",
         "movieroll",
+        "sfx-kit",
         "biodiversity",
         "pixeldit",
         "inksight",
@@ -141928,6 +144941,7 @@
         "claude-cage",
         "mountpoint-s3",
         "langwatch",
+        "workers-sdk",
         "nvidia-container-toolkit",
         "nsjail",
         "go-containerregistry",
@@ -142079,6 +145093,8 @@
         "shaderc",
         "directxtex",
         "unreal-engine-skills",
+        "3dviz-pro-max",
+        "cozyclay",
         "directxmath",
         "directxtk12",
         "hunyuanworld-voyager",
@@ -142470,6 +145486,7 @@
         "salmonn",
         "dns-challenge",
         "mygo-music",
+        "sfx-kit",
         "subvox"
       ],
       "browser-web-automation": [
@@ -142504,6 +145521,7 @@
         "jadx",
         "googletest",
         "artex",
+        "lighthouse",
         "skillspector",
         "rattle",
         "oxc",
@@ -142626,9 +145644,11 @@
         "cudf-spark"
       ],
       "databases-search-analytics": [
+        "supabase",
         "elasticsearch",
         "milvus",
         "faiss",
+        "umami",
         "google-research",
         "qdrant",
         "timesfm",
@@ -142702,6 +145722,7 @@
         "aws-sam-cli",
         "microsoft-aspire",
         "claude-cage",
+        "workers-sdk",
         "nvidia-container-toolkit",
         "nsjail",
         "go-containerregistry",
@@ -142815,10 +145836,12 @@
         "sam3",
         "fiftyone",
         "skia",
+        "fluentui-emoji",
         "sana",
         "depth-anything-v2",
         "modelscope",
         "qwen-image",
+        "app-store-screenshots",
         "geo-sleuth",
         "unlimited-svg",
         "paddlex",
@@ -142838,6 +145861,7 @@
         "dlss",
         "sa2va",
         "wevisone-vl",
+        "spectral-js",
         "biodiversity",
         "pixeldit",
         "inksight",
@@ -143190,8 +146214,11 @@
         "taste-skill",
         "open-design",
         "impeccable",
+        "tailwindcss",
         "screenshot-to-code",
         "emilkowalski-skills",
+        "astro",
+        "penpot",
         "hallmark",
         "react-bits",
         "monaco-editor",
@@ -143201,15 +146228,18 @@
         "unslop",
         "floating-ui",
         "astryx",
+        "maple-font",
         "huashu-design",
         "tanstack-table",
         "lucide",
         "magicui",
         "openui",
+        "google-fonts",
         "gpui-kit",
         "fluentui",
         "amis",
         "dnd-kit",
+        "lenis",
         "react-native-windows",
         "konva",
         "assistant-ui",
@@ -143221,13 +146251,23 @@
         "embla-carousel",
         "number-flow",
         "threeui",
+        "superdesign",
         "liquid-glass-react",
+        "scroll-craft",
+        "canvas-ui",
         "animate-ui",
+        "figmatocode",
         "hanzi-writer",
         "motion-design-skill",
         "cherry-markdown",
         "fluentui-blazor",
         "chatui",
+        "mona-sans",
+        "uilayouts",
+        "flexoki",
+        "departure-mono",
+        "morphicons",
+        "pattern-craft",
         "affectui",
         "tdesign-vue-next",
         "tdesign-miniprogram",
@@ -143236,6 +146276,7 @@
         "fluentui-react-native",
         "roosterjs",
         "griffel",
+        "smoothui",
         "islandcn"
       ],
       "video-animation-engines": [
@@ -143288,6 +146329,7 @@
         "revideo",
         "vap",
         "leonxlnx-cinetic",
+        "neonclipping",
         "huashu-motion",
         "motion-skills",
         "claude-animated-shorts",
@@ -143299,6 +146341,7 @@
         "rhubarb-lip-sync",
         "cinecode",
         "synfig",
+        "scarlet",
         "bang-motion",
         "animate",
         "gif-factory",
@@ -143446,6 +146489,7 @@
         "decepticon",
         "rust-anything",
         "thinkrail",
+        "app-store-screenshots",
         "ace-music-v1-flash",
         "getstream-agents",
         "aidlc-workflows",
@@ -143454,6 +146498,7 @@
         "token-economizer",
         "geo-sleuth",
         "huashu-art-motion",
+        "scroll-craft",
         "agents-cli",
         "google-gemini-skills",
         "auto-editor",
@@ -143466,6 +146511,7 @@
         "gathered-scenes-zine-skill",
         "agent-autoloop",
         "opengame",
+        "figmatocode",
         "papercraft",
         "motion-design-skill",
         "claude-plugins-community",
@@ -143497,6 +146543,7 @@
         "stack-diagram",
         "mdldm-maitian",
         "memorax-code",
+        "scarlet",
         "agensh",
         "bang-motion",
         "howtogetalong",
@@ -143504,6 +146551,7 @@
         "unreal-engine-skills",
         "animate",
         "app-store-compliance",
+        "3dviz-pro-max",
         "nanolize",
         "gif-factory",
         "line-art-animation",
@@ -143680,6 +146728,7 @@
         "tradingagents",
         "browser-use",
         "claude-mem",
+        "supabase",
         "taste-skill",
         "paperclip",
         "whisper",
@@ -143692,6 +146741,7 @@
         "autoresearch",
         "deep-live-cam",
         "ghidra",
+        "tailwindcss",
         "manimgl",
         "vllm",
         "archify",
@@ -143720,6 +146770,7 @@
         "strata",
         "minimind",
         "gpt-sovits",
+        "astro",
         "ultralytics",
         "trendradar",
         "crewai",
@@ -143787,7 +146838,9 @@
         "code-review-graph",
         "cua-mit-components",
         "composio",
+        "lighthouse",
         "qwen-code",
+        "maple-font",
         "claude-seo",
         "alirezarezvani-claude-skills",
         "guizang-ppt-skill",
@@ -143968,6 +147021,7 @@
         "hex",
         "perfetto",
         "huashu-art-motion",
+        "scroll-craft",
         "funclip",
         "piper1-gpl",
         "aws-sam-cli",
@@ -143986,6 +147040,7 @@
         "explainer-video",
         "google-java-format",
         "ios-webkit-debug-proxy",
+        "canvas-ui",
         "bla",
         "cuawright",
         "teamai-cli",
@@ -144010,6 +147065,7 @@
         "opengame",
         "code-graph-rag",
         "ace-step",
+        "figmatocode",
         "nccl",
         "papercraft",
         "vjepa2",
@@ -144019,6 +147075,7 @@
         "anneal",
         "claude-plugins-community",
         "fluentui-blazor",
+        "workers-sdk",
         "moss-tts-nano",
         "diffusion-policy",
         "procmon-linux",
@@ -144058,6 +147115,7 @@
         "fully-homomorphic-encryption",
         "demucs",
         "sol-pi",
+        "departure-mono",
         "loopforge",
         "directxshadercompiler",
         "vibe-research",
@@ -144107,6 +147165,7 @@
         "pxt",
         "memorax-code",
         "medicalnet",
+        "scarlet",
         "rl",
         "shaderc",
         "directxtex",
@@ -144133,6 +147192,7 @@
         "octo",
         "yamlfmt",
         "havenask",
+        "cozyclay",
         "woff2",
         "roboticsdiffusiontransformer",
         "line-art-animation",
@@ -144178,6 +147238,7 @@
         "hunyuanworld-mirror",
         "kolibri",
         "sweety-handdraw-video",
+        "smoothui",
         "capslock",
         "searchcli",
         "automodel",
@@ -144219,10 +147280,15 @@
         "howtolivebetter",
         "chinese-independent-developer",
         "howtolivelonger",
+        "google-fonts",
         "sql-server-samples",
+        "fluentui-emoji",
         "cn-math-taxonomy",
         "mujoco-menagerie",
         "the-well",
+        "mona-sans",
+        "flexoki",
+        "departure-mono",
         "mg-styles-15",
         "osv-dev",
         "clusterdata",
@@ -144237,6 +147303,7 @@
         "dns-challenge",
         "workout-guide",
         "fuzzbench",
+        "sfx-kit",
         "many-ppt-skills",
         "code2video-nano"
       ],
@@ -144343,6 +147410,7 @@
         "lasrecomp",
         "intelligent-terminal",
         "cicada",
+        "scarlet",
         "phonebox",
         "personal-ai-router",
         "starnet",
@@ -144646,6 +147714,7 @@
         "llama-cpp",
         "browser-use",
         "claude-mem",
+        "supabase",
         "paperclip",
         "voicestudio",
         "vllm",
@@ -144676,6 +147745,7 @@
         "agno",
         "vibe-trading",
         "openviking",
+        "umami",
         "lightrag",
         "photoprism",
         "playwright-mcp",
@@ -144737,6 +147807,7 @@
         "monkeycode",
         "agent-autoloop",
         "ace-step",
+        "figmatocode",
         "langwatch",
         "agenta",
         "moss-tts-nano",
@@ -144745,6 +147816,7 @@
         "ewokos",
         "mcpo",
         "unitycatalog",
+        "neonclipping",
         "loopforge",
         "uzu",
         "aws-lambda-web-adapter",
@@ -144779,6 +147851,7 @@
         "unity-mcp",
         "garden-skills",
         "freehand",
+        "superdesign",
         "gemini-demolab",
         "explainer-video",
         "vscode-cpptools",
@@ -144816,6 +147889,7 @@
         "context7",
         "react-bits",
         "monaco-editor",
+        "umami",
         "copilotkit",
         "mediapipe",
         "motion",
@@ -144825,6 +147899,7 @@
         "floating-ui",
         "astryx",
         "composio",
+        "lighthouse",
         "page-agent",
         "chroma",
         "tanstack-table",
@@ -144845,6 +147920,7 @@
         "amis",
         "libphonenumber",
         "dnd-kit",
+        "lenis",
         "react-native-windows",
         "konva",
         "tone-js",
@@ -144883,10 +147959,12 @@
         "libpag",
         "editly",
         "animate-ui",
+        "figmatocode",
         "hanzi-writer",
         "poml",
         "fluidframework",
         "cherry-markdown",
+        "workers-sdk",
         "pinyin-pro",
         "flint-chart",
         "chatui",
@@ -144898,6 +147976,7 @@
         "earthengine-api",
         "minimax-code",
         "uzu",
+        "morphicons",
         "mxc",
         "affectui",
         "claudeanimationbase",
@@ -144919,6 +147998,7 @@
         "jsxgraph",
         "fluentui-react-native",
         "workout-guide",
+        "spectral-js",
         "react-intl-universal",
         "tslib",
         "roosterjs",
@@ -144941,6 +148021,7 @@
         "ruflo",
         "hindsight",
         "context7",
+        "penpot",
         "trendradar",
         "deeptutor",
         "chrome-devtools-mcp",
@@ -145004,11 +148085,13 @@
         "monkeycode",
         "opengame",
         "code-graph-rag",
+        "figmatocode",
         "pilotdeck",
         "google-mcp",
         "flint-chart",
         "unitycatalog",
         "microsoft-mcp",
+        "neonclipping",
         "agent-toolkit-for-aws",
         "loopforge",
         "vibe-research",
@@ -145017,6 +148100,7 @@
         "affectui",
         "azure-devops-mcp",
         "nanolize",
+        "cozyclay",
         "line-art-animation",
         "yogurt",
         "reason-network",
@@ -145455,6 +148539,7 @@
         "excalidraw",
         "immich",
         "claude-mem",
+        "supabase",
         "paperclip",
         "open-design",
         "ragflow",
@@ -145476,6 +148561,7 @@
         "gpt-sovits",
         "gods-eye-view",
         "voicebox",
+        "penpot",
         "t3code",
         "deeptutor",
         "ai-agent-book",
@@ -145491,6 +148577,7 @@
         "bettafish",
         "vibe-trading",
         "openviking",
+        "umami",
         "lightrag",
         "photoprism",
         "artex",
@@ -145509,6 +148596,7 @@
         "tradingagents-cn",
         "code-review-graph",
         "jumpserver",
+        "maple-font",
         "guizang-ppt-skill",
         "invokeai",
         "open-seo",
@@ -145566,6 +148654,7 @@
         "rakazo",
         "thinkrail",
         "qwen-image",
+        "app-store-screenshots",
         "ai-infra-guard",
         "cn-math-taxonomy",
         "threeui",
@@ -145580,6 +148669,7 @@
         "agentteams",
         "weave-router",
         "helicone",
+        "canvas-ui",
         "amagine3d",
         "kokoro-fastapi",
         "monkeycode",
@@ -145600,6 +148690,8 @@
         "game-anything",
         "generativeaiexamples",
         "unitycatalog",
+        "uilayouts",
+        "neonclipping",
         "deepseek-chat-demo",
         "evalscope",
         "huashu-motion",
@@ -145611,6 +148703,7 @@
         "cpp-3d-styles",
         "ontology-playground",
         "mast3r",
+        "pattern-craft",
         "3d-model-anything",
         "hy-motion-1-0",
         "googlesql",
@@ -145621,6 +148714,7 @@
         "llamatutor",
         "awesome-fable-5-2",
         "phonebox",
+        "cozyclay",
         "line-art-animation",
         "perseus",
         "neuroglancer",
@@ -145632,6 +148726,7 @@
         "monster-mash",
         "holyarrs",
         "kolibri",
+        "smoothui",
         "wwwbasic",
         "multi-agent-cad",
         "wrong-notebook",
@@ -145716,6 +148811,9 @@
       ],
       "access-windows-runtime-apis-through-standard-c-header-projections": [
         "cppwinrt"
+      ],
+      "accessibility-audit": [
+        "lighthouse"
       ],
       "accessibility-context-capture": [
         "jev-chat-jarvis"
@@ -146322,6 +149420,9 @@
       "audio-synced-timeline-editing": [
         "motion-canvas"
       ],
+      "audio-synchronization": [
+        "sfx-kit"
+      ],
       "audio-timestamp-scene-alignment": [
         "sweety-handdraw-video"
       ],
@@ -146358,11 +149459,17 @@
       "auth-header-redacted-jsonl-logging": [
         "claude-tap"
       ],
+      "authentication": [
+        "supabase"
+      ],
       "authorized-bug-bounty-methodology": [
         "claude-bughunter"
       ],
       "authorized-security-research-playbooks": [
         "claude-red"
+      ],
+      "auto-captioning": [
+        "neonclipping"
       ],
       "automate-ios-interactions-assert-control-state": [
         "earlgrey"
@@ -146501,6 +149608,9 @@
       ],
       "background-daemon-execution": [
         "prime-agent"
+      ],
+      "background-patterns": [
+        "pattern-craft"
       ],
       "background-session-memory-summarization": [
         "claude-mem"
@@ -146861,6 +149971,9 @@
       "caller-callee-and-definition-lookup": [
         "code-graph-rag"
       ],
+      "camera-animation": [
+        "cozyclay"
+      ],
       "camera-estimation": [
         "hunyuanworld-mirror"
       ],
@@ -146899,6 +150012,9 @@
       ],
       "canvas2d-webgl-webgpu-motion-control": [
         "anime"
+      ],
+      "caption-export": [
+        "scarlet"
       ],
       "captioning": [
         "remotion-skills"
@@ -147073,6 +150189,9 @@
       ],
       "cited-30-day-research-brief-synthesis": [
         "last30days-skill"
+      ],
+      "cjk-alignment": [
+        "maple-font"
       ],
       "cjk-and-entity-knowledge-search": [
         "ai-memory"
@@ -147293,6 +150412,10 @@
       "color-grading": [
         "video-use"
       ],
+      "color-palettes": [
+        "flexoki",
+        "spectral-js"
+      ],
       "column-filtering": [
         "tanstack-table"
       ],
@@ -147370,6 +150493,12 @@
       ],
       "component-diff-preview": [
         "shadcn-ui"
+      ],
+      "component-generation": [
+        "superdesign"
+      ],
+      "component-installation": [
+        "smoothui"
       ],
       "component-installation-guidance": [
         "islandcn"
@@ -147651,6 +150780,9 @@
       "conversational-team-agent-builder": [
         "agenta"
       ],
+      "conversion-analysis": [
+        "umami"
+      ],
       "convert-classical-estimators-tensor-graphs-run-inference-through-pytorch": [
         "hummingbird"
       ],
@@ -147857,6 +150989,9 @@
       ],
       "css-custom-property-theming": [
         "astryx"
+      ],
+      "css-generation": [
+        "tailwindcss"
       ],
       "css-layout-accessibility-guidance": [
         "modern-web-guidance-src"
@@ -148181,6 +151316,15 @@
       "design-system-spec-generation": [
         "ui-ux-pro-max-skill"
       ],
+      "design-to-code": [
+        "penpot"
+      ],
+      "design-token-extraction": [
+        "figmatocode"
+      ],
+      "design-tokens": [
+        "penpot"
+      ],
       "desktop-addon-extensibility": [
         "anki"
       ],
@@ -148274,11 +151418,17 @@
       "device-memory-management": [
         "cuda-rust"
       ],
+      "device-mockups": [
+        "app-store-screenshots"
+      ],
       "dgx-spark-tutorials": [
         "dgx-spark-playbooks"
       ],
       "diagram-and-katex-rendering": [
         "yank-note"
+      ],
+      "dialogue-editing": [
+        "scarlet"
       ],
       "diff-and-repository-audit-skill": [
         "ponytail"
@@ -148660,6 +151810,9 @@
       "emergency-and-household-checklists": [
         "howtolivebetter"
       ],
+      "emoji-lookup": [
+        "fluentui-emoji"
+      ],
       "emotion-tag-prosody-control": [
         "fish-speech"
       ],
@@ -148759,6 +151912,9 @@
       ],
       "event-driven-workflow-flows": [
         "crewai"
+      ],
+      "event-tracking": [
+        "umami"
       ],
       "evidence-backed-cold-email-drafting": [
         "gtm-skill"
@@ -148985,6 +152141,12 @@
       "figma-design-to-code-workflows": [
         "openai-plugins"
       ],
+      "figma-to-code": [
+        "figmatocode"
+      ],
+      "file-based-routing": [
+        "astro"
+      ],
       "file-memory": [
         "reme"
       ],
@@ -149066,11 +152228,23 @@
       "fmea-risk-priority-calculation": [
         "alirezarezvani-claude-skills"
       ],
+      "foley": [
+        "sfx-kit"
+      ],
       "follow-adk-python-quickstart-test-agent-mock-tool": [
         "adk-docs"
       ],
       "follow-farm-table-iot-curriculum-connect-sensors-actuators": [
         "iot-for-beginners"
+      ],
+      "font-building": [
+        "maple-font"
+      ],
+      "font-metadata": [
+        "google-fonts"
+      ],
+      "font-selection": [
+        "google-fonts"
       ],
       "forecast-future-distributions-historical-measurements-using-pretrained-chro": [
         "chronos-forecasting"
@@ -149477,6 +152651,12 @@
       "gpu-vertex-cache-and-overdraw-optimization": [
         "meshoptimizer"
       ],
+      "gradient-design": [
+        "pattern-craft"
+      ],
+      "gradients": [
+        "spectral-js"
+      ],
       "gradio-interactive-depth-preview": [
         "depth-anything-v2"
       ],
@@ -149699,6 +152879,9 @@
       "high-throughput-batch-model-execution": [
         "deepinfer"
       ],
+      "highlight-detection": [
+        "neonclipping"
+      ],
       "hmm-prompt-complexity-classification": [
         "weave-router"
       ],
@@ -149875,6 +153058,12 @@
       ],
       "ic-lora-video-transformation": [
         "ltx-2"
+      ],
+      "icon-animation": [
+        "morphicons"
+      ],
+      "icon-assets": [
+        "fluentui-emoji"
       ],
       "ide-diagnostics-debugging": [
         "serena"
@@ -150124,6 +153313,9 @@
       "integrated-model-vectorization": [
         "weaviate"
       ],
+      "integration-testing": [
+        "workers-sdk"
+      ],
       "intellij-style-native-rust-ide": [
         "openidea"
       ],
@@ -150132,6 +153324,9 @@
       ],
       "interaction-and-scroll-state-capture": [
         "ai-website-cloner-template"
+      ],
+      "interactive-3d": [
+        "3dviz-pro-max"
       ],
       "interactive-3d-anatomy-inspection": [
         "human-atlas"
@@ -150475,6 +153670,9 @@
       ],
       "lakehouse-table-catalog-api": [
         "unitycatalog"
+      ],
+      "landing-page-generation": [
+        "scroll-craft"
       ],
       "language-and-goal-image-conditioned-control": [
         "octo"
@@ -150862,6 +154060,9 @@
       "local-rest-inference-server": [
         "ollama"
       ],
+      "local-runtime-simulation": [
+        "workers-sdk"
+      ],
       "local-screenshot-ocr-extraction": [
         "jev-chat-jarvis"
       ],
@@ -151111,6 +154312,9 @@
       ],
       "markdown-preview": [
         "cherry-markdown"
+      ],
+      "markdown-rendering": [
+        "astro"
       ],
       "markdown-slide-presentation": [
         "miaoyan"
@@ -151603,6 +154807,13 @@
       ],
       "monocular-relative-depth-estimation": [
         "depth-anything-v2"
+      ],
+      "monospace-fonts": [
+        "departure-mono"
+      ],
+      "motion-animation": [
+        "uilayouts",
+        "smoothui"
       ],
       "motion-control-switching": [
         "ros2-control"
@@ -152637,6 +155848,9 @@
       "paragraph-segmented-wav-synthesis": [
         "kokoro"
       ],
+      "parallax": [
+        "lenis"
+      ],
       "parallel-action-chunk-vla-inference": [
         "openvla-oft"
       ],
@@ -152886,6 +156100,9 @@
       "physics-tutorials": [
         "accelerated-computing-hub"
       ],
+      "pigment-mixing": [
+        "spectral-js"
+      ],
       "pinned-commit-and-source-drift-checking": [
         "claude-plugins-community"
       ],
@@ -152900,6 +156117,9 @@
       ],
       "pixel-space-diffusion": [
         "pixeldit"
+      ],
+      "pixel-typography": [
+        "departure-mono"
       ],
       "plan-and-task-decomposition": [
         "spec-kit"
@@ -153027,6 +156247,9 @@
       ],
       "post-visibility-filtering-and-safety-labeling": [
         "x-algorithm"
+      ],
+      "postgres-database": [
+        "supabase"
       ],
       "power-and-visibility-aware-gpu-throttling": [
         "deskworlds"
@@ -153316,6 +156539,9 @@
       "prototype-reinforcement-learning-experiments-compare-agents-baselines": [
         "dopamine"
       ],
+      "prototyping": [
+        "penpot"
+      ],
       "provenance-and-reasoning-tracking": [
         "semantica"
       ],
@@ -153513,6 +156739,16 @@
       "react-code-analysis": [
         "react-doctor"
       ],
+      "react-code-generation": [
+        "figmatocode"
+      ],
+      "react-components": [
+        "canvas-ui",
+        "uilayouts",
+        "morphicons",
+        "pattern-craft",
+        "smoothui"
+      ],
       "react-native-upgrade-guidance": [
         "expo-skills"
       ],
@@ -153584,6 +156820,9 @@
       ],
       "realtime-procedural-audio-synthesis": [
         "abyssal-garden"
+      ],
+      "realtime-subscriptions": [
+        "supabase"
       ],
       "realtime-voice-agent-pipeline": [
         "agents"
@@ -153792,6 +157031,13 @@
       "response-length-optimization": [
         "heretic"
       ],
+      "responsive-design": [
+        "tailwindcss"
+      ],
+      "responsive-layout": [
+        "scroll-craft",
+        "uilayouts"
+      ],
       "responsive-viewport-visual-diffing": [
         "ai-website-cloner-template"
       ],
@@ -153800,6 +157046,9 @@
       ],
       "resumable-review-workspaces": [
         "open-code-review"
+      ],
+      "retake-removal": [
+        "scarlet"
       ],
       "retake-segment-regeneration": [
         "ltx-2"
@@ -154111,6 +157360,9 @@
       "scene-and-gameobject-manipulation": [
         "unity-mcp"
       ],
+      "scene-inspection": [
+        "3dviz-pro-max"
+      ],
       "scene-splitting": [
         "pyscenedetect"
       ],
@@ -154181,6 +157433,9 @@
       "screenshot-capture": [
         "ego-lite"
       ],
+      "screenshot-localization": [
+        "app-store-screenshots"
+      ],
       "screenshot-preview-and-markup": [
         "tendedero"
       ],
@@ -154195,6 +157450,10 @@
       ],
       "script-to-stickman-animation-direction": [
         "stickman-video-director"
+      ],
+      "scroll-animation": [
+        "lenis",
+        "scroll-craft"
       ],
       "scroll-linked-gesture-timelines": [
         "motion"
@@ -154332,6 +157591,9 @@
       "seo-and-conversion-workflows": [
         "marketingskills"
       ],
+      "seo-audit": [
+        "lighthouse"
+      ],
       "separate-experiment-parameters-python-implementations-reuse-model-settings": [
         "gin-config"
       ],
@@ -154445,6 +157707,9 @@
       ],
       "silence-removal-trimming": [
         "ffmpeg-skill"
+      ],
+      "silence-trimming": [
+        "scarlet"
       ],
       "silent-speech-head-motion-matching": [
         "subvox"
@@ -154583,6 +157848,9 @@
       "small-vocabulary-statistical-evaluation": [
         "subvox"
       ],
+      "smooth-scrolling": [
+        "lenis"
+      ],
       "social-and-forum-content-extraction": [
         "agent-reach"
       ],
@@ -154679,8 +157947,14 @@
       "sortable-lists-grids-multi-container": [
         "dnd-kit"
       ],
+      "sound-effect-selection": [
+        "sfx-kit"
+      ],
       "sound-effect-synthesis": [
         "earshot"
+      ],
+      "sound-effects": [
+        "sfx-kit"
       ],
       "sound-helper-and-audio-sync": [
         "claude-animated-shorts"
@@ -154896,6 +158170,9 @@
       "static-design-consistency-checks": [
         "hallmark"
       ],
+      "static-site-generation": [
+        "astro"
+      ],
       "static-skill-scoring": [
         "wshobson-agents"
       ],
@@ -154919,6 +158196,9 @@
       ],
       "stl-scad-dxf-export": [
         "cadam"
+      ],
+      "store-screenshot-generation": [
+        "app-store-screenshots"
       ],
       "storefront-account-authentication": [
         "ipatool"
@@ -155164,8 +158444,14 @@
       "svg-html-png-diagram-export": [
         "stack-diagram"
       ],
+      "svg-icons": [
+        "fluentui-emoji"
+      ],
       "svg-ink-line-art-scene-animation": [
         "line-art-animation"
+      ],
+      "svg-morphing": [
+        "morphicons"
       ],
       "svg-morphing-and-motion-paths": [
         "gsap"
@@ -155196,6 +158482,9 @@
       ],
       "synchronized-mp4-audio-compositing": [
         "mmaudio"
+      ],
+      "syntax-highlighting": [
+        "flexoki"
       ],
       "syntax-linting": [
         "ast-grep"
@@ -155424,6 +158713,9 @@
       "theme-and-shortcut-management-cli": [
         "omarchy"
       ],
+      "theme-design": [
+        "flexoki"
+      ],
       "threejs-3d-web-skills": [
         "mengto-skills"
       ],
@@ -155436,8 +158728,14 @@
       "threejs-popup-papercraft-animation": [
         "papercraft"
       ],
+      "threejs-scene-editing": [
+        "cozyclay"
+      ],
       "threejs-scene-generation": [
         "3d-model-anything"
+      ],
+      "threejs-visualization": [
+        "3dviz-pro-max"
       ],
       "threejs-voxel-action-gameplay": [
         "voxel-musou"
@@ -155471,6 +158769,9 @@
       ],
       "timed-subtitle-export": [
         "whisperx"
+      ],
+      "timeline-editing": [
+        "scarlet"
       ],
       "timeline-export": [
         "remotion-skills"
@@ -155631,6 +158932,9 @@
       "transcript-search-and-subtitle-export": [
         "cicada"
       ],
+      "transcription": [
+        "neonclipping"
+      ],
       "transcription-and-subtitle-editing": [
         "opencreator"
       ],
@@ -155758,6 +159062,10 @@
       "typescript-transformation": [
         "oxc"
       ],
+      "typography": [
+        "maple-font",
+        "google-fonts"
+      ],
       "ui-completion-gate-verification": [
         "taste-skill"
       ],
@@ -155776,6 +159084,9 @@
       "ui-debugging-and-testing": [
         "flutter"
       ],
+      "ui-design": [
+        "penpot"
+      ],
       "ui-design-and-redesign-workflows": [
         "hallmark"
       ],
@@ -155784,6 +159095,12 @@
       ],
       "ui-motion-review": [
         "emilkowalski-skills"
+      ],
+      "ui-prototyping": [
+        "superdesign"
+      ],
+      "ui-sounds": [
+        "sfx-kit"
       ],
       "ui-spacing-typography-audit": [
         "unslop"
@@ -155902,6 +159219,9 @@
       "userspace-usb-adapter-capture": [
         "wifit3"
       ],
+      "utility-first-css": [
+        "tailwindcss"
+      ],
       "utm-conversion-attribution": [
         "mdldm-maitian"
       ],
@@ -155922,6 +159242,9 @@
       ],
       "valuation-modeling-workflows": [
         "financial-services"
+      ],
+      "variable-fonts": [
+        "mona-sans"
       ],
       "variant-exercise-and-worksheet-printing": [
         "wrong-notebook"
@@ -155958,6 +159281,7 @@
         "diskann"
       ],
       "vector-search": [
+        "supabase",
         "zvec"
       ],
       "vector-similarity-search": [
@@ -155997,6 +159321,12 @@
       "vertical-short-production": [
         "shorts-studio-skills"
       ],
+      "vertical-video-export": [
+        "neonclipping"
+      ],
+      "video-clipping": [
+        "neonclipping"
+      ],
       "video-composition": [
         "remotion-skills"
       ],
@@ -156008,6 +159338,13 @@
       ],
       "video-dubbing": [
         "videolingo"
+      ],
+      "video-editing": [
+        "neonclipping",
+        "scarlet"
+      ],
+      "video-export": [
+        "cozyclay"
       ],
       "video-frame-clip-indexing": [
         "fiftyone"
@@ -156241,6 +159578,9 @@
       "weather-inference": [
         "earth2studio"
       ],
+      "web-analytics": [
+        "umami"
+      ],
       "web-and-article-design-workflows": [
         "garden-skills"
       ],
@@ -156274,6 +159614,9 @@
       "web-page-interaction": [
         "ego-lite"
       ],
+      "web-performance": [
+        "lighthouse"
+      ],
       "web-scraping-to-markdown": [
         "firecrawl"
       ],
@@ -156282,6 +159625,9 @@
       ],
       "web-search-ingestion": [
         "firecrawl"
+      ],
+      "web-typography": [
+        "mona-sans"
       ],
       "web-vulnerability-pattern-hunting": [
         "claude-bughunter"
@@ -156297,6 +159643,9 @@
       ],
       "webgl-canvas2d-and-svg-scenegraph-rendering": [
         "two-js"
+      ],
+      "webgl-effects": [
+        "canvas-ui"
       ],
       "webgl-shader-layer-compositing": [
         "anatomy"
@@ -156315,6 +159664,9 @@
       ],
       "webgl2-kart-physics-ai": [
         "turbo-kart-rally"
+      ],
+      "webgpu-effects": [
+        "canvas-ui"
       ],
       "webgpu-procedural-terrain-rendering": [
         "abyssal-garden"
@@ -156391,6 +159743,9 @@
       "windows-com-live-powerpoint-editing": [
         "claude-powerpoint-skill"
       ],
+      "wireframing": [
+        "superdesign"
+      ],
       "wireless-packet-inspection": [
         "wifit3"
       ],
@@ -156411,6 +159766,9 @@
       ],
       "word-synced-captions": [
         "shorts-studio-skills"
+      ],
+      "workers-development": [
+        "workers-sdk"
       ],
       "workflow-editor": [
         "flowgram-ai"
@@ -156625,6 +159983,7 @@
         "rhubarb-lip-sync",
         "cinecode",
         "cicada",
+        "scarlet",
         "bang-motion",
         "genai-processors",
         "wemm-embedding",
@@ -156757,6 +160116,7 @@
         "markitdown",
         "taste-skill",
         "impeccable",
+        "tailwindcss",
         "hyperframes",
         "anime",
         "remotion",
@@ -156773,6 +160133,7 @@
         "magicui",
         "moli",
         "dnd-kit",
+        "lenis",
         "lemo-opuscar",
         "openmotion",
         "unstructured",
@@ -156786,9 +160147,13 @@
         "number-flow",
         "threeui",
         "liquid-glass-react",
+        "canvas-ui",
         "animate-ui",
         "motion-design-skill",
         "claude-animation-skills",
+        "mona-sans",
+        "flexoki",
+        "departure-mono",
         "mg-styles-15",
         "roosterjs",
         "kolibri"
@@ -156903,6 +160268,7 @@
         "librealsense",
         "isaac-gr00t",
         "qwen-image",
+        "app-store-screenshots",
         "jev-chat-jarvis",
         "gnm",
         "lmdeploy",
@@ -156912,6 +160278,7 @@
         "geo-sleuth",
         "huashu-art-motion",
         "material-maker",
+        "scroll-craft",
         "locally-uncensored",
         "weave-router",
         "unlimited-svg",
@@ -156952,6 +160319,7 @@
         "mdldm-maitian",
         "medicalnet",
         "qwen-image-layered",
+        "scarlet",
         "directxtex",
         "bang-motion",
         "open-x-embodiment",
@@ -156998,6 +160366,7 @@
         "llama-cpp",
         "shadcn-ui",
         "claude-mem",
+        "supabase",
         "paperclip",
         "manimgl",
         "worldmonitor",
@@ -157027,6 +160396,7 @@
         "langgraph",
         "deepspeed",
         "agno",
+        "umami",
         "vercel-skills",
         "artex",
         "dspy",
@@ -157051,6 +160421,7 @@
         "supermemory",
         "serena",
         "openai-agents-python",
+        "maple-font",
         "alirezarezvani-claude-skills",
         "chroma",
         "fastmcp",
@@ -157106,6 +160477,7 @@
         "aws-emulator",
         "server",
         "ffmpeg-skill",
+        "fluentui-emoji",
         "reverse-api-engineer",
         "effectcraft",
         "openrlhf",
@@ -157141,11 +160513,13 @@
         "editly",
         "monkeycode",
         "agent-autoloop",
+        "figmatocode",
         "nav2",
         "vjepa2",
         "hanzi-writer",
         "langwatch",
         "claude-plugins-community",
+        "workers-sdk",
         "google-mcp",
         "diffusion-policy",
         "swarmui",
@@ -157225,6 +160599,7 @@
         "libnvidia-container",
         "powerbi-javascript",
         "ros2-control",
+        "sfx-kit",
         "unirl",
         "autofa",
         "ml-collections",
@@ -157258,6 +160633,7 @@
         "ai-for-beginners",
         "up",
         "diagram-design",
+        "astro",
         "marktext",
         "chinese-independent-developer",
         "marketingskills",
@@ -157683,11 +161059,13 @@
         "thinkrail",
         "isaac-gr00t",
         "qwen-image",
+        "app-store-screenshots",
         "ace-music-v1-flash",
         "lmdeploy",
         "ai-infra-guard",
         "tinytroupe",
         "noca",
+        "superdesign",
         "ernie",
         "mlx-lm",
         "aidlc-workflows",
@@ -157697,6 +161075,7 @@
         "gemma-cpp",
         "suparagent",
         "huashu-art-motion",
+        "scroll-craft",
         "agentscope-java",
         "agents-cli",
         "google-gemini-skills",
@@ -157742,6 +161121,7 @@
         "fast-agent",
         "phicookbook",
         "science-skills",
+        "neonclipping",
         "eagle",
         "deepseek-chat-demo",
         "evalscope",
@@ -157774,6 +161154,7 @@
         "ai-app-lab",
         "qwen-image-2-1",
         "mdldm-maitian",
+        "scarlet",
         "agensh",
         "bang-motion",
         "dsh-image-gen",
@@ -157787,11 +161168,13 @@
         "amazon-q-developer-cli",
         "unreal-engine-skills",
         "animate",
+        "3dviz-pro-max",
         "nanolize",
         "gif-factory",
         "octo",
         "personal-ai-router",
         "starnet",
+        "cozyclay",
         "adk-java",
         "roboticsdiffusiontransformer",
         "line-art-animation",
@@ -157996,6 +161379,7 @@
         "gemini-cli",
         "pytorch",
         "autoresearch",
+        "tailwindcss",
         "manimgl",
         "archify",
         "openhands",
@@ -158009,6 +161393,7 @@
         "security-audit-skill",
         "emilkowalski-skills",
         "open-interpreter",
+        "astro",
         "t3code",
         "cli-anything",
         "ai-agent-book",
@@ -158077,6 +161462,7 @@
         "micrograd",
         "matter-js",
         "dnd-kit",
+        "lenis",
         "zephyr",
         "react-native-windows",
         "open-sandbox",
@@ -158162,6 +161548,7 @@
         "puerts",
         "google-java-format",
         "aws-sdk-php",
+        "canvas-ui",
         "vscode-cpptools",
         "bla",
         "claude-cage",
@@ -158189,6 +161576,7 @@
         "fluidframework",
         "anneal",
         "fluentui-blazor",
+        "workers-sdk",
         "msquic",
         "s2n-tls",
         "dm-control",
@@ -158203,7 +161591,9 @@
         "expo-skills",
         "angle",
         "seal",
+        "uilayouts",
         "copybara",
+        "flexoki",
         "odrive",
         "letta-code",
         "winui-gallery",
@@ -158228,6 +161618,7 @@
         "minimax-code",
         "aws-sdk-rust",
         "power-fx",
+        "morphicons",
         "mxc",
         "cpp-3d-styles",
         "brax",
@@ -158275,6 +161666,7 @@
         "rrsi",
         "cppwinrt",
         "bezier-easing",
+        "cozyclay",
         "protobuf-gradle-plugin",
         "directxmath",
         "line-art-animation",
@@ -158305,6 +161697,7 @@
         "fluentui-react-native",
         "nextpad-plus-plus-macos",
         "abyssal-garden",
+        "spectral-js",
         "kittycad-modeling-app",
         "feflow",
         "j2cl",
@@ -158350,6 +161743,7 @@
       ],
       "sql-tabular-data": [
         "tradingagents",
+        "supabase",
         "ml-for-beginners",
         "scientific-agent-skills",
         "llama-index",
@@ -158432,17 +161826,21 @@
         "kiss-translator",
         "ffmpeg-skill",
         "read-frog",
+        "neonclipping",
+        "scarlet",
         "holyarrs"
       ],
       "svg-diagram": [
         "anime",
         "diagram-design",
+        "penpot",
         "motion",
         "freecad",
         "gsap",
         "lucide",
         "matter-js",
         "two-js",
+        "morphicons",
         "synfig"
       ],
       "system-metrics": [
@@ -158499,6 +161897,7 @@
         "gpt-sovits",
         "ghostty",
         "voicebox",
+        "penpot",
         "crewai",
         "scientific-agent-skills",
         "joplin",
@@ -158536,6 +161935,7 @@
         "jumpserver",
         "composio",
         "supermemory",
+        "maple-font",
         "smolagents",
         "guizang-ppt-skill",
         "chroma",
@@ -158562,6 +161962,7 @@
         "openui",
         "vhs",
         "pydantic-ai",
+        "google-fonts",
         "langbot",
         "skillopt",
         "trl",
@@ -158618,6 +162019,7 @@
         "inshellisense",
         "pocket-tts",
         "read-frog",
+        "fluentui-emoji",
         "openrlhf",
         "sellbird",
         "re2",
@@ -158626,6 +162028,7 @@
         "openbao",
         "rakazo",
         "mlx-audio",
+        "app-store-screenshots",
         "jev-chat-jarvis",
         "ace-music-v1-flash",
         "getstream-agents",
@@ -158669,18 +162072,21 @@
         "moss-tts",
         "ai-engineering-coach",
         "chatui",
+        "mona-sans",
         "go-containerregistry",
         "leonxlnx-cinetic",
         "reme",
         "fast-agent",
         "evalscope",
         "paper-orchestra",
+        "departure-mono",
         "big-vision",
         "recaptcha",
         "teardown",
         "tendedero",
         "ontology-playground",
         "samples",
+        "pattern-craft",
         "mangle",
         "starlark-go",
         "amazon-redshift-utils",
@@ -158727,6 +162133,7 @@
         "workout-guide",
         "xurl",
         "sirchmunk",
+        "spectral-js",
         "holyarrs",
         "wepocketmodel",
         "gctoolkit",
@@ -158738,11 +162145,13 @@
         "ascii",
         "kolibri",
         "sweety-handdraw-video",
+        "smoothui",
         "double-conversion",
         "openjudge",
         "wrong-notebook",
         "openclaw-weixin",
         "mssql-jdbc",
+        "sfx-kit",
         "bf-tree",
         "aws-icons-for-plantuml",
         "companion-space",
@@ -158773,6 +162182,7 @@
         "agent-browser",
         "bettafish",
         "lightpanda",
+        "umami",
         "playwright-mcp",
         "artex",
         "ai-website-cloner-template",
@@ -158781,6 +162191,7 @@
         "unslop",
         "craft-anything",
         "opencli",
+        "lighthouse",
         "claude-seo",
         "open-seo",
         "stagehand",
@@ -158814,8 +162225,10 @@
         "ios-webkit-debug-proxy",
         "cuawright",
         "mountpoint-s3",
+        "figmatocode",
         "openhack",
         "agenta",
+        "neonclipping",
         "huashu-motion",
         "tendedero",
         "playwright-dotnet",
@@ -158899,6 +162312,7 @@
         "isaac-gr00t",
         "gnm",
         "getstream-agents",
+        "scroll-craft",
         "funclip",
         "auto-editor",
         "latentsync",
@@ -158909,11 +162323,13 @@
         "revideo",
         "rtabmap",
         "vap",
+        "neonclipping",
         "pyav",
         "qwen-mm-plugins",
         "mmaudio",
         "mdldm-maitian",
         "tapnet",
+        "scarlet",
         "bang-motion",
         "wemm-embedding",
         "mlt",
@@ -158974,7 +162390,9 @@
         "manifold",
         "motionbricks",
         "unreal-engine-skills",
+        "3dviz-pro-max",
         "mattergen",
+        "cozyclay",
         "abyssal-garden",
         "camera-shakify",
         "monster-mash",
@@ -159063,6 +162481,7 @@
         "mygo-music",
         "amazon-kinesis-video-streams-webrtc-sdk-c",
         "wrong-notebook",
+        "sfx-kit",
         "genex-desktop",
         "companion-space",
         "turbo-kart-rally"
@@ -159232,6 +162651,7 @@
         "taste-skill",
         "open-design",
         "impeccable",
+        "tailwindcss",
         "web-dev-for-beginners",
         "archify",
         "screenshot-to-code",
@@ -159239,7 +162659,9 @@
         "howtolivebetter",
         "docling",
         "diagram-design",
+        "astro",
         "marktext",
+        "penpot",
         "hallmark",
         "react-bits",
         "monaco-editor",
@@ -159261,6 +162683,8 @@
         "floating-ui",
         "anki",
         "astryx",
+        "lighthouse",
+        "maple-font",
         "guizang-ppt-skill",
         "huashu-design",
         "univer",
@@ -159270,10 +162694,12 @@
         "p5-js",
         "rea-video",
         "openui",
+        "google-fonts",
         "fluentui",
         "matter-js",
         "amis",
         "dnd-kit",
+        "lenis",
         "react-native-windows",
         "lemo-opuscar",
         "openmotion",
@@ -159304,11 +162730,14 @@
         "liquid-glass-react",
         "sanddance",
         "huashu-art-motion",
+        "scroll-craft",
         "yank-note",
         "answer-me-with-html",
         "explainer-video",
+        "canvas-ui",
         "animate-ui",
         "opengame",
+        "figmatocode",
         "papercraft",
         "motion-design-skill",
         "cherry-markdown",
@@ -159318,11 +162747,16 @@
         "ai-engineering-coach",
         "chatui",
         "game-anything",
+        "mona-sans",
+        "uilayouts",
+        "flexoki",
         "huashu-motion",
+        "departure-mono",
         "loopforge",
         "mg-styles-15",
         "teardown",
         "claude-tap",
+        "pattern-craft",
         "affectui",
         "3d-model-anything",
         "claudeanimationbase",
@@ -159430,6 +162864,7 @@
         "skia",
         "mobile-mcp",
         "remotion-skills",
+        "fluentui-emoji",
         "effectcraft",
         "sana",
         "pixelfx",
@@ -159438,6 +162873,7 @@
         "modelscope",
         "librealsense",
         "qwen-image",
+        "app-store-screenshots",
         "cn-math-taxonomy",
         "infinigen",
         "gemini-demolab",
@@ -159482,6 +162918,7 @@
         "qwen-image-layered",
         "directxtex",
         "dsh-image-gen",
+        "3dviz-pro-max",
         "gif-factory",
         "directxtk12",
         "dlss",
@@ -159524,6 +162961,7 @@
         "browser-use",
         "immich",
         "claude-mem",
+        "supabase",
         "taste-skill",
         "paperclip",
         "whisper",
@@ -159580,6 +163018,7 @@
         "lightpanda",
         "faiss",
         "financial-services",
+        "umami",
         "lightrag",
         "photoprism",
         "langextract",
@@ -159613,6 +163052,7 @@
         "jumpserver",
         "composio",
         "supermemory",
+        "lighthouse",
         "serena",
         "openai-agents-python",
         "smolagents",
@@ -159732,12 +163172,14 @@
         "monkeycode",
         "agent-autoloop",
         "code-graph-rag",
+        "figmatocode",
         "openhack",
         "langwatch",
         "esp32-iphone-agent",
         "motion-design-skill",
         "agenta",
         "claude-plugins-community",
+        "workers-sdk",
         "google-mcp",
         "nvidia-container-toolkit",
         "apm",
@@ -159806,6 +163248,7 @@
         "swift-aws-lambda-runtime",
         "searchcli",
         "aws-lambda-runtime-interface-emulator",
+        "sfx-kit",
         "many-ppt-skills"
       ],
       "markdown": [
@@ -160231,6 +163674,7 @@
         "prime-agent",
         "openui",
         "awesome-gamedev-agent-skills",
+        "lenis",
         "mcp-for-beginners",
         "cursor-plugins",
         "ast-grep",
@@ -160267,6 +163711,8 @@
         "rust-anything",
         "rakazo",
         "thinkrail",
+        "app-store-screenshots",
+        "superdesign",
         "closure-compiler",
         "aidlc-workflows",
         "gemini-demolab",
@@ -160274,11 +163720,13 @@
         "arxiv-latex-cleaner",
         "security-101",
         "suparagent",
+        "scroll-craft",
         "gsl",
         "vscode-docs",
         "agents-cli",
         "google-gemini-skills",
         "google-java-format",
+        "canvas-ui",
         "bla",
         "claude-cage",
         "cuawright",
@@ -160294,6 +163742,7 @@
         "agent-autoloop",
         "opengame",
         "code-graph-rag",
+        "figmatocode",
         "openhack",
         "motion-design-skill",
         "pilotdeck",
@@ -160304,6 +163753,7 @@
         "100x-engineer-skill",
         "expo-skills",
         "leonxlnx-cinetic",
+        "uilayouts",
         "copybara",
         "fast-agent",
         "science-skills",
@@ -160316,7 +163766,9 @@
         "ksp",
         "minimax-code",
         "generative-ai-for-beginners-dotnet",
+        "morphicons",
         "cpp-3d-styles",
+        "pattern-craft",
         "affectui",
         "3d-model-anything",
         "wil",
@@ -160335,12 +163787,14 @@
         "kda",
         "amazon-q-developer-cli",
         "unreal-engine-skills",
+        "3dviz-pro-max",
         "nanolize",
         "rrsi",
         "whatthehack",
         "cppwinrt",
         "bezier-easing",
         "starnet",
+        "cozyclay",
         "protobuf-gradle-plugin",
         "line-art-animation",
         "sandboxed-api",
@@ -160358,6 +163812,7 @@
         "secrets-gradle-plugin",
         "power-platform-skills",
         "photonlibos",
+        "smoothui",
         "crubit",
         "aspire",
         "multi-agent-cad",
@@ -160373,6 +163828,7 @@
         "code2video-nano"
       ],
       "sql-tabular-data": [
+        "supabase",
         "autoresearch",
         "elasticsearch",
         "scientific-agent-skills",
@@ -160380,6 +163836,7 @@
         "kronos",
         "milvus",
         "vibe-trading",
+        "umami",
         "google-research",
         "data-science-for-beginners",
         "timesfm",
@@ -160499,7 +163956,9 @@
         "funclip",
         "explainer-video",
         "kokoro-fastapi",
+        "neonclipping",
         "cicada",
+        "scarlet",
         "mygo-music",
         "holyarrs",
         "sweety-handdraw-video"
@@ -160510,6 +163969,7 @@
         "ppt-master",
         "anime",
         "diagram-design",
+        "penpot",
         "motion",
         "freecad",
         "lottie-web",
@@ -160519,11 +163979,13 @@
         "lucide",
         "micrograd",
         "patent-disclosure-skill",
+        "fluentui-emoji",
         "two-js",
         "miaoyan",
         "unlimited-svg",
         "hanzi-writer",
         "loopforge",
+        "morphicons",
         "ontology-playground",
         "best-skills",
         "stack-diagram",
@@ -160710,6 +164172,7 @@
         "pydantic-ai",
         "auto-ontology",
         "funasr",
+        "google-fonts",
         "langbot",
         "tolaria",
         "deepeval",
@@ -160845,6 +164308,7 @@
         "agenta",
         "word-atlas",
         "claude-plugins-community",
+        "workers-sdk",
         "msquic",
         "perfview",
         "s2n-tls",
@@ -160940,6 +164404,7 @@
         "nextpad-plus-plus-macos",
         "mygo-music",
         "sirchmunk",
+        "spectral-js",
         "kittycad-modeling-app",
         "feflow",
         "s2n-quic",
@@ -161104,6 +164569,7 @@
         "revideo",
         "vap",
         "leonxlnx-cinetic",
+        "neonclipping",
         "huashu-motion",
         "motion-skills",
         "claude-animated-shorts",
@@ -161116,11 +164582,13 @@
         "cinecode",
         "synfig",
         "mmaudio",
+        "scarlet",
         "bang-motion",
         "animate",
         "nanolize",
         "gif-factory",
         "mlt",
+        "cozyclay",
         "line-art-animation",
         "anidoodle",
         "hy-worldplay",
@@ -161289,6 +164757,7 @@
         "ai-for-beginners",
         "diagram-design",
         "gods-eye-view",
+        "penpot",
         "t3code",
         "chinese-independent-developer",
         "deeptutor",
@@ -161342,6 +164811,7 @@
         "amis",
         "cookbook",
         "dnd-kit",
+        "lenis",
         "mcp-for-beginners",
         "data-formulator",
         "framepack",
@@ -161395,6 +164865,7 @@
         "freebie-radar",
         "openfuse",
         "answer-me-with-html",
+        "canvas-ui",
         "amagine3d",
         "libpag",
         "animate-ui",
@@ -161414,7 +164885,10 @@
         "chatui",
         "revideo",
         "game-anything",
+        "mona-sans",
         "vap",
+        "uilayouts",
+        "flexoki",
         "phicookbook",
         "deepseek-chat-demo",
         "agent-academy",
@@ -161426,6 +164900,7 @@
         "generative-ai-for-beginners-dotnet",
         "brax",
         "ontology-playground",
+        "pattern-craft",
         "affectui",
         "3d-model-anything",
         "claudeanimationbase",
@@ -161469,6 +164944,7 @@
         "codeworld",
         "ascii",
         "kolibri",
+        "smoothui",
         "wrong-notebook",
         "powerbi-javascript",
         "adk-web",
@@ -161515,6 +164991,7 @@
         "tradingagents",
         "three-js",
         "browser-use",
+        "supabase",
         "taste-skill",
         "paperclip",
         "whisper",
@@ -161525,6 +165002,7 @@
         "howtocook",
         "playwright",
         "ghidra",
+        "tailwindcss",
         "archify",
         "openhands",
         "paddleocr",
@@ -161556,6 +165034,7 @@
         "minimind",
         "gpt-sovits",
         "gods-eye-view",
+        "astro",
         "ultralytics",
         "marktext",
         "trendradar",
@@ -161595,6 +165074,7 @@
         "openviking",
         "faiss",
         "financial-services",
+        "umami",
         "lightrag",
         "langextract",
         "google-research",
@@ -161641,10 +165121,12 @@
         "code-review-graph",
         "composio",
         "supermemory",
+        "lighthouse",
         "serena",
         "openai-agents-python",
         "qwen-code",
         "genesis",
+        "maple-font",
         "smolagents",
         "claude-seo",
         "alirezarezvani-claude-skills",
@@ -161697,6 +165179,7 @@
         "ag-ui",
         "pydantic-ai",
         "funasr",
+        "google-fonts",
         "gpui-kit",
         "langbot",
         "ccusage",
@@ -161810,6 +165293,7 @@
         "auto",
         "ffmpeg-skill",
         "read-frog",
+        "fluentui-emoji",
         "ufo",
         "vscode-extension-samples",
         "effectcraft",
@@ -161841,6 +165325,7 @@
         "rakazo",
         "embla-carousel",
         "qwen-image",
+        "app-store-screenshots",
         "gnm",
         "getstream-agents",
         "number-flow",
@@ -161853,6 +165338,7 @@
         "openusd",
         "infinigen",
         "tinytroupe",
+        "superdesign",
         "codex-with-chatgpt",
         "closure-compiler",
         "aidlc-workflows",
@@ -161874,6 +165360,7 @@
         "huashu-art-motion",
         "agent-governance-toolkit",
         "material-maker",
+        "scroll-craft",
         "yank-note",
         "agentscope-java",
         "gsl",
@@ -161927,6 +165414,7 @@
         "tcmalloc",
         "python-pinyin",
         "opengame",
+        "figmatocode",
         "papercraft",
         "hanzi-writer",
         "sptag",
@@ -161938,6 +165426,7 @@
         "anneal",
         "word-atlas",
         "claude-plugins-community",
+        "workers-sdk",
         "moss-tts-nano",
         "msquic",
         "google-mcp",
@@ -161985,6 +165474,7 @@
         "aws-lambda-go",
         "demucs",
         "sol-pi",
+        "departure-mono",
         "directxshadercompiler",
         "vibe-research",
         "aws-sdk-go-v2",
@@ -162012,6 +165502,7 @@
         "pyav",
         "power-fx",
         "uzu",
+        "morphicons",
         "moge",
         "mxc",
         "cpp-3d-styles",
@@ -162092,6 +165583,7 @@
         "vscode-eslint",
         "animate",
         "app-store-compliance",
+        "3dviz-pro-max",
         "gif-factory",
         "hy-memory",
         "vscode-mssql",
@@ -162104,6 +165596,7 @@
         "yamlfmt",
         "bezier-easing",
         "open-data-registry",
+        "cozyclay",
         "adk-java",
         "woff2",
         "protobuf-gradle-plugin",
@@ -162151,6 +165644,7 @@
         "fhir-server",
         "mygo-music",
         "sirchmunk",
+        "spectral-js",
         "feflow",
         "j2cl",
         "s2n-quic",
@@ -162186,6 +165680,7 @@
         "mssql-jdbc",
         "agentrc",
         "microsoft-agents",
+        "sfx-kit",
         "bf-tree",
         "fuzztest",
         "work-iq",
@@ -162957,6 +166452,7 @@
         "reme",
         "fast-agent",
         "k8s-device-plugin",
+        "neonclipping",
         "odrive",
         "letta-code",
         "nvidia-physicsnemo",
@@ -163004,6 +166500,7 @@
         "memorax-code",
         "alphagenome",
         "sagemaker-python-sdk",
+        "scarlet",
         "agensh",
         "async-simple",
         "moveit2",
@@ -163344,6 +166841,7 @@
         "rtabmap",
         "reme",
         "fast-agent",
+        "neonclipping",
         "odrive",
         "letta-code",
         "huashu-motion",
@@ -163378,6 +166876,7 @@
         "mdldm-maitian",
         "cicada",
         "memorax-code",
+        "scarlet",
         "async-simple",
         "agentmesh",
         "phonebox",
@@ -163683,6 +167182,7 @@
         "mcpo",
         "rtabmap",
         "fast-agent",
+        "neonclipping",
         "odrive",
         "letta-code",
         "paper-orchestra",
@@ -163716,6 +167216,7 @@
         "mdldm-maitian",
         "cicada",
         "memorax-code",
+        "scarlet",
         "async-simple",
         "directxtex",
         "motionbricks",

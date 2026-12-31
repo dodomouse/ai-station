@@ -191,6 +191,62 @@ Example. [Evidence](#review-evidence)
                        "en": "Included at the user's request for this review; 529 Stars, monthly growth unverified."},
         }]
 
+    def make_sfx_kit_review(self):
+        self.now = datetime(2027, 5, 1, tzinfo=timezone.utc)
+        self.data["evaluated_at"] = "2027-04-30T00:00:00Z"
+        record = copy.deepcopy(CHECK.SFX_KIT_ACTIVITY_EXCEPTION)
+        self.policy["activity_window_exceptions"] = [record]
+        self.data["eligibility"].update(admission_basis="total_stars",
+                                        activity_window_exception=record["exception_id"])
+        meta = self.data["metadata"]
+        meta.update(id="sfx-kit", repository="wyzowl/sfx-kit", repo_node_id="R_kgDOVPt-AQ")
+        meta["ai_task_relevance"]["source_url"] = "https://github.com/wyzowl/sfx-kit/blob/main/GUIDE.md"
+        meta["activity_evidence"][0].update(
+            url="https://github.com/wyzowl/sfx-kit/commit/92780e7ab0cdfb557497a988089c47f46e8c7412",
+            occurred_at="2026-10-20T07:49:06Z")
+        self.data["snapshot"].update(full_name=meta["repository"], repo_node_id=meta["repo_node_id"],
+                                     last_success_at="2027-04-29T23:50:00Z")
+
+    def test_sfx_kit_accepts_old_activity_only_with_registered_disclosure(self):
+        self.make_sfx_kit_review()
+        self.write_catalog()
+        self.assert_valid()
+        self.data["eligibility"].pop("activity_window_exception")
+        self.write_catalog()
+        self.assert_error("requires recent activity evidence")
+        self.make_sfx_kit_review()
+        self.policy.pop("activity_window_exceptions")
+        self.write_catalog()
+        self.assert_error("activity window exception is not authorized")
+        self.make_sfx_kit_review()
+        self.policy["activity_window_exceptions"][0]["waived_criteria"].append("star_threshold")
+        self.write_catalog()
+        self.assert_error("unauthorized activity_window_exceptions")
+        self.assert_error("requires recent activity evidence")
+
+    def test_sfx_kit_waiver_is_bound_to_repository_identity(self):
+        for key, value in (("id", "copy"), ("repository", "owner/copy"),
+                           ("repo_node_id", "R_copy"), ("current_repository", "owner/copy")):
+            with self.subTest(key=key):
+                self.make_sfx_kit_review()
+                self.data["metadata"][key] = value
+                self.write_catalog()
+                self.assert_error("activity window exception is not authorized")
+
+    def test_sfx_kit_waiver_preserves_other_checks(self):
+        self.make_sfx_kit_review()
+        self.data["snapshot"]["stargazers_count"] = 999
+        self.data["metadata"]["ai_task_relevance"]["supports_ai_tasks"] = False
+        self.data["metadata"]["activity_evidence"][0]["occurred_at"] = "2027-04-30T01:00:00Z"
+        self.write_catalog()
+        self.assert_error("1000 Stars or qualifying monthly growth")
+        self.assert_error("must explicitly support AI tasks")
+        self.assert_error("activity cannot occur after its evaluation")
+        self.assert_error("activity evidence is still required")
+        self.data["metadata"]["activity_evidence"] = []
+        self.write_catalog()
+        self.assert_error("activity evidence is still required")
+
     def test_scm_explicit_admission_waives_star_requirement(self):
         self.make_scm_exception()
         self.write_catalog()

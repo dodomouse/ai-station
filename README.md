@@ -9,7 +9,7 @@
 <p align="center">An open-source engineering dictionary for the AI era. Look up by task, verify setup and limits.</p>
 
 <p align="center">
-  <a href="#included"><img src="https://img.shields.io/badge/included-1238-2563eb?style=flat-square" alt="1238 included projects" /></a>
+  <a href="#included"><img src="https://img.shields.io/badge/included-1267-2563eb?style=flat-square" alt="1267 included projects" /></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-9-0f766e?style=flat-square" alt="9 categories" /></a>
   <img src="https://img.shields.io/badge/languages-English%20%2F%20%E4%B8%AD%E6%96%87-7c3aed?style=flat-square" alt="English and Chinese" />
 </p>
@@ -22,7 +22,7 @@
   <img src="assets/readme/hero.en.svg" alt="An open-source engineering dictionary for the AI era covering AI tools, development, media, documents, data, automation and operations" width="960" />
 </p>
 
-The catalog contains **1238 included projects** across nine categories. Each project has one bilingual dictionary entry covering its purpose, callable entrypoints, features, requirements, limitations, getting started and verifiable sources.
+The catalog contains **1267 included projects** across nine categories. Each project has one bilingual dictionary entry covering its purpose, callable entrypoints, features, requirements, limitations, getting started and verifiable sources.
 
 Use it as an open-source reference dictionary for the AI era—whether you are looking for an AI-native tool, a CLI/MCP/SDK building block that Codex, Claude Code or Gemini can call directly, or a source codebase worth studying. Read the entry in your browser, check its constraints, then follow the upstream setup guide.
 
@@ -84,6 +84,8 @@ Each window ends on the assessment date (UTC) and extends back by the correspond
 
 Entries retained in the 2026-11-17 migration (`legacy_admissions`) and user-authorized exceptions (`explicit_admissions`) keep their original assessment snapshots until reassessment under the [current criteria](catalog-policy.json).
 
+For [SFX Kit](docs/sfx-kit.md#english) only, the user waived the age limit on activity evidence for this professional sound library, including future reviews. A dated activity link, AI task utility and the Star threshold remain required.
+
 ### Common end-to-end task chains
 
 | Workflow chain | Where to look |
@@ -98,23 +100,23 @@ Entries retained in the 2026-11-17 migration (`legacy_admissions`) and user-auth
 
 ## Browse by category
 
-Choose a category, then expand its list. Each of the 1238 projects appears once in the directory, under its primary use.
+Choose a category, then expand its list. Each of the 1267 projects appears once in the directory, under its primary use.
 
 | Category | Find | Count |
 | --- | --- | ---: |
 | [AI tools](#included-ai) | Models, agents, memory and knowledge bases | [314](#included-ai) |
-| [Development](#included-development) | Coding, review, interfaces and engineering | [371](#included-development) |
-| [Images, audio and video](#included-media) | Images, animation, audio and video creation | [232](#included-media) |
+| [Development](#included-development) | Coding, review, interfaces and engineering | [389](#included-development) |
+| [Images, audio and video](#included-media) | Images, animation, audio and video creation | [240](#included-media) |
 | [Documents and productivity](#included-productivity) | Writing, notes, office and everyday tools | [65](#included-productivity) |
 | [Automation](#included-automation) | Scheduling, devices and application control | [50](#included-automation) |
-| [Deployment and operations](#included-operations) | Deployment, monitoring, systems and services | [42](#included-operations) |
-| [Data processing](#included-data) | Data queries, research and analysis | [100](#included-data) |
+| [Deployment and operations](#included-operations) | Deployment, monitoring, systems and services | [43](#included-operations) |
+| [Data processing](#included-data) | Data queries, research and analysis | [102](#included-data) |
 | [Terminal and shell](#included-terminal) | Terminals and command-line tools | [9](#included-terminal) |
 | [Knowledge and learning](#included-knowledge) | Textbooks, atlases and interactive learning | [55](#included-knowledge) |
 
 <a id="included"></a>
 
-## Included (1238)
+## Included (1267)
 
 Open a name for its bilingual entry. Stars below are point-in-time snapshots, not a live ranking.
 
@@ -445,7 +447,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 <a id="included-development"></a>
 
 <details>
-<summary><strong>Development</strong> · 371 projects</summary>
+<summary><strong>Development</strong> · 389 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -470,6 +472,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [Archify](docs/archify.md#english) | Coding-agent skill and Node.js CLI workflow turning repositories, plans, and questions into interactive standalone HTML architecture, sequence, ERD, and architecture-delta pages. | Development | 96538 |
 | [assistant-ui](docs/assistant-ui.md#english) | TypeScript/React UI component library and CLI scaffolder (`npx assistant-ui@latest`) for streaming AI chat threads, attachments, tool-result UIs, and Vercel AI SDK backends. | Development | 13288 |
 | [ast-grep](docs/ast-grep.md#english) | Match code patterns against syntax trees across files with a CLI, generate edits from rewrite templates and lint source with YAML rules. | Development | 17272 |
+| [Astro](docs/astro.md#english) | Build websites from Astro templates and Markdown content, with routes derived from file paths. | Development | 65063 |
 | [Astryx](docs/astryx.md#english) | An open source design system for people and agents whose CLI writes guidance into AGENTS.md/CLAUDE.md for consistent agent-built UIs. | Development | 32787 |
 | [async_simple](docs/async-simple.md#english) | Compose file processing as coroutines and retrieve an asynchronous character count with a synchronous wait. | Development | 2222 |
 | [auto](docs/auto.md#english) | Generate Java code through annotations and register service providers. | Development | 10561 |
@@ -496,6 +499,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [breakpad](docs/breakpad.md#english) | Collect crash dumps and resolve stack frames for diagnostics. | Development | 2908 |
 | [BuildXL](docs/buildxl.md#english) | Resolve build dependencies and reuse cached outputs across scheduled jobs. | Development | 1037 |
 | [CADAM](docs/cadam.md#english) | Open-source browser text-and-image-to-CAD web app powered by OpenSCAD WebAssembly and Three.js with automatic parametric sliders and STL/SCAD/DXF export. | Development | 5565 |
+| [Canvas UI](docs/canvas-ui.md#english) | Apply WebGL or WebGPU liquid and glass effects to interactive web content. | Development | 6206 |
 | [capslock](docs/capslock.md#english) | Inspect Go dependency capabilities and review system access by third-party code. | Development | 1203 |
 | [cccl](docs/cccl.md#english) | Reduce values in parallel with block primitives and device containers and verify a custom kernel against Thrust. | Development | 2625 |
 | [Chainlit](docs/chainlit.md#english) | Python framework and CLI (`chainlit run`) for building conversational AI web UIs with message callbacks, hot reload, and step-by-step tool execution views (archived upstream). | Development | 12503 |
@@ -538,6 +542,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [debug-adapter-protocol](docs/debug-adapter-protocol.md#english) | Exchange standard debugger messages and coordinate breakpoints and execution. | Development | 1803 |
 | [debugpy](docs/debugpy.md#english) | Attach Python processes to a debug adapter and inspect stack frames and variables. | Development | 2496 |
 | [DeepEval](docs/deepeval.md#english) | Python LLM evaluation framework and CLI for unit-testing RAG pipelines, LLM outputs, full agent trajectories, tool calls, and subagent handoffs locally or inside CI/CD. | Development | 19527 |
+| [Departure Mono](docs/departure-mono.md#english) | Style retro terminals, status bars and code samples with a monospaced pixel font. | Development | 3775 |
 | [DevSkim](docs/devskim.md#english) | Check secure coding rules in editors or builds and flag source locations for review. | Development | 1021 |
 | [DirectXMath](docs/directxmath.md#english) | Compute spatial transformations with SIMD vector and matrix operations. | Development | 1832 |
 | [DirectXShaderCompiler](docs/directxshadercompiler.md#english) | Compile HLSL shaders and emit binaries for DirectX or Vulkan. | Development | 3730 |
@@ -559,7 +564,9 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [FastMCP (Python)](docs/fastmcp.md#english) | Python framework for building MCP servers, clients, and interactive apps from decorated functions with automatic schema validation, transports, and authentication. | Development | 28617 |
 | [FeatureManagement-Dotnet](docs/featuremanagement-dotnet.md#english) | Register feature flags in .NET and select code paths from configuration. | Development | 1187 |
 | [feflow](docs/feflow.md#english) | Inspect frontend development settings and manage plugins and project tooling from the command line. | Development | 1388 |
+| [Figma to Code](docs/figmatocode.md#english) | Convert Figma layers into editable HTML, React, Tailwind CSS, Flutter, SwiftUI or Jetpack Compose code. | Development | 5341 |
 | [flatbuffers](docs/flatbuffers.md#english) | Generate accessors from schemas and read serialized buffers directly. | Development | 26718 |
+| [Flexoki](docs/flexoki.md#english) | Apply paper and ink colors to prose, syntax highlighting and editor themes. | Development | 3982 |
 | [Floating UI](docs/floating-ui.md#english) | Floating UI is a JavaScript library for tooltips, popovers and dropdowns. Its DOM API computes coordinates from an anchor and a floating element. The React package also provides interaction components. | Development | 33173 |
 | [flogger](docs/flogger.md#english) | Write Java log events through a fluent API and control levels and frequency. | Development | 1477 |
 | [fluentui](docs/fluentui.md#english) | Compose Fluent UI React controls and render consistent interactive views. | Development | 20497 |
@@ -586,6 +593,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [go-winio](docs/go-winio.md#english) | Access named pipes and file handles from Go for Windows interprocess communication. | Development | 1094 |
 | [Godogen](docs/godogen.md#english) | Agent workflow and Python asset scripts enabling Claude Code or Codex to build and runtime-verify standalone games for Godot 4, Bevy, Babylon.js, and Three.js. | Development | 7354 |
 | [Godot Engine](docs/godot.md#english) | MIT-licensed cross-platform 2D and 3D game and interactive graphics engine featuring a unified scene editor, shader and rendering pipelines, modular C++ source, and multi-platform export to Linux, macOS, Windows, Android, iOS, and Web. | Development | 123187 |
+| [Google Fonts](docs/google-fonts.md#english) | Find TTF files by family, weight and style and self-host the selected fonts for a website. | Development | 20999 |
 | [google-java-format](docs/google-java-format.md#english) | Reformat Java sources according to Google Java style. | Development | 6250 |
 | [googletest](docs/googletest.md#english) | Write C++ assertions and run test suites through CMake and CTest. | Development | 39954 |
 | [gopkg](docs/gopkg.md#english) | Cache repeated lookups in Go tools, refresh values asynchronously and expire unused keys. | Development | 2053 |
@@ -623,9 +631,11 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [ksp](docs/ksp.md#english) | Read Kotlin symbols during compilation and generate source files with processors. | Development | 3485 |
 | [language-server-protocol](docs/language-server-protocol.md#english) | Standardize editor requests and retrieve hover details at a source position. | Development | 13122 |
 | [LASRecomp](docs/lasrecomp.md#english) | Static recompilation runtime translating user-supplied Switch Link's Awakening binaries into native Windows, Linux, Apple Silicon macOS, Android, and iOS executables. | Development | 2451 |
+| [Lenis](docs/lenis.md#english) | Add smooth scrolling to a website and synchronize parallax effects and WebGL scenes with scroll position. | Development | 18110 |
 | [Letta Code](docs/letta-code.md#english) | Terminal coding-agent harness (letta CLI) featuring Git-tracked persistent cross-session memory, hierarchical skills, subagent delegation, and scheduled/remote runs. | Development | 3862 |
 | [libphonenumber](docs/libphonenumber.md#english) | Parse and validate phone numbers by region and normalize formatting. | Development | 18442 |
 | [LibrePCB](docs/librepcb.md#english) | Cross-platform open-source EDA suite for electronic schematic capture, component library management, and version-control-friendly PCB layout across Windows, Linux, and macOS. | Development | 3114 |
+| [Lighthouse](docs/lighthouse.md#english) | Audit web pages in Chrome for performance, accessibility, best practices and SEO and export HTML or JSON reports. | Development | 31472 |
 | [Lightpanda Browser](docs/lightpanda.md#english) | Lightweight headless browser for AI agents (Linux, macOS, Docker) with JS execution and HTML/Markdown extraction over CDP, WebDriver BiDi, CLI, and MCP interfaces. | Development | 42129 |
 | [Liquid Glass React](docs/liquid-glass-react.md#english) | MIT-licensed React component (`liquid-glass-react`) implementing Apple-style Liquid Glass refraction, chromatic aberration, frosted blur, and mouse-reactive elastic UI containers. | Development | 7204 |
 | [LiveKit Agents](docs/agents.md#english) | LiveKit's Python framework and CLI runner (`livekit-agents`) for real-time voice, video, and telephony AI agents composing STT, LLM, TTS, tools, and handoffs. | Development | 15259 |
@@ -636,6 +646,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [MacNativeGames](docs/macnativegames.md#english) | Build scripts, binary patches, and host/Metal translation layers for researching native ARM64 syscall and graphics-API porting of user-owned games to Apple Silicon. | Development | 7913 |
 | [Magic UI](docs/magicui.md#english) | MIT-licensed animated React UI component library and registry offering copy-and-paste visual effects, an MCP server for coding agents, an installable skills/magic-ui Agent Skill, and llms.txt. | Development | 24853 |
 | [Manifold](docs/manifold.md#english) | Topologically robust solid geometry library guaranteeing watertight manifold triangle meshes across boolean CSG, convex hull, and SDF operations in C++, Python (manifold3d), and JS/TS/WASM (manifold-3d). | Development | 2591 |
+| [Maple Mono](docs/maple-font.md#english) | Customize a monospaced font for code, terminals and the web, including ligatures, glyphs and CJK alignment. | Development | 30538 |
 | [Matter.js](docs/matter-js.md#english) | MIT-licensed JavaScript 2D rigid body physics engine (`matter-js`) for HTML5 Canvas games and interactive web simulations supporting compound/concave bodies, constraints, collision filtering, and raycasting. | Development | 18900 |
 | [MatX](docs/matx.md#english) | Compose tensor expressions in C++ and benchmark batched Fourier transforms across execution backends. | Development | 1457 |
 | [MCP Reference Servers](docs/servers.md#english) | Official TypeScript and Python MCP reference servers (Filesystem, Git, Fetch, Memory, Time, Everything) demonstrating stdio and Streamable HTTP tool integrations. | Development | 92065 |
@@ -650,7 +661,9 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [MLX](docs/mlx.md#english) | Python and C++ ML array framework optimized for Apple Silicon unified memory (plus Linux CUDA/CPU), featuring NumPy-like ops, autodiff, and lazy graph execution. | Development | 29192 |
 | [Modern Web Guidance (Source)](docs/modern-web-guidance-src.md#english) | Agent Skills and Node.js CLI (npx modern-web-guidance) embedding 262 modern Web API, CSS, and browser-compatibility patterns plus legacy scanning into coding agents. | Development | 9681 |
 | [Moli](docs/moli.md#english) | Standalone Rust headless browser CLI, CDP/WebDriver server, and agent skills (moli) for JS page execution, Markdown/semantic-tree extraction, screenshots, and PDFs. | Development | 23783 |
+| [Mona Sans](docs/mona-sans.md#english) | Set weight, width and optical size separately for headings and body copy with one variable font family. | Development | 4263 |
 | [monaco-editor](docs/monaco-editor.md#english) | Embed a browser code editor and offer syntax highlighting and completion. | Development | 47103 |
+| [Morphicons](docs/morphicons.md#english) | Animate transitions between SVG icons with spring motion or control the morph progress directly. | Development | 3351 |
 | [msquic](docs/msquic.md#english) | Establish QUIC connections and carry messages over independent streams. | Development | 4823 |
 | [mxc](docs/mxc.md#english) | Choose isolation policies and run generated code through containment backends. | Development | 3321 |
 | [nanolize](docs/nanolize.md#english) | Lean-code skills (nano-coding and nano-code2video) and a CLI/MCP repository rewrite toolchain for AI coding agents with behavior and video-render verification. | Development | 1953 |
@@ -673,6 +686,8 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [osv-scanner](docs/osv-scanner.md#english) | Check project dependencies against published advisories and list components for updates. | Development | 11911 |
 | [Outlines](docs/outlines.md#english) | Python structured-generation SDK constraining local and API LLM decoding to valid Python types, classification labels, Pydantic schemas, JSON, and tool-call payloads. | Development | 16013 |
 | [Oxc](docs/oxc.md#english) | Run Oxlint on JS/TS source for CLI diagnostics or Oxfmt to format files. Rust libraries also parse code, transform JSX, resolve modules and minify JavaScript. | Development | 24088 |
+| [Pattern Craft](docs/pattern-craft.md#english) | Preview background patterns and gradients and copy snippets for React and Tailwind CSS. | Development | 3140 |
+| [Penpot](docs/penpot.md#english) | Collaborate on responsive layouts and interactive prototypes in the browser using shared components, variants and design tokens. | Development | 63972 |
 | [perfetto](docs/perfetto.md#english) | Capture system traces and query scheduling and latency bottlenecks. | Development | 7023 |
 | [perfview](docs/perfview.md#english) | Analyze performance traces and identify CPU hotspots and memory allocations. | Development | 4800 |
 | [Perseus](docs/perseus.md#english) | Khan Academy's MIT-licensed TypeScript/React exercise question editor, interactive widget renderer, content linter, and client-side grading monorepo (`@khanacademy/perseus`). | Development | 1609 |
@@ -726,6 +741,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [sbom-tool](docs/sbom-tool.md#english) | Inspect build artifacts and dependencies and produce software bills of materials. | Development | 2107 |
 | [schema-dts](docs/schema-dts.md#english) | Type JSON-LD with Schema.org definitions and check structured web metadata. | Development | 1280 |
 | [Screenshot to Code](docs/screenshot-to-code.md#english) | React and FastAPI web application that converts UI screenshots, design mockups, or screen recordings into HTML, React, or Vue frontend code with live preview iteration. | Development | 81243 |
+| [scroll-craft](docs/scroll-craft.md#english) | Build scroll-driven pages from photos and video and check mobile and reduced-motion layouts. | Development | 6828 |
 | [scroll-world](docs/scroll-world.md#english) | MIT-licensed agent skill for Claude Code, Codex, and SKILL.md agents that generates scroll-scrubbed fly-through-the-world brand landing pages using AI diorama stills, frame-locked video chains, and a portable vanilla-JS scrub engine. | Development | 12066 |
 | [SEAL](docs/seal.md#english) | Study encrypted integer arithmetic in a homomorphic library example and check the results. | Development | 4077 |
 | [secrets-gradle-plugin](docs/secrets-gradle-plugin.md#english) | Read Android settings from local properties and generate build configuration fields. | Development | 1282 |
@@ -743,6 +759,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [Skills For Real Engineers](docs/skills.md#english) | Composable coding-assistant skills for requirements interviews, domain modeling, spec-to-ticket decomposition, TDD implementation, debugging, and code review. | Development | 324716 |
 | [SkillSpector](docs/skillspector.md#english) | Python/Docker CLI and optional MCP scanner that parses agent skill bundles and nested artifacts to detect suspicious instructions, code risks, and coverage gaps. | Development | 26363 |
 | [skywater-pdk](docs/skywater-pdk.md#english) | Prepare SKY130 process data and generate timing libraries for chip design. | Development | 3867 |
+| [SmoothUI](docs/smoothui.md#english) | Install animated inputs, popovers and other interactive components in a React project from the command line. | Development | 1208 |
 | [snmalloc](docs/snmalloc.md#english) | Integrate a message-passing allocator and handle cross-thread deallocation. | Development | 1998 |
 | [sonic](docs/sonic.md#english) | Decode JSON model responses into Go structs, serialize requests and read individual fields. | Development | 9689 |
 | [Spec Kit](docs/spec-kit.md#english) | Specification-driven development CLI, agent skills, and templates connecting product specs to plans, tasks, implementation, convergence checks, and bug-fix workflows. | Development | 149841 |
@@ -751,9 +768,11 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [stdexec](docs/stdexec.md#english) | Compose asynchronous senders and join work running concurrently on a scheduler. | Development | 2524 |
 | [Stitch Design Skills](docs/stitch-skills.md#english) | Agent skills for UI design, design-system extraction and frontend implementation through Google Stitch MCP. | Development | 9786 |
 | [SuperClaude Framework](docs/superclaude-framework.md#english) | Add slash commands to Claude Code to turn requirements into implementation plans and inspect source code for quality, performance or architecture issues. | Development | 24035 |
+| [SuperDesign](docs/superdesign.md#english) | Generate UI mockups, wireframes and reusable components from prompts in VS Code or Cursor. | Development | 7764 |
 | [Superpowers](docs/superpowers.md#english) | Composable Agent Skills suite equipping coding agents with structured design discussion, implementation planning, subagent coordination, debugging, and review checks. | Development | 318748 |
 | [swift-aws-lambda-runtime](docs/swift-aws-lambda-runtime.md#english) | Register Swift Lambda handlers and decode and respond to events. | Development | 1239 |
 | [T3 Code](docs/t3code.md#english) | Manages coding-agent sessions, diffs and remote connections in one interface, with desktop, web and phone access. | Development | 62317 |
+| [Tailwind CSS](docs/tailwindcss.md#english) | Scan page and component source for utility classes and generate CSS for layout, colors and responsive styles. | Development | 99376 |
 | [TanStack Table](docs/tanstack-table.md#english) | Build custom grids with JS/TS adapters for React, Vue and other frameworks. Row data and column definitions produce a filterable, sortable, grouped row model with selection state. | Development | 28924 |
 | [Taste Skill](docs/taste-skill.md#english) | Coding-agent frontend skill (design-taste-frontend) and Node.js browser-audit scripts offering palette/layout templates, asset tools, and responsive/accessibility checks. | Development | 116605 |
 | [tcmalloc](docs/tcmalloc.md#english) | Integrate a thread-caching allocator and handle concurrent memory allocation. | Development | 5432 |
@@ -774,6 +793,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [TypeScript](docs/typescript.md#english) | Check TypeScript types and compile sources to JavaScript. | Development | 112276 |
 | [typespec](docs/typespec.md#english) | Declare service interfaces and compile data models into OpenAPI specifications. | Development | 5993 |
 | [uf2](docs/uf2.md#english) | Interpret UF2 blocks and exchange firmware between toolchains and bootloaders. | Development | 1047 |
+| [UI Layouts](docs/uilayouts.md#english) | Add animated counters, timelines, carousels and image interactions to React pages. | Development | 4020 |
 | [UI UX Pro Max](docs/ui-ux-pro-max-skill.md#english) | An AI coding-agent skill providing UI/UX design intelligence, searchable style and palette data, and design-system generation for building interfaces. | Development | 170348 |
 | [Unity MCP](docs/unity-mcp.md#english) | Model Context Protocol server and Unity Editor package exposing 50 MCP tool entrypoints for AI agents to manipulate Unity scenes and GameObjects, edit C# scripts with Roslyn validation, manage assets, and automate tests and builds. | Development | 17194 |
 | [Univer](docs/univer.md#english) | Apache-2.0 JavaScript/TypeScript spreadsheet and document SDK for web apps and headless Node.js, offering formula calculation, rendering, and programmatic editing APIs. | Development | 27511 |
@@ -826,11 +846,12 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 <a id="included-media"></a>
 
 <details>
-<summary><strong>Images, audio and video</strong> · 232 projects</summary>
+<summary><strong>Images, audio and video</strong> · 240 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
 | [3D Model Anything](docs/3d-model-anything.md#english) | Node.js web scene viewer, interactive editor, and coding-agent skills for converting iPhone LiDAR room scans and photos into editable Three.js 3D scenes. | Images, audio and video | 3031 |
+| [3dviz-pro-max](docs/3dviz-pro-max.md#english) | Build interactive 3D demonstrations from Three.js templates and inspect models, lighting and camera angles in browser captures. | Images, audio and video | 1958 |
 | [Abyssal Garden](docs/abyssal-garden.md#english) | Single-file HTML procedural 3D underwater scene and Node.js source project using WebGPU shaders, adaptive quality tiers, and real-time synthesized audio. | Images, audio and video | 1440 |
 | [ACE Music V1 Flash](docs/ace-music-v1-flash.md#english) | Apache-2.0 local streaming full-song generator built on a looped 2B LM and DiT across MLX, PyTorch/vLLM, and C++, producing up to 10-minute 48 kHz songs in 30 languages with a desktop app, CLI, Python SDK, and Agent Skill. | Images, audio and video | 8356 |
 | [ACE-Step](docs/ace-step.md#english) | Open-source diffusion music generation foundation model with CLI, HTTP API, Gradio UI, and Docker support for lyric-aligned song synthesis, Audio2Audio remixing, voice cloning, and LoRA training. | Images, audio and video | 5356 |
@@ -842,6 +863,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [Anidoodle](docs/anidoodle.md#english) | Coding-agent skill and Node.js/FFmpeg procedural drawing toolkit describing brush strokes in code across 32 illustration styles for animations, shorts, and interactive web art. | Images, audio and video | 1693 |
 | [Animate](docs/animate.md#english) | Claude Code agent skill that storyboards and renders procedural HTML5 Canvas animations with synthesized music and timed narration to MP4 via headless Playwright and FFmpeg. | Images, audio and video | 1967 |
 | [Anime.js](docs/anime.md#english) | MIT-licensed JavaScript/TypeScript animation engine (v5) driving CSS, SVG, DOM, Canvas2D, WebGL, and WebGPU timelines for programmatic web motion and headless video capture. | Images, audio and video | 76477 |
+| [App Store Screenshots](docs/app-store-screenshots.md#english) | Design App Store and Google Play graphics from app screenshots and export PNGs by device, size and language. | Images, audio and video | 8457 |
 | [Arnis](docs/arnis.md#english) | Cross-platform desktop app and CLI world generator converting real-world OpenStreetMap vectors and elevation terrain into Minecraft Java/Bedrock, Luanti, and Hytale worlds. | Images, audio and video | 18642 |
 | [ArtCraft](docs/artcraft.md#english) | A desktop AI creation workspace combining 2D composition, 3D scenes and image/video models to organize generative media workflows. | Images, audio and video | 41207 |
 | [ASCII](docs/ascii.md#english) | Embeddable TypeScript ASCII animation library supporting React, Next.js, Astro, Web Components, and plain HTML with loop controls and standalone SVG animation export. | Images, audio and video | 1232 |
@@ -868,6 +890,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [ComfyUI](docs/comfyui.md#english) | Visual node-graph desktop/web application and local HTTP API workflow engine for composing, queuing, and executing image, video, and audio generative AI diffusion pipelines. | Images, audio and video | 147310 |
 | [cosmos](docs/cosmos.md#english) | Generate physical scene videos such as a robot traversing a warehouse aisle from a prompt. | Images, audio and video | 12746 |
 | [CosyVoice](docs/cosyvoice.md#english) | Python text-to-speech toolkit and WebUI supporting zero-shot cross-lingual voice cloning, instruction-controlled emotion/prosody, pronunciation editing, and streaming TTS. | Images, audio and video | 24432 |
+| [CozyClay](docs/cozyclay.md#english) | Stage Three.js scenes in a browser, pose characters, plan camera moves and export MP4 reference videos. | Images, audio and video | 1845 |
 | [dawn](docs/dawn.md#english) | Use native WebGPU interfaces and render across graphics backends. | Images, audio and video | 1265 |
 | [Deep-Live-Cam](docs/deep-live-cam.md#english) | Local Python/ONNX desktop GUI app (`python run.py`) for single-image real-time webcam face swapping and image/video face mapping with forehead and mouth-mask controls. | Images, audio and video | 102039 |
 | [Demucs](docs/demucs.md#english) | MIT-licensed Hybrid Spectrogram/Waveform Transformer music source separation Python library and CLI (Demucs v4 / htdemucs) for offline vocal, drum, bass, and accompaniment stem isolation and 2-stem karaoke splitting. | Images, audio and video | 3779 |
@@ -897,6 +920,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [FFmpegInterop](docs/ffmpeginterop.md#english) | Build FFmpeg interop components for media decoding and playback in Windows applications. | Images, audio and video | 1365 |
 | [filament](docs/filament.md#english) | Load scenes and compile materials for real-time physically based rendering. | Images, audio and video | 21494 |
 | [Fish Speech](docs/fish-speech.md#english) | Multi-speaker TTS and cross-lingual voice-cloning suite with CLI, HTTP API, Docker Compose, and WebUI, supporting emotion tags and Drama 3 multi-turn audio editing. | Images, audio and video | 33764 |
+| [Fluent Emoji](docs/fluentui-emoji.md#english) | Find Microsoft emoji by keyword or Unicode code point and use flat SVG or 3D PNG artwork in interfaces and documents. | Images, audio and video | 10351 |
 | [FramePack](docs/framepack.md#english) | Local Gradio image-to-video app that generates a 30 fps MP4 in sections from a reference image and motion prompt, with seed, duration and live preview controls. | Images, audio and video | 17622 |
 | [FreeMoCap](docs/freemocap.md#english) | Markerless 3D motion-capture GUI and Python toolkit (freemocap, export_to_blender()) for multi-camera calibration, MediaPipe triangulation, and Blender .blend export. | Images, audio and video | 11218 |
 | [FunASR](docs/funasr.md#english) | Python AutoModel SDK and funasr CLI combining offline and streaming speech recognition, VAD, punctuation restoration, timestamps, and speaker processing into JSON or SRT. | Images, audio and video | 21058 |
@@ -973,6 +997,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [MovieRoll](docs/movieroll.md#english) | Generate long videos through rolling inference with quantization and decoding modes for different memory budgets. | Images, audio and video | 1134 |
 | [MPFB](docs/mpfb2.md#english) | Blender 4.2+ add-on and Python operator (bpy.ops.mpfb.create_human) generating editable parametric 3D human base meshes with adjustable proportions and scene scale. | Images, audio and video | 1030 |
 | [MyGo Music](docs/mygo-music.md#english) | Native Go desktop music player for macOS, Windows, and Linux supporting local audio playback, lyrics, catalog/podcast plugins, and on-device Qwen3-ASR podcast captioning. | Images, audio and video | 1408 |
+| [NeonClipping](docs/neonclipping.md#english) | Find highlight clips in long videos or stream recordings, trim at sentence boundaries and export captioned vertical videos in batches. | Images, audio and video | 3911 |
 | [Nerfstudio](docs/nerfstudio.md#english) | Modular Python framework and studio for end-to-end Neural Radiance Field (NeRF) 3D scene reconstruction, training, and novel-view synthesis with COLMAP parsing, Open3D/PyMeshLab geometry processing, a live web 3D viewer, and Docker/Pixi support. | Images, audio and video | 12426 |
 | [neuroglancer](docs/neuroglancer.md#english) | View volumetric data in browsers and control slices and annotations from Python. | Images, audio and video | 1604 |
 | [oboe](docs/oboe.md#english) | Create low-latency Android audio streams across API versions. | Images, audio and video | 4154 |
@@ -1016,10 +1041,13 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [SAM 3](docs/sam3.md#english) | PyTorch image and video segmentation SDK returning instance masks, boxes, and multi-frame object tracking from open-vocabulary text concepts, points, boxes, or masks. | Images, audio and video | 12319 |
 | [SAM 3D Objects](docs/sam-3d-objects.md#english) | PyTorch Python inference pipeline reconstructing 3D object shape, texture, pose, and multi-object layout from a single photo and masks, exporting PLY 3D Gaussian splats. | Images, audio and video | 7991 |
 | [Sana](docs/sana.md#english) | Generate images from text with SANA and compare compositions across guidance scales and seeds. | Images, audio and video | 10101 |
+| [Scarlet](docs/scarlet.md#english) | Edit interviews and talking-head videos with AI, trim pauses and retakes, then compare each cut with the original before exporting video or captions. | Images, audio and video | 2259 |
 | [SCM](docs/scm.md#english) | Apple Silicon macOS desktop app indexing local photos, screenshots, and videos offline for visual search, OCR text matching, Whisper dialogue lookup, and scene jumps. | Images, audio and video | 529 |
+| [SFX Kit](docs/sfx-kit.md#english) | Choose from 320 CC0 sound effects in 28 categories for transitions, animation and UI feedback. Use sync points and gain guidance to align effects with motion and narration. | Images, audio and video | 1098 |
 | [sherpa-onnx](docs/sherpa-onnx.md#english) | Offline ONNX speech toolkit with Python/C++ SDKs and CLI scripts for local Mandarin and English TTS, speech recognition, speaker diarization, and forced alignment. | Images, audio and video | 16874 |
 | [Shorts Studio Skills](docs/shorts-studio-skills.md#english) | Shorts Studio Skills gives Claude Code, Codex and Gemini CLI four skills for scripting vertical shorts, rendering 3D animation with Remotion and three.js, and exporting separate word-synced caption clips. | Images, audio and video | 1272 |
 | [skia](docs/skia.md#english) | Draw primitives on a 2D canvas and compose images with paint styles. | Images, audio and video | 11130 |
+| [Spectral.js](docs/spectral-js.md#english) | Simulate pigment mixing for paint tools, palettes and gradients. | Images, audio and video | 1394 |
 | [Speech](docs/speech.md#english) | Transcribe recordings with pretrained models and reuse speech synthesis and training components. | Images, audio and video | 18887 |
 | [Stickman Video Director](docs/stickman-video-director.md#english) | MIT-licensed AI agent skill for Claude Code, Codex, and compatible coding agents that turns prompts or scripts into animated stickman videos across 20+ styles with voiceover, captions, and sound effects. | Images, audio and video | 15487 |
 | [Subvox](docs/subvox.md#english) | Experimental macOS desktop prototype testing whether AirPods head-motion telemetry can classify small-vocabulary silently mouthed words via dynamic time warping. | Images, audio and video | 838 |
@@ -1203,7 +1231,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 <a id="included-operations"></a>
 
 <details>
-<summary><strong>Deployment and operations</strong> · 42 projects</summary>
+<summary><strong>Deployment and operations</strong> · 43 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -1221,6 +1249,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [Clash Verge Rev](docs/clash-verge-rev.md#english) | Cross-platform Tauri desktop GUI proxy client built around Mihomo (Clash.Meta) with profile merge/script editing, visual routing rules, system proxy, TUN mode, and WebDAV sync. | Deployment and operations | 158520 |
 | [Claude Cage](docs/claude-cage.md#english) | Desktop VM and SSH workbench for Claude Code managing isolated guest terminals/browsers, shared project folders, dedicated proxy egress health checks, and mobile session approvals. | Deployment and operations | 6137 |
 | [CleanYourTV](docs/cleanyourtv.md#english) | ADB backup/restore script toolkit and lightweight native Android TV/Google TV home launcher for reversibly disabling preinstalled bloatware packages and customizing TV themes. | Deployment and operations | 58509 |
+| [Cloudflare Workers SDK](docs/workers-sdk.md#english) | Run a local Cloudflare Workers development server with Wrangler and test request handlers with Miniflare. | Deployment and operations | 4868 |
 | [dcgm-exporter](docs/dcgm-exporter.md#english) | Expose GPU utilization and memory telemetry as Prometheus metrics for monitoring training workloads. | Deployment and operations | 1972 |
 | [deepops](docs/deepops.md#english) | Provision Kubernetes or Slurm clusters for GPU training with reusable Ansible roles and configuration. | Deployment and operations | 1504 |
 | [enroot](docs/enroot.md#english) | Import images and start user-space containers to reuse training dependencies and compute tools. | Deployment and operations | 1136 |
@@ -1255,7 +1284,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 <a id="included-data"></a>
 
 <details>
-<summary><strong>Data processing</strong> · 100 projects</summary>
+<summary><strong>Data processing</strong> · 102 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -1341,6 +1370,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [snappy](docs/snappy.md#english) | Compress and restore byte blocks for low-overhead data streams. | Data processing | 6639 |
 | [SPTAG](docs/sptag.md#english) | Build approximate nearest-neighbor indexes and retrieve similar vectors. | Data processing | 5025 |
 | [sql-server-samples](docs/sql-server-samples.md#english) | Load sample business databases and practice relational queries and analytics. | Data processing | 11343 |
+| [Supabase](docs/supabase.md#english) | Build a PostgreSQL backend with authentication, file storage, realtime subscriptions and generated APIs for web apps. | Data processing | 116668 |
 | [tensorstore](docs/tensorstore.md#english) | Read and write chunked arrays and load model and scientific data by slice. | Data processing | 1557 |
 | [textfsm](docs/textfsm.md#english) | Parse semi-structured command output with state-machine templates and emit rows. | Data processing | 1263 |
 | [tf-quant-finance](docs/tf-quant-finance.md#english) | Simulate financial processes with tensors and batch derivative pricing calculations. | Data processing | 5725 |
@@ -1348,6 +1378,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [timesketch](docs/timesketch.md#english) | Import events into shared timelines and inspect their order in notebooks. | Data processing | 3499 |
 | [TradingAgents](docs/tradingagents.md#english) | Python framework and CLI organizing multi-agent financial research across fundamental, sentiment, and technical analysts, bull/bear debates, risk reviews, and backtesting. | Data processing | 122872 |
 | [TradingAgents-CN](docs/tradingagents-cn.md#english) | A multi-agent A-share research assistant with screening, courses and paper trading; its Community Edition includes a proprietary application layer. | Data processing | 32957 |
+| [Umami](docs/umami.md#english) | Measure traffic sources, page views and custom events to analyze the path from a visit to a conversion. | Data processing | 41149 |
 | [Unity Catalog](docs/unitycatalog.md#english) | Open multimodal catalog for lakehouse tables and AI assets with Hive/Iceberg REST APIs, a bin/uc CLI, and an HTTP MCP ontology endpoint for governed agent context. | Data processing | 4075 |
 | [Vibe Research](docs/vibe-research.md#english) | Local web, CLI, and MCP equity research workspace for A-share, US, and HK stocks with watchlists, holdings, company/sector studies, PDF/Word report Q&A, and backtesting. | Data processing | 3720 |
 | [Vibe-Trading](docs/vibe-trading.md#english) | Personal trading agent with web chat, CLI, REST API, and MCP tools for price charting, factor/cost backtesting, paper/shadow accounts, and multi-agent Desk research. | Data processing | 42541 |

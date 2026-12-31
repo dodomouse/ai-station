@@ -9,6 +9,20 @@
   "min_weekly_star_growth": 200,
   "license_required": false,
   "ai_task_relevance_required": true,
+  "activity_window_exceptions": [
+    {
+      "exception_id": "sfx-kit-activity-2026-12-31",
+      "id": "sfx-kit",
+      "repository": "wyzowl/sfx-kit",
+      "repo_node_id": "R_kgDOVPt-AQ",
+      "waived_criteria": ["activity_window"],
+      "authorization": {
+        "type": "explicit_user_request",
+        "instruction": "收录进来吧，并且由于是一个专业库，不需要2个月更新的限制",
+        "recorded_at": "2026-12-31T05:30:12Z"
+      }
+    }
+  ],
   "transition": {
     "applied_at": "2026-11-17T13:33:30.547820+00:00",
     "reason": "User requested retaining all existing entries and promoting every candidate; these identities are not represented as re-evaluated under the new criteria.",

@@ -1,6 +1,6 @@
 # ai-station
 
-> AI-native open-source engineering dictionary and capability knowledge graph covering all 1238 verified GitHub repositories across 33 functional subdomains.
+> AI-native open-source engineering dictionary and capability knowledge graph covering all 1267 verified GitHub repositories across 33 functional subdomains.
 
 ## How AI Agents Should Query This Repository
 
@@ -16,25 +16,25 @@
 
 ## Callable Interface Distribution
 
-- `cli`: 555 tools
-- `mcp-server`: 96 tools
-- `agent-skill`: 192 tools
+- `cli`: 568 tools
+- `mcp-server`: 100 tools
+- `agent-skill`: 197 tools
 - `python-sdk`: 356 tools
-- `js-ts-sdk`: 127 tools
+- `js-ts-sdk`: 134 tools
 - `c-cpp-sdk`: 114 tools
 - `rust-crate`: 25 tools
 - `go-sdk`: 20 tools
-- `http-api`: 123 tools
+- `http-api`: 127 tools
 - `grpc-api`: 4 tools
-- `web-ui`: 201 tools
-- `desktop-app`: 123 tools
+- `web-ui`: 212 tools
+- `desktop-app`: 124 tools
 - `mobile-app`: 20 tools
-- `ide-plugin`: 39 tools
+- `ide-plugin`: 40 tools
 - `browser-extension`: 7 tools
 - `blender-addon`: 5 tools
 - `ros2-node`: 6 tools
 - `docker-service`: 118 tools
-- `dataset-corpus`: 26 tools
+- `dataset-corpus`: 32 tools
 - `documentation-book`: 120 tools
 
 ## Multi-Stage AI Workflow Chains
@@ -46,7 +46,7 @@
 - **robotics-design-perception-sim-control** (CAD/PCB & embedded firmware -> Vision & 3D point-cloud perception -> Physics simulation & ROS 2 control): `embedded-firmware-eda` -> `image-generation-vision` -> `3d-graphics-spatial` -> `robotics-simulation-control`
 - **llm-finetune-quantize-serve** (Post-training & quantization -> Local/distributed inference serving -> Agent workspace integration): `llm-training-quantization` -> `llm-inference-serving` -> `ai-chat-workspaces`
 
-## Complete Subdomain & Tool Capability Directory (All 1238 Tools)
+## Complete Subdomain & Tool Capability Directory (All 1267 Tools)
 
 ### `agent-orchestration-framework` (49 tools) — Multi-agent frameworks, agent runtimes, harnesses, and workflow engines
 
@@ -459,7 +459,7 @@
 - [Code-Graph-RAG](docs/code-graph-rag.md) (`code-graph-rag` · `vitali87/code-graph-rag` · interfaces: `cli,mcp-server` · entry: `cgr mcp-server --read-only`): Python CLI (`cgr`) and MCP server parsing multilingual repositories via Tree-sitter into a SQLite/Memgraph/Neo4j code graph for exact call queries, NL-to-Cypher, AST search, and edits.
 - [tgrep](docs/tgrep.md) (`tgrep` · `microsoft/tgrep` · interfaces: `cli` · entry: `tgrep serve .`): Build a trigram index over source trees and return regex matches.
 
-### `code-review-testing-security` (40 tools) — Automated code review, bug hunting, fuzzing, pentesting, and QA verification
+### `code-review-testing-security` (41 tools) — Automated code review, bug hunting, fuzzing, pentesting, and QA verification
 
 - [gstack](docs/gstack.md) (`gstack` · `garrytan/gstack` · interfaces: `agent-skill`): gstack gives Claude Code and Codex CLI skills to turn ideas into design documents, review branch diffs and prepare pull requests with test evidence.
 - [Ghidra](docs/ghidra.md) (`ghidra` · `NationalSecurityAgency/ghidra` · interfaces: `cli,desktop-app,python-sdk` · entry: `ghidraRun`): Cross-platform reverse-engineering suite (ghidraRun) providing multi-architecture disassembly, decompilation, GUI and headless batch modes, and Java/Python scripting.
@@ -469,6 +469,7 @@
 - [JADX](docs/jadx.md) (`jadx` · `skylot/jadx` · interfaces: `cli,desktop-app`): Cross-platform CLI and GUI decompiler converting Android APK, DEX, and Java bytecode into readable Java source with resource decoding, deobfuscation, and smali debugging.
 - [googletest](docs/googletest.md) (`googletest` · `google/googletest` · interfaces: `c-cpp-sdk` · entry: `cd build && ctest`): Write C++ assertions and run test suites through CMake and CTest.
 - [ARTEX](docs/artex.md) (`artex` · `BaaRai/ARTEX` · interfaces: `browser-extension,docker-service,web-ui` · entry: `docker compose up -d`): Self-hosted Docker/Go autonomous penetration-testing platform with planner/worker agents, recording MITM proxy, asset/exploration graphs, scope gates, and verified HTTP findings.
+- [Lighthouse](docs/lighthouse.md) (`lighthouse` · `GoogleChrome/lighthouse` · interfaces: `cli,js-ts-sdk` · entry: `npx lighthouse http://127.0.0.1:3000/ --output=json --output-path=./report.json`): Audit web pages in Chrome for performance, accessibility, best practices and SEO and export HTML or JSON reports.
 - [SkillSpector](docs/skillspector.md) (`skillspector` · `NVIDIA/SkillSpector` · interfaces: `cli,docker-service,mcp-server`): Python/Docker CLI and optional MCP scanner that parses agent skill bundles and nested artifacts to detect suspicious instructions, code risks, and coverage gaps.
 - [Rattle](docs/rattle.md) (`rattle` · `anthropics/rattle` · interfaces: `agent-skill,cli` · entry: `rattle`): Rust-like dependently-typed language and end-to-end formal verification toolchain for LLM-generated code, with a proof assistant, x86 model and Agent Skills.
 - [Oxc](docs/oxc.md) (`oxc` · `oxc-project/oxc` · interfaces: `cli,rust-crate` · entry: `npx oxlint@latest`): Run Oxlint on JS/TS source for CLI diagnostics or Oxfmt to format files. Rust libraries also parse code, transform JSX, resolve modules and minify JavaScript.
@@ -502,7 +503,7 @@
 - [XStudio](docs/xstudio.md) (`xstudio` · `microsoft/XStudio` · interfaces: `docker-service`): Schedule mobile test runs and collect device results.
 - [DevSkim](docs/devskim.md) (`devskim` · `microsoft/DevSkim` · interfaces: `cli,ide-plugin`): Check secure coding rules in editors or builds and flag source locations for review.
 
-### `ui-frontend-design` (54 tools) — UI/UX design systems, component libraries, website cloning, and frontend generation
+### `ui-frontend-design` (71 tools) — UI/UX design systems, component libraries, website cloning, and frontend generation
 
 - [Flutter](docs/flutter.md) (`flutter` · `flutter/flutter` · interfaces: `cli`): Dart UI SDK and toolchain for building, rendering, debugging, and testing native-compiled applications across Android, iOS, web, Windows, macOS, and Linux.
 - [UI UX Pro Max](docs/ui-ux-pro-max-skill.md) (`ui-ux-pro-max-skill` · `nextlevelbuilder/ui-ux-pro-max-skill` · interfaces: `agent-skill,cli` · entry: `uipro init`): An AI coding-agent skill providing UI/UX design intelligence, searchable style and palette data, and design-system generation for building interfaces.
@@ -511,8 +512,11 @@
 - [Taste Skill](docs/taste-skill.md) (`taste-skill` · `Leonxlnx/taste-skill` · interfaces: `agent-skill,cli` · entry: `design-taste-frontend`): Coding-agent frontend skill (design-taste-frontend) and Node.js browser-audit scripts offering palette/layout templates, asset tools, and responsive/accessibility checks.
 - [OpenDesign](docs/open-design.md) (`open-design` · `nexu-io/open-design` · interfaces: `desktop-app,mcp-server,web-ui`): Agentic design studio (desktop app, web UI, and MCP server) extracting DESIGN.md rules from screenshots to generate and preview HTML/CSS prototypes, decks, and videos.
 - [Impeccable](docs/impeccable.md) (`impeccable` · `pbakaus/impeccable` · interfaces: `agent-skill,cli`): Multi-host coding-agent design skill and CLI engine providing init, polish, critique, and audit commands to refine web UI visuals, interaction quality, and consistency.
+- [Tailwind CSS](docs/tailwindcss.md) (`tailwindcss` · `tailwindlabs/tailwindcss` · interfaces: `cli` · entry: `npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch`): Scan page and component source for utility classes and generate CSS for layout, colors and responsive styles.
 - [Screenshot to Code](docs/screenshot-to-code.md) (`screenshot-to-code` · `abi/screenshot-to-code` · interfaces: `http-api,web-ui`): React and FastAPI web application that converts UI screenshots, design mockups, or screen recordings into HTML, React, or Vue frontend code with live preview iteration.
 - [Emil Kowalski’s Skills for Designers and Engineers](docs/emilkowalski-skills.md) (`emilkowalski-skills` · `emilkowalski/skills` · interfaces: `agent-skill`): Emil Kowalski’s UI skills help coding agents review motion in components and diffs, issue a Block or Approve verdict, diagnose dropped frames or interrupted transitions and plan fixes across an app.
+- [Astro](docs/astro.md) (`astro` · `withastro/astro` · interfaces: `cli` · entry: `npm create astro@latest -- --template minimal`): Build websites from Astro templates and Markdown content, with routes derived from file paths.
+- [Penpot](docs/penpot.md) (`penpot` · `penpot/penpot` · interfaces: `mcp-server,web-ui` · entry: `https://design.penpot.app`): Collaborate on responsive layouts and interactive prototypes in the browser using shared components, variants and design tokens.
 - [Hallmark](docs/hallmark.md) (`hallmark` · `Nutlope/hallmark` · interfaces: `agent-skill,cli`): Frontend visual-design agent skill providing curated style themes, UI build and redesign workflows, Node.js static checks, and Chrome/Puppeteer page screenshot scripts.
 - [React Bits](docs/react-bits.md) (`react-bits` · `DavidHDev/react-bits` · interfaces: `agent-skill,js-ts-sdk,mcp-server,web-ui` · entry: `jsrepo build`): Open-source React and Next.js UI library of 220+ animated components, text effects, and shader/particle backgrounds in JS/TS and CSS/Tailwind variants with jsrepo registry, MCP docs, and agent skills.
 - [monaco-editor](docs/monaco-editor.md) (`monaco-editor` · `microsoft/monaco-editor` · interfaces: `js-ts-sdk`): Embed a browser code editor and offer syntax highlighting and completion.
@@ -522,15 +526,18 @@
 - [unslop](docs/unslop.md) (`unslop` · `heydamir/unslop` · interfaces: `agent-skill` · entry: `$unslop`): Coding-agent UI review skill ($unslop) for Codex, Claude Code, and Antigravity that critiques spacing, typography, color, and copy across React, Vue, and HTML/CSS pages.
 - [Floating UI](docs/floating-ui.md) (`floating-ui` · `floating-ui/floating-ui` · interfaces: `js-ts-sdk` · entry: `import {computePosition} from '@floating-ui/dom';`): Floating UI is a JavaScript library for tooltips, popovers and dropdowns. Its DOM API computes coordinates from an anchor and a floating element. The React package also provides interaction components.
 - [Astryx](docs/astryx.md) (`astryx` · `meta/astryx` · interfaces: `cli,js-ts-sdk` · entry: `npx @astryxdesign/cli init`): An open source design system for people and agents whose CLI writes guidance into AGENTS.md/CLAUDE.md for consistent agent-built UIs.
+- [Maple Mono](docs/maple-font.md) (`maple-font` · `subframe7536/maple-font` · interfaces: `cli,web-ui` · entry: `uv run build.py --format woff2`): Customize a monospaced font for code, terminals and the web, including ligatures, glyphs and CJK alignment.
 - [Huashu Design](docs/huashu-design.md) (`huashu-design` · `alchaincyf/huashu-design` · interfaces: `agent-skill`): HTML-native design skill for coding agents producing interactive web/app prototypes, slide decks with editable PPTX export, infographics, and MP4/GIF motion graphics.
 - [TanStack Table](docs/tanstack-table.md) (`tanstack-table` · `TanStack/table` · interfaces: `agent-skill,js-ts-sdk` · entry: `import { useTable } from '@tanstack/react-table'`): Build custom grids with JS/TS adapters for React, Vue and other frameworks. Row data and column definitions produce a filterable, sortable, grouped row model with selection state.
 - [Lucide](docs/lucide.md) (`lucide` · `lucide-icons/lucide` · interfaces: `js-ts-sdk` · entry: `import { Search } from 'lucide-react'`): Open-source icon toolkit of 2,000+ consistent SVG icons and tag metadata with tree-shakable packages for vanilla JS (`lucide`), React (`lucide-react`), Vue, Svelte, Solid, Preact, React Native, and Angular.
 - [Magic UI](docs/magicui.md) (`magicui` · `magicuidesign/magicui` · interfaces: `agent-skill,js-ts-sdk,mcp-server,web-ui`): MIT-licensed animated React UI component library and registry offering copy-and-paste visual effects, an MCP server for coding agents, an installable skills/magic-ui Agent Skill, and llms.txt.
 - [OpenUI](docs/openui.md) (`openui` · `thesysdev/openui` · interfaces: `agent-skill,cli,js-ts-sdk,python-sdk` · entry: `npx @openuidev/cli@latest create`): Framework-agnostic generative UI SDK, CLI, and Agent Skill streaming compact OpenUI Lang from LLMs into live React, Vue, Svelte, SwiftUI, Compose, and IM components.
+- [Google Fonts](docs/google-fonts.md) (`google-fonts` · `google/fonts` · interfaces: `dataset-corpus` · entry: `ofl/lato/METADATA.pb`): Find TTF files by family, weight and style and self-host the selected fonts for a website.
 - [GPUI Kit](docs/gpui-kit.md) (`gpui-kit` · `longbridge/gpui-kit` · interfaces: `js-ts-sdk,rust-crate`): Cross-platform Rust GPUI desktop UI component crate with optional JavaScript hosting, providing tables, editors, navigation, RTL layouts, and accessibility primitives.
 - [fluentui](docs/fluentui.md) (`fluentui` · `microsoft/fluentui` · interfaces: `js-ts-sdk`): Compose Fluent UI React controls and render consistent interactive views.
 - [amis](docs/amis.md) (`amis` · `baidu/amis` · interfaces: `js-ts-sdk` · entry: `npm start`): Render JSON descriptions of forms, tables and pages as web interfaces for generated configurations.
 - [dnd-kit](docs/dnd-kit.md) (`dnd-kit` · `clauderic/dnd-kit` · interfaces: `js-ts-sdk` · entry: `import { DragDropProvider } from '@dnd-kit/react'`): MIT-licensed layered web drag-and-drop and sortable UI toolkit with a framework-agnostic core, DOM package, and React/Vue/Svelte/Solid adapters featuring pointer/touch/keyboard sensors and ARIA accessibility.
+- [Lenis](docs/lenis.md) (`lenis` · `darkroomengineering/lenis` · interfaces: `js-ts-sdk` · entry: `new Lenis({ autoRaf: true })`): Add smooth scrolling to a website and synchronize parallax effects and WebGL scenes with scroll position.
 - [react-native-windows](docs/react-native-windows.md) (`react-native-windows` · `microsoft/react-native-windows` · interfaces: `js-ts-sdk`): Map React Native components to Windows controls and build desktop applications.
 - [Konva.js](docs/konva.md) (`konva` · `konvajs/konva` · interfaces: `js-ts-sdk` · entry: `import Konva from 'konva'`): HTML5 2D Canvas JavaScript/TypeScript scene-graph framework for design editors, whiteboards, and interactive diagrams with per-shape events, drag-and-drop transforms, animations, export controls, React/Vue/Svelte/Angular integrations, and Node canvas/skia backends.
 - [assistant-ui](docs/assistant-ui.md) (`assistant-ui` · `assistant-ui/assistant-ui` · interfaces: `cli,js-ts-sdk` · entry: `npx assistant-ui@latest init`): TypeScript/React UI component library and CLI scaffolder (`npx assistant-ui@latest`) for streaming AI chat threads, attachments, tool-result UIs, and Vercel AI SDK backends.
@@ -542,13 +549,23 @@
 - [Embla Carousel](docs/embla-carousel.md) (`embla-carousel` · `davidjerleke/embla-carousel` · interfaces: `js-ts-sdk` · entry: `npm install embla-carousel`): Lightweight, dependency-free, framework-agnostic TypeScript carousel library offering precision swipe physics, official React/Vue/Svelte/Solid bindings, and modular autoplay, fade, accessibility, and SSR plugins.
 - [NumberFlow](docs/number-flow.md) (`number-flow` · `barvian/number-flow` · interfaces: `js-ts-sdk` · entry: `import NumberFlow from '@number-flow/react'`): MIT-licensed animated number transition component for React, Vue, Svelte, and vanilla TypeScript/JavaScript dashboards, live counters, and metric displays.
 - [ThreeUI Community](docs/threeui.md) (`threeui` · `MengTo/threeui` · interfaces: `js-ts-sdk,web-ui` · entry: `import { AtTheHorizon } from "@designcodeio/threeui"`): Open-source ThreeUI Community interactive React component library (@designcodeio/threeui) and Vite browse catalog featuring 50 parent components (164 free variants/singletons) with live renderers, parameter controls, and subpath imports.
+- [SuperDesign](docs/superdesign.md) (`superdesign` · `superdesigndev/superdesign` · interfaces: `ide-plugin` · entry: `SuperDesign sidebar`): Generate UI mockups, wireframes and reusable components from prompts in VS Code or Cursor.
 - [Liquid Glass React](docs/liquid-glass-react.md) (`liquid-glass-react` · `rdev/liquid-glass-react` · interfaces: `js-ts-sdk` · entry: `import LiquidGlass from 'liquid-glass-react'`): MIT-licensed React component (`liquid-glass-react`) implementing Apple-style Liquid Glass refraction, chromatic aberration, frosted blur, and mouse-reactive elastic UI containers.
+- [scroll-craft](docs/scroll-craft.md) (`scroll-craft` · `nateherkai/scroll-craft` · interfaces: `agent-skill,cli` · entry: `node plugins/nateherk-design/skills/scroll-craft/scripts/doctor.mjs`): Build scroll-driven pages from photos and video and check mobile and reduced-motion layouts.
+- [Canvas UI](docs/canvas-ui.md) (`canvas-ui` · `DavidHDev/canvas-ui` · interfaces: `cli,web-ui` · entry: `npx shadcn@latest add @canvas-ui/liquid-react`): Apply WebGL or WebGPU liquid and glass effects to interactive web content.
 - [Animate UI](docs/animate-ui.md) (`animate-ui` · `imskyleen/animate-ui` · interfaces: `agent-skill,cli,js-ts-sdk` · entry: `npx @animate-ui/cli@latest animate all`): Motion-powered animated UI primitives and components for Radix UI, Base UI, React Aria, and Vue with a one-command CLI (`npx @animate-ui/cli@latest animate all`) for shadcn/ui and an Agent Skill.
+- [Figma to Code](docs/figmatocode.md) (`figmatocode` · `bernaferrari/FigmaToCode` · interfaces: `agent-skill,cli,http-api,js-ts-sdk,mcp-server` · entry: `node packages/cli/src/cli.js convert apps/web/public/agents/sample.json --target react-tailwind --json`): Convert Figma layers into editable HTML, React, Tailwind CSS, Flutter, SwiftUI or Jetpack Compose code.
 - [Hanzi Writer](docs/hanzi-writer.md) (`hanzi-writer` · `chanind/hanzi-writer` · interfaces: `js-ts-sdk` · entry: `import HanziWriter from 'hanzi-writer'`): MIT-licensed JavaScript/TypeScript library for simplified and traditional Chinese character stroke-order animations and interactive stroke practice quizzes, shipping ESM/CJS builds and TypeScript types.
 - [Motion Design Skill](docs/motion-design-skill.md) (`motion-design-skill` · `LottieFiles/motion-design-skill` · interfaces: `agent-skill` · entry: `npx skills add LottieFiles/motion-design-skill`): LottieFiles' open-source Agent Skill guiding coding agents on easing curves, staggered entrances, pacing, and micro-interactions across CSS, GSAP, and Lottie.
 - [cherry-markdown](docs/cherry-markdown.md) (`cherry-markdown` · `Tencent/cherry-markdown` · interfaces: `js-ts-sdk` · entry: `new Cherry`): Embed Markdown editing and live preview in a web app to review model-generated documents.
 - [fluentui-blazor](docs/fluentui-blazor.md) (`fluentui-blazor` · `microsoft/fluentui-blazor` · interfaces: `cli,documentation-book` · entry: `dotnet new install Microsoft.FluentUI.AspNetCore.Templates`): Install Blazor templates and compose interactive pages with Fluent controls.
 - [ChatUI](docs/chatui.md) (`chatui` · `alibaba/ChatUI` · interfaces: `js-ts-sdk` · entry: `useMessages`): Manage conversation state and display user and assistant messages in React chat bubbles.
+- [Mona Sans](docs/mona-sans.md) (`mona-sans` · `github/mona-sans` · interfaces: `dataset-corpus` · entry: `@font-face`): Set weight, width and optical size separately for headings and body copy with one variable font family.
+- [UI Layouts](docs/uilayouts.md) (`uilayouts` · `ui-layouts/uilayouts` · interfaces: `web-ui` · entry: `https://www.ui-layouts.com/components`): Add animated counters, timelines, carousels and image interactions to React pages.
+- [Flexoki](docs/flexoki.md) (`flexoki` · `kepano/flexoki` · interfaces: `dataset-corpus` · entry: `css/flexoki.css`): Apply paper and ink colors to prose, syntax highlighting and editor themes.
+- [Departure Mono](docs/departure-mono.md) (`departure-mono` · `rektdeckard/departure-mono` · interfaces: `cli,dataset-corpus` · entry: `brew install font-departure-mono`): Style retro terminals, status bars and code samples with a monospaced pixel font.
+- [Morphicons](docs/morphicons.md) (`morphicons` · `guillermolg00/morphicons` · interfaces: `js-ts-sdk` · entry: `morphicons/react`): Animate transitions between SVG icons with spring motion or control the morph progress directly.
+- [Pattern Craft](docs/pattern-craft.md) (`pattern-craft` · `megh-bari/pattern-craft` · interfaces: `web-ui` · entry: `https://patterncraft.store`): Preview background patterns and gradients and copy snippets for React and Tailwind CSS.
 - [affectUI](docs/affectui.md) (`affectui` · `flohoeller/affectui` · interfaces: `agent-skill,js-ts-sdk,mcp-server`): MIT-licensed single-file React 19 UI components for AI agents—covering tool calls, runs, traces, handoffs, and approvals with zero external CSS/Tailwind setup—installable via shadcn registry, MCP, or Agent Skill.
 - [tdesign-vue-next](docs/tdesign-vue-next.md) (`tdesign-vue-next` · `Tencent/tdesign-vue-next` · interfaces: `js-ts-sdk` · entry: `app.use(TDesignChat)`): Register AI chat components in Vue to present model replies and conversation controls.
 - [tdesign-miniprogram](docs/tdesign-miniprogram.md) (`tdesign-miniprogram` · `Tencent/tdesign-miniprogram` · interfaces: `js-ts-sdk` · entry: `npm install @tdesign/uniapp-chat @tdesign/uniapp`): Display model responses as mobile chat messages in WeChat Mini Programs and Uniapp.
@@ -557,6 +574,7 @@
 - [fluentui-react-native](docs/fluentui-react-native.md) (`fluentui-react-native` · `microsoft/fluentui-react-native` · interfaces: `js-ts-sdk` · entry: `npm i @fluentui/react-native`): Reuse Fluent controls across React Native mobile interfaces.
 - [roosterjs](docs/roosterjs.md) (`roosterjs` · `microsoft/roosterjs` · interfaces: `js-ts-sdk`): Create browser rich text editors and manage HTML content and formatting.
 - [griffel](docs/griffel.md) (`griffel` · `microsoft/griffel` · interfaces: `js-ts-sdk` · entry: `npm install @griffel/react`): Declare styles in components and compile JavaScript styles to CSS ahead of time.
+- [SmoothUI](docs/smoothui.md) (`smoothui` · `educlopez/smoothui` · interfaces: `cli,web-ui` · entry: `npx smoothui-cli add siri-orb`): Install animated inputs, popovers and other interactive components in a React project from the command line.
 - [islandcn](docs/islandcn.md) (`islandcn` · `polishedsh/islandcn` · interfaces: `agent-skill,js-ts-sdk,web-ui` · entry: `npx shadcn@latest add https://islandcn.dev/r/island-core.json`): A React component that shows upload progress, timers and playback status in one expandable Dynamic Island-style panel.
 
 ### `api-sdk-protocols` (128 tools) — API reverse engineering, protocol tooling, compilers, and general software SDKs
@@ -774,7 +792,7 @@
 - [AuK](docs/auk.md) (`auk` · `Tencent-Hunyuan/AuK` · interfaces: `python-sdk` · entry: `engine.generate`): Synthesize dialogue into speech and return waveform samples and a sample rate for a requested duration.
 - [VoiceMode](docs/voicemode.md) (`voicemode` · `mbailey/voicemode` · interfaces: `cli,mcp-server` · entry: `uvx --from voice-mode voicemode-mcp-launcher`): Open-source MCP server and CLI for coding agents combining local offline Kokoro TTS and Whisper.cpp STT for interactive two-way voice conversations.
 
-### `asr-audio-music` (29 tools) — Speech recognition, speaker diarization, sound effects, and music generation
+### `asr-audio-music` (30 tools) — Speech recognition, speaker diarization, sound effects, and music generation
 
 - [Whisper](docs/whisper.md) (`whisper` · `openai/whisper` · interfaces: `cli,python-sdk` · entry: `whisper`): OpenAI MIT-licensed whisper CLI and Python SDK (load_model, transcribe) for local multilingual speech transcription, language detection, and translation into English.
 - [VibeVoice](docs/vibevoice.md) (`vibevoice` · `microsoft/VibeVoice` · interfaces: `web-ui`): Transcribe long recordings and distinguish speakers in the transcript.
@@ -804,9 +822,10 @@
 - [SALMONN](docs/salmonn.md) (`salmonn` · `bytedance/SALMONN` · interfaces: `cli,python-sdk` · entry: `python scripts/infer.py`): Answer questions about recordings with a multimodal language model and process audio prompts in batches.
 - [DNS-Challenge](docs/dns-challenge.md) (`dns-challenge` · `microsoft/DNS-Challenge` · interfaces: `cli,dataset-corpus`): Synthesize paired clean and noisy speech for noise suppression training and evaluation.
 - [MyGo Music](docs/mygo-music.md) (`mygo-music` · `egoist/mygo-music` · interfaces: `desktop-app`): Native Go desktop music player for macOS, Windows, and Linux supporting local audio playback, lyrics, catalog/podcast plugins, and on-device Qwen3-ASR podcast captioning.
+- [SFX Kit](docs/sfx-kit.md) (`sfx-kit` · `wyzowl/sfx-kit` · interfaces: `dataset-corpus` · entry: `sounds.json`): Choose from 320 CC0 sound effects in 28 categories for transitions, animation and UI feedback. Use sync points and gain guidance to align effects with motion and narration.
 - [Subvox](docs/subvox.md) (`subvox` · `joeblau/subvox` · interfaces: `desktop-app`): Experimental macOS desktop prototype testing whether AirPods head-motion telemetry can classify small-vocabulary silently mouthed words via dynamic time warping.
 
-### `video-animation-engines` (79 tools) — Programmatic video rendering, motion graphics, timeline editing, and Manim/HTML5 engines
+### `video-animation-engines` (81 tools) — Programmatic video rendering, motion graphics, timeline editing, and Manim/HTML5 engines
 
 - [MoneyPrinterTurbo](docs/moneyprinterturbo.md) (`moneyprinterturbo` · `harry0703/MoneyPrinterTurbo` · interfaces: `cli,docker-service,http-api,web-ui`): Python short-video automation pipeline (WebUI, REST API, CLI, and Docker) turning topics or scripts into TTS voiceovers, subtitles, matched footage, and MP4 videos.
 - [ManimGL (3b1b/manim)](docs/manimgl.md) (`manimgl` · `3b1b/manim` · interfaces: `cli,python-sdk` · entry: `manimgl example_scenes.py OpeningManimExample -w`): OpenGL-accelerated Python programmatic animation engine created by 3Blue1Brown for real-time interactive preview and local video rendering via the manimgl CLI.
@@ -857,6 +876,7 @@
 - [Revideo](docs/revideo.md) (`revideo` · `midrender/revideo` · interfaces: `cli,js-ts-sdk,web-ui` · entry: `renderVideo()`): TypeScript generator-based headless programmatic video rendering engine whose scenes can be generated by Claude or Codex and rendered via renderVideo().
 - [vap](docs/vap.md) (`vap` · `Tencent/vap` · interfaces: `js-ts-sdk` · entry: `new Vap(options)`): Composite transparent video animations on the web and control playback using frame events.
 - [Cinetic](docs/leonxlnx-cinetic.md) (`leonxlnx-cinetic` · `Leonxlnx/cinetic` · interfaces: `agent-skill,ide-plugin` · entry: `npx skills add Leonxlnx/cinetic --skill cinetic-studio`): Motion-design skill ($cinetic-studio) and Codex/Claude plugin guiding agents from a brief through timed scripts, kinetic typography, audio pacing, and 1080p60 rendering.
+- [NeonClipping](docs/neonclipping.md) (`neonclipping` · `iamajmeena/neonclipping` · interfaces: `http-api,mcp-server,web-ui` · entry: `uv run --script neon_mcp.py`): Find highlight clips in long videos or stream recordings, trim at sentence boundaries and export captioned vertical videos in batches.
 - [huashu-motion](docs/huashu-motion.md) (`huashu-motion` · `alchaincyf/huashu-motion` · interfaces: `agent-skill,cli,web-ui` · entry: `npx skills add alchaincyf/huashu-motion`): Agent skill and om CLI/studio for beat-locked HTML/GSAP/Three.js product launch films with point-at-frame annotations, visual QA, and parallel Chrome/FFmpeg rendering.
 - [motion-skills](docs/motion-skills.md) (`motion-skills` · `iart-ai/motion-skills` · interfaces: `agent-skill,cli,web-ui` · entry: `npx skills add iart-ai/motion-skills`): Open-source motion-graphics skill suite and npx iart-motion preview studio enabling coding agents to produce explainers, animated charts, and Remotion videos.
 - [Claude Animated Shorts](docs/claude-animated-shorts.md) (`claude-animated-shorts` · `mromidev/claude-animated-shorts` · interfaces: `agent-skill,cli`): A Claude Code skill for vertical animated shorts, with Three.js and Remotion scenes, sound helpers and a bridge-story example.
@@ -868,6 +888,7 @@
 - [Rhubarb Lip Sync](docs/rhubarb-lip-sync.md) (`rhubarb-lip-sync` · `DanielSWolf/rhubarb-lip-sync` · interfaces: `cli` · entry: `rhubarb`): Command-line C++ tool that analyzes voice recordings offline to generate 2D character lip-sync timelines across 6-9 standard mouth shapes in JSON, TSV, XML, and Moho/OpenToonz .dat formats, with integrations for After Effects, Spine, and Vegas Pro.
 - [cinecode](docs/cinecode.md) (`cinecode` · `sarpstar/cinecode` · interfaces: `agent-skill,cli`): An agent skill for making films with code, using browser scenes, sound design and FFmpeg to produce MP4 files.
 - [Synfig Studio](docs/synfig.md) (`synfig` · `synfig/synfig` · interfaces: `cli,desktop-app` · entry: `synfig -t gif`): Open-source 2D vector and tweening animation studio and headless synfig CLI renderer turning XML .sif/.sifz scene files into PNG sequences, GIFs, and video.
+- [Scarlet](docs/scarlet.md) (`scarlet` · `Forward-Future/scarlet` · interfaces: `agent-skill,cli,desktop-app` · entry: `/dialogue-pass`): Edit interviews and talking-head videos with AI, trim pauses and retakes, then compare each cut with the original before exporting video or captions.
 - [Bang Motion](docs/bang-motion.md) (`bang-motion` · `bangtutorial/bang-motion` · interfaces: `agent-skill,cli`): Coding-agent skill creating continuous-camera openers, product promos, kinetic typography, and narrated explainers as a single `index.html` with Puppeteer/FFmpeg MP4 export.
 - [Animate](docs/animate.md) (`animate` · `cth9191/animate` · interfaces: `agent-skill,cli`): Claude Code agent skill that storyboards and renders procedural HTML5 Canvas animations with synthesized music and timed narration to MP4 via headless Playwright and FFmpeg.
 - [GIF Factory](docs/gif-factory.md) (`gif-factory` · `WoYun520/gif-factory` · interfaces: `agent-skill,cli`): Agent skill collection and Python/FFmpeg scripts for producing looping GIF sticker packs, animated posters, dynamic signatures, storybooks, and explanatory short videos.
@@ -888,7 +909,7 @@
 - [MovieRoll](docs/movieroll.md) (`movieroll` · `Tencent-Hunyuan/MovieRoll` · interfaces: `cli` · entry: `python generate_movieroll.py`): Generate long videos through rolling inference with quantization and decoding modes for different memory budgets.
 - [code2video-nano](docs/code2video-nano.md) (`code2video-nano` · `nanolize/code2video-nano` · interfaces: `cli,dataset-corpus,web-ui` · entry: `render.sh`): Reference corpus and offline HTML diff viewer of 21 Code2Video briefs (`PROMPT.md`) and 23 baseline-vs-skill rendering codebases across Blender, ModernGL/GLSL, Three.js, and C++17.
 
-### `image-generation-vision` (51 tools) — Image generation, upscaling, OCR, computer vision, and visual editing
+### `image-generation-vision` (54 tools) — Image generation, upscaling, OCR, computer vision, and visual editing
 
 - [ComfyUI](docs/comfyui.md) (`comfyui` · `Comfy-Org/ComfyUI` · interfaces: `cli,desktop-app,http-api,web-ui`): Visual node-graph desktop/web application and local HTTP API workflow engine for composing, queuing, and executing image, video, and audio generative AI diffusion pipelines.
 - [Immich](docs/immich.md) (`immich` · `immich-app/immich` · interfaces: `docker-service,mobile-app,web-ui`): Self-hosted Docker photo and video library with web and mobile backup apps, supporting RAW/LivePhoto media, EXIF maps, face clustering, and local CLIP visual search.
@@ -914,10 +935,12 @@
 - [SAM 3](docs/sam3.md) (`sam3` · `facebookresearch/sam3` · interfaces: `python-sdk`): PyTorch image and video segmentation SDK returning instance masks, boxes, and multi-frame object tracking from open-vocabulary text concepts, points, boxes, or masks.
 - [FiftyOne](docs/fiftyone.md) (`fiftyone` · `voxel51/fiftyone` · interfaces: `python-sdk,web-ui` · entry: `fo.launch_app()`): Python SDK and visual app (fo.launch_app()) for curating image and video datasets, running CLIP similarity search, inspecting frame views, and evaluating CV models.
 - [skia](docs/skia.md) (`skia` · `google/skia` · interfaces: `c-cpp-sdk`): Draw primitives on a 2D canvas and compose images with paint styles.
+- [Fluent Emoji](docs/fluentui-emoji.md) (`fluentui-emoji` · `microsoft/fluentui-emoji` · interfaces: `dataset-corpus` · entry: `assets/Chart increasing/metadata.json`): Find Microsoft emoji by keyword or Unicode code point and use flat SVG or 3D PNG artwork in interfaces and documents.
 - [Sana](docs/sana.md) (`sana` · `NVlabs/Sana` · interfaces: `python-sdk` · entry: `SanaPipeline.from_pretrained`): Generate images from text with SANA and compare compositions across guidance scales and seeds.
 - [Depth Anything V2](docs/depth-anything-v2.md) (`depth-anything-v2` · `DepthAnything/Depth-Anything-V2` · interfaces: `cli,python-sdk,web-ui` · entry: `from depth_anything_v2.dpt import DepthAnythingV2`): Monocular image and video depth estimation foundation model and PyTorch toolkit (Small/Base/Large plus metric depth) with Python API, CLI scripts, and Gradio demo.
 - [modelscope](docs/modelscope.md) (`modelscope` · `modelscope/modelscope` · interfaces: `python-sdk` · entry: `pipeline('portrait-matting')`): Load pretrained pipelines by task name, for example to separate portrait foregrounds and return an alpha matte.
 - [Qwen-Image](docs/qwen-image.md) (`qwen-image` · `QwenLM/Qwen-Image` · interfaces: `http-api,python-sdk,web-ui`): Diffusers-compatible Python models and multi-GPU Gradio/API examples for text-to-image synthesis, accurate in-image text rendering, and multi-image instruction editing.
+- [App Store Screenshots](docs/app-store-screenshots.md) (`app-store-screenshots` · `ParthJadhav/app-store-screenshots` · interfaces: `agent-skill,web-ui` · entry: `npx skills add ParthJadhav/app-store-screenshots`): Design App Store and Google Play graphics from app screenshots and export PNGs by device, size and language.
 - [Geo Sleuth](docs/geo-sleuth.md) (`geo-sleuth` · `Oldcircle/geo-sleuth` · interfaces: `agent-skill,cli`): Python-backed agent geolocation workflow analyzing terrain, skylines, roads, reverse-image search, and map boundaries to output candidate locations and evidence.
 - [Unlimited-SVG](docs/unlimited-svg.md) (`unlimited-svg` · `baidu/Unlimited-SVG` · interfaces: `python-sdk` · entry: `model.infer`): Trace raster images into editable SVG paths and compare vectorization results on benchmark images.
 - [PaddleX](docs/paddlex.md) (`paddlex` · `PaddlePaddle/PaddleX` · interfaces: `cli,python-sdk` · entry: `pipeline.predict`): Load a named vision pipeline, run image recognition and export structured predictions.
@@ -937,12 +960,13 @@
 - [DLSS](docs/dlss.md) (`dlss` · `NVIDIA/DLSS` · interfaces: `c-cpp-sdk` · entry: `NGX_D3D12_EVALUATE_DLSS_EXT`): Integrate DLSS into a renderer to reconstruct higher-resolution frames from lower-resolution inputs and motion data.
 - [Sa2VA](docs/sa2va.md) (`sa2va` · `bytedance/Sa2VA` · interfaces: `cli` · entry: `python projects/sa2va/demo/demo.py`): Locate objects described in text and produce pixel masks for images or video.
 - [WeVisOne-VL](docs/wevisone-vl.md) (`wevisone-vl` · `Tencent/WeVisOne-VL` · interfaces: `python-sdk` · entry: `model.predict`): Locate objects with text queries and generate an alpha matte for a selected foreground.
+- [Spectral.js](docs/spectral-js.md) (`spectral-js` · `rvanwijnen/spectral.js` · interfaces: `js-ts-sdk` · entry: `spectral.mix`): Simulate pigment mixing for paint tools, palettes and gradients.
 - [Biodiversity](docs/biodiversity.md) (`biodiversity` · `microsoft/Biodiversity` · interfaces: `python-sdk` · entry: `pip install sparrow-engine`): Analyze camera-trap images and acoustic recordings to detect and classify wildlife.
 - [PixelDiT](docs/pixeldit.md) (`pixeldit` · `NVlabs/PixelDiT` · interfaces: `cli` · entry: `python inference.py`): Generate images directly in pixel space from text using resolution-specific configurations and checkpoints.
 - [inksight](docs/inksight.md) (`inksight` · `google-research/inksight` · interfaces: `python-sdk` · entry: `uv sync`): Recover stroke trajectories from handwriting images and generate digital ink sequences.
 - [SCM](docs/scm.md) (`scm` · `allenv0/SCM` · interfaces: `desktop-app`): Apple Silicon macOS desktop app indexing local photos, screenshots, and videos offline for visual search, OCR text matching, Whisper dialogue lookup, and scene jumps.
 
-### `3d-graphics-spatial` (70 tools) — 3D reconstruction, meshes, point clouds, Blender addons, shaders, and game worlds
+### `3d-graphics-spatial` (72 tools) — 3D reconstruction, meshes, point clouds, Blender addons, shaders, and game worlds
 
 - [Godot Engine](docs/godot.md) (`godot` · `godotengine/godot` · interfaces: `c-cpp-sdk,cli,desktop-app`): MIT-licensed cross-platform 2D and 3D game and interactive graphics engine featuring a unified scene editor, shader and rendering pipelines, modular C++ source, and multi-platform export to Linux, macOS, Windows, Android, iOS, and Web.
 - [Three.js](docs/three-js.md) (`three-js` · `mrdoob/three.js` · interfaces: `js-ts-sdk` · entry: `import * as THREE from 'three'`): JavaScript WebGL/WebGPU 3D graphics library for programmatic scenes, GLTF assets, camera animations, and shaders in interactive web apps or headless MP4 pipelines.
@@ -999,6 +1023,8 @@
 - [shaderc](docs/shaderc.md) (`shaderc` · `google/shaderc` · interfaces: `c-cpp-sdk,cli`): Compile GLSL and HLSL shaders into SPIR-V through a CLI or library.
 - [DirectXTex](docs/directxtex.md) (`directxtex` · `microsoft/DirectXTex` · interfaces: `c-cpp-sdk,cli`): Read and write DDS textures and convert formats and dimensions from the CLI.
 - [Unreal Engine Skills for Claude Code](docs/unreal-engine-skills.md) (`unreal-engine-skills` · `EpicGames/unreal-engine-skills-for-claude-code-plugin` · interfaces: `agent-skill`): Epic Games Claude Code plugin, skills, and hooks guiding coding agents to inspect and operate Unreal Editor scenes, Blueprints, materials, animations, and tests via MCP.
+- [3dviz-pro-max](docs/3dviz-pro-max.md) (`3dviz-pro-max` · `viettranx/3dviz-pro-max` · interfaces: `agent-skill` · entry: `skills/3dviz-pro-max/SKILL.md`): Build interactive 3D demonstrations from Three.js templates and inspect models, lighting and camera angles in browser captures.
+- [CozyClay](docs/cozyclay.md) (`cozyclay` · `HaD0Yun/CozyClay` · interfaces: `cli,mcp-server,web-ui` · entry: `npx cozyclay@4`): Stage Three.js scenes in a browser, pose characters, plan camera moves and export MP4 reference videos.
 - [DirectXMath](docs/directxmath.md) (`directxmath` · `microsoft/DirectXMath` · interfaces: `c-cpp-sdk`): Compute spatial transformations with SIMD vector and matrix operations.
 - [DirectXTK12](docs/directxtk12.md) (`directxtk12` · `microsoft/DirectXTK12` · interfaces: `c-cpp-sdk`): Load textures through Direct3D 12 helpers and render batches of sprites.
 - [HunyuanWorld-Voyager](docs/hunyuanworld-voyager.md) (`hunyuanworld-voyager` · `Tencent-Hunyuan/HunyuanWorld-Voyager` · interfaces: `cli` · entry: `python3 sample_image2video.py`): Generate RGBD video along a camera path from a still image and convert the result to a point cloud.
@@ -1147,7 +1173,7 @@
 - [pg_durable](docs/pg-durable.md) (`pg-durable` · `microsoft/pg_durable` · interfaces: `documentation-book`): Start durable workflows inside PostgreSQL and persist SQL step progress.
 - [compileflow](docs/compileflow.md) (`compileflow` · `alibaba/compileflow` · interfaces: `cli` · entry: `./cf demo`): Run dependent workflows from the CLI and compare pricing rule outcomes as inputs change.
 
-### `devops-containers-infra` (27 tools) — Server panels, container orchestration, deployment, networking, and proxies
+### `devops-containers-infra` (28 tools) — Server panels, container orchestration, deployment, networking, and proxies
 
 - [Clash Verge Rev](docs/clash-verge-rev.md) (`clash-verge-rev` · `clash-verge-rev/clash-verge-rev` · interfaces: `desktop-app`): Cross-platform Tauri desktop GUI proxy client built around Mihomo (Clash.Meta) with profile merge/script editing, visual routing rules, system proxy, TUN mode, and WebDAV sync.
 - [Omarchy](docs/omarchy.md) (`omarchy` · `omacom/omarchy` · interfaces: `cli,desktop-app`): Preconfigured developer Linux distribution ISO bundling tiling and traditional desktop modes, terminal tooling, shortcuts, themes, disk encryption, and a management CLI.
@@ -1165,6 +1191,7 @@
 - [AWS SAM CLI](docs/aws-sam-cli.md) (`aws-sam-cli` · `aws/aws-sam-cli` · interfaces: `cli` · entry: `sam build`): Build serverless projects and debug Lambda packages locally.
 - [aspire](docs/microsoft-aspire.md) (`microsoft-aspire` · `microsoft/aspire` · interfaces: `cli,js-ts-sdk`): Describe application dependencies in code and observe running services.
 - [Claude Cage](docs/claude-cage.md) (`claude-cage` · `Lee-xeo/Claude-Cage` · interfaces: `desktop-app`): Desktop VM and SSH workbench for Claude Code managing isolated guest terminals/browsers, shared project folders, dedicated proxy egress health checks, and mobile session approvals.
+- [Cloudflare Workers SDK](docs/workers-sdk.md) (`workers-sdk` · `cloudflare/workers-sdk` · interfaces: `cli,js-ts-sdk` · entry: `npx wrangler dev`): Run a local Cloudflare Workers development server with Wrangler and test request handlers with Miniflare.
 - [nvidia-container-toolkit](docs/nvidia-container-toolkit.md) (`nvidia-container-toolkit` · `NVIDIA/nvidia-container-toolkit` · interfaces: `cli` · entry: `nvidia-ctk runtime configure --dry-run`): Integrate the NVIDIA runtime with container engines and preview configuration changes for GPU workloads.
 - [nsjail](docs/nsjail.md) (`nsjail` · `google/nsjail` · interfaces: `cli`): Run isolated Linux processes and limit resource and filesystem access.
 - [go-containerregistry](docs/go-containerregistry.md) (`go-containerregistry` · `google/go-containerregistry` · interfaces: `cli,go-sdk`): Retrieve image layers from registries and export local archives.
@@ -1244,11 +1271,13 @@
 - [textfsm](docs/textfsm.md) (`textfsm` · `google/textfsm` · interfaces: `python-sdk`): Parse semi-structured command output with state-machine templates and emit rows.
 - [cudf-spark](docs/cudf-spark.md) (`cudf-spark` · `NVIDIA/cudf-spark` · interfaces: `cli` · entry: `--conf spark.plugins=com.nvidia.spark.SQLPlugin`): Offload supported Spark SQL operations to GPUs for tabular training data preparation.
 
-### `databases-search-analytics` (39 tools) — Analytical SQL/vector/search engines, data catalogs, and BI querying
+### `databases-search-analytics` (41 tools) — Analytical SQL/vector/search engines, data catalogs, and BI querying
 
+- [Supabase](docs/supabase.md) (`supabase` · `supabase/supabase` · interfaces: `cli,http-api,web-ui` · entry: `npx supabase start`): Build a PostgreSQL backend with authentication, file storage, realtime subscriptions and generated APIs for web apps.
 - [Elasticsearch](docs/elasticsearch.md) (`elasticsearch` · `elastic/elasticsearch` · interfaces: `cli,docker-service,http-api` · entry: `curl -fsSL https://elastic.co/start-local | sh`): Distributed search, analytics, and vector database engine with REST APIs and Docker deployment for full-text search, vector similarity, observability, and RAG.
 - [Milvus](docs/milvus.md) (`milvus` · `milvus-io/milvus` · interfaces: `docker-service,grpc-api,http-api,python-sdk`): Open-source vector database (Lite, standalone, and distributed modes with PyMilvus SDK) supporting dense/sparse vector indexing, metadata filters, and hybrid RAG search.
 - [Faiss](docs/faiss.md) (`faiss` · `facebookresearch/faiss` · interfaces: `c-cpp-sdk,python-sdk`): C++ library and Python SDK for dense-vector similarity search and clustering with exact and ANN indexes, vector compression, L2/cosine metrics, and CPU/GPU execution.
+- [Umami](docs/umami.md) (`umami` · `umami-software/umami` · interfaces: `http-api,js-ts-sdk,web-ui` · entry: `umami.track('signup_click')`): Measure traffic sources, page views and custom events to analyze the path from a visit to a conversion.
 - [Google Research (ScaNN)](docs/google-research.md) (`google-research` · `google-research/google-research` · interfaces: `python-sdk` · entry: `pip install scann`): Use the ScaNN module in Google Research for large-scale similarity search.
 - [Qdrant](docs/qdrant.md) (`qdrant` · `qdrant/qdrant` · interfaces: `docker-service,grpc-api,http-api`): Vector similarity search database with Docker deployment and REST/gRPC APIs, supporting dense, sparse, and multi-vector hybrid retrieval with JSON payload filtering.
 - [TimesFM](docs/timesfm.md) (`timesfm` · `google-research/timesfm` · interfaces: `python-sdk`): Google Research Python time-series forecasting SDK (PyTorch/Flax/MLX) for pretrained quantile and covariate forecasts, covering Apache-2.0 code and <=2.5 open weights.

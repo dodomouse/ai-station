@@ -41,6 +41,20 @@ POLICY = {
     "ai_task_relevance_required": True,
 }
 ACTIVITY_TYPES = {"commit", "pr", "pull_request", "issue", "release"}
+# This library can be reassessed with older, verifiable activity. Star
+# approvals below are separate and apply only to a single assessment.
+SFX_KIT_ACTIVITY_EXCEPTION = {
+    "exception_id": "sfx-kit-activity-2026-12-31",
+    "id": "sfx-kit",
+    "repository": "wyzowl/sfx-kit",
+    "repo_node_id": "R_kgDOVPt-AQ",
+    "waived_criteria": ["activity_window"],
+    "authorization": {
+        "type": "explicit_user_request",
+        "instruction": "收录进来吧，并且由于是一个专业库，不需要2个月更新的限制",
+        "recorded_at": "2026-12-31T05:30:12Z",
+    },
+}
 # Explicitly user-authorized reviews where only the Star threshold is waived.
 # Policy JSON records each authorization; it cannot grant new exceptions or move
 # an approval to another repository or assessment.
@@ -357,6 +371,17 @@ def check_catalog(root, now=None):
     if legacy_digest(ledger) != LEGACY_SHA256:
         error(policy_path, "legacy_admissions differ from the fixed 275-record ledger")
 
+    window_records = policy.get("activity_window_exceptions", []) if isinstance(policy, dict) else []
+    window_exceptions = {}
+    if window_records == [SFX_KIT_ACTIVITY_EXCEPTION]:
+        record = window_records[0]
+        key = (record["id"], record["repository"], record["repo_node_id"])
+        approved_at = timestamp(record["authorization"]["recorded_at"],
+                                "activity authorization.recorded_at", policy_path)
+        window_exceptions[key] = (record["exception_id"], approved_at)
+    elif window_records != []:
+        error(policy_path, "unauthorized activity_window_exceptions")
+
     explicit_records = policy.get("explicit_admissions", []) if isinstance(policy, dict) else []
     if not isinstance(explicit_records, list):
         error(policy_path, "explicit_admissions must be list")
@@ -526,6 +551,13 @@ def check_catalog(root, now=None):
             error(path, "legacy admission identity mismatch: id, repository and repo_node_id must all match")
         if current and current.lower() in legacy_keys[1] and current.lower() != old_name:
             error(path, "legacy admission identity mismatch: repository reserved for a different entry")
+        waive_window = False
+        if "activity_window_exception" in eligibility:
+            approval_id, approved_at = window_exceptions.get(identity, (None, None))
+            waive_window = (current == repo and eligibility["activity_window_exception"] == approval_id
+                            and approved_at is not None and evaluated_at is not None and evaluated_at >= approved_at)
+            if not waive_window:
+                error(path, "activity window exception is not authorized for this identity and review")
         star_exception = False
         if eligibility.get("admission_basis") == "user_directed_exception" or "exception_id" in eligibility:
             if eligibility.get("admission_basis") != "user_directed_exception":
@@ -602,15 +634,18 @@ def check_catalog(root, now=None):
             if occurred_at and evaluated_at:
                 try:
                     cutoff = months_before(evaluated_at, POLICY["activity_months"]).date()
-                    in_window = cutoff <= occurred_at.date() and occurred_at <= evaluated_at
+                    in_window = occurred_at <= evaluated_at and (waive_window or cutoff <= occurred_at.date())
                 except ValueError:
                     pass
-                if not in_window:
+                if waive_window and occurred_at > evaluated_at:
+                    error(path, "activity cannot occur after its evaluation")
+                elif not in_window:
                     error(path, "activity must be within the three-calendar-month evaluation window")
             if in_window and activity.get("qualifies", True) is not False:
                 qualifying += 1
         if not is_legacy and not qualifying:
-            error(path, "new entry requires recent activity evidence")
+            error(path, "activity evidence is still required" if waive_window
+                  else "new entry requires recent activity evidence")
 
         headers = dict(re.findall(r"^\| ([^|\n]+) \| ([^|\n]*) \|$", before, re.M))
         if headers.get("Star") != str(stars):
