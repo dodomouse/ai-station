@@ -9,7 +9,7 @@
 <p align="center">An open-source engineering dictionary for the AI era. Look up by task, verify setup and limits.</p>
 
 <p align="center">
-  <a href="#included"><img src="https://img.shields.io/badge/included-1267-2563eb?style=flat-square" alt="1267 included projects" /></a>
+  <a href="#included"><img src="https://img.shields.io/badge/included-1272-2563eb?style=flat-square" alt="1272 included projects" /></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-9-0f766e?style=flat-square" alt="9 categories" /></a>
   <img src="https://img.shields.io/badge/languages-English%20%2F%20%E4%B8%AD%E6%96%87-7c3aed?style=flat-square" alt="English and Chinese" />
 </p>
@@ -22,7 +22,7 @@
   <img src="assets/readme/hero.en.svg" alt="An open-source engineering dictionary for the AI era covering AI tools, development, media, documents, data, automation and operations" width="960" />
 </p>
 
-The catalog contains **1267 included projects** across nine categories. Each project has one bilingual dictionary entry covering its purpose, callable entrypoints, features, requirements, limitations, getting started and verifiable sources.
+The catalog contains **1272 included projects** across nine categories. Each project has one bilingual dictionary entry covering its purpose, callable entrypoints, features, requirements, limitations, getting started and verifiable sources.
 
 Use it as an open-source reference dictionary for the AI era—whether you are looking for an AI-native tool, a CLI/MCP/SDK building block that Codex, Claude Code or Gemini can call directly, or a source codebase worth studying. Read the entry in your browser, check its constraints, then follow the upstream setup guide.
 
@@ -100,30 +100,30 @@ For [SFX Kit](docs/sfx-kit.md#english) only, the user waived the age limit on ac
 
 ## Browse by category
 
-Choose a category, then expand its list. Each of the 1267 projects appears once in the directory, under its primary use.
+Choose a category, then expand its list. Each of the 1272 projects appears once in the directory, under its primary use.
 
 | Category | Find | Count |
 | --- | --- | ---: |
-| [AI tools](#included-ai) | Models, agents, memory and knowledge bases | [314](#included-ai) |
-| [Development](#included-development) | Coding, review, interfaces and engineering | [389](#included-development) |
+| [AI tools](#included-ai) | Models, agents, memory and knowledge bases | [316](#included-ai) |
+| [Development](#included-development) | Coding, review, interfaces and engineering | [391](#included-development) |
 | [Images, audio and video](#included-media) | Images, animation, audio and video creation | [240](#included-media) |
 | [Documents and productivity](#included-productivity) | Writing, notes, office and everyday tools | [65](#included-productivity) |
 | [Automation](#included-automation) | Scheduling, devices and application control | [50](#included-automation) |
 | [Deployment and operations](#included-operations) | Deployment, monitoring, systems and services | [43](#included-operations) |
-| [Data processing](#included-data) | Data queries, research and analysis | [102](#included-data) |
+| [Data processing](#included-data) | Data queries, research and analysis | [103](#included-data) |
 | [Terminal and shell](#included-terminal) | Terminals and command-line tools | [9](#included-terminal) |
 | [Knowledge and learning](#included-knowledge) | Textbooks, atlases and interactive learning | [55](#included-knowledge) |
 
 <a id="included"></a>
 
-## Included (1267)
+## Included (1272)
 
 Open a name for its bilingual entry. Stars below are point-in-time snapshots, not a live ranking.
 
 <a id="included-ai"></a>
 
 <details>
-<summary><strong>AI tools</strong> · 314 projects</summary>
+<summary><strong>AI tools</strong> · 316 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -179,6 +179,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [BettaFish](docs/bettafish.md#english) | Python/Flask web app, Docker stack, and CLI multi-agent public-opinion research system combining web/social crawling, sentiment analysis, SQL queries, and HTML/PDF/MD reports. | AI tools | 42701 |
 | [big_vision](docs/big-vision.md#english) | Configure vision model training and learn from contrastive image-text pairs. | AI tools | 3593 |
 | [bitsandbytes](docs/bitsandbytes.md#english) | Python/PyTorch low-bit quantization library providing 8-bit optimizers, `LLM.int8()` mixed-precision inference, and 4-bit linear layers for memory-efficient QLoRA fine-tuning. | AI tools | 8543 |
+| [Brainmaxxing](docs/brainmaxxing.md#english) | Save corrections and engineering lessons from Claude Code sessions as Markdown notes for later sessions, planning and code review. | AI tools | 1303 |
 | [brax](docs/brax.md#english) | Simulate rigid bodies in parallel and compare trajectories across physics pipelines. | AI tools | 3293 |
 | [bsuite](docs/bsuite.md#english) | Benchmark reinforcement learning algorithms on small tasks and track learning behavior. | AI tools | 1570 |
 | [Cherry Studio](docs/cherry-studio.md#english) | Cross-platform desktop AI workspace integrating cloud and local LLM chat (Ollama/LM Studio), configurable agents with MCP and Skills, OCR, and PDF/Office/web RAG knowledge bases. | AI tools | 53595 |
@@ -316,6 +317,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [nccl-tests](docs/nccl-tests.md#english) | Measure collective bandwidth and latency and check reduction correctness on distributed training nodes. | AI tools | 1728 |
 | [ncnn](docs/ncnn.md#english) | Convert PyTorch networks to ncnn and run inference on mobile CPUs or Vulkan GPUs. | AI tools | 24342 |
 | [Nemotron](docs/nemotron.md#english) | Plan dependent steps for model customization, validate artifact connections and emit YAML configurations. | AI tools | 2900 |
+| [Noodle](docs/noodle.md#english) | Schedule coding agents from a backlog, run tasks in separate Git worktrees and review queues and commits in a local dashboard. | AI tools | 3185 |
 | [Not Sandboxed (Prompt Injection Firewall)](docs/cybersecurity-projects.md#english) | Python library, CLI, and experimental OpenAI-compatible proxy (`prompt-injection-firewall`) for untrusted-data provenance fencing, tool policies, and secret/URL egress checks. | AI tools | 9554 |
 | [NVFlare](docs/nvflare.md#english) | Simulate local training across multiple clients and aggregate updates in a federated learning job. | AI tools | 1048 |
 | [NVIDIA Isaac GR00T](docs/isaac-gr00t.md#english) | NVIDIA's open Vision-Language-Action (VLA) foundation model stack (GR00T N1.7) for humanoid and bimanual robots, pairing a VLM backbone with a diffusion transformer action head for zero-shot inference, LeRobot-format fine-tuning, evaluation, and TensorRT/Jetson Thor deployment. | AI tools | 8549 |
@@ -447,7 +449,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 <a id="included-development"></a>
 
 <details>
-<summary><strong>Development</strong> · 389 projects</summary>
+<summary><strong>Development</strong> · 391 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -495,6 +497,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [benchmark](docs/benchmark.md#english) | Write C++ microbenchmarks and compare execution time across implementations. | Development | 10595 |
 | [BLA (Blind LLM Agents)](docs/bla.md#english) | MCP server and CLI that lets AI coding agents harden software releases against AI reverse-engineering agents. | Development | 6188 |
 | [bloaty](docs/bloaty.md#english) | Break down binary sizes and attribute space usage to compilation units. | Development | 5593 |
+| [Bombadil](docs/bombadil.md#english) | Exercise web or terminal interfaces, check application state against specified properties and trace the actions leading to a failure. | Development | 4538 |
 | [BotFramework-WebChat](docs/botframework-webchat.md#english) | Embed bot conversations in websites and customize message and input controls. | Development | 1786 |
 | [breakpad](docs/breakpad.md#english) | Collect crash dumps and resolve stack frames for diagnostics. | Development | 2908 |
 | [BuildXL](docs/buildxl.md#english) | Resolve build dependencies and reuse cached outputs across scheduled jobs. | Development | 1037 |
@@ -610,6 +613,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [Hallmark](docs/hallmark.md#english) | Frontend visual-design agent skill providing curated style themes, UI build and redesign workflows, Node.js static checks, and Chrome/Puppeteer page screenshot scripts. | Development | 55872 |
 | [Henge](docs/henge.md#english) | Experimental JIT-backed virtual machine app for iOS 17+ (A14/M1+) that downloads and boots macOS restore images on iPhone or iPad with graphics, input, and file sharing. | Development | 2357 |
 | [highway](docs/highway.md#english) | Write portable SIMD code and dispatch to a CPU-specific implementation. | Development | 6070 |
+| [How](docs/how.md#english) | Trace calls in an unfamiliar codebase with Cursor and explain the key files, data flow and implementation pitfalls. | Development | 1498 |
 | [ICM Architect](docs/icm-architect.md#english) | Agent skill (SKILL.md) and Python stdlib checks that design or restructure tasks and repos into self-describing folder-and-Markdown ICM workspaces verified by walk tests. | Development | 10146 |
 | [Impeccable](docs/impeccable.md#english) | Multi-host coding-agent design skill and CLI engine providing init, polish, critique, and audit commands to refine web UI visuals, interaction quality, and consistency. | Development | 111148 |
 | [Instructor](docs/instructor.md#english) | Python SDK and CLI built on Pydantic for extracting typed, schema-validated structured outputs from LLM providers with automatic validation retries and partial streaming. | Development | 14118 |
@@ -1284,7 +1288,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 <a id="included-data"></a>
 
 <details>
-<summary><strong>Data processing</strong> · 102 projects</summary>
+<summary><strong>Data processing</strong> · 103 projects</summary>
 
 | Project | Purpose | Category | Stars |
 | --- | --- | --- | ---: |
@@ -1335,6 +1339,7 @@ Open a name for its bilingual entry. Stars below are point-in-time snapshots, no
 | [Google Research (ScaNN)](docs/google-research.md#english) | Use the ScaNN module in Google Research for large-scale similarity search. | Data processing | 39964 |
 | [googlesql](docs/googlesql.md#english) | Analyze SQL statements and test queries in a local interface. | Data processing | 2653 |
 | [havenask](docs/havenask.md#english) | Index Markdown and PDF documents for a retrieval-backed chat endpoint that returns answers and source files. | Data processing | 1851 |
+| [Hiring Without Whiteboards](docs/hiring-without-whiteboards.md#english) | Find companies and teams by location and practical interview formats such as pair programming and take-home projects. | Data processing | 54967 |
 | [LanceDB](docs/lancedb.md#english) | Embedded vector and multimodal database on the Lance columnar format with Python, TypeScript, and Rust SDKs for vector search, full-text search, SQL, and versioning. | Data processing | 11913 |
 | [langextract](docs/langextract.md#english) | Extract structured records from text and trace values back to source spans. | Data processing | 40139 |
 | [leveldb](docs/leveldb.md#english) | Persist ordered key-value pairs and retrieve or delete records by key. | Data processing | 39645 |

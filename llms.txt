@@ -1,6 +1,6 @@
 # ai-station
 
-> AI-native open-source engineering dictionary and capability knowledge graph covering all 1267 verified GitHub repositories across 33 functional subdomains.
+> AI-native open-source engineering dictionary and capability knowledge graph covering all 1272 verified GitHub repositories across 33 functional subdomains.
 
 ## How AI Agents Should Query This Repository
 
@@ -16,9 +16,9 @@
 
 ## Callable Interface Distribution
 
-- `cli`: 568 tools
+- `cli`: 570 tools
 - `mcp-server`: 100 tools
-- `agent-skill`: 197 tools
+- `agent-skill`: 200 tools
 - `python-sdk`: 356 tools
 - `js-ts-sdk`: 134 tools
 - `c-cpp-sdk`: 114 tools
@@ -26,15 +26,15 @@
 - `go-sdk`: 20 tools
 - `http-api`: 127 tools
 - `grpc-api`: 4 tools
-- `web-ui`: 212 tools
+- `web-ui`: 214 tools
 - `desktop-app`: 124 tools
 - `mobile-app`: 20 tools
-- `ide-plugin`: 40 tools
+- `ide-plugin`: 41 tools
 - `browser-extension`: 7 tools
 - `blender-addon`: 5 tools
 - `ros2-node`: 6 tools
 - `docker-service`: 118 tools
-- `dataset-corpus`: 32 tools
+- `dataset-corpus`: 33 tools
 - `documentation-book`: 120 tools
 
 ## Multi-Stage AI Workflow Chains
@@ -46,9 +46,9 @@
 - **robotics-design-perception-sim-control** (CAD/PCB & embedded firmware -> Vision & 3D point-cloud perception -> Physics simulation & ROS 2 control): `embedded-firmware-eda` -> `image-generation-vision` -> `3d-graphics-spatial` -> `robotics-simulation-control`
 - **llm-finetune-quantize-serve** (Post-training & quantization -> Local/distributed inference serving -> Agent workspace integration): `llm-training-quantization` -> `llm-inference-serving` -> `ai-chat-workspaces`
 
-## Complete Subdomain & Tool Capability Directory (All 1267 Tools)
+## Complete Subdomain & Tool Capability Directory (All 1272 Tools)
 
-### `agent-orchestration-framework` (49 tools) — Multi-agent frameworks, agent runtimes, harnesses, and workflow engines
+### `agent-orchestration-framework` (50 tools) — Multi-agent frameworks, agent runtimes, harnesses, and workflow engines
 
 - [Hermes Agent](docs/hermes-agent.md) (`hermes-agent` · `NousResearch/hermes-agent` · interfaces: `agent-skill,cli,docker-service` · entry: `hermes`): Self-improving CLI and multi-channel IM agent (hermes) with autonomous skill synthesis, FTS5 memory, cron scheduling, local/Docker/cloud sandboxes, and trace generation.
 - [Dify](docs/dify.md) (`dify` · `langgenius/dify` · interfaces: `docker-service,http-api,web-ui`): Self-hosted Docker or cloud LLM application platform providing a visual workflow builder, RAG document pipelines, sandboxed tool-using agents, HTTP APIs, and run observability.
@@ -87,6 +87,7 @@
 - [ms-agent](docs/ms-agent.md) (`ms-agent` · `modelscope/ms-agent` · interfaces: `cli,python-sdk,web-ui` · entry: `await agent.run`): Embed agent tasks in Python scripts and monitor execution from a terminal or browser workspace.
 - [fast-agent](docs/fast-agent.md) (`fast-agent` · `evalstate/fast-agent` · interfaces: `cli,python-sdk`): Python CLI and declarative workflow framework for running multi-provider terminal agents with MCP tool connections, skills, shell execution, and playback-model testing.
 - [LoopForge](docs/loopforge.md) (`loopforge` · `Tencent/LoopForge` · interfaces: `cli,docker-service,http-api,mcp-server,web-ui` · entry: `./start.sh`): Self-hosted web, Docker, and HTTP/MCP platform orchestrating coding agents (Codex, Claude Code, CodeBuddy) through visual SOPs, sandboxes, and human approval gates.
+- [Noodle](docs/noodle.md) (`noodle` · `poteto/noodle` · interfaces: `agent-skill,cli,web-ui` · entry: `noodle start`): Schedule coding agents from a backlog, run tasks in separate Git worktrees and review queues and commits in a local dashboard.
 - [labs-OO-Agents](docs/labs-oo-agents.md) (`labs-oo-agents` · `NVIDIA-NeMo/labs-OO-Agents` · interfaces: `python-sdk` · entry: `await agent.analyze_feedback`): Keep agent state on Python objects and invoke a model through methods that analyze user feedback.
 - [ai-app-lab](docs/ai-app-lab.md) (`ai-app-lab` · `volcengine/ai-app-lab` · interfaces: `python-sdk` · entry: `python3 main.py`): Compose model and tool calls with Arkitect and expose a conversational handler as a local service.
 - [Agensh](docs/agensh.md) (`agensh` · `microsoft/Agensh` · interfaces: `agent-skill`): Divide development work across agents and track their progress through task links.
@@ -100,7 +101,7 @@
 - [Microsoft 365 Agents SDK](docs/microsoft-agents.md) (`microsoft-agents` · `microsoft/Agents` · interfaces: `js-ts-sdk`): Integrate agents with messaging channels and handle conversation events.
 - [adk-web](docs/adk-web.md) (`adk-web` · `google/adk-web` · interfaces: `web-ui`): Debug agent sessions visually and inspect tool calls and events.
 
-### `agent-memory-context` (15 tools) — Cross-session agent memory, context compression, trace recall, and knowledge bases
+### `agent-memory-context` (16 tools) — Cross-session agent memory, context compression, trace recall, and knowledge bases
 
 - [Claude-Mem](docs/claude-mem.md) (`claude-mem` · `thedotmack/claude-mem` · interfaces: `cli,http-api,ide-plugin,web-ui`): Coding-agent memory plugin combining lifecycle hooks, a local background worker, an LLM observer, and a search UI to record session observations and inject cross-session context.
 - [Hindsight](docs/hindsight.md) (`hindsight` · `hindsightai/hindsight` · interfaces: `cli,docker-service,go-sdk,http-api,js-ts-sdk,mcp-server,python-sdk,web-ui` · entry: `http://localhost:8888/mcp/{bank_id}/`): Hindsight stores facts and experiences across agent sessions, retrieves them by meaning, keyword, relationship and time, and can synthesize answers from those memories.
@@ -117,8 +118,9 @@
 - [Agent Beacon](docs/agent-beacon.md) (`agent-beacon` · `Asymptote-Labs/agent-beacon` · interfaces: `agent-skill,cli,mcp-server` · entry: `beacon traces`): CLI, MCP server, and agent-skill toolkit (`beacon`) that captures coding-agent session traces as local JSONL and exposes reviewed working memory for reuse.
 - [MemoraX Code](docs/memorax-code.md) (`memorax-code` · `memorax-ai/memorax-code` · interfaces: `agent-skill,cli,ide-plugin` · entry: `memorax-code setup`): CLI and skill plugin providing cross-session, cross-agent engineering memory (repo maps, procedures, preferences, and past fixes) across 11 AI coding harnesses.
 - [Hy-Memory](docs/hy-memory.md) (`hy-memory` · `Tencent-Hunyuan/Hy-Memory` · interfaces: `python-sdk` · entry: `client.search`): Extract persistent preferences from chat and retrieve memories relevant to a question by user ID.
+- [Brainmaxxing](docs/brainmaxxing.md) (`brainmaxxing` · `poteto/brainmaxxing` · interfaces: `agent-skill` · entry: `/reflect`): Save corrections and engineering lessons from Claude Code sessions as Markdown notes for later sessions, planning and code review.
 
-### `agent-skills-prompts` (57 tools) — Reusable coding-agent skills, role instructions, prompt packs, and domain playbooks
+### `agent-skills-prompts` (58 tools) — Reusable coding-agent skills, role instructions, prompt packs, and domain playbooks
 
 - [Skills For Real Engineers](docs/skills.md) (`skills` · `mattpocock/skills` · interfaces: `agent-skill`): Composable coding-assistant skills for requirements interviews, domain modeling, spec-to-ticket decomposition, TDD implementation, debugging, and code review.
 - [Superpowers](docs/superpowers.md) (`superpowers` · `obra/superpowers` · interfaces: `agent-skill`): Composable Agent Skills suite equipping coding agents with structured design discussion, implementation planning, subagent coordination, debugging, and review checks.
@@ -170,6 +172,7 @@
 - [Awesome Fable 5.2](docs/awesome-fable-5-2.md) (`awesome-fable-5-2` · `fengyiqicoder/awesome-fable-5.2` · interfaces: `dataset-corpus,web-ui`): Curated reference catalog and searchable web index of 286 browser-playable games, 3D scenes, animations, and web tools built with Claude Fable 5.2, paired with prompts and source links.
 - [azure-skills](docs/azure-skills.md) (`azure-skills` · `microsoft/azure-skills` · interfaces: `agent-skill`): Inspect projects with Azure deployment skills and validate generated configuration.
 - [hve-core](docs/hve-core.md) (`hve-core` · `microsoft/hve-core` · interfaces: `agent-skill`): Combine engineering agents and skills to turn requirements into plans and edits.
+- [How](docs/how.md) (`how` · `poteto/how` · interfaces: `agent-skill,ide-plugin` · entry: `/how`): Trace calls in an unfamiliar codebase with Cursor and explain the key files, data flow and implementation pitfalls.
 - [Skills for Fabric](docs/skills-for-fabric.md) (`skills-for-fabric` · `microsoft/skills-for-fabric` · interfaces: `agent-skill`): Install Fabric skills and help agents work with analytics projects.
 - [react-intl-universal](docs/react-intl-universal.md) (`react-intl-universal` · `alibaba/react-intl-universal` · interfaces: `agent-skill,js-ts-sdk` · entry: `use-react-intl-universal`): Guide agents through message extraction, locale synchronization, placeholder checks and localized UI review.
 - [prompty](docs/prompty.md) (`prompty` · `microsoft/prompty` · interfaces: `python-sdk` · entry: `uv pip install "prompty[jinja2,openai]"`): Manage templates and model settings in prompt files and test rendered requests.
@@ -459,7 +462,7 @@
 - [Code-Graph-RAG](docs/code-graph-rag.md) (`code-graph-rag` · `vitali87/code-graph-rag` · interfaces: `cli,mcp-server` · entry: `cgr mcp-server --read-only`): Python CLI (`cgr`) and MCP server parsing multilingual repositories via Tree-sitter into a SQLite/Memgraph/Neo4j code graph for exact call queries, NL-to-Cypher, AST search, and edits.
 - [tgrep](docs/tgrep.md) (`tgrep` · `microsoft/tgrep` · interfaces: `cli` · entry: `tgrep serve .`): Build a trigram index over source trees and return regex matches.
 
-### `code-review-testing-security` (41 tools) — Automated code review, bug hunting, fuzzing, pentesting, and QA verification
+### `code-review-testing-security` (42 tools) — Automated code review, bug hunting, fuzzing, pentesting, and QA verification
 
 - [gstack](docs/gstack.md) (`gstack` · `garrytan/gstack` · interfaces: `agent-skill`): gstack gives Claude Code and Codex CLI skills to turn ideas into design documents, review branch diffs and prepare pull requests with test evidence.
 - [Ghidra](docs/ghidra.md) (`ghidra` · `NationalSecurityAgency/ghidra` · interfaces: `cli,desktop-app,python-sdk` · entry: `ghidraRun`): Cross-platform reverse-engineering suite (ghidraRun) providing multi-architecture disassembly, decompilation, GUI and headless batch modes, and Java/Python scripting.
@@ -488,6 +491,7 @@
 - [OpenHack](docs/openhack.md) (`openhack` · `openhackai/OpenHack` · interfaces: `cli,docker-service,web-ui` · entry: `openhack scan`): Local AI security CLI (openhack scan) and web dashboard running multi-agent source vulnerability reviews and Docker-sandboxed web pentests with PoC verification.
 - [anneal](docs/anneal.md) (`anneal` · `google/anneal` · interfaces: `cli` · entry: `cargo anneal verify`): Verify Rust programs against formal specifications and report proof coverage.
 - [go-cmp](docs/go-cmp.md) (`go-cmp` · `google/go-cmp` · interfaces: `go-sdk` · entry: `go get -u github.com/google/go-cmp/cmp`): Compare nested Go values and report structural differences in tests.
+- [Bombadil](docs/bombadil.md) (`bombadil` · `antithesishq/bombadil` · interfaces: `cli,web-ui` · entry: `npx bombadil browser test --time-limit=1m http://127.0.0.1:3000/ --output-path ui.trace`): Exercise web or terminal interfaces, check application state against specified properties and trace the actions leading to a failure.
 - [ApplicationInspector](docs/applicationinspector.md) (`applicationinspector` · `microsoft/ApplicationInspector` · interfaces: `cli`): Scan source features and inventory application behaviors and technologies.
 - [100x Engineer Skill](docs/100x-engineer-skill.md) (`100x-engineer-skill` · `DeadInternetStudios/100x-engineer-skill` · interfaces: `agent-skill,cli` · entry: `100x verify run`): Coding-agent skill and 100x verification CLI for Claude Code, Cursor, and Codex that builds formally checked, second-model-reviewed production code.
 - [SkillEvaluator](docs/skill-evaluator.md) (`skill-evaluator` · `NVIDIA/SkillEvaluator` · interfaces: `agent-skill,cli` · entry: `skillevaluator quality-check`): NVIDIA three-tier skillevaluator CLI, CI templates, and agent skill assessing agent skills on static quality, security, overlap, host compatibility, and sandboxed impact.
@@ -1238,7 +1242,7 @@
 - [bf-tree](docs/bf-tree.md) (`bf-tree` · `microsoft/bf-tree` · interfaces: `rust-crate` · entry: `cargo add bf_tree`): Embed a concurrent B-tree and serve key-value datasets larger than memory.
 - [AIOpsLab](docs/aiopslab.md) (`aiopslab` · `microsoft/AIOpsLab` · interfaces: `python-sdk`): Reproduce service failures in isolated clusters and evaluate agent diagnosis and recovery.
 
-### `data-crawling-ingestion` (30 tools) — Web crawling, feed aggregation, dataset pipelines, and document extraction
+### `data-crawling-ingestion` (31 tools) — Web crawling, feed aggregation, dataset pipelines, and document extraction
 
 - [Firecrawl](docs/firecrawl.md) (`firecrawl` · `firecrawl/firecrawl` · interfaces: `docker-service,go-sdk,http-api,js-ts-sdk,python-sdk`): Web search, scraping, crawling, and document-parsing API with Python, Node.js, and Go SDKs that turns webpages into clean Markdown, structured JSON, and screenshots.
 - [Agent Reach](docs/agent-reach.md) (`agent-reach` · `Panniantong/Agent-Reach` · interfaces: `agent-skill,cli`): CLI search and content-extraction toolset installed via uv that equips command-line agents to read webpages, video platforms, forums, and Chinese social media.
@@ -1246,6 +1250,7 @@
 - [Crawl4AI](docs/crawl4ai.md) (`crawl4ai` · `unclecode/crawl4ai` · interfaces: `cli,docker-service,http-api,python-sdk` · entry: `crawl4ai-setup`): Python SDK, CLI (`crawl4ai-setup`), and self-hosted Docker or cloud HTTP API crawling webpages via headless browsers into LLM-ready Markdown and structured JSON extractions.
 - [Last30Days Skill](docs/last30days-skill.md) (`last30days-skill` · `mvanhorn/last30days-skill` · interfaces: `agent-skill,cli,ide-plugin` · entry: `/last30days <topic or person>`): Multi-host agent skill (/last30days) searching Reddit, X, YouTube, HN, Polymarket, GitHub, and arXiv in parallel by real engagement to synthesize cited research briefs.
 - [TrendRadar](docs/trendradar.md) (`trendradar` · `sansan0/TrendRadar` · interfaces: `cli,docker-service,mcp-server` · entry: `uv run python -m trendradar`): Python/Docker news ranking and RSS aggregator with an MCP server, tracking topic rank trends with AI filtering, translation, and Feishu/Telegram/email briefings.
+- [Hiring Without Whiteboards](docs/hiring-without-whiteboards.md) (`hiring-without-whiteboards` · `poteto/hiring-without-whiteboards` · interfaces: `dataset-corpus` · entry: `README.md`): Find companies and teams by location and practical interview formats such as pair programming and take-home projects.
 - [langextract](docs/langextract.md) (`langextract` · `google/langextract` · interfaces: `python-sdk` · entry: `import langextract as lx`): Extract structured records from text and trace values back to source spans.
 - [Claude SEO](docs/claude-seo.md) (`claude-seo` · `AgriciDaniel/claude-seo` · interfaces: `agent-skill,cli` · entry: `/seo page`): Claude Code plugin and `/seo` slash-command suite with Python and browser scripts auditing crawlability, sitemaps, page performance, Schema.org markup, and AI-search readiness.
 - [OpenSEO](docs/open-seo.md) (`open-seo` · `every-app/open-seo` · interfaces: `docker-service,mcp-server,web-ui`): Self-hostable SEO research and technical site-audit web workspace (Docker/Cloudflare) with an MCP server exposing keyword research, rankings, backlinks, and Lighthouse.

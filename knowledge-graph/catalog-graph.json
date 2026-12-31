@@ -2,12 +2,12 @@
   "schema_version": "ai-station-knowledge-graph/v1",
   "ontology_version": "ai-station-ontology/v1",
   "stats": {
-    "tool_count": 1267,
+    "tool_count": 1272,
     "category_count": 9,
     "subdomain_count": 33,
     "interface_count": 20,
-    "capability_count": 3554,
-    "edge_count": 17180,
+    "capability_count": 3570,
+    "edge_count": 17242,
     "workflow_count": 6,
     "intent_alias_count": 32
   },
@@ -1012,11 +1012,11 @@
     "categories": [
       {
         "id": "ai",
-        "tool_count": 314
+        "tool_count": 316
       },
       {
         "id": "development",
-        "tool_count": 389
+        "tool_count": 391
       },
       {
         "id": "media",
@@ -1036,7 +1036,7 @@
       },
       {
         "id": "data",
-        "tool_count": 102
+        "tool_count": 103
       },
       {
         "id": "terminal",
@@ -1051,17 +1051,17 @@
       {
         "id": "agent-orchestration-framework",
         "description": "Multi-agent frameworks, agent runtimes, harnesses, and workflow engines",
-        "tool_count": 49
+        "tool_count": 50
       },
       {
         "id": "agent-memory-context",
         "description": "Cross-session agent memory, context compression, trace recall, and knowledge bases",
-        "tool_count": 15
+        "tool_count": 16
       },
       {
         "id": "agent-skills-prompts",
         "description": "Reusable coding-agent skills, role instructions, prompt packs, and domain playbooks",
-        "tool_count": 57
+        "tool_count": 58
       },
       {
         "id": "mcp-servers-bridges",
@@ -1101,7 +1101,7 @@
       {
         "id": "code-review-testing-security",
         "description": "Automated code review, bug hunting, fuzzing, pentesting, and QA verification",
-        "tool_count": 41
+        "tool_count": 42
       },
       {
         "id": "ui-frontend-design",
@@ -1191,7 +1191,7 @@
       {
         "id": "data-crawling-ingestion",
         "description": "Web crawling, feed aggregation, dataset pipelines, and document extraction",
-        "tool_count": 30
+        "tool_count": 31
       },
       {
         "id": "databases-search-analytics",
@@ -1217,7 +1217,7 @@
     "interfaces": [
       {
         "id": "cli",
-        "tool_count": 568
+        "tool_count": 570
       },
       {
         "id": "mcp-server",
@@ -1225,7 +1225,7 @@
       },
       {
         "id": "agent-skill",
-        "tool_count": 197
+        "tool_count": 200
       },
       {
         "id": "python-sdk",
@@ -1257,7 +1257,7 @@
       },
       {
         "id": "web-ui",
-        "tool_count": 212
+        "tool_count": 214
       },
       {
         "id": "desktop-app",
@@ -1269,7 +1269,7 @@
       },
       {
         "id": "ide-plugin",
-        "tool_count": 40
+        "tool_count": 41
       },
       {
         "id": "browser-extension",
@@ -1289,7 +1289,7 @@
       },
       {
         "id": "dataset-corpus",
-        "tool_count": 32
+        "tool_count": 33
       },
       {
         "id": "documentation-book",
@@ -8752,6 +8752,51 @@
         "alternatives": []
       },
       {
+        "id": "bombadil",
+        "name": "Bombadil",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "antithesishq/bombadil",
+        "repo_node_id": "R_kgDOQqfe8g",
+        "category": "development",
+        "subdomain": "code-review-testing-security",
+        "stars": 4538,
+        "archived": false,
+        "doc_path": "docs/bombadil.md",
+        "summary": {
+          "en": "Exercise web or terminal interfaces, check application state against specified properties and trace the actions leading to a failure.",
+          "zh-CN": "自动操作网页或终端界面，检查应用状态是否满足预设规则，并记录出错前后的操作。"
+        },
+        "interfaces": [
+          "cli",
+          "web-ui"
+        ],
+        "capabilities": [
+          "property-based-testing",
+          "ui-testing",
+          "test-trace-inspection"
+        ],
+        "inputs": [
+          "source-code",
+          "url-webpage"
+        ],
+        "outputs": [
+          "image",
+          "text"
+        ],
+        "platforms": [
+          "linux",
+          "macos"
+        ],
+        "callable_entrypoint": "npx bombadil browser test --time-limit=1m http://127.0.0.1:3000/ --output-path ui.trace",
+        "constraints": [
+          "requires-browser-runtime"
+        ],
+        "alternatives": []
+      },
+      {
         "id": "botframework-webchat",
         "name": "BotFramework-WebChat",
         "aliases": {
@@ -8786,6 +8831,47 @@
           "browser"
         ],
         "callable_entrypoint": "npm install botframework-webchat",
+        "constraints": [],
+        "alternatives": []
+      },
+      {
+        "id": "brainmaxxing",
+        "name": "Brainmaxxing",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "poteto/brainmaxxing",
+        "repo_node_id": "R_kgDORaHGhA",
+        "category": "ai",
+        "subdomain": "agent-memory-context",
+        "stars": 1303,
+        "archived": false,
+        "doc_path": "docs/brainmaxxing.md",
+        "summary": {
+          "en": "Save corrections and engineering lessons from Claude Code sessions as Markdown notes for later sessions, planning and code review.",
+          "zh-CN": "将 Claude Code 会话中的纠错记录和工程经验保存为 Markdown 笔记，供后续会话、任务规划和代码评审查阅。"
+        },
+        "interfaces": [
+          "agent-skill"
+        ],
+        "capabilities": [
+          "agent-memory",
+          "session-reflection",
+          "knowledge-management",
+          "code-review"
+        ],
+        "inputs": [
+          "markdown",
+          "text"
+        ],
+        "outputs": [
+          "markdown"
+        ],
+        "platforms": [
+          "cross-platform"
+        ],
+        "callable_entrypoint": "/reflect",
         "constraints": [],
         "alternatives": []
       },
@@ -23662,6 +23748,46 @@
         "alternatives": []
       },
       {
+        "id": "hiring-without-whiteboards",
+        "name": "Hiring Without Whiteboards",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "poteto/hiring-without-whiteboards",
+        "repo_node_id": "MDEwOlJlcG9zaXRvcnk4NTAzMTQ0Mg==",
+        "category": "data",
+        "subdomain": "data-crawling-ingestion",
+        "stars": 54967,
+        "archived": false,
+        "doc_path": "docs/hiring-without-whiteboards.md",
+        "summary": {
+          "en": "Find companies and teams by location and practical interview formats such as pair programming and take-home projects.",
+          "zh-CN": "按地点和面试方式查找采用结对编程、带回完成的编程作业等实践考核的公司和团队。"
+        },
+        "interfaces": [
+          "dataset-corpus"
+        ],
+        "capabilities": [
+          "interview-process-research",
+          "employer-search",
+          "job-search"
+        ],
+        "inputs": [
+          "markdown"
+        ],
+        "outputs": [
+          "markdown",
+          "text"
+        ],
+        "platforms": [
+          "cross-platform"
+        ],
+        "callable_entrypoint": "README.md",
+        "constraints": [],
+        "alternatives": []
+      },
+      {
         "id": "holyarrs",
         "name": "HolyArrs",
         "aliases": {
@@ -23819,6 +23945,48 @@
         "constraints": [
           "local-offline-capable"
         ],
+        "alternatives": []
+      },
+      {
+        "id": "how",
+        "name": "How",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "poteto/how",
+        "repo_node_id": "R_kgDOSCugwg",
+        "category": "development",
+        "subdomain": "agent-skills-prompts",
+        "stars": 1498,
+        "archived": false,
+        "doc_path": "docs/how.md",
+        "summary": {
+          "en": "Trace calls in an unfamiliar codebase with Cursor and explain the key files, data flow and implementation pitfalls.",
+          "zh-CN": "在 Cursor 中沿调用链解释陌生代码，列出关键文件、数据流和容易误解的实现细节。"
+        },
+        "interfaces": [
+          "agent-skill",
+          "ide-plugin"
+        ],
+        "capabilities": [
+          "codebase-exploration",
+          "architecture-explanation",
+          "architecture-review"
+        ],
+        "inputs": [
+          "natural-language-prompt",
+          "source-code"
+        ],
+        "outputs": [
+          "markdown",
+          "text"
+        ],
+        "platforms": [
+          "cross-platform"
+        ],
+        "callable_entrypoint": "/how",
+        "constraints": [],
         "alternatives": []
       },
       {
@@ -35438,6 +35606,51 @@
           "cross-platform"
         ],
         "callable_entrypoint": null,
+        "constraints": [],
+        "alternatives": []
+      },
+      {
+        "id": "noodle",
+        "name": "Noodle",
+        "aliases": {
+          "en": [],
+          "zh-CN": []
+        },
+        "repository": "poteto/noodle",
+        "repo_node_id": "R_kgDORV0Jog",
+        "category": "ai",
+        "subdomain": "agent-orchestration-framework",
+        "stars": 3185,
+        "archived": false,
+        "doc_path": "docs/noodle.md",
+        "summary": {
+          "en": "Schedule coding agents from a backlog, run tasks in separate Git worktrees and review queues and commits in a local dashboard.",
+          "zh-CN": "把待办事项分配给编码智能体，在独立的 Git 工作树中执行任务，并通过本地面板查看队列和提交。"
+        },
+        "interfaces": [
+          "agent-skill",
+          "cli",
+          "web-ui"
+        ],
+        "capabilities": [
+          "agent-orchestration",
+          "task-scheduling",
+          "coding-agents",
+          "git-worktrees"
+        ],
+        "inputs": [
+          "markdown",
+          "source-code"
+        ],
+        "outputs": [
+          "git-diff",
+          "json-yaml",
+          "source-code"
+        ],
+        "platforms": [
+          "cross-platform"
+        ],
+        "callable_entrypoint": "noodle start",
         "constraints": [],
         "alternatives": []
       },
@@ -68648,6 +68861,76 @@
       "target": "platform:cross-platform"
     },
     {
+      "source": "tool:bombadil",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:source-code"
+    },
+    {
+      "source": "tool:bombadil",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:url-webpage"
+    },
+    {
+      "source": "tool:bombadil",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:development"
+    },
+    {
+      "source": "tool:bombadil",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:cli"
+    },
+    {
+      "source": "tool:bombadil",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:web-ui"
+    },
+    {
+      "source": "tool:bombadil",
+      "relation": "HAS_CONSTRAINT",
+      "target": "constraint:requires-browser-runtime"
+    },
+    {
+      "source": "tool:bombadil",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:code-review-testing-security"
+    },
+    {
+      "source": "tool:bombadil",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:image"
+    },
+    {
+      "source": "tool:bombadil",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:text"
+    },
+    {
+      "source": "tool:bombadil",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:property-based-testing"
+    },
+    {
+      "source": "tool:bombadil",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:test-trace-inspection"
+    },
+    {
+      "source": "tool:bombadil",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:ui-testing"
+    },
+    {
+      "source": "tool:bombadil",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:linux"
+    },
+    {
+      "source": "tool:bombadil",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:macos"
+    },
+    {
       "source": "tool:botframework-webchat",
       "relation": "ACCEPTS_INPUT",
       "target": "modality:natural-language-prompt"
@@ -68686,6 +68969,61 @@
       "source": "tool:botframework-webchat",
       "relation": "SUPPORTS_PLATFORM",
       "target": "platform:browser"
+    },
+    {
+      "source": "tool:brainmaxxing",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:markdown"
+    },
+    {
+      "source": "tool:brainmaxxing",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:text"
+    },
+    {
+      "source": "tool:brainmaxxing",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:ai"
+    },
+    {
+      "source": "tool:brainmaxxing",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:agent-skill"
+    },
+    {
+      "source": "tool:brainmaxxing",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:agent-memory-context"
+    },
+    {
+      "source": "tool:brainmaxxing",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:markdown"
+    },
+    {
+      "source": "tool:brainmaxxing",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:agent-memory"
+    },
+    {
+      "source": "tool:brainmaxxing",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:code-review"
+    },
+    {
+      "source": "tool:brainmaxxing",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:knowledge-management"
+    },
+    {
+      "source": "tool:brainmaxxing",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:session-reflection"
+    },
+    {
+      "source": "tool:brainmaxxing",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:cross-platform"
     },
     {
       "source": "tool:brax",
@@ -91048,6 +91386,56 @@
       "target": "platform:windows"
     },
     {
+      "source": "tool:hiring-without-whiteboards",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:markdown"
+    },
+    {
+      "source": "tool:hiring-without-whiteboards",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:data"
+    },
+    {
+      "source": "tool:hiring-without-whiteboards",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:dataset-corpus"
+    },
+    {
+      "source": "tool:hiring-without-whiteboards",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:data-crawling-ingestion"
+    },
+    {
+      "source": "tool:hiring-without-whiteboards",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:markdown"
+    },
+    {
+      "source": "tool:hiring-without-whiteboards",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:text"
+    },
+    {
+      "source": "tool:hiring-without-whiteboards",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:employer-search"
+    },
+    {
+      "source": "tool:hiring-without-whiteboards",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:interview-process-research"
+    },
+    {
+      "source": "tool:hiring-without-whiteboards",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:job-search"
+    },
+    {
+      "source": "tool:hiring-without-whiteboards",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:cross-platform"
+    },
+    {
       "source": "tool:holyarrs",
       "relation": "ACCEPTS_INPUT",
       "target": "modality:json-yaml"
@@ -91316,6 +91704,66 @@
       "source": "tool:hotoo-pinyin",
       "relation": "SUPPORTS_PLATFORM",
       "target": "platform:windows"
+    },
+    {
+      "source": "tool:how",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:natural-language-prompt"
+    },
+    {
+      "source": "tool:how",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:source-code"
+    },
+    {
+      "source": "tool:how",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:development"
+    },
+    {
+      "source": "tool:how",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:agent-skill"
+    },
+    {
+      "source": "tool:how",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:ide-plugin"
+    },
+    {
+      "source": "tool:how",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:agent-skills-prompts"
+    },
+    {
+      "source": "tool:how",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:markdown"
+    },
+    {
+      "source": "tool:how",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:text"
+    },
+    {
+      "source": "tool:how",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:architecture-explanation"
+    },
+    {
+      "source": "tool:how",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:architecture-review"
+    },
+    {
+      "source": "tool:how",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:codebase-exploration"
+    },
+    {
+      "source": "tool:how",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:cross-platform"
     },
     {
       "source": "tool:howtocook",
@@ -109604,6 +110052,81 @@
     },
     {
       "source": "tool:node-pty",
+      "relation": "SUPPORTS_PLATFORM",
+      "target": "platform:cross-platform"
+    },
+    {
+      "source": "tool:noodle",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:markdown"
+    },
+    {
+      "source": "tool:noodle",
+      "relation": "ACCEPTS_INPUT",
+      "target": "modality:source-code"
+    },
+    {
+      "source": "tool:noodle",
+      "relation": "BELONGS_TO_CATEGORY",
+      "target": "category:ai"
+    },
+    {
+      "source": "tool:noodle",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:agent-skill"
+    },
+    {
+      "source": "tool:noodle",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:cli"
+    },
+    {
+      "source": "tool:noodle",
+      "relation": "EXPOSES_INTERFACE",
+      "target": "interface:web-ui"
+    },
+    {
+      "source": "tool:noodle",
+      "relation": "IN_SUBDOMAIN",
+      "target": "subdomain:agent-orchestration-framework"
+    },
+    {
+      "source": "tool:noodle",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:git-diff"
+    },
+    {
+      "source": "tool:noodle",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:json-yaml"
+    },
+    {
+      "source": "tool:noodle",
+      "relation": "PRODUCES_OUTPUT",
+      "target": "modality:source-code"
+    },
+    {
+      "source": "tool:noodle",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:agent-orchestration"
+    },
+    {
+      "source": "tool:noodle",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:coding-agents"
+    },
+    {
+      "source": "tool:noodle",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:git-worktrees"
+    },
+    {
+      "source": "tool:noodle",
+      "relation": "PROVIDES_CAPABILITY",
+      "target": "capability:task-scheduling"
+    },
+    {
+      "source": "tool:noodle",
       "relation": "SUPPORTS_PLATFORM",
       "target": "platform:cross-platform"
     },
@@ -143968,6 +144491,7 @@
         "dm-haiku",
         "brax",
         "qwen-mm-plugins",
+        "noodle",
         "amplifier",
         "nemotron",
         "tabfm",
@@ -144033,6 +144557,7 @@
         "labs-molt",
         "alpasim",
         "wepocketmodel",
+        "brainmaxxing",
         "prompty",
         "kvpress",
         "synthid-text",
@@ -144126,6 +144651,7 @@
         "opencv",
         "crawl4ai",
         "elasticsearch",
+        "hiring-without-whiteboards",
         "qlib",
         "milvus",
         "vibe-trading",
@@ -144443,6 +144969,7 @@
         "pinyin-pro",
         "windowsappsdk",
         "go-cmp",
+        "bombadil",
         "cuda-rust",
         "ai-engineering-coach",
         "chatui",
@@ -144554,6 +145081,7 @@
         "jsxgraph",
         "ai-dev-gallery",
         "win32metadata",
+        "how",
         "pict",
         "flogger",
         "tquic",
@@ -145126,7 +145654,8 @@
         "reme",
         "agent-beacon",
         "memorax-code",
-        "hy-memory"
+        "hy-memory",
+        "brainmaxxing"
       ],
       "agent-orchestration-framework": [
         "hermes-agent",
@@ -145166,6 +145695,7 @@
         "ms-agent",
         "fast-agent",
         "loopforge",
+        "noodle",
         "labs-oo-agents",
         "ai-app-lab",
         "agensh",
@@ -145230,6 +145760,7 @@
         "awesome-fable-5-2",
         "azure-skills",
         "hve-core",
+        "how",
         "skills-for-fabric",
         "react-intl-universal",
         "prompty",
@@ -145540,6 +146071,7 @@
         "openhack",
         "anneal",
         "go-cmp",
+        "bombadil",
         "applicationinspector",
         "100x-engineer-skill",
         "skill-evaluator",
@@ -145618,6 +146150,7 @@
         "crawl4ai",
         "last30days-skill",
         "trendradar",
+        "hiring-without-whiteboards",
         "langextract",
         "claude-seo",
         "open-seo",
@@ -146535,6 +147068,7 @@
         "microsoft-skills",
         "cpp-3d-styles",
         "qwen-mm-plugins",
+        "noodle",
         "best-skills",
         "affectui",
         "3d-model-anything",
@@ -146558,8 +147092,10 @@
         "azure-skills",
         "hve-core",
         "anidoodle",
+        "how",
         "skills-for-fabric",
         "react-intl-universal",
+        "brainmaxxing",
         "power-platform-skills",
         "shorts-studio-skills",
         "sweety-handdraw-video",
@@ -147084,6 +147620,7 @@
         "apm",
         "basalt",
         "the-well",
+        "bombadil",
         "ewokos",
         "claude-animation-skills",
         "moss-tts",
@@ -147142,6 +147679,7 @@
         "cpp-3d-styles",
         "samples",
         "mast3r",
+        "noodle",
         "best-skills",
         "amplifier",
         "procdump-linux",
@@ -147279,6 +147817,7 @@
         "howtocook",
         "howtolivebetter",
         "chinese-independent-developer",
+        "hiring-without-whiteboards",
         "howtolivelonger",
         "google-fonts",
         "sql-server-samples",
@@ -147870,6 +148409,7 @@
         "vscode-mssql",
         "vscode-cmake-tools",
         "vscode-jupyter",
+        "how",
         "qdk",
         "devskim",
         "gtm-skill"
@@ -148685,6 +149225,7 @@
         "word-atlas",
         "swarmui",
         "human-atlas",
+        "bombadil",
         "ms-agent",
         "revideo",
         "game-anything",
@@ -148703,6 +149244,7 @@
         "cpp-3d-styles",
         "ontology-playground",
         "mast3r",
+        "noodle",
         "pattern-craft",
         "3d-model-anything",
         "hy-motion-1-0",
@@ -148956,11 +149498,15 @@
       "agent-managed-lbctl-mcp-admin": [
         "langbot"
       ],
+      "agent-memory": [
+        "brainmaxxing"
+      ],
       "agent-memory-and-model-assignment": [
         "starnet"
       ],
       "agent-orchestration": [
-        "spring-ai-alibaba"
+        "spring-ai-alibaba",
+        "noodle"
       ],
       "agent-permission-budget-control": [
         "paperclip"
@@ -149293,6 +149839,12 @@
       ],
       "arbitrary-topology-mesh-conversion": [
         "trellis-2"
+      ],
+      "architecture-explanation": [
+        "how"
+      ],
+      "architecture-review": [
+        "how"
       ],
       "archived-client-backup-reference": [
         "clash"
@@ -150304,6 +150856,9 @@
       "code-rendered-video-templates": [
         "garden-skills"
       ],
+      "code-review": [
+        "brainmaxxing"
+      ],
       "code-review-and-ci-workflow-plugins": [
         "cursor-plugins"
       ],
@@ -150312,6 +150867,9 @@
       ],
       "code-to-video-agent-skill": [
         "cpp-3d-styles"
+      ],
+      "codebase-exploration": [
+        "how"
       ],
       "codebase-implementation-reuse": [
         "ponytail"
@@ -150375,6 +150933,9 @@
       ],
       "coding-agent-video-skills": [
         "remotion"
+      ],
+      "coding-agents": [
+        "noodle"
       ],
       "coding-and-research-automation": [
         "prime-agent"
@@ -151816,6 +152377,9 @@
       "emotion-tag-prosody-control": [
         "fish-speech"
       ],
+      "employer-search": [
+        "hiring-without-whiteboards"
+      ],
       "emulate-lambda-invocations-locally-convert-http-requests-json-events": [
         "aws-lambda-runtime-interface-emulator"
       ],
@@ -152533,6 +153097,9 @@
       ],
       "git-worktree-management": [
         "thinkrail"
+      ],
+      "git-worktrees": [
+        "noodle"
       ],
       "github-and-feishu-event-work-item-trigger": [
         "dsh-superagent-prototype"
@@ -153457,6 +154024,9 @@
       "interruption-and-crash-recovery": [
         "langgraph"
       ],
+      "interview-process-research": [
+        "hiring-without-whiteboards"
+      ],
       "intrinsic-and-sotp-valuation": [
         "ai-berkshire"
       ],
@@ -153549,6 +154119,9 @@
       ],
       "javascript-parsing": [
         "oxc"
+      ],
+      "job-search": [
+        "hiring-without-whiteboards"
       ],
       "join-facts-across-sources-derive-relationships-recursive-logic-queries": [
         "mangle"
@@ -153652,6 +154225,9 @@
       ],
       "knowledge-graph-extraction": [
         "ragflow"
+      ],
+      "knowledge-management": [
+        "brainmaxxing"
       ],
       "knowledge-wiki-organization": [
         "weknora"
@@ -156530,6 +157106,9 @@
       "pronunciation-fine-grained-control": [
         "cosyvoice"
       ],
+      "property-based-testing": [
+        "bombadil"
+      ],
       "prosody-rate-pitch-control": [
         "edge-tts"
       ],
@@ -157627,6 +158206,9 @@
       "session-recording-and-auditing": [
         "jumpserver"
       ],
+      "session-reflection": [
+        "brainmaxxing"
+      ],
       "session-token-cost-accounting": [
         "token-economizer"
       ],
@@ -158543,6 +159125,9 @@
       "task-replay": [
         "agentteams"
       ],
+      "task-scheduling": [
+        "noodle"
+      ],
       "tdd-code-review-playbooks": [
         "shanraisshan-claude-code-best-practice"
       ],
@@ -158641,6 +159226,9 @@
       ],
       "test-status-band-dashboard": [
         "ponytail"
+      ],
+      "test-trace-inspection": [
+        "bombadil"
       ],
       "text-and-image-to-image-generation": [
         "open-generative-ai"
@@ -159104,6 +159692,9 @@
       ],
       "ui-spacing-typography-audit": [
         "unslop"
+      ],
+      "ui-testing": [
+        "bombadil"
       ],
       "uk-us-pronunciation-playback": [
         "word-atlas"
@@ -160642,6 +161233,7 @@
         "ai-agent-book",
         "joplin",
         "obsidian-skills",
+        "hiring-without-whiteboards",
         "agentic-awesome-skills",
         "llama-index",
         "claude-plugins-official",
@@ -160702,6 +161294,7 @@
         "skill-evaluator",
         "generative-ai-for-beginners-dotnet",
         "tendedero",
+        "noodle",
         "code-with-engineering-playbook",
         "memorax-code",
         "pagelm",
@@ -160710,6 +161303,7 @@
         "agentes-chat",
         "adk-docs",
         "generative-ai-with-javascript",
+        "brainmaxxing",
         "colamd",
         "prompty",
         "shorts-studio-skills",
@@ -161188,6 +161782,7 @@
         "salmonn",
         "agentes-chat",
         "adk-js",
+        "how",
         "gym",
         "skills-for-fabric",
         "openvla-oft",
@@ -161582,6 +162177,7 @@
         "dm-control",
         "windowsappsdk",
         "go-cmp",
+        "bombadil",
         "cuda-rust",
         "ewokos",
         "applicationinspector",
@@ -161622,6 +162218,7 @@
         "mxc",
         "cpp-3d-styles",
         "brax",
+        "noodle",
         "best-skills",
         "affectui",
         "wil",
@@ -161692,6 +162289,7 @@
         "jsxgraph",
         "win32metadata",
         "automatic-graph-layout",
+        "how",
         "flogger",
         "matx",
         "fluentui-react-native",
@@ -162136,6 +162734,7 @@
         "spectral-js",
         "holyarrs",
         "wepocketmodel",
+        "brainmaxxing",
         "gctoolkit",
         "kvpress",
         "synthid-text",
@@ -162228,6 +162827,7 @@
         "figmatocode",
         "openhack",
         "agenta",
+        "bombadil",
         "neonclipping",
         "huashu-motion",
         "tendedero",
@@ -162640,7 +163240,8 @@
         "letta-code",
         "sol-pi",
         "loopforge",
-        "minimax-code"
+        "minimax-code",
+        "noodle"
       ],
       "html-css": [
         "flutter",
@@ -162894,6 +163495,7 @@
         "wuffs",
         "word-atlas",
         "swarmui",
+        "bombadil",
         "claude-animation-skills",
         "revideo",
         "hunyuandit",
@@ -163209,6 +163811,7 @@
         "aws-sdk-rust",
         "uzu",
         "samples",
+        "noodle",
         "rhubarb-lip-sync",
         "nemotron",
         "aws-lambda-web-adapter",
@@ -163302,6 +163905,7 @@
         "scientific-agent-skills",
         "joplin",
         "obsidian-skills",
+        "hiring-without-whiteboards",
         "agentic-awesome-skills",
         "cherry-studio",
         "shannon",
@@ -163421,8 +164025,10 @@
         "yogurt",
         "hve-core",
         "agentes-chat",
+        "how",
         "logics-parsing",
         "powerbi-modeling-mcp",
+        "brainmaxxing",
         "colamd",
         "wrong-notebook",
         "agentrc",
@@ -163768,6 +164374,7 @@
         "generative-ai-for-beginners-dotnet",
         "morphicons",
         "cpp-3d-styles",
+        "noodle",
         "pattern-craft",
         "affectui",
         "3d-model-anything",
@@ -164096,6 +164703,7 @@
         "vibevoice",
         "claude-cookbooks",
         "whisper-cpp",
+        "hiring-without-whiteboards",
         "cherry-studio",
         "freellmapi",
         "llama-index",
@@ -164316,6 +164924,7 @@
         "echo-loop",
         "go-cmp",
         "basalt",
+        "bombadil",
         "ewokos",
         "ms-agent",
         "fastjson2",
@@ -164398,6 +165007,7 @@
         "bsuite",
         "voicemode",
         "deepops",
+        "how",
         "textworld",
         "flogger",
         "rlax",
@@ -165052,6 +165662,7 @@
         "obsidian-skills",
         "hallmark",
         "react-bits",
+        "hiring-without-whiteboards",
         "agentic-awesome-skills",
         "shannon",
         "freellmapi",
@@ -165509,6 +166120,7 @@
         "qwen-mm-plugins",
         "samples",
         "osv-dev",
+        "noodle",
         "best-skills",
         "nemo-retriever",
         "librepcb",
@@ -165633,6 +166245,7 @@
         "vscode-jupyter",
         "voicemode",
         "jsxgraph",
+        "how",
         "dns-challenge",
         "pict",
         "flogger",
@@ -165652,6 +166265,7 @@
         "powerbi-modeling-mcp",
         "tslib",
         "wepocketmodel",
+        "brainmaxxing",
         "earth2studio",
         "gctoolkit",
         "prompty",
@@ -166442,6 +167056,7 @@
         "mujoco-menagerie",
         "nvidia-container-toolkit",
         "basalt",
+        "bombadil",
         "claude-animation-skills",
         "moss-tts",
         "flaml",
@@ -166835,6 +167450,7 @@
         "moss-tts-nano",
         "diffusion-policy",
         "swarmui",
+        "bombadil",
         "claude-animation-skills",
         "moss-tts",
         "mcpo",

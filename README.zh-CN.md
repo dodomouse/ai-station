@@ -9,7 +9,7 @@
 <p align="center">AI 时代开源工程双语字典。按任务查找，先看入口、环境与限制。</p>
 
 <p align="center">
-  <a href="#included"><img src="https://img.shields.io/badge/included-1267-2563eb?style=flat-square" alt="1267 included projects" /></a>
+  <a href="#included"><img src="https://img.shields.io/badge/included-1272-2563eb?style=flat-square" alt="1272 included projects" /></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-9-0f766e?style=flat-square" alt="9 categories" /></a>
   <img src="https://img.shields.io/badge/languages-English%20%2F%20%E4%B8%AD%E6%96%87-7c3aed?style=flat-square" alt="English and Chinese" />
 </p>
@@ -22,7 +22,7 @@
   <img src="assets/readme/hero.zh-CN.svg" alt="AI 时代开源工程字典：覆盖 AI 工具、开发、音视频、文档、数据、自动化与运维" width="960" />
 </p>
 
-现有 **1267 个已收录项目**，覆盖九类用途。每个项目用一份双语字典词条说明用途、可调用入口、功能、环境要求、使用限制、入门方式和可核验来源。
+现有 **1272 个已收录项目**，覆盖九类用途。每个项目用一份双语字典词条说明用途、可调用入口、功能、环境要求、使用限制、入门方式和可核验来源。
 
 可将其作为 AI 时代的开源工程速查字典：既覆盖 AI 原生项目，也涵盖 Codex、Claude Code、Gemini 可直接调用的 CLI/MCP/SDK 与基础工程工具。先在词条中确认环境与限制，再按上游官方说明开始使用。
 
@@ -100,30 +100,30 @@ python3 scripts/query_catalog.py --tool hindsight --json
 
 ## 分类导航
 
-选择分类后展开列表。1267 个项目按主要用途各列一次。
+选择分类后展开列表。1272 个项目按主要用途各列一次。
 
 | 分类 | 可以找到 | 数量 |
 | --- | --- | ---: |
-| [AI 工具](#included-ai) | 模型、智能体、记忆与知识库 | [314](#included-ai) |
-| [开发辅助](#included-development) | 编码、审查、界面与工程工具 | [389](#included-development) |
+| [AI 工具](#included-ai) | 模型、智能体、记忆与知识库 | [316](#included-ai) |
+| [开发辅助](#included-development) | 编码、审查、界面与工程工具 | [391](#included-development) |
 | [图像与音视频](#included-media) | 图像、动画、音频与视频制作 | [240](#included-media) |
 | [文档与效率](#included-productivity) | 写作、笔记、办公与日常工具 | [65](#included-productivity) |
 | [自动化](#included-automation) | 任务调度、设备与应用控制 | [50](#included-automation) |
 | [部署与运维](#included-operations) | 部署、监控、系统与服务管理 | [43](#included-operations) |
-| [数据处理](#included-data) | 数据查询、研究与分析流程 | [102](#included-data) |
+| [数据处理](#included-data) | 数据查询、研究与分析流程 | [103](#included-data) |
 | [终端与 Shell](#included-terminal) | 终端环境与命令行工具 | [9](#included-terminal) |
 | [知识与学习](#included-knowledge) | 教材、图谱与交互学习材料 | [55](#included-knowledge) |
 
 <a id="included"></a>
 
-## 已收录（1267）
+## 已收录（1272）
 
 点击名称查看双语介绍。下表 Star 为某一时点的快照，不作实时排名。
 
 <a id="included-ai"></a>
 
 <details>
-<summary><strong>AI 工具</strong> · 314 项</summary>
+<summary><strong>AI 工具</strong> · 316 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
@@ -179,6 +179,7 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [BettaFish](docs/bettafish.md#中文) | 基于 Python/Flask 与 Docker 的多智能体舆情研究系统，协同网页社媒检索、情感分析与数据库查询，生成 HTML/PDF/Markdown 报告。 | AI 工具 | 42701 |
 | [big_vision](docs/big-vision.md#中文) | 配置视觉模型训练，使用图文对进行对比学习。 | AI 工具 | 3593 |
 | [bitsandbytes](docs/bitsandbytes.md#中文) | 面向 PyTorch 的低位宽量化与优化器 Python 库，提供 8 位优化器、LLM.int8() 混合精度推理及用于 QLoRA 微调的 4 位线性层。 | AI 工具 | 8543 |
+| [Brainmaxxing](docs/brainmaxxing.md#中文) | 将 Claude Code 会话中的纠错记录和工程经验保存为 Markdown 笔记，供后续会话、任务规划和代码评审查阅。 | AI 工具 | 1303 |
 | [brax](docs/brax.md#中文) | 并行模拟刚体运动，比较不同物理管线中的轨迹。 | AI 工具 | 3293 |
 | [bsuite](docs/bsuite.md#中文) | 用标准化小型任务评测强化学习算法，观察学习速度与策略变化。 | AI 工具 | 1570 |
 | [Cherry Studio](docs/cherry-studio.md#中文) | 跨平台桌面 AI 工作台，整合云端与本地模型对话（Ollama/LM Studio）、支持 MCP/Skills 的智能体及 PDF/Office 本地知识库。 | AI 工具 | 53595 |
@@ -316,6 +317,7 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [nccl-tests](docs/nccl-tests.md#中文) | 测量多 GPU 集合通信带宽和延迟，检查分布式训练节点上的归约结果。 | AI 工具 | 1728 |
 | [ncnn](docs/ncnn.md#中文) | 将 PyTorch 网络转换为 ncnn 模型，在移动端 CPU 或 Vulkan GPU 上执行推理。 | AI 工具 | 24342 |
 | [Nemotron](docs/nemotron.md#中文) | 把模型定制需求拆成有依赖关系的步骤，检查产物衔接并生成 YAML 配置。 | AI 工具 | 2900 |
+| [Noodle](docs/noodle.md#中文) | 把待办事项分配给编码智能体，在独立的 Git 工作树中执行任务，并通过本地面板查看队列和提交。 | AI 工具 | 3185 |
 | [Not Sandboxed (Prompt Injection Firewall)](docs/cybersecurity-projects.md#中文) | Cybersecurity Projects 中的提示注入防火墙子项目（Python 库、CLI 与实验代理），提供不可信数据边界标记、工具调用策略与密钥输出拦截。 | AI 工具 | 9554 |
 | [NVFlare](docs/nvflare.md#中文) | 模拟多个客户端在本地训练并汇总更新，检查联邦学习的逐轮结果。 | AI 工具 | 1048 |
 | [NVIDIA Isaac GR00T](docs/isaac-gr00t.md#中文) | NVIDIA 开源通用人形与双臂机器人视觉-语言-动作（VLA）基础模型栈（GR00T N1.7），结合 VLM 骨干与扩散动作头，提供 LeRobot 格式微调、零样本推理、基准评测及 TensorRT/Jetson Thor 部署。 | AI 工具 | 8549 |
@@ -447,7 +449,7 @@ python3 scripts/query_catalog.py --tool hindsight --json
 <a id="included-development"></a>
 
 <details>
-<summary><strong>开发辅助</strong> · 389 项</summary>
+<summary><strong>开发辅助</strong> · 391 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
@@ -495,6 +497,7 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [benchmark](docs/benchmark.md#中文) | 编写 C++ 微基准，比较不同实现的耗时。 | 开发辅助 | 10595 |
 | [BLA (Blind LLM Agents)](docs/bla.md#中文) | 以 MCP 服务与 CLI 形式供 AI 编程智能体调用，加固软件发布产物以抵御 REA 等 AI 逆向工程 Agent。 | 开发辅助 | 6188 |
 | [bloaty](docs/bloaty.md#中文) | 拆解二进制文件体积，按编译单元定位空间占用。 | 开发辅助 | 5593 |
+| [Bombadil](docs/bombadil.md#中文) | 自动操作网页或终端界面，检查应用状态是否满足预设规则，并记录出错前后的操作。 | 开发辅助 | 4538 |
 | [BotFramework-WebChat](docs/botframework-webchat.md#中文) | 把机器人会话嵌入网页，定制消息显示与输入控件。 | 开发辅助 | 1786 |
 | [breakpad](docs/breakpad.md#中文) | 捕获程序崩溃转储，解析调用栈辅助定位故障。 | 开发辅助 | 2908 |
 | [BuildXL](docs/buildxl.md#中文) | 分析工程构建依赖，调度任务并复用已缓存的构建产物。 | 开发辅助 | 1037 |
@@ -610,6 +613,7 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [Hallmark](docs/hallmark.md#中文) | 面向编码智能体的前端视觉设计技能，提供多套风格主题、新建与改版审查流程，以及基于 Node.js 与 Chrome 的静态检查和页面截图脚本。 | 开发辅助 | 55872 |
 | [Henge](docs/henge.md#中文) | 面向 iOS 17+（A14/M1+）的实验性 JIT 模拟器应用，支持在 iPhone 上下载安装并运行 macOS，提供图形显示、键鼠触控与文件交换。 | 开发辅助 | 2357 |
 | [highway](docs/highway.md#中文) | 编写可移植 SIMD 代码，在运行时选择适合当前处理器的实现。 | 开发辅助 | 6070 |
+| [How](docs/how.md#中文) | 在 Cursor 中沿调用链解释陌生代码，列出关键文件、数据流和容易误解的实现细节。 | 开发辅助 | 1498 |
 | [ICM Architect](docs/icm-architect.md#中文) | 遵循 Agent Skills 标准的文件夹架构设计技能（附 Python 校验脚本），将任务或既有目录构建/重构为自描述的 Markdown ICM 工作区。 | 开发辅助 | 10146 |
 | [Impeccable](docs/impeccable.md#中文) | 面向编码智能体的前端设计技能与 CLI 引擎，提供 init、polish、critique 与 audit 命令优化网页视觉细节与设计一致性。 | 开发辅助 | 111148 |
 | [Instructor](docs/instructor.md#中文) | 基于 Pydantic 的大模型结构化数据抽取 Python 库（含 CLI 与批处理），支持多模型客户端接入、嵌套对象流式解析及校验失败自动重试。 | 开发辅助 | 14118 |
@@ -1284,7 +1288,7 @@ python3 scripts/query_catalog.py --tool hindsight --json
 <a id="included-data"></a>
 
 <details>
-<summary><strong>数据处理</strong> · 102 项</summary>
+<summary><strong>数据处理</strong> · 103 项</summary>
 
 | 项目 | 用途 | 分类 | Star |
 | --- | --- | --- | ---: |
@@ -1335,6 +1339,7 @@ python3 scripts/query_catalog.py --tool hindsight --json
 | [Google Research (ScaNN)](docs/google-research.md#中文) | 复用 Google Research 的 ScaNN 模块，为大规模向量集合执行相似度检索。 | 数据处理 | 39964 |
 | [googlesql](docs/googlesql.md#中文) | 解析并检查 SQL 语句，在本地交互界面测试查询。 | 数据处理 | 2653 |
 | [havenask](docs/havenask.md#中文) | 把 Markdown 和 PDF 文档转换为检索索引，用问答接口返回回答和来源文件。 | 数据处理 | 1851 |
+| [Hiring Without Whiteboards](docs/hiring-without-whiteboards.md#中文) | 按地点和面试方式查找采用结对编程、带回完成的编程作业等实践考核的公司和团队。 | 数据处理 | 54967 |
 | [LanceDB](docs/lancedb.md#中文) | 基于 Lance 列式格式的嵌入式向量与多模态数据库（含 Python/TS/Rust SDK），支持向量检索、全文搜索、SQL 查询与数据版本管理。 | 数据处理 | 11913 |
 | [langextract](docs/langextract.md#中文) | 用抽取示例引导语言模型，将非结构化文本转成可回溯原文的记录。 | 数据处理 | 40139 |
 | [leveldb](docs/leveldb.md#中文) | 将有序键值存入嵌入式数据库，按键读取或删除数据。 | 数据处理 | 39645 |
